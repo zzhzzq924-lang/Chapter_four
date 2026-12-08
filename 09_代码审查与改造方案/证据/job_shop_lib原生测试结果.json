@@ -1,0 +1,12 @@
+{
+  "command": "python -B -m pytest J/tests/test_operation.py J/tests/dispatching/test_dispatcher.py J/tests/cp_sat/test_ortools_solver.py J/tests/reinforcement_learning/test_single_job_shop_graph_env.py -q -o addopts= -p no:cacheprovider --basetemp work/audit_pytest_tmp",
+  "env": {
+    "PYTHONPATH": "J",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "MPLBACKEND": "Agg",
+    "PYTEST_DISABLE_PLUGIN_AUTOLOAD": "1"
+  },
+  "result": "31 passed, 1 warning in 0.29s",
+  "warning": "Unknown config option: mpl-baseline-path (pytest-mpl not loaded)",
+  "exit_code": 0
+}

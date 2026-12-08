@@ -1,0 +1,26 @@
+{
+  "project": "job_shop_lib",
+  "root": "D:\\河海研究生\\大论文\\第四章\\代码\\参考代码\\job_shop_lib-main\\job_shop_lib-main",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "versions": {
+    "torch": "2.13.0+cpu",
+    "numpy": "1.26.4",
+    "scipy": "1.18.0",
+    "matplotlib": "3.11.1",
+    "pandas": "3.0.6",
+    "gym": "0.22.0",
+    "gymnasium": "1.2.2",
+    "ortools": "9.12.4544",
+    "pytest": "8.4.2",
+    "rl4co": "MISSING"
+  },
+  "results": [
+    {
+      "test": "imports_and_tests",
+      "status": "ERROR",
+      "exception": "ModuleNotFoundError",
+      "error": "No module named 'imageio'",
+      "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\Administrator\\Documents\\Codex\\2026-12-07\\github\\work\\audit_smoke.py\", line 23, in record\n    result=fn()\n           ^^^^\n  File \"C:\\Users\\Administrator\\Documents\\Codex\\2026-12-07\\github\\work\\audit_smoke.py\", line 81, in jsl_tests\n    from job_shop_lib.visualization.gantt import plot_gantt_chart\n  File \"D:\\河海研究生\\大论文\\第四章\\代码\\参考代码\\job_shop_lib-main\\job_shop_lib-main\\job_shop_lib\\visualization\\gantt\\__init__.py\", line 22, in <module>\n    from ._gantt_chart_video_and_gif_creation import (\n  File \"D:\\河海研究生\\大论文\\第四章\\代码\\参考代码\\job_shop_lib-main\\job_shop_lib-main\\job_shop_lib\\visualization\\gantt\\_gantt_chart_video_and_gif_creation.py\", line 8, in <module>\n    import imageio\nModuleNotFoundError: No module named 'imageio'\n"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "project": "FlexHRCA",
+  "root": "D:\\河海研究生\\大论文\\第四章\\代码\\参考代码\\FlexHRCA-main\\FlexHRCA-main",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "versions": {
+    "torch": "2.13.0+cpu",
+    "numpy": "1.26.4",
+    "scipy": "1.18.0",
+    "matplotlib": "3.11.1",
+    "pandas": "3.0.6",
+    "gym": "0.22.0",
+    "gymnasium": "1.2.2",
+    "ortools": "9.12.4544",
+    "pytest": "8.4.2",
+    "rl4co": "MISSING"
+  },
+  "results": [
+    {
+      "test": "imports_and_tests",
+      "status": "ERROR",
+      "exception": "AttributeError",
+      "error": "module 'numpy' has no attribute 'long'",
+      "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\Administrator\\Documents\\Codex\\2026-12-07\\github\\work\\audit_smoke.py\", line 23, in record\n    result=fn()\n           ^^^^\n  File \"C:\\Users\\Administrator\\Documents\\Codex\\2026-12-07\\github\\work\\audit_smoke.py\", line 29, in flex_tests\n    from hrcStation import Human,Robot,Productt,HrcStation\n  File \"D:\\河海研究生\\大论文\\第四章\\代码\\参考代码\\FlexHRCA-main\\FlexHRCA-main\\hrcStation.py\", line 6, in <module>\n    from scipy.stats import norm, nbinom\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scipy\\stats\\__init__.py\", line 600, in <module>\n    from ._stats_py import *\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scipy\\stats\\_stats_py.py\", line 39, in <module>\n    from scipy import sparse\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scipy\\sparse\\__init__.py\", line 250, in <module>\n    from ._base import *\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scipy\\sparse\\_base.py\", line 8, in <module>\n    from ._sputils import (asmatrix, check_shape,\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scipy\\sparse\\_sputils.py\", line 17, in <module>\n    np.uintc, np.long, np.ulong, np.longlong, np.ulonglong,\n              ^^^^^^^\n  File \"C:\\Users\\Administrator\\Documents\\Codex\\2026-12-07\\github\\work\\code_audit_venv\\Lib\\site-packages\\numpy\\__init__.py\", line 347, in __getattr__\n    raise AttributeError(\"module {!r} has no attribute \"\nAttributeError: module 'numpy' has no attribute 'long'. Did you mean: 'log'?\n"
+    }
+  ]
+}

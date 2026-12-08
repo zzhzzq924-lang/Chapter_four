@@ -1,0 +1,31 @@
+{
+  "project": "FJSP-GNN-DRL",
+  "root": "D:\\河海研究生\\大论文\\第四章\\代码\\参考代码\\FJSP-GNN-DRL-main\\FJSP-GNN-DRL-main",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "versions": {
+    "torch": "2.13.0+cpu",
+    "numpy": "1.26.4",
+    "scipy": "1.18.0",
+    "matplotlib": "3.11.1",
+    "pandas": "3.0.6",
+    "gym": "0.22.0",
+    "gymnasium": "1.2.2",
+    "ortools": "9.12.4544",
+    "pytest": "8.4.2",
+    "rl4co": "MISSING"
+  },
+  "results": [
+    {
+      "test": "FJSP_HGNN_PPO_policy_random_weight_rollout",
+      "status": "ERROR",
+      "exception": "IndexError",
+      "error": "The shape of the mask [1, 2] at index 1 does not match the shape of the indexed tensor [1, 4] at index 1",
+      "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\Administrator\\Documents\\Codex\\2026-12-07\\github\\work\\audit_smoke.py\", line 23, in record\n    result=fn()\n           ^^^^\n  File \"C:\\Users\\Administrator\\Documents\\Codex\\2026-12-07\\github\\work\\audit_smoke.py\", line 72, in rollout\n    state,reward,done,_=env.step(a);rewards.append(reward.tolist());events.append(env.time.tolist())\n                        ^^^^^^^^^^^\n  File \"D:\\河海研究生\\大论文\\第四章\\代码\\参考代码\\FJSP-GNN-DRL-main\\FJSP-GNN-DRL-main\\env\\fjsp_env.py\", line 291, in step\n    self.next_time(flag_trans_2_next_time)\n  File \"D:\\河海研究生\\大论文\\第四章\\代码\\参考代码\\FJSP-GNN-DRL-main\\FJSP-GNN-DRL-main\\env\\fjsp_env.py\", line 343, in next_time\n    aa[d, 0] = 1\n    ~~^^^^^^\nIndexError: The shape of the mask [1, 2] at index 1 does not match the shape of the indexed tensor [1, 4] at index 1\n"
+    },
+    {
+      "test": "imports_and_tests",
+      "status": "EXECUTED",
+      "result": null
+    }
+  ]
+}
