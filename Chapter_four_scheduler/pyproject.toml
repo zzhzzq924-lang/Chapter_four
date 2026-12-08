@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "chapter-four-scheduler"
-version = "0.1.0"
-description = "P4-C02-B static schema and reproducible HRC simulation instances"
+version = "0.2.0"
+description = "P4-C02-B schema and P4-C02-C single-factory HRC event execution"
 requires-python = ">=3.10"
 dependencies = []
 
@@ -13,7 +13,7 @@ dependencies = []
 test = ["pytest>=8,<9"]
 
 [tool.setuptools]
-packages = ["model"]
+packages = ["model", "engine", "evaluation"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

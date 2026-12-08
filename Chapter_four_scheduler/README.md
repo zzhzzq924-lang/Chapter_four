@@ -1,6 +1,38 @@
-# Chapter Four Scheduler — P4-C02-B
+# Chapter Four Scheduler — P4-C02-B / P4-C02-C
 
-第四章“分布式多阶段人机协作柔性装配调度”的**静态数据模型与合成算例层**。依据P4-C01及审查提交`e51eef7`，全部资源和冲突组可使用抽象编号。当前没有事件调度、资源日历、CP-SAT、GA或PPO/MAPPO实现。
+第四章“分布式多阶段人机协作柔性装配调度”的数据与执行基础。全部资源和冲突组可使用抽象编号。B阶段提供静态模型及合成算例；C阶段从B提交`e8ce760d329f3fe7954f735f7be0418c755f0856`继续，新增单厂事件内核、半开日历、原子动作、执行记录和指标。没有独立排程验证器、CP-SAT、GA或PPO/MAPPO实现。
+
+## C阶段运行与依赖
+
+C分支`feature/p4-c02-c-event-kernel`依赖尚未合并的B阶段PR #1；独立C PR以B分支`feature/p4-c02-b-unified-schema`为base，只审阅C增量。应先审阅/合并B，再根据实际合并方式处理C的base；当前两个PR均不自动合并。
+
+```powershell
+.\.venv\Scripts\python.exe -m pytest tests/test_schema.py tests/test_event_env.py -q
+.\.venv\Scripts\python.exe -m engine.examples
+```
+
+第二条命令保存输入实例、逐阶段执行记录、事件trace、H/R/K/冲突组占用区间、Cmax/等待/利用率及冲突拒绝前后快照至`reports/P4_C02_C/trace/`。这些是环境执行与测试证据，**不是独立可行性验证**。B阶段79项测试原文件不变，需继续全部通过。
+
+```python
+from model import load_instance
+from engine import EventEnv, StartAction, WaitAction
+
+env = EventEnv(load_instance("instances/example_hrc.json"))
+actions = env.get_legal_actions()  # includes versioned START and legal WAIT
+env.step(next(a for a in actions if isinstance(a, StartAction)))
+# Obtain a fresh action list after each successful transition.
+env.advance_to_next_event()
+print(env.snapshot(), env.get_metrics().to_dict())
+```
+
+- 状态为NOT_READY/READY/RUNNING/COMPLETED；READY只指订单已释放且全部前驱实际完成，不保证资源可用。
+- START只在now执行，一个(stage,alternative)同时预约H/R/K和阶段所有冲突组，dt=0；HR只生成一条共享起止记录；失败时队列、日历、版本、trace均不变，诊断通过ActionError返回。
+- 每次成功状态转换/reset更新state_version，旧动作拒绝；reset会使之前回合的动作也过期。snapshot及记录查询返回不可变记录或副本。
+- WAIT严格推进到下一完成/订单释放时刻，整批释放后才生成READY和新动作。存在可执行工作仍允许主动WAIT；无未来事件且可START时报WAIT_INVALID，未完成且无动作/事件才报DEADLOCK。超TUB单独报TIME_BOUND_EXCEEDED，不能伪装成功或截断成可行。
+- 最后START不终止，全部阶段实际COMPLETED才终止。未完工指标标PARTIAL，Cmax/W/U为空；已完工从记录统计，M18按实际选HR，M19按全部本厂该类资源×Cmax，资源数为0返回None及原因。
+- EventEnv本阶段只接收**恰一个工厂**的B实例。多厂输入显式拒绝，不偷偷只跑部分订单或将局部指标称全局。C没有多智能体/上层策略；固定示例重放不构成研究对比算法。
+
+详见[本阶段实现与验收](reports/P4_C02_C/实现与验收报告.md)。以下保留B阶段数据格式和生成器说明。
 
 ## 独立运行
 
@@ -97,6 +129,6 @@ save_instance(i, "instances/custom.json")
 
 ## 验证边界
 
-B阶段支持M01—M07、M14、M15的**静态部分**：唯一归属契约、阶段覆盖及候选资格、工时、DAG、释放/上界域、抽象冲突组引用、同厂资源。时间上界只做基本域及单阶段最短工时必要条件检查，不宣称完整排程可行性证明。
+B阶段支持M01—M07、M14、M15的**静态部分**：唯一归属契约、阶段覆盖及候选资格、工时、DAG、释放/上界域、抽象冲突组引用、同厂资源。B的静态校验不宣称完整排程可行性证明。
 
-M02的实际恰执行一次、M05的实际Cv−Sv、M06/M07的排程时间不等式、M08非抢占、M09—M13互斥/同步/释放、M14运行互斥及M16—M19目标/指标尚未实现。详见[模型映射](reports/P4_C02_B_约束实现映射.md)。
+C新增M02/M05—M16所需单厂执行机制及M18/M19指标；M17仍是目标定义，本阶段没有优化器。D阶段的独立排程验证、CP等尚未实现。早期[模型映射](reports/P4_C02_B_约束实现映射.md)是B阶段边界归档，C阶段覆盖以新报告为准。

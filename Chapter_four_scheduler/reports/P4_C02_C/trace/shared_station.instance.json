@@ -1,0 +1,129 @@
+{
+  "alternatives": [
+    {
+      "duration": 3,
+      "factory_id": "F",
+      "id": "A.Q0",
+      "mode": "H",
+      "robot_id": null,
+      "stage_id": "A",
+      "station_id": "K",
+      "worker_id": "H1"
+    },
+    {
+      "duration": 2,
+      "factory_id": "F",
+      "id": "B.Q0",
+      "mode": "H",
+      "robot_id": null,
+      "stage_id": "B",
+      "station_id": "K",
+      "worker_id": "H2"
+    }
+  ],
+  "collaboration_pairs": [],
+  "factories": [
+    {
+      "id": "F",
+      "robot_ids": [],
+      "station_ids": [
+        "K"
+      ],
+      "worker_ids": [
+        "H1",
+        "H2"
+      ]
+    }
+  ],
+  "generation_config": {
+    "recipe": "explicit C-stage test fixture",
+    "seed": null,
+    "version": "c-1.0"
+  },
+  "id": "c_acceptance",
+  "object_ids": [],
+  "orders": [
+    {
+      "id": "O",
+      "release_time": 0,
+      "task_ids": [
+        "T_A",
+        "T_B"
+      ]
+    }
+  ],
+  "robots": [],
+  "schema_version": "1.0",
+  "stages": [
+    {
+      "allowed_modes": [
+        "H"
+      ],
+      "id": "A",
+      "object_ids": [],
+      "order_id": "O",
+      "predecessors": [],
+      "required_robot_tags": [],
+      "required_station_tags": [],
+      "required_worker_tags": [],
+      "task_id": "T_A"
+    },
+    {
+      "allowed_modes": [
+        "H"
+      ],
+      "id": "B",
+      "object_ids": [],
+      "order_id": "O",
+      "predecessors": [],
+      "required_robot_tags": [],
+      "required_station_tags": [],
+      "required_worker_tags": [],
+      "task_id": "T_B"
+    }
+  ],
+  "stations": [
+    {
+      "capability_tags": [],
+      "capacity": 1,
+      "factory_id": "F",
+      "id": "K"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "T_A",
+      "order_id": "O",
+      "stage_ids": [
+        "A"
+      ]
+    },
+    {
+      "id": "T_B",
+      "order_id": "O",
+      "stage_ids": [
+        "B"
+      ]
+    }
+  ],
+  "time_unit": "tick",
+  "time_upper_bound": 100,
+  "workers": [
+    {
+      "capability_tags": [],
+      "eligible_station_ids": [
+        "K"
+      ],
+      "factory_id": "F",
+      "id": "H1"
+    },
+    {
+      "capability_tags": [],
+      "eligible_station_ids": [
+        "K"
+      ],
+      "factory_id": "F",
+      "id": "H2"
+    }
+  ]
+}
