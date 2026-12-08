@@ -1,5 +1,15 @@
 # 第三方来源及本阶段实际复用说明
 
+## P4-C03-U1 实际移植（最新）
+
+本阶段实际复制下载的FJSP-GNN-DRL `mlp.py`，在上层运行中直接实例化其MLPActor/MLPCritic；保留源文件原有L2D链接与类实现，仅统一文本换行/末尾换行。`upper/ppo.py`为`PPO_model.py`的修改移植版，显著标注MODIFIED、原文件/范围及差异，保留实际clip loss、反向传播、Adam和旧策略同步路径。原PPO完整文本作非执行参考保存于`third_party/fjsp_gnn_drl/PPO_model.py.reference.txt`。
+
+下载副本的原Apache-2.0全文位于`LICENSES/FJSP-GNN-DRL-Apache-2.0.txt`；原目录无单独NOTICE文件。来源路径、原始SHA256、AST核对和修改明细见source_manifest及本阶段报告。没有把这些第三方文件改标MIT，也不将本说明作为整工程重新授权。
+
+FlexHRCA继续通过B/C已采用的人机候选工时、阶段前驱及同步执行表示提供领域基础；U1没有复制/导入其GPLv3算法代码。原GPLv3全文存`LICENSES/FlexHRCA-GPL-3.0.txt`供后续移植溯源。GA仍暂停；若将来实际移植其算子/GA，应保留原GPLv3许可、版权/来源和修改记录，不能把移植的GPL代码改标Apache或用本说明替代原许可要求。具体实际复用/保留路径见本阶段报告。
+
+job_shop_lib在U1没有实际代码移植或运行调用；原MIT及可选辅助定位保持不变，CP-SAT仍暂停。原三个开源项目始终只读。下文为B/C阶段历史说明，其中“本阶段未复制”仅指当时B/C，不覆盖上述U1的实际Apache代码移植。
+
 C阶段补充：事件动作、日历、记录、指标和测试为本工程新增实现，直接使用B阶段类型；未从三个参考仓库复制/导入代码，未新增第三方运行依赖，也未修改原参考项目。以下保留B阶段复用说明；将来实际移植GA时仍按原许可处理。
 
 基准审查提交：`zzhzzq924-lang/Chapter_four@e51eef7`。三个本地参考项目保持只读，本工程运行不需要它们的安装环境。
