@@ -1,0 +1,332 @@
+{
+  "stage": "P4-C02-B",
+  "basis_commit": "e51eef7d52019d847b8e8a8c9aeffba87ac2b18e",
+  "branch": "feature/p4-c02-b-unified-schema",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "exact_command": "python -m pytest tests/test_schema.py -q",
+  "final_result": "78 passed in 0.41s",
+  "pytest_version": "8.4.2",
+  "original_word_sha256": "074f35a7ced3e67b984f545a161641e24ad9828f890f9fd563eeaa3a8c6642c6",
+  "reference_files_checked": 517,
+  "changed_reference_files": [],
+  "testcases": [
+    {
+      "name": "test_mode_expansion[H-expected0]",
+      "status": "passed"
+    },
+    {
+      "name": "test_mode_expansion[R-expected1]",
+      "status": "passed"
+    },
+    {
+      "name": "test_mode_expansion[H/R-expected2]",
+      "status": "passed"
+    },
+    {
+      "name": "test_mode_expansion[H&R-expected3]",
+      "status": "passed"
+    },
+    {
+      "name": "test_mode_expansion[HR-expected4]",
+      "status": "passed"
+    },
+    {
+      "name": "test_actual_candidates_four_modes",
+      "status": "passed"
+    },
+    {
+      "name": "test_json_expands_notation_without_mutation",
+      "status": "passed"
+    },
+    {
+      "name": "test_bad_candidate_rejected[robot_id-R1-ILLEGAL_MODE_COMBO]",
+      "status": "passed"
+    },
+    {
+      "name": "test_bad_candidate_rejected[worker_id-None-ILLEGAL_MODE_COMBO]",
+      "status": "passed"
+    },
+    {
+      "name": "test_bad_candidate_rejected[station_id-missing-UNKNOWN_RESOURCE]",
+      "status": "passed"
+    },
+    {
+      "name": "test_bad_candidate_rejected[worker_id-R1-UNKNOWN_RESOURCE]",
+      "status": "passed"
+    },
+    {
+      "name": "test_bad_candidate_rejected[mode-H/R-ILLEGAL_MODE_COMBO]",
+      "status": "passed"
+    },
+    {
+      "name": "test_illegal_hr_pair",
+      "status": "passed"
+    },
+    {
+      "name": "test_capability_mismatch[worker]",
+      "status": "passed"
+    },
+    {
+      "name": "test_capability_mismatch[robot]",
+      "status": "passed"
+    },
+    {
+      "name": "test_capability_mismatch[station]",
+      "status": "passed"
+    },
+    {
+      "name": "test_reachability[workers]",
+      "status": "passed"
+    },
+    {
+      "name": "test_reachability[robots]",
+      "status": "passed"
+    },
+    {
+      "name": "test_dag_cycle_and_missing",
+      "status": "passed"
+    },
+    {
+      "name": "test_parallel_fork_join_preserved",
+      "status": "passed"
+    },
+    {
+      "name": "test_cross_order_predecessor",
+      "status": "passed"
+    },
+    {
+      "name": "test_assignments_unique_and_complete",
+      "status": "passed"
+    },
+    {
+      "name": "test_no_common_factory_despite_nonempty_stage_q",
+      "status": "passed"
+    },
+    {
+      "name": "test_cross_factory_resource_rejected",
+      "status": "passed"
+    },
+    {
+      "name": "test_factory_inventory_and_pair_ownership",
+      "status": "passed"
+    },
+    {
+      "name": "test_conflict_group_roundtrip_and_errors",
+      "status": "passed"
+    },
+    {
+      "name": "test_invalid_duration[0]",
+      "status": "passed"
+    },
+    {
+      "name": "test_invalid_duration[-1]",
+      "status": "passed"
+    },
+    {
+      "name": "test_invalid_duration[1.5]",
+      "status": "passed"
+    },
+    {
+      "name": "test_invalid_duration[True]",
+      "status": "passed"
+    },
+    {
+      "name": "test_invalid_duration[3]",
+      "status": "passed"
+    },
+    {
+      "name": "test_invalid_duration[None]",
+      "status": "passed"
+    },
+    {
+      "name": "test_large_duration_is_not_illegal_sentinel",
+      "status": "passed"
+    },
+    {
+      "name": "test_unavoidable_time_bound_infeasibility",
+      "status": "passed"
+    },
+    {
+      "name": "test_duplicate_ids_and_combinations",
+      "status": "passed"
+    },
+    {
+      "name": "test_empty_alternatives_and_no_silent_repair",
+      "status": "passed"
+    },
+    {
+      "name": "test_seed_reproducibility_and_global_rng_unchanged",
+      "status": "passed"
+    },
+    {
+      "name": "test_cross_process_determinism",
+      "status": "passed"
+    },
+    {
+      "name": "test_compiler_does_not_mutate",
+      "status": "passed"
+    },
+    {
+      "name": "test_heterogeneous_factory_counts_and_processing_times",
+      "status": "passed"
+    },
+    {
+      "name": "test_configured_mode_and_zero_unused_resources[H-1-0]",
+      "status": "passed"
+    },
+    {
+      "name": "test_configured_mode_and_zero_unused_resources[R-0-1]",
+      "status": "passed"
+    },
+    {
+      "name": "test_configured_mode_and_zero_unused_resources[H/R-1-0]",
+      "status": "passed"
+    },
+    {
+      "name": "test_configured_mode_and_zero_unused_resources[H&R-1-1]",
+      "status": "passed"
+    },
+    {
+      "name": "test_invalid_generator_config_rejected[config0]",
+      "status": "passed"
+    },
+    {
+      "name": "test_invalid_generator_config_rejected[config1]",
+      "status": "passed"
+    },
+    {
+      "name": "test_invalid_generator_config_rejected[config2]",
+      "status": "passed"
+    },
+    {
+      "name": "test_invalid_generator_config_rejected[config3]",
+      "status": "passed"
+    },
+    {
+      "name": "test_invalid_generator_config_rejected[config4]",
+      "status": "passed"
+    },
+    {
+      "name": "test_invalid_generator_config_rejected[config5]",
+      "status": "passed"
+    },
+    {
+      "name": "test_invalid_generator_config_rejected[config6]",
+      "status": "passed"
+    },
+    {
+      "name": "test_invalid_generator_config_rejected[config7]",
+      "status": "passed"
+    },
+    {
+      "name": "test_invalid_generator_config_rejected[config8]",
+      "status": "passed"
+    },
+    {
+      "name": "test_invalid_generator_config_rejected[config9]",
+      "status": "passed"
+    },
+    {
+      "name": "test_impossible_generator_config_not_repaired",
+      "status": "passed"
+    },
+    {
+      "name": "test_release_static_domain[release_time--1]",
+      "status": "passed"
+    },
+    {
+      "name": "test_release_static_domain[release_time-True]",
+      "status": "passed"
+    },
+    {
+      "name": "test_release_static_domain[release_time-21]",
+      "status": "passed"
+    },
+    {
+      "name": "test_capacity_and_parent_consistency",
+      "status": "passed"
+    },
+    {
+      "name": "test_invalid_json_shape_does_not_coerce",
+      "status": "passed"
+    },
+    {
+      "name": "test_saved_examples_valid_and_regenerable[example_hrc.json]",
+      "status": "passed"
+    },
+    {
+      "name": "test_saved_examples_valid_and_regenerable[example_dag.json]",
+      "status": "passed"
+    },
+    {
+      "name": "test_saved_examples_valid_and_regenerable[example_distributed.json]",
+      "status": "passed"
+    },
+    {
+      "name": "test_generated_domains_multiple_seeds[0]",
+      "status": "passed"
+    },
+    {
+      "name": "test_generated_domains_multiple_seeds[1]",
+      "status": "passed"
+    },
+    {
+      "name": "test_generated_domains_multiple_seeds[2]",
+      "status": "passed"
+    },
+    {
+      "name": "test_generated_domains_multiple_seeds[3]",
+      "status": "passed"
+    },
+    {
+      "name": "test_generated_domains_multiple_seeds[4]",
+      "status": "passed"
+    },
+    {
+      "name": "test_generated_domains_multiple_seeds[5]",
+      "status": "passed"
+    },
+    {
+      "name": "test_generated_domains_multiple_seeds[6]",
+      "status": "passed"
+    },
+    {
+      "name": "test_generated_domains_multiple_seeds[7]",
+      "status": "passed"
+    },
+    {
+      "name": "test_generated_domains_multiple_seeds[8]",
+      "status": "passed"
+    },
+    {
+      "name": "test_generated_domains_multiple_seeds[9]",
+      "status": "passed"
+    },
+    {
+      "name": "test_small_topology_boundaries[1]",
+      "status": "passed"
+    },
+    {
+      "name": "test_small_topology_boundaries[2]",
+      "status": "passed"
+    },
+    {
+      "name": "test_small_topology_boundaries[3]",
+      "status": "passed"
+    },
+    {
+      "name": "test_small_topology_boundaries[4]",
+      "status": "passed"
+    },
+    {
+      "name": "test_large_global_ids_and_resource_combo_numbers",
+      "status": "passed"
+    }
+  ],
+  "examples": {
+    "example_dag.json": "5c479a819b76c438b8bc5f04c320a6a0f9fcdad165f659927d61e2febcfdb849",
+    "example_distributed.json": "6504d2ecbb64fb42b8ae40f539ff6ceb3dc81f7ff80706969ce10943dcc62b38",
+    "example_hrc.json": "82e0c6c449e19477d81f56bef4ac5186ae40250a16d4be7f8aae3f1f261b108e"
+  },
+  "scope": "Static schema/generation only. No schedule, event kernel, CP, GA or training."
+}
