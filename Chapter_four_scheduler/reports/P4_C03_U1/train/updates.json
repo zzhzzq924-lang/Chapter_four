@@ -1,0 +1,56 @@
+[
+  {
+    "actor_delta": 0.08195953071117401,
+    "critic_delta": 0.11607997119426727,
+    "episode": 8,
+    "loss": 0.2650037109851837,
+    "max_grad_norm": 0.523161768913269,
+    "optimizer_steps": 8,
+    "samples": 32
+  },
+  {
+    "actor_delta": 0.0837809145450592,
+    "critic_delta": 0.10665550827980042,
+    "episode": 16,
+    "loss": 0.14752891659736633,
+    "max_grad_norm": 0.35135987401008606,
+    "optimizer_steps": 8,
+    "samples": 32
+  },
+  {
+    "actor_delta": 0.04424360767006874,
+    "critic_delta": 0.08079754561185837,
+    "episode": 24,
+    "loss": 0.03221410512924194,
+    "max_grad_norm": 0.13344231247901917,
+    "optimizer_steps": 8,
+    "samples": 32
+  },
+  {
+    "actor_delta": 0.0228998102247715,
+    "critic_delta": 0.03749711811542511,
+    "episode": 32,
+    "loss": -0.014136843383312225,
+    "max_grad_norm": 0.0658196210861206,
+    "optimizer_steps": 8,
+    "samples": 32
+  },
+  {
+    "actor_delta": 0.02747717872262001,
+    "critic_delta": 0.021729571744799614,
+    "episode": 40,
+    "loss": -0.04891044646501541,
+    "max_grad_norm": 0.1126367375254631,
+    "optimizer_steps": 8,
+    "samples": 32
+  },
+  {
+    "actor_delta": 0.03309747949242592,
+    "critic_delta": 0.04289546608924866,
+    "episode": 48,
+    "loss": -0.02924550324678421,
+    "max_grad_norm": 0.12537981569766998,
+    "optimizer_steps": 8,
+    "samples": 32
+  }
+]

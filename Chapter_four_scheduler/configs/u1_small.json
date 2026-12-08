@@ -1,0 +1,30 @@
+{
+  "seed": 20261208,
+  "instance_seed": 20261211,
+  "episodes": 48,
+  "episodes_per_update": 8,
+  "hidden_dim": 32,
+  "forced_first_two": true,
+  "instance": {
+    "factories": [
+      {"workers": 1, "robots": 1, "stations": 1, "duration_multiplier": 1},
+      {"workers": 2, "robots": 2, "stations": 2, "duration_multiplier": 2}
+    ],
+    "orders": 4,
+    "stages_per_order": 6,
+    "topology": "fork_join",
+    "conflict_probability": 0.3,
+    "duration_range": [1, 8]
+  },
+  "ppo": {
+    "lr": 0.0003,
+    "betas": [0.9, 0.999],
+    "gamma": 1.0,
+    "eps_clip": 0.2,
+    "K_epochs": 4,
+    "A_coeff": 1.0,
+    "vf_coeff": 0.5,
+    "entropy_coeff": 0.01,
+    "minibatch_size": 16
+  }
+}

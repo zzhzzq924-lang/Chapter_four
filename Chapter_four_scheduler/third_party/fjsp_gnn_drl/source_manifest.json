@@ -1,0 +1,20 @@
+{
+  "project": "FJSP-GNN-DRL",
+  "source_root": "D:\\河海研究生\\大论文\\第四章\\代码\\参考代码\\FJSP-GNN-DRL-main\\FJSP-GNN-DRL-main",
+  "sha256_raw": {
+    "mlp.py": "058dd9a54d9abcadac654d6fa26529a34451ba8dcbc23a6d9f7e97435da423c7",
+    "PPO_model.py": "602771bd0ebe147696a279d673f71b2f2bf89a0dcf22a1c5eb768052b3f04900",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "normalization": "Canonical LF text, mlp.py logic unchanged; original L2D attribution retained",
+  "imported_classes": [
+    "MLPActor",
+    "MLPCritic"
+  ],
+  "source_PPO_ranges": [
+    "354-371 initializer",
+    "391-446 returns, clipping, optimization, old-policy synchronization"
+  ],
+  "runtime_reference_file": false,
+  "modified_runtime_file": "upper/ppo.py"
+}

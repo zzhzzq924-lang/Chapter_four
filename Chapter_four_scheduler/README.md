@@ -1,6 +1,33 @@
-# Chapter Four Scheduler — P4-C02-B / P4-C02-C
+# Chapter Four Scheduler — B / C / P4-C03-U1
 
-第四章“分布式多阶段人机协作柔性装配调度”的数据与执行基础。全部资源和冲突组可使用抽象编号。B阶段提供静态模型及合成算例；C阶段从B提交`e8ce760d329f3fe7954f735f7be0418c755f0856`继续，新增单厂事件内核、半开日历、原子动作、执行记录和指标。没有独立排程验证器、CP-SAT、GA或PPO/MAPPO实现。
+第四章“分布式多阶段人机协作柔性装配调度”的数据、事件执行与上层分配基础。全部资源和冲突组可使用抽象编号。B提供静态模型，C提供单厂事件内核；U1从C提交`550114150d9e94177f5e8ab4f05bf2c1c9dc7ebb`继续，实际移植FJSP-GNN-DRL的MLP Actor/Critic和PPO更新，新增多厂执行反馈及独立最终记录一致性检查。当前没有CP-SAT、GA、下层MAPPO或联合分层训练。
+
+## U1：上层PPO训练与测试
+
+U1分支`feature/p4-c03-u1-upper-ppo`以C分支`feature/p4-c02-c-event-kernel`为PR base，依赖PR #2（及其B依赖#1）；暂不合并。新模块均在已有模型/事件内核之外，原B/C核心文件及134项测试不变。
+
+本机实际执行环境是Python3.12.10、CPU PyTorch2.13.0+cpu、NumPy2.5.1、Matplotlib3.11.1、pytest8.4.2；使用带`--system-site-packages`的新venv复用已安装的CPU PyTorch，测试依赖装入venv，没有改动参考项目环境。
+
+```powershell
+python -m venv --system-site-packages .venv-u1
+.\.venv-u1\Scripts\python.exe -m pip install "pytest==8.4.2"
+$env:PYTEST_DISABLE_PLUGIN_AUTOLOAD='1'
+.\.venv-u1\Scripts\python.exe -m pytest tests/test_schema.py tests/test_event_env.py tests/test_upper_ppo.py -q
+.\.venv-u1\Scripts\python.exe -m upper.train --config configs/u1_small.json --output reports/P4_C03_U1/train
+.\.venv-u1\Scripts\python.exe -m upper.evaluate --instance reports/P4_C03_U1/train/fixed_instance.json --checkpoint reports/P4_C03_U1/train/policy.json --output reports/P4_C03_U1/evaluation.json --episodes 4 --seed 20261209
+```
+
+以上命令实测通过；全新机器可以按pyproject的`upper,test`依赖组准备环境，本轮没有重新验证不含系统包的全量安装。模型checkpoint采用JSON张量列表；测试入口只做推断，不加载优化器或更新模型。
+
+- `allocation/coordinator.py`：按订单整单投影工厂子实例，保留原ID/DAG/候选工时/能力/冲突组，直接运行C的EventEnv。局部选择固定第一合法动作，仅作接口闭环配套，不作为正式规则基线；空厂记idle，不创建非法空实例。
+- `upper/env.py`：每步给当前订单选工厂，mask直接来自`feasible_factories_by_order()`；23维/厂特征包含订单需求、候选工时、异构资源/能力/可达性与分配负载代理。中间reward=0，所有订单经事件环境实际完成并检查后，终局reward=`-global_Cmax/Tref`，Tref固定为实例时间上界（本例327）。负载代理只作为状态，绝不代替奖励。
+- `third_party/fjsp_gnn_drl/mlp.py`：来自下载源码的实际Actor/Critic，保留原L2D注释。`upper/ppo.py`实际移植PPO update核心；原文、hash、许可证与移植差异均保留，详见[实际复用报告](reports/P4_C03_U1/实现与实际复用.md)。
+- `validation/consistency.py`：从原实例及最终记录独立重建订单归属、阶段覆盖、DAG、资格、工时、H/R/K/冲突组互斥，既不调用环境合法动作也不调用日历。每厂及全局结果都检查，失败不能得到reward。尚不是完整运行trace审计或最优性证明。
+- 初版协调器要求冲突组属于同一订单；跨订单共享组显式拒绝，防止独立工厂执行遗漏跨厂共享锁。原B数据格式不变，该输入范围限制只属于U1接口。
+
+已实际运行48回合、6次PPO更新、48个优化器步；全量测试163通过（B/C134+U1 29）。训练采样Cmax范围61—86，末模型4次贪心推断均为84；仅确认参数更新、合法分配和真实反馈闭环，**不声称性能提升、收敛或泛化**。完整48回合重复运行的episodes、policy、updates和CSV字节一致。
+
+日志、固定实例、每回合mask/分配/reward/Cmax、模型、CSV/SVG/PNG曲线和测试结果见`reports/P4_C03_U1/`。详细数值及限制见[训练与测试报告](reports/P4_C03_U1/训练与测试结果.md)。以下保留B/C使用说明作为阶段历史。
 
 ## C阶段运行与依赖
 
