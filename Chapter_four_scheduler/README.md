@@ -1,5 +1,18 @@
 # Chapter Four Scheduler — B / C / U1 / RP1
 
+## L2-RP1：下层 MAPPO 调度质量诊断与改进（当前）
+
+本轮从 L2 提交 `732300e138508909db38ba5f893554570e06fd5f` 建立独立实验分支，保留原 FJSP-GNN-DRL MLPActor、集中 Critic、PPO clipped 更新、动作掩码和 C 阶段 EventEnv。`lower/quality.py` 增加候选相对工时、后继负担、资源竞争度和忙碌度特征；`lower/quality_train.py` 在 3 个固定种子上各训练 300 回合，使用 2 个未参与选择的测试实例；`evaluation/quality_diagnosis.py` 对原 U1 F2 退化进行候选/排序交叉重放；`evaluation/quality_hierarchical.py` 重新执行四种工厂分配并保存真实事件、阶段记录和资源占用。
+
+```powershell
+.\.venv-u1\Scripts\python.exe -m lower.quality_train --config configs/l2_rp1_quality.json --output reports/P4_C03_L2_RP1/quality
+.\.venv-u1\Scripts\python.exe -m evaluation.quality_diagnosis --root reports/P4_C03_L2/hierarchical/assignments --instance reports/P4_C03_U1/train/fixed_instance.json
+.\.venv-u1\Scripts\python.exe -m evaluation.quality_hierarchical --instance reports/P4_C03_U1/train/fixed_instance.json --assignments reports/P4_C03_L2/hierarchical/assignments --checkpoints reports/P4_C03_L2_RP1/quality/seed_20261251/final_policy.json reports/P4_C03_L2_RP1/quality/seed_20261252/final_policy.json reports/P4_C03_L2_RP1/quality/seed_20261253/final_policy.json --output reports/P4_C03_L2_RP1/four_allocations
+.\.venv-u1\Scripts\python.exe -m pytest -q
+```
+
+原退化案例的 F2 Cmax=48→88 被交叉重放定位为候选组合选择（O3 候选工时和 32→66）而非排序因素。RP1 三种子训练共 900 回合，237 项测试全部通过（原 227 项回归 + 10 项新增质量测试）。四种分配冻结下层实际 Cmax、训练曲线和限制见 [RP1报告](reports/P4_C03_L2_RP1/L2_RP1_调度质量诊断与改进报告.md)。该轮不进行上层联合训练、GA 或 CP-SAT，不宣称全局最优或泛化收敛。
+
 ## RP1：上层PPO学习能力修正实验（最新）
 
 分支`feature/p4-c03-u1-rp1-learning`从U1提交`735d3d69039a010b337a81b02115f62a68a172bd`建立，独立PR以U1分支为base，依赖PR #3；未合并main。固定实例、原23维状态、FJSP Actor/Critic、协调器及厂内策略均保留。RP1增加原PPO的可选冻结优势模式，不另写PPO或调度内核。
