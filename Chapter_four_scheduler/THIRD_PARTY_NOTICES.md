@@ -1,5 +1,13 @@
 # 第三方来源及本阶段实际复用说明
 
+## P4-C03-L1 实际复用补充
+
+`lower/policy.py:StationPolicy`直接实例化已移植的`third_party/fjsp_gnn_drl/mlp.py:MLPActor/MLPCritic`，并继承`upper/policy.py:AllocationPolicy.distribution/act`，实际使用其masked_fill、softmax、Categorical采样及log-prob路径。Actor对本站候选逐项评分，Critic改用工厂全局向量，取代上层mean/max池化。
+
+`lower/mappo.py:MAPPO`直接继承`upper/ppo.py:PPO`，没有覆写`update`。原FJSP移植的PPO裁剪、价值MSE、熵、Adam、反传、梯度裁剪、policy_old同步及RP1固定优势逻辑实际运行。L1对上层文件仅增加可注入policy_class参数，默认上层行为不变；多智能体缓存继承原Memory并增加工作站/时间/回合标识。Apache-2.0来源、原文和许可证继续保留，未复制HGNN调度环境。
+
+重新读取FlexHRCA `hrcStation.py:Human/Robot/Productt.set_jobs/HrcStation.Time_idx_to_hr_1xx/set_operator_product_Time`，沿用B/C已建立的多前驱、H/R/HR及具体人机组合独立工时表示，转为Stage–Alternative–station动作。**这是表示思想的适配，不是GPL源代码移植**；没有导入、复制其GA、解码器、十进制编码或9999规则。原GPLv3全文与原源码保持不变；未来若实际复制其代码必须遵守原GPL要求，不能将其改标Apache。job_shop_lib本轮仍无源码移植或运行调用。详见L1实际源码复用清单和哈希核验。
+
 RP1补充：保持原vendored FJSP-GNN-DRL MLP与PPO原文、许可及来源不变。在同一`upper/ppo.py`移植更新器中新增可选的冻结/活跃样本优势处理及诊断，保留实际移植的clip、value、entropy、Adam、policy_old同步及默认legacy兼容路径。文件顶部显著标注RP1修改；未另引入PPO库、未移植GPL算法，也未修改三个参考项目。Apache/GPL许可全文和后续FlexHRCA复用边界仍按下文处理。
 
 ## P4-C03-U1 实际移植（最新）

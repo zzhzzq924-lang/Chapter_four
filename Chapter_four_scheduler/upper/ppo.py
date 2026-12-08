@@ -34,7 +34,7 @@ class Memory:
 
 
 class PPO:
-    def __init__(self, model_paras, train_paras):
+    def __init__(self, model_paras, train_paras, *, policy_class=AllocationPolicy):
         # Adapted donor constructor PPO_model.py:354-371.
         self.lr = train_paras['lr']
         self.betas = tuple(train_paras['betas'])
@@ -53,7 +53,8 @@ class PPO:
                 and type(self.K_epochs) is int and self.K_epochs > 0
                 and type(self.minibatch_size) is int and self.minibatch_size > 0):
             raise ValueError('U1 requires valid PPO parameters and gamma=1 for terminal Cmax objective')
-        self.policy = AllocationPolicy(model_paras).to(self.device)
+        # L1 injects a CTDE policy; the optimizer and update below are shared.
+        self.policy = policy_class(model_paras).to(self.device)
         self.policy_old = copy.deepcopy(self.policy)
         self.policy_old.load_state_dict(self.policy.state_dict())
         self.optimizer = torch.optim.Adam(self.policy.parameters(), lr=self.lr, betas=self.betas)
