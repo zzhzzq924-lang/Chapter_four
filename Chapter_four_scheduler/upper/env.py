@@ -12,8 +12,8 @@ FEATURE_NAMES = ('progress', 'stage_fraction', 'h_fraction', 'r_fraction', 'hr_f
 
 
 class AllocationEnv:
-    def __init__(self, instance, reward_scale=None):
-        self.coordinator = FactoryCoordinator(instance)
+    def __init__(self, instance, reward_scale=None, *, lower_policy='fixed', lower_checkpoint=None):
+        self.coordinator = FactoryCoordinator(instance, lower_policy=lower_policy, lower_checkpoint=lower_checkpoint)
         self.instance = instance
         self.feasible = feasible_factories_by_order(self.coordinator.compiled)
         self.factory_ids = tuple(f.id for f in instance.factories)
