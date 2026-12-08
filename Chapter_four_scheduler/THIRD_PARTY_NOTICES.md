@@ -1,5 +1,11 @@
 # 第三方来源及本阶段实际复用说明
 
+## P4-C03-L2 实际复用补充
+
+保留L1全部MLP和PPO运行路径。新增`lower/variable.py`直接实例化原vendored MLPActor作为候选Actor与共享实体编码器，MLPCritic作为池化后的价值头；继承`AllocationPolicy.distribution/act`和`PPO.update`，不覆写更新器。动作/实体补齐及掩码池化是新增接口适配，不是另一强化学习算法。原PPO、Adam、裁剪、RP1优势逻辑源码未改；L1固定尺寸模型/检查点入口继续保留。
+
+多工厂协调器只在选择mappo时加载新下层权重，各厂仍调用原EventEnv。FlexHRCA继续仅用于已有候选/多前驱/具体人机组合表示的适配，没有新增GPL源码复制、导入或算法调用。三个原始项目及Apache/GPL全文不变。job_shop_lib没有本轮实际移植；未开发GA/CP-SAT。详见L2源码复用及约束报告。
+
 ## P4-C03-L1 实际复用补充
 
 `lower/policy.py:StationPolicy`直接实例化已移植的`third_party/fjsp_gnn_drl/mlp.py:MLPActor/MLPCritic`，并继承`upper/policy.py:AllocationPolicy.distribution/act`，实际使用其masked_fill、softmax、Categorical采样及log-prob路径。Actor对本站候选逐项评分，Critic改用工厂全局向量，取代上层mean/max池化。

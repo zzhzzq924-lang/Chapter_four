@@ -199,3 +199,31 @@ python -m lower.evaluate --instance reports/P4_C03_L1/train/fixed_instance.json 
 
 奖励仅在所有阶段真实完成、独立最终记录检查通过后产生一次`-Cmax/Tref`，gamma=1，不按工作站重复发终局奖励，也不按零时长START折扣。每次更新后重新执行贪心排程。完整结果与边界见`reports/P4_C03_L1/`。
 
+# P4-C03-L2：变规模MAPPO与冻结下层的上下层反馈
+
+基于L1提交`1f1d5680667eaf6d9e2305264f0a277a2816318d`。保留L1固定尺寸接口兼容，新入口支持同一权重在不同阶段/人机/站点/候选数量的单厂实例推断。Critic对30维实体特征共享MLP编码，再按实体有效位做mean/max池化，加8维上下文；网络维度固定。局部Actor仍为23维候选MLP，非法填充动作始终屏蔽。混合尺寸缓存通过`VariableMemory.padded()`生成新补齐视图，复用原PPO.update和Adam，无另一套更新算法。
+
+检查点按结构、特征版本、动作语义和协议检查；加载时为当前实例重建并核对候选顺序，不用训练实例digest拒绝合法跨规模推断。L1旧检查点仍走L1入口，新旧结构不混用。
+
+```powershell
+python -m pytest tests/test_schema.py tests/test_event_env.py tests/test_upper_ppo.py tests/test_rp1.py tests/test_lower_mappo.py tests/test_variable_mappo.py -q
+python -m lower.variable_train --config configs/l2_small.json --output reports/P4_C03_L2/lower
+python -m evaluation.hierarchical --config configs/l2_hierarchical.json --output reports/P4_C03_L2/hierarchical
+python -m lower.variable_audit --root reports/P4_C03_L2
+python -m evaluation.l2_summary --root reports/P4_C03_L2
+```
+
+训练输出目录必须是新的，防止JSONL意外追加到旧实验。三种子混合训练1/2/3站，保存540回合完整记录、初始/末/最佳模型与跨六实例推断。最佳检查点仅按三个训练实例平均归一化Cmax选择，未使用测试实例。独立加载推断可调用`lower.variable_train.evaluate_checkpoint(checkpoint, suite, output, seed, samples)`，检查点不含优化器续训状态。
+
+```python
+from allocation.coordinator import FactoryCoordinator
+from upper.env import AllocationEnv
+coordinator = FactoryCoordinator(instance, lower_policy="mappo", lower_checkpoint="path/to/final_policy.json")
+feedback = coordinator.execute(assignment)  # 实际各厂排程、全局Cmax、事件/占用/决策
+upper_env = AllocationEnv(instance, lower_policy="mappo", lower_checkpoint="path/to/final_policy.json")
+```
+
+默认`lower_policy="fixed"`行为兼容；下层权重加载不消耗上层采样随机数。mappo各厂从绝对0开始独立实际执行，空厂记idle；全局Cmax重算最大真实end。继续拒绝跨订单共享组等当前协调范围外输入，不做跨厂共享锁的隐式简化。
+
+本轮已完成540回合下层混合训练、跨规模合法推断及64回合冻结下层的上层微调；没有同时更新上下层。训练可行性100%不等于性能普遍改善：单站较短候选偏好有改善，多站/未见实例有退化，双厂四分配中MAPPO结果为84/92/88/116，固定策略为84/74/61/86。上层微调贪心88未改善，不能宣称找到新反馈下较好分配；主动WAIT固定前缀的末模型贪心均16，尚未稳定学会14。完整报告和全部较差结果位于`reports/P4_C03_L2/`。
+

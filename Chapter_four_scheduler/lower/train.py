@@ -16,8 +16,9 @@ from .io import model_parameters, save_policy
 from .mappo import MAPPO, MultiAgentMemory
 
 
-def run_episode(env, policy, *, sample=True, memory=None, episode_id=0):
-    env.reset()
+def run_episode(env, policy, *, sample=True, memory=None, episode_id=0, reset=True):
+    if reset:
+        env.reset()
     # Each START consumes a stage; each event consumes completions/releases;
     # a zero-START round either advances time or forces a legal START via mask.
     budget = len(env.station_ids) * (3 * len(env.instance.stages) + len(env.instance.orders) + 3)

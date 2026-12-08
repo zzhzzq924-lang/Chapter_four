@@ -46,7 +46,16 @@ class FactoryCoordinator:
     """
     policy_version = 'u1-fixed-first-legal-v1'
 
-    def __init__(self, instance):
+    def __init__(self, instance, *, lower_policy='fixed', lower_checkpoint=None):
+        if lower_policy not in ('fixed', 'mappo'):
+            raise ValueError('Unknown lower_policy')
+        if (lower_policy == 'mappo') != (lower_checkpoint is not None):
+            raise ValueError('mappo requires a lower_checkpoint; fixed does not use one')
+        self.lower_policy, self.lower_checkpoint = lower_policy, lower_checkpoint
+        if lower_policy == 'mappo':
+            self.policy_version = 'l2-frozen-mappo-greedy-v1'
+            from lower.variable_io import checkpoint_sha256
+            self.lower_checkpoint_sha256 = checkpoint_sha256(lower_checkpoint)
         self.compiled = compile_alternatives(instance)
         self.instance = instance
         owners = {}
@@ -58,6 +67,10 @@ class FactoryCoordinator:
 
     def execute(self, assignment):
         validate_assignment(self.compiled, assignment).raise_if_invalid()
+        if self.lower_policy == 'mappo':
+            from lower.variable_io import checkpoint_sha256
+            if checkpoint_sha256(self.lower_checkpoint) != self.lower_checkpoint_sha256:
+                raise ValueError('Frozen lower checkpoint changed during coordination')
         records, factory_runs, finish = [], {}, []
         for factory in self.instance.factories:
             projected = project_factory(self.instance, assignment, factory.id)
@@ -65,17 +78,26 @@ class FactoryCoordinator:
                 factory_runs[factory.id] = dict(idle=True, Cmax=0, records=[], events=[], occupations=[])
                 finish.append(0)
                 continue
-            env = EventEnv(projected)
-            # Finite START/completion/release events; guard detects future regressions.
-            budget = 4 * len(projected.stages) + 2 * len(projected.orders) + 4
-            for _ in range(budget):
-                if env.terminated:
-                    break
-                starts = [a for a in env.get_legal_actions() if isinstance(a, StartAction)]
-                if starts:
-                    env.step(min(starts, key=lambda a: (a.stage_id, a.alternative_id)))
-                else:
-                    env.advance_to_next_event()
+            if self.lower_policy == 'mappo':
+                from lower.variable import VariableStationEnv
+                from lower.variable_io import load_policy
+                from lower.train import run_episode
+                station_env = VariableStationEnv(projected)
+                policy = load_policy(self.lower_checkpoint, station_env)
+                execution = run_episode(station_env, policy, sample=False)
+                env = station_env.event_env
+            else:
+                env = EventEnv(projected)
+                # Original fixed-policy compatibility path, not a formal baseline.
+                budget = 4 * len(projected.stages) + 2 * len(projected.orders) + 4
+                for _ in range(budget):
+                    if env.terminated:
+                        break
+                    starts = [a for a in env.get_legal_actions() if isinstance(a, StartAction)]
+                    if starts:
+                        env.step(min(starts, key=lambda a: (a.stage_id, a.alternative_id)))
+                    else:
+                        env.advance_to_next_event()
             if not env.terminated:
                 raise RuntimeError('Local execution did not actually complete')
             local = env.get_schedule()
@@ -87,11 +109,16 @@ class FactoryCoordinator:
                                            records=[asdict(r) for r in local.records],
                                            events=[asdict(e) for e in env.get_trace()],
                                            occupations=[asdict(o) for o in env.get_resource_occupations()])
+            if self.lower_policy == 'mappo':
+                factory_runs[factory.id].update(lower_policy='mappo', decisions=execution['decisions'],
+                                                lower_checkpoint_sha256=self.lower_checkpoint_sha256)
         global_schedule = Schedule(self.instance.digest, assignment, tuple(sorted(records, key=lambda r: r.stage_id)), True, max(finish, default=0))
         checked = check_schedule(self.instance, global_schedule).require_valid()
         metrics = compute_metrics(self.instance, global_schedule).to_dict()
         metrics['independent_validation'] = True
         metrics['validation_scope'] = 'U1 final-record consistency; no runtime trace audit or optimality proof'
+        if self.lower_policy == 'mappo':
+            metrics.update(lower_policy='mappo', lower_checkpoint_sha256=self.lower_checkpoint_sha256)
         if metrics['Cmax'] != checked.Cmax or checked.Cmax != max(finish, default=0):
             raise RuntimeError('Global/local completion feedback mismatch')
         return ExecutionFeedback(global_schedule, checked.Cmax, metrics, factory_runs)
