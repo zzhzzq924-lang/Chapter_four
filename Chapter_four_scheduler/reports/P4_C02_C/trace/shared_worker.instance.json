@@ -1,0 +1,159 @@
+{
+  "alternatives": [
+    {
+      "duration": 3,
+      "factory_id": "F",
+      "id": "A.Q0",
+      "mode": "HR",
+      "robot_id": "R1",
+      "stage_id": "A",
+      "station_id": "K1",
+      "worker_id": "H"
+    },
+    {
+      "duration": 2,
+      "factory_id": "F",
+      "id": "B.Q0",
+      "mode": "HR",
+      "robot_id": "R2",
+      "stage_id": "B",
+      "station_id": "K2",
+      "worker_id": "H"
+    }
+  ],
+  "collaboration_pairs": [
+    [
+      "H",
+      "R1"
+    ],
+    [
+      "H",
+      "R2"
+    ]
+  ],
+  "factories": [
+    {
+      "id": "F",
+      "robot_ids": [
+        "R1",
+        "R2"
+      ],
+      "station_ids": [
+        "K1",
+        "K2"
+      ],
+      "worker_ids": [
+        "H"
+      ]
+    }
+  ],
+  "generation_config": {
+    "recipe": "explicit C-stage test fixture",
+    "seed": null,
+    "version": "c-1.0"
+  },
+  "id": "c_acceptance",
+  "object_ids": [],
+  "orders": [
+    {
+      "id": "O",
+      "release_time": 0,
+      "task_ids": [
+        "T_A",
+        "T_B"
+      ]
+    }
+  ],
+  "robots": [
+    {
+      "capability_tags": [],
+      "eligible_station_ids": [
+        "K1",
+        "K2"
+      ],
+      "factory_id": "F",
+      "id": "R1"
+    },
+    {
+      "capability_tags": [],
+      "eligible_station_ids": [
+        "K1",
+        "K2"
+      ],
+      "factory_id": "F",
+      "id": "R2"
+    }
+  ],
+  "schema_version": "1.0",
+  "stages": [
+    {
+      "allowed_modes": [
+        "HR"
+      ],
+      "id": "A",
+      "object_ids": [],
+      "order_id": "O",
+      "predecessors": [],
+      "required_robot_tags": [],
+      "required_station_tags": [],
+      "required_worker_tags": [],
+      "task_id": "T_A"
+    },
+    {
+      "allowed_modes": [
+        "HR"
+      ],
+      "id": "B",
+      "object_ids": [],
+      "order_id": "O",
+      "predecessors": [],
+      "required_robot_tags": [],
+      "required_station_tags": [],
+      "required_worker_tags": [],
+      "task_id": "T_B"
+    }
+  ],
+  "stations": [
+    {
+      "capability_tags": [],
+      "capacity": 1,
+      "factory_id": "F",
+      "id": "K1"
+    },
+    {
+      "capability_tags": [],
+      "capacity": 1,
+      "factory_id": "F",
+      "id": "K2"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "T_A",
+      "order_id": "O",
+      "stage_ids": [
+        "A"
+      ]
+    },
+    {
+      "id": "T_B",
+      "order_id": "O",
+      "stage_ids": [
+        "B"
+      ]
+    }
+  ],
+  "time_unit": "tick",
+  "time_upper_bound": 100,
+  "workers": [
+    {
+      "capability_tags": [],
+      "eligible_station_ids": [
+        "K1",
+        "K2"
+      ],
+      "factory_id": "F",
+      "id": "H"
+    }
+  ]
+}

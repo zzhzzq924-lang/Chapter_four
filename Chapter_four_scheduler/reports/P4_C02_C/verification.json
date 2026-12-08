@@ -1,0 +1,761 @@
+{
+  "stage": "P4-C02-C",
+  "base_commit": "e8ce760d329f3fe7954f735f7be0418c755f0856",
+  "depends_on_pr": 1,
+  "branch": "feature/p4-c02-c-event-kernel",
+  "pr_base": "feature/p4-c02-b-unified-schema",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "passed": 134,
+  "b_passed": 79,
+  "c_passed": 55,
+  "final_command": "python -m pytest tests/test_schema.py tests/test_event_env.py -q --junitxml=reports/P4_C02_C/pytest_final.xml",
+  "original_word_sha256": "074f35a7ced3e67b984f545a161641e24ad9828f890f9fd563eeaa3a8c6642c6",
+  "reference_files_checked": 517,
+  "changed_reference_files": [],
+  "modified_b_files": [
+    "pyproject.toml",
+    "README.md",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "unchanged_b_test_file": true,
+  "testcases": [
+    {
+      "name": "test_mode_expansion[H-expected0]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_mode_expansion[R-expected1]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_mode_expansion[H/R-expected2]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_mode_expansion[H&R-expected3]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_mode_expansion[HR-expected4]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_actual_candidates_four_modes",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_json_expands_notation_without_mutation",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_bad_candidate_rejected[robot_id-R1-ILLEGAL_MODE_COMBO]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_bad_candidate_rejected[worker_id-None-ILLEGAL_MODE_COMBO]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_bad_candidate_rejected[station_id-missing-UNKNOWN_RESOURCE]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_bad_candidate_rejected[worker_id-R1-UNKNOWN_RESOURCE]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_bad_candidate_rejected[mode-H/R-ILLEGAL_MODE_COMBO]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_illegal_hr_pair",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_capability_mismatch[worker]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_capability_mismatch[robot]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_capability_mismatch[station]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_reachability[workers]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_reachability[robots]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_dag_cycle_and_missing",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_parallel_fork_join_preserved",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_cross_order_predecessor",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_assignments_unique_and_complete",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_no_common_factory_despite_nonempty_stage_q",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_cross_factory_resource_rejected",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_factory_inventory_and_pair_ownership",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_conflict_group_roundtrip_and_errors",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_saved_json_byte_digest_is_cross_platform",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_invalid_duration[0]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_invalid_duration[-1]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_invalid_duration[1.5]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_invalid_duration[True]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_invalid_duration[3]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_invalid_duration[None]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_large_duration_is_not_illegal_sentinel",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_unavoidable_time_bound_infeasibility",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_duplicate_ids_and_combinations",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_empty_alternatives_and_no_silent_repair",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_seed_reproducibility_and_global_rng_unchanged",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_cross_process_determinism",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_compiler_does_not_mutate",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_heterogeneous_factory_counts_and_processing_times",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_configured_mode_and_zero_unused_resources[H-1-0]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_configured_mode_and_zero_unused_resources[R-0-1]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_configured_mode_and_zero_unused_resources[H/R-1-0]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_configured_mode_and_zero_unused_resources[H&R-1-1]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_invalid_generator_config_rejected[config0]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_invalid_generator_config_rejected[config1]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_invalid_generator_config_rejected[config2]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_invalid_generator_config_rejected[config3]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_invalid_generator_config_rejected[config4]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_invalid_generator_config_rejected[config5]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_invalid_generator_config_rejected[config6]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_invalid_generator_config_rejected[config7]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_invalid_generator_config_rejected[config8]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_invalid_generator_config_rejected[config9]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_impossible_generator_config_not_repaired",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_release_static_domain[release_time--1]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_release_static_domain[release_time-True]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_release_static_domain[release_time-21]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_capacity_and_parent_consistency",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_invalid_json_shape_does_not_coerce",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_saved_examples_valid_and_regenerable[example_hrc.json]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_saved_examples_valid_and_regenerable[example_dag.json]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_saved_examples_valid_and_regenerable[example_distributed.json]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_generated_domains_multiple_seeds[0]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_generated_domains_multiple_seeds[1]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_generated_domains_multiple_seeds[2]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_generated_domains_multiple_seeds[3]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_generated_domains_multiple_seeds[4]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_generated_domains_multiple_seeds[5]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_generated_domains_multiple_seeds[6]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_generated_domains_multiple_seeds[7]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_generated_domains_multiple_seeds[8]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_generated_domains_multiple_seeds[9]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_small_topology_boundaries[1]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_small_topology_boundaries[2]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_small_topology_boundaries[3]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_small_topology_boundaries[4]",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_large_global_ids_and_resource_combo_numbers",
+      "module": "tests.test_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_T01_stage_release_and_utilization",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_T02_actual_participants_and_synchronous_interval[H-expected0]",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_T02_actual_participants_and_synchronous_interval[R-expected1]",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_T02_actual_participants_and_synchronous_interval[HR-expected2]",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_T02_H_or_R_occupies_only_selected_alternative[H-ROBOT]",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_T02_H_or_R_occupies_only_selected_alternative[R-WORKER]",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_T03_T04_T05_T08_conflicts_and_atomic_rollback[WORKER-M09]",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_T03_T04_T05_T08_conflicts_and_atomic_rollback[ROBOT-M10]",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_T03_T04_T05_T08_conflicts_and_atomic_rollback[STATION-M11]",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_T03_T04_T05_T08_conflicts_and_atomic_rollback[OBJECT-M14]",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_T06_all_predecessors_actual_completion",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_T07_same_order_independent_tasks_start_together",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_T08_independent_groups_allow_parallel_execution",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_T10_batch_completions_release_before_new_start",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_T11_fixed_prefix_active_wait_16_vs_14",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_T12_invalid_wait_vs_deadlock_and_state_unchanged",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_T12_bad_action_identifiers[unknown-S.Q0]",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_T12_bad_action_identifiers[S-unknown]",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_T12_bad_action_identifiers[None-S.Q0]",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_T12_bad_action_identifiers[stage3-S.Q0]",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_T12_future_release_not_false_deadlock_and_no_zero_wait",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_X04_calendar_joint_failure_never_leaves_partial_reservation[WORKER]",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_X04_calendar_joint_failure_never_leaves_partial_reservation[ROBOT]",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_X04_calendar_joint_failure_never_leaves_partial_reservation[STATION]",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_X04_calendar_joint_failure_never_leaves_partial_reservation[OBJECT]",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_X03_all_gaps_exact_fit_and_no_magic_horizon",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_X03_touching_intervals_are_legal",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_X10_version_tokens_reset_and_actual_termination",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_X10_zero_time_starts_count_no_physical_time_twice",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_X11_HR_early_or_late_release_rejected_atomically[0]",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_X11_HR_early_or_late_release_rejected_atomically[2]",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_X11_HR_early_or_late_release_rejected_atomically[4]",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_X11_release_trace_has_exact_all_participants",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_action_scope_assignment_and_invalid_reset_preserve_prior_state",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_horizon_rejects_instead_of_clamping_or_success",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_snapshots_and_records_do_not_expose_mutable_state",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_metrics_zero_unused_resource_population[H-U_R]",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_metrics_zero_unused_resource_population[R-U_H]",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_metrics_actual_mode_only_and_input_identity",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_metrics_reject_incomplete_declared_complete",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_invalid_action_version_is_not_coerced[True]",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_invalid_action_version_is_not_coerced[None]",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_invalid_action_version_is_not_coerced[1]",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_invalid_action_version_is_not_coerced[-1]",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_invalid_action_type_and_not_reset",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_calendar_invalid_window_arguments_are_diagnostic[0-2-10_0]",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_calendar_invalid_window_arguments_are_diagnostic[True-2-10]",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_calendar_invalid_window_arguments_are_diagnostic[0-0-10]",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_calendar_invalid_window_arguments_are_diagnostic[0-2-10_1]",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_calendar_unknown_keys_are_atomic",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_metrics_nonzero_release_and_multiple_predecessors",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_completion_and_order_release_same_time_before_ready_actions",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_failed_completion_batch_precheck_preserves_clock_and_queue",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_waits_are_finite_strictly_increasing_events",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    },
+    {
+      "name": "test_start_rechecks_all_predecessors_even_if_ready_cache_corrupt",
+      "module": "tests.test_event_env",
+      "status": "passed"
+    }
+  ],
+  "replays": {
+    "shared_object.run": {
+      "Cmax": 5,
+      "W_HR": 0,
+      "U_H": 0.6,
+      "U_R": 0.4,
+      "events": 13,
+      "occupations": 6
+    },
+    "shared_robot.run": {
+      "Cmax": 5,
+      "W_HR": 3,
+      "U_H": 0.5,
+      "U_R": 1.0,
+      "events": 13,
+      "occupations": 6
+    },
+    "shared_station.run": {
+      "Cmax": 5,
+      "W_HR": 0,
+      "U_H": 0.5,
+      "U_R": null,
+      "events": 13,
+      "occupations": 4
+    },
+    "shared_worker.run": {
+      "Cmax": 5,
+      "W_HR": 3,
+      "U_H": 1.0,
+      "U_R": 0.5,
+      "events": 13,
+      "occupations": 6
+    },
+    "T01_release.run": {
+      "Cmax": 12,
+      "W_HR": 0,
+      "U_H": 0.75,
+      "U_R": 0.6666666666666666,
+      "events": 23,
+      "occupations": 13
+    },
+    "T06_dag_join.run": {
+      "Cmax": 6,
+      "W_HR": 0,
+      "U_H": 0.25,
+      "U_R": 0.5,
+      "events": 18,
+      "occupations": 11
+    },
+    "T11_wait_14.run": {
+      "Cmax": 14,
+      "W_HR": 4,
+      "U_H": 0.7142857142857143,
+      "U_R": 0.9285714285714286,
+      "events": 25,
+      "occupations": 12
+    },
+    "T11_wait_16.run": {
+      "Cmax": 16,
+      "W_HR": 7,
+      "U_H": 0.625,
+      "U_R": 0.8125,
+      "events": 25,
+      "occupations": 12
+    }
+  },
+  "independent_validation": false,
+  "scope": "Environment execution/regression only, no independent schedule validator, CP, GA or training"
+}
