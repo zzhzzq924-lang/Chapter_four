@@ -1,0 +1,25 @@
+{
+  "episodes": 300,
+  "episodes_per_update": 8,
+  "instance_digest": "b281d5a5385cf8c20e3d879d6f2035f750ee88abab8e6074453d5ff905af7ab7",
+  "instance_path": "reports/P4_C03_U1/train/fixed_instance.json",
+  "ppo": {
+    "A_coeff": 1.0,
+    "K_epochs": 4,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "entropy_coeff": 0.01,
+    "eps_clip": 0.2,
+    "gamma": 1.0,
+    "lr": 0.0003,
+    "minibatch_size": 16,
+    "vf_coeff": 0.5
+  },
+  "seeds": [
+    20261208,
+    20261209,
+    20261210
+  ]
+}

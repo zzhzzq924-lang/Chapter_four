@@ -1,4 +1,23 @@
-# Chapter Four Scheduler — B / C / P4-C03-U1
+# Chapter Four Scheduler — B / C / U1 / RP1
+
+## RP1：上层PPO学习能力修正实验（最新）
+
+分支`feature/p4-c03-u1-rp1-learning`从U1提交`735d3d69039a010b337a81b02115f62a68a172bd`建立，独立PR以U1分支为base，依赖PR #3；未合并main。固定实例、原23维状态、FJSP Actor/Critic、协调器及厂内策略均保留。RP1增加原PPO的可选冻结优势模式，不另写PPO或调度内核。
+
+```powershell
+.\.venv-u1\Scripts\python.exe -m upper.rp1 --config configs/rp1_baseline.json --output reports/P4_C03_U1_RP1/baseline
+.\.venv-u1\Scripts\python.exe -m upper.rp1 --config configs/rp1_advantage.json --output reports/P4_C03_U1_RP1/advantage_only
+.\.venv-u1\Scripts\python.exe -m upper.rp1 --config configs/rp1_matched_baseline.json --output reports/P4_C03_U1_RP1/matched_baseline
+.\.venv-u1\Scripts\python.exe -m upper.rp1 --config configs/rp1_revised.json --output reports/P4_C03_U1_RP1/revised
+.\.venv-u1\Scripts\python.exe -m upper.rp1_report --root reports/P4_C03_U1_RP1
+.\.venv-u1\Scripts\python.exe -m pytest tests/test_schema.py tests/test_event_env.py tests/test_upper_ppo.py tests/test_rp1.py -q
+```
+
+四组均实际完成3种子实验：原参数300回合、仅优势修正300回合、原参数480回合、优势及参数调整480回合。最终修正组3个末模型贪心Cmax均61；最优分配的随机选择概率由约25%升至88.43%/97.67%/93.75%。相同480回合的原更新对照也有3/3末模型61，故不能把末贪心改善全部归因于修正；修正组的条件动作概率及过程稳定性更强。完整结果、Critic剩余误差和对照限制见[RP1报告](reports/P4_C03_U1_RP1/RP1_学习能力修正报告.md)。
+
+174项测试通过（原163+RP1新增11）。`advantage_mode`默认legacy用于复现旧实验；RP1配置选择`fixed_active_normalized`，在一次rollout内固定old Critic优势，仅对有多于一个合法动作的样本标准化/计算Actor与entropy项，Critic仍拟合全部真实MC回报。奖励仍为实际终局`-global_Cmax/327`，四种完整分配的枚举仅用于诊断，不传入训练器。没有GA、CP或下层MAPPO。
+
+`checkpoints.json`保存每次更新后的实际贪心Cmax、O3/O4条件概率、Critic值及梯度/回报诊断，`episodes.json`保存全部实际训练回合。每个seed保存初始、最佳及末模型；报告脚本会重新加载并实际执行全部最佳/末模型作核验。图表为原始更新序列，不平滑或剔除差结果。
 
 第四章“分布式多阶段人机协作柔性装配调度”的数据、事件执行与上层分配基础。全部资源和冲突组可使用抽象编号。B提供静态模型，C提供单厂事件内核；U1从C提交`550114150d9e94177f5e8ab4f05bf2c1c9dc7ebb`继续，实际移植FJSP-GNN-DRL的MLP Actor/Critic和PPO更新，新增多厂执行反馈及独立最终记录一致性检查。当前没有CP-SAT、GA、下层MAPPO或联合分层训练。
 
