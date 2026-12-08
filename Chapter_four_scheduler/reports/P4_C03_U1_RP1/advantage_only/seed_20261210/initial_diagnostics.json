@@ -1,0 +1,35 @@
+{
+  "initial_greedy_Cmax": 86,
+  "probes": {
+    "O3": {
+      "critic_error": 0.2961337227345217,
+      "critic_value": 0.06280938535928726,
+      "entropy": 0.6931236982345581,
+      "expected_return_under_policy": -0.23332433737523445,
+      "probabilities": [
+        0.49657127261161804,
+        0.5034286975860596
+      ]
+    },
+    "O4_after_F1": {
+      "critic_error": 0.34674741423458133,
+      "critic_value": 0.10515427589416504,
+      "entropy": 0.6931471824645996,
+      "expected_return_under_policy": -0.2415931383404163,
+      "probabilities": [
+        0.5000958442687988,
+        0.4999041259288788
+      ]
+    },
+    "O4_after_F2": {
+      "critic_error": 0.330129205952726,
+      "critic_value": 0.10496102273464203,
+      "entropy": 0.6930931210517883,
+      "expected_return_under_policy": -0.22516818321808396,
+      "probabilities": [
+        0.49480006098747253,
+        0.5051999092102051
+      ]
+    }
+  }
+}

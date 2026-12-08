@@ -1,0 +1,151 @@
+{
+  "best_61_rate": 0.6666666666666666,
+  "final_61_rate": 0.6666666666666666,
+  "final_better_84_rate": 1.0,
+  "results": [
+    {
+      "best_checkpoint_Cmax": 61,
+      "best_checkpoint_episode": 152,
+      "best_hits_61": true,
+      "elapsed_s": 10.669129799993243,
+      "episodes": 300,
+      "final_better_than_84": true,
+      "final_greedy_Cmax": 61,
+      "final_hits_61": true,
+      "final_probes": {
+        "O3": {
+          "critic_error": 0.0045170941259974895,
+          "critic_value": -0.2106553167104721,
+          "entropy": 0.6633111238479614,
+          "expected_return_under_policy": -0.2151724108364696,
+          "probabilities": [
+            0.37847191095352173,
+            0.6215280890464783
+          ]
+        },
+        "O4_after_F1": {
+          "critic_error": 0.026186808852609877,
+          "critic_value": -0.20500151813030243,
+          "entropy": 0.43943464756011963,
+          "expected_return_under_policy": -0.2311883269829123,
+          "probabilities": [
+            0.15985818207263947,
+            0.8401418328285217
+          ]
+        },
+        "O4_after_F2": {
+          "critic_error": -0.0004047346315617095,
+          "critic_value": -0.20582444965839386,
+          "entropy": 0.5588923692703247,
+          "expected_return_under_policy": -0.20541971502683215,
+          "probabilities": [
+            0.7531102299690247,
+            0.24688979983329773
+          ]
+        }
+      },
+      "first_update_hit_61": 152,
+      "initial_greedy_Cmax": 74,
+      "sampled_hit_61_fraction": 0.31,
+      "seed": 20261208,
+      "update_hit_61_fraction": 0.2631578947368421,
+      "updates": 38
+    },
+    {
+      "best_checkpoint_Cmax": 61,
+      "best_checkpoint_episode": 0,
+      "best_hits_61": true,
+      "elapsed_s": 10.74005059999763,
+      "episodes": 300,
+      "final_better_than_84": true,
+      "final_greedy_Cmax": 61,
+      "final_hits_61": true,
+      "final_probes": {
+        "O3": {
+          "critic_error": -9.989199806448301e-05,
+          "critic_value": -0.21711650490760803,
+          "entropy": 0.6709612011909485,
+          "expected_return_under_policy": -0.21701661290954355,
+          "probabilities": [
+            0.39506810903549194,
+            0.6049318909645081
+          ]
+        },
+        "O4_after_F1": {
+          "critic_error": 0.029152258364797012,
+          "critic_value": -0.20231768488883972,
+          "entropy": 0.45440399646759033,
+          "expected_return_under_policy": -0.23146994325363673,
+          "probabilities": [
+            0.1690671443939209,
+            0.8309328556060791
+          ]
+        },
+        "O4_after_F2": {
+          "critic_error": 0.004040344774905336,
+          "critic_value": -0.20353710651397705,
+          "entropy": 0.5882784128189087,
+          "expected_return_under_policy": -0.2075774512888824,
+          "probabilities": [
+            0.7248868346214294,
+            0.27511313557624817
+          ]
+        }
+      },
+      "first_update_hit_61": 48,
+      "initial_greedy_Cmax": 61,
+      "sampled_hit_61_fraction": 0.2966666666666667,
+      "seed": 20261209,
+      "update_hit_61_fraction": 0.868421052631579,
+      "updates": 38
+    },
+    {
+      "best_checkpoint_Cmax": 74,
+      "best_checkpoint_episode": 56,
+      "best_hits_61": false,
+      "elapsed_s": 10.636071899993112,
+      "episodes": 300,
+      "final_better_than_84": true,
+      "final_greedy_Cmax": 74,
+      "final_hits_61": false,
+      "final_probes": {
+        "O3": {
+          "critic_error": -0.020120790790379872,
+          "critic_value": -0.24569815397262573,
+          "entropy": 0.6918237209320068,
+          "expected_return_under_policy": -0.22557736318224586,
+          "probabilities": [
+            0.5257185101509094,
+            0.47428151965141296
+          ]
+        },
+        "O4_after_F1": {
+          "critic_error": 0.005230280693153344,
+          "critic_value": -0.23314955830574036,
+          "entropy": 0.6709408760070801,
+          "expected_return_under_policy": -0.2383798389988937,
+          "probabilities": [
+            0.3950205147266388,
+            0.6049795150756836
+          ]
+        },
+        "O4_after_F2": {
+          "critic_error": -0.021196572970177407,
+          "critic_value": -0.23258298635482788,
+          "entropy": 0.6305329203605652,
+          "expected_return_under_policy": -0.21138641338465047,
+          "probabilities": [
+            0.675065815448761,
+            0.3249342143535614
+          ]
+        }
+      },
+      "first_update_hit_61": null,
+      "initial_greedy_Cmax": 86,
+      "sampled_hit_61_fraction": 0.25666666666666665,
+      "seed": 20261210,
+      "update_hit_61_fraction": 0.0,
+      "updates": 38
+    }
+  ]
+}

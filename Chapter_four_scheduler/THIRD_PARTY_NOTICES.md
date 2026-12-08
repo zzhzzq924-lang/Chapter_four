@@ -1,5 +1,7 @@
 # 第三方来源及本阶段实际复用说明
 
+RP1补充：保持原vendored FJSP-GNN-DRL MLP与PPO原文、许可及来源不变。在同一`upper/ppo.py`移植更新器中新增可选的冻结/活跃样本优势处理及诊断，保留实际移植的clip、value、entropy、Adam、policy_old同步及默认legacy兼容路径。文件顶部显著标注RP1修改；未另引入PPO库、未移植GPL算法，也未修改三个参考项目。Apache/GPL许可全文和后续FlexHRCA复用边界仍按下文处理。
+
 ## P4-C03-U1 实际移植（最新）
 
 本阶段实际复制下载的FJSP-GNN-DRL `mlp.py`，在上层运行中直接实例化其MLPActor/MLPCritic；保留源文件原有L2D链接与类实现，仅统一文本换行/末尾换行。`upper/ppo.py`为`PPO_model.py`的修改移植版，显著标注MODIFIED、原文件/范围及差异，保留实际clip loss、反向传播、Adam和旧策略同步路径。原PPO完整文本作非执行参考保存于`third_party/fjsp_gnn_drl/PPO_model.py.reference.txt`。

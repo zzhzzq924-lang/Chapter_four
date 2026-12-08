@@ -1,0 +1,13 @@
+{
+  "instance_path": "reports/P4_C03_U1/train/fixed_instance.json",
+  "instance_digest": "b281d5a5385cf8c20e3d879d6f2035f750ee88abab8e6074453d5ff905af7ab7",
+  "seeds": [20261208, 20261209, 20261210],
+  "episodes": 480,
+  "episodes_per_update": 16,
+  "ppo": {
+    "lr": 0.001, "betas": [0.9, 0.999], "gamma": 1.0,
+    "eps_clip": 0.2, "K_epochs": 4, "A_coeff": 1.0,
+    "vf_coeff": 0.5, "entropy_coeff": 0.001, "minibatch_size": 32,
+    "advantage_mode": "fixed_active_normalized"
+  }
+}

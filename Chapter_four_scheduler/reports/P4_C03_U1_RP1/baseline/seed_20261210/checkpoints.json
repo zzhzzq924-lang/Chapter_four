@@ -1,0 +1,2016 @@
+[
+  {
+    "episode": 8,
+    "greedy_Cmax": 86,
+    "greedy_assignments": {
+      "O1": "F1",
+      "O2": "F2",
+      "O3": "F2",
+      "O4": "F2"
+    },
+    "probes": {
+      "O3": {
+        "critic_error": 0.1853461451582954,
+        "critic_value": -0.04790607839822769,
+        "entropy": 0.6931456327438354,
+        "expected_return_under_policy": -0.2332522235565231,
+        "probabilities": [
+          0.4991309344768524,
+          0.50086909532547
+        ]
+      },
+      "O4_after_F1": {
+        "critic_error": 0.23345743136805133,
+        "critic_value": -0.008169036358594894,
+        "entropy": 0.6931443214416504,
+        "expected_return_under_policy": -0.24162646772664623,
+        "probabilities": [
+          0.5011857151985168,
+          0.49881425499916077
+        ]
+      },
+      "O4_after_F2": {
+        "critic_error": 0.21681603503382169,
+        "critic_value": -0.008090991526842117,
+        "entropy": 0.6931408047676086,
+        "expected_return_under_policy": -0.2249070265606638,
+        "probabilities": [
+          0.49821609258651733,
+          0.5017839074134827
+        ]
+      }
+    },
+    "update": {
+      "actor_delta": 0.059236474335193634,
+      "actor_grad_norm_mean": 0.009150183177553117,
+      "critic_delta": 0.11741960793733597,
+      "critic_grad_norm_mean": 0.44749271497130394,
+      "loss": 0.2797486484050751,
+      "max_grad_norm": 0.5222747325897217,
+      "optimizer_steps": 8,
+      "return_mean": -0.23776757717132568,
+      "return_std": 0.03166097775101662
+    }
+  },
+  {
+    "episode": 16,
+    "greedy_Cmax": 86,
+    "greedy_assignments": {
+      "O1": "F1",
+      "O2": "F2",
+      "O3": "F2",
+      "O4": "F2"
+    },
+    "probes": {
+      "O3": {
+        "critic_error": 0.07975843352629275,
+        "critic_value": -0.15343740582466125,
+        "entropy": 0.6931469440460205,
+        "expected_return_under_policy": -0.233195839350954,
+        "probabilities": [
+          0.4997011125087738,
+          0.5002989172935486
+        ]
+      },
+      "O4_after_F1": {
+        "critic_error": 0.12502287911530302,
+        "critic_value": -0.11658914387226105,
+        "entropy": 0.6931461095809937,
+        "expected_return_under_policy": -0.24161202298756407,
+        "probabilities": [
+          0.5007129311561584,
+          0.49928709864616394
+        ]
+      },
+      "O4_after_F2": {
+        "critic_error": 0.10849305675208387,
+        "critic_value": -0.11629664152860641,
+        "entropy": 0.6931470632553101,
+        "expected_return_under_policy": -0.2247896982806903,
+        "probabilities": [
+          0.49975064396858215,
+          0.5002493262290955
+        ]
+      }
+    },
+    "update": {
+      "actor_delta": 0.04092004522681236,
+      "actor_grad_norm_mean": 0.00200543778919382,
+      "critic_delta": 0.10529792308807373,
+      "critic_grad_norm_mean": 0.27487149462103844,
+      "loss": 0.15967977046966553,
+      "max_grad_norm": 0.3688177764415741,
+      "optimizer_steps": 8,
+      "return_mean": -0.24197246134281158,
+      "return_std": 0.02528432011604309
+    }
+  },
+  {
+    "episode": 24,
+    "greedy_Cmax": 86,
+    "greedy_assignments": {
+      "O1": "F1",
+      "O2": "F2",
+      "O3": "F2",
+      "O4": "F2"
+    },
+    "probes": {
+      "O3": {
+        "critic_error": -0.008637092192290863,
+        "critic_value": -0.24179860949516296,
+        "entropy": 0.6931452751159668,
+        "expected_return_under_policy": -0.2331615173028721,
+        "probabilities": [
+          0.49902719259262085,
+          0.5009728074073792
+        ]
+      },
+      "O4_after_F1": {
+        "critic_error": 0.03379508666124548,
+        "critic_value": -0.20777978003025055,
+        "entropy": 0.6931466460227966,
+        "expected_return_under_policy": -0.24157486669149603,
+        "probabilities": [
+          0.4994979202747345,
+          0.5005021095275879
+        ]
+      },
+      "O4_after_F2": {
+        "critic_error": 0.017439424946038395,
+        "critic_value": -0.20734141767024994,
+        "entropy": 0.6931471824645996,
+        "expected_return_under_policy": -0.22478084261628833,
+        "probabilities": [
+          0.499866783618927,
+          0.5001332759857178
+        ]
+      }
+    },
+    "update": {
+      "actor_delta": 0.03501657396554947,
+      "actor_grad_norm_mean": 0.002778840709652286,
+      "critic_delta": 0.0844842866063118,
+      "critic_grad_norm_mean": 0.11240597208961844,
+      "loss": 0.0586085245013237,
+      "max_grad_norm": 0.18969480693340302,
+      "optimizer_steps": 8,
+      "return_mean": -0.24617737531661987,
+      "return_std": 0.015518184751272202
+    }
+  },
+  {
+    "episode": 32,
+    "greedy_Cmax": 61,
+    "greedy_assignments": {
+      "O1": "F1",
+      "O2": "F2",
+      "O3": "F2",
+      "O4": "F1"
+    },
+    "probes": {
+      "O3": {
+        "critic_error": -0.058652204111689255,
+        "critic_value": -0.2917848825454712,
+        "entropy": 0.6931432485580444,
+        "expected_return_under_policy": -0.23313267843378194,
+        "probabilities": [
+          0.49860116839408875,
+          0.5013988614082336
+        ]
+      },
+      "O4_after_F1": {
+        "critic_error": -0.018206744930430674,
+        "critic_value": -0.2597542405128479,
+        "entropy": 0.6931432485580444,
+        "expected_return_under_policy": -0.24154749558241723,
+        "probabilities": [
+          0.49860310554504395,
+          0.501396894454956
+        ]
+      },
+      "O4_after_F2": {
+        "critic_error": -0.03446795925816992,
+        "critic_value": -0.259232759475708,
+        "entropy": 0.6931471824645996,
+        "expected_return_under_policy": -0.22476480021753809,
+        "probabilities": [
+          0.500076413154602,
+          0.49992358684539795
+        ]
+      }
+    },
+    "update": {
+      "actor_delta": 0.02745712175965309,
+      "actor_grad_norm_mean": 0.000723048702639062,
+      "critic_delta": 0.04605107754468918,
+      "critic_grad_norm_mean": 0.04101416910998523,
+      "loss": -0.014122946187853813,
+      "max_grad_norm": 0.08824534714221954,
+      "optimizer_steps": 8,
+      "return_mean": -0.2457951158285141,
+      "return_std": 0.024935152381658554
+    }
+  },
+  {
+    "episode": 40,
+    "greedy_Cmax": 61,
+    "greedy_assignments": {
+      "O1": "F1",
+      "O2": "F2",
+      "O3": "F2",
+      "O4": "F1"
+    },
+    "probes": {
+      "O3": {
+        "critic_error": -0.05273625915458252,
+        "critic_value": -0.2858389616012573,
+        "entropy": 0.6931414604187012,
+        "expected_return_under_policy": -0.2331027024466748,
+        "probabilities": [
+          0.49830561876296997,
+          0.5016944408416748
+        ]
+      },
+      "O4_after_F1": {
+        "critic_error": -0.012796488832625408,
+        "critic_value": -0.25432106852531433,
+        "entropy": 0.6931380033493042,
+        "expected_return_under_policy": -0.24152457969268892,
+        "probabilities": [
+          0.49785375595092773,
+          0.5021462440490723
+        ]
+      },
+      "O4_after_F2": {
+        "critic_error": -0.029043544049656728,
+        "critic_value": -0.2537812292575836,
+        "entropy": 0.693146824836731,
+        "expected_return_under_policy": -0.2247376852079269,
+        "probabilities": [
+          0.5004311800003052,
+          0.4995688498020172
+        ]
+      }
+    },
+    "update": {
+      "actor_delta": 0.027559444308280945,
+      "actor_grad_norm_mean": 0.001098009517590981,
+      "critic_delta": 0.019066277891397476,
+      "critic_grad_norm_mean": 0.10954615660011768,
+      "loss": -0.05736599117517471,
+      "max_grad_norm": 0.11488793045282364,
+      "optimizer_steps": 8,
+      "return_mean": -0.2251528948545456,
+      "return_std": 0.0331115648150444
+    }
+  },
+  {
+    "episode": 48,
+    "greedy_Cmax": 61,
+    "greedy_assignments": {
+      "O1": "F1",
+      "O2": "F2",
+      "O3": "F2",
+      "O4": "F1"
+    },
+    "probes": {
+      "O3": {
+        "critic_error": -0.020241338674065634,
+        "critic_value": -0.2533116936683655,
+        "entropy": 0.6931397914886475,
+        "expected_return_under_policy": -0.23307035499429984,
+        "probabilities": [
+          0.4980836510658264,
+          0.5019164085388184
+        ]
+      },
+      "O4_after_F1": {
+        "critic_error": 0.01995989087889316,
+        "critic_value": -0.22154343128204346,
+        "entropy": 0.6931310892105103,
+        "expected_return_under_policy": -0.24150332216093662,
+        "probabilities": [
+          0.49715885519981384,
+          0.5028411149978638
+        ]
+      },
+      "O4_after_F2": {
+        "critic_error": 0.0036805511796875745,
+        "critic_value": -0.22102120518684387,
+        "entropy": 0.6931455135345459,
+        "expected_return_under_policy": -0.22470175636653145,
+        "probabilities": [
+          0.50090092420578,
+          0.4990990459918976
+        ]
+      }
+    },
+    "update": {
+      "actor_delta": 0.028963133692741394,
+      "actor_grad_norm_mean": 0.0009251892333850265,
+      "critic_delta": 0.040634069591760635,
+      "critic_grad_norm_mean": 0.07287686379277147,
+      "loss": -0.040031567215919495,
+      "max_grad_norm": 0.14384081959724426,
+      "optimizer_steps": 8,
+      "return_mean": -0.22285935282707214,
+      "return_std": 0.030521251261234283
+    }
+  },
+  {
+    "episode": 56,
+    "greedy_Cmax": 61,
+    "greedy_assignments": {
+      "O1": "F1",
+      "O2": "F2",
+      "O3": "F2",
+      "O4": "F1"
+    },
+    "probes": {
+      "O3": {
+        "critic_error": -0.004561745902698838,
+        "critic_value": -0.23759159445762634,
+        "entropy": 0.6931424140930176,
+        "expected_return_under_policy": -0.2330298485549275,
+        "probabilities": [
+          0.498459130525589,
+          0.5015408396720886
+        ]
+      },
+      "O4_after_F1": {
+        "critic_error": 0.03547218236901345,
+        "critic_value": -0.20602215826511383,
+        "entropy": 0.6931275129318237,
+        "expected_return_under_policy": -0.24149434063412728,
+        "probabilities": [
+          0.4968644976615906,
+          0.5031355619430542
+        ]
+      },
+      "O4_after_F2": {
+        "critic_error": 0.019110861766958087,
+        "critic_value": -0.20550651848316193,
+        "entropy": 0.6931391358375549,
+        "expected_return_under_policy": -0.22461738025012,
+        "probabilities": [
+          0.5020045638084412,
+          0.49799540638923645
+        ]
+      }
+    },
+    "update": {
+      "actor_delta": 0.02998778596520424,
+      "actor_grad_norm_mean": 0.0017169655038742349,
+      "critic_delta": 0.020549524575471878,
+      "critic_grad_norm_mean": 0.037378083914518356,
+      "loss": 0.01651337556540966,
+      "max_grad_norm": 0.051200203597545624,
+      "optimizer_steps": 8,
+      "return_mean": -0.25229358673095703,
+      "return_std": 0.015213877893984318
+    }
+  },
+  {
+    "episode": 64,
+    "greedy_Cmax": 61,
+    "greedy_assignments": {
+      "O1": "F1",
+      "O2": "F2",
+      "O3": "F2",
+      "O4": "F1"
+    },
+    "probes": {
+      "O3": {
+        "critic_error": 0.005863917793008544,
+        "critic_value": -0.22713349759578705,
+        "entropy": 0.6931447982788086,
+        "expected_return_under_policy": -0.2329974153887956,
+        "probabilities": [
+          0.4989050328731537,
+          0.5010949373245239
+        ]
+      },
+      "O4_after_F1": {
+        "critic_error": 0.04558157232740967,
+        "critic_value": -0.19591106474399567,
+        "entropy": 0.6931267976760864,
+        "expected_return_under_policy": -0.24149263707140534,
+        "probabilities": [
+          0.4968094527721405,
+          0.5031905174255371
+        ]
+      },
+      "O4_after_F2": {
+        "critic_error": 0.02914033246878822,
+        "critic_value": -0.19539900124073029,
+        "entropy": 0.6931288838386536,
+        "expected_return_under_policy": -0.2245393337095185,
+        "probabilities": [
+          0.5030254125595093,
+          0.49697455763816833
+        ]
+      }
+    },
+    "update": {
+      "actor_delta": 0.024778880178928375,
+      "actor_grad_norm_mean": 0.0009760533866938204,
+      "critic_delta": 0.013492453843355179,
+      "critic_grad_norm_mean": 0.04099267948186025,
+      "loss": -0.024790240451693535,
+      "max_grad_norm": 0.07482445240020752,
+      "optimizer_steps": 8,
+      "return_mean": -0.2014525830745697,
+      "return_std": 0.019246473908424377
+    }
+  },
+  {
+    "episode": 72,
+    "greedy_Cmax": 61,
+    "greedy_assignments": {
+      "O1": "F1",
+      "O2": "F2",
+      "O3": "F2",
+      "O4": "F1"
+    },
+    "probes": {
+      "O3": {
+        "critic_error": 0.007103129895190408,
+        "critic_value": -0.22586724162101746,
+        "entropy": 0.6931467056274414,
+        "expected_return_under_policy": -0.23297037151620786,
+        "probabilities": [
+          0.49951404333114624,
+          0.5004859566688538
+        ]
+      },
+      "O4_after_F1": {
+        "critic_error": 0.046246345026777436,
+        "critic_value": -0.1952529400587082,
+        "entropy": 0.6931295394897461,
+        "expected_return_under_policy": -0.24149928508548563,
+        "probabilities": [
+          0.49702662229537964,
+          0.5029733777046204
+        ]
+      },
+      "O4_after_F2": {
+        "critic_error": 0.029722448837137372,
+        "critic_value": -0.1947355717420578,
+        "entropy": 0.6931136846542358,
+        "expected_return_under_policy": -0.22445802057919517,
+        "probabilities": [
+          0.5040892958641052,
+          0.49591076374053955
+        ]
+      }
+    },
+    "update": {
+      "actor_delta": 0.022965101525187492,
+      "actor_grad_norm_mean": 0.0013024152103753295,
+      "critic_delta": 0.004575037397444248,
+      "critic_grad_norm_mean": 0.03825709270313382,
+      "loss": 0.01737431436777115,
+      "max_grad_norm": 0.04106569662690163,
+      "optimizer_steps": 8,
+      "return_mean": -0.23432722687721252,
+      "return_std": 0.024221723899245262
+    }
+  },
+  {
+    "episode": 80,
+    "greedy_Cmax": 61,
+    "greedy_assignments": {
+      "O1": "F1",
+      "O2": "F2",
+      "O3": "F2",
+      "O4": "F1"
+    },
+    "probes": {
+      "O3": {
+        "critic_error": 0.0016293108720471239,
+        "critic_value": -0.2313154935836792,
+        "entropy": 0.693146824836731,
+        "expected_return_under_policy": -0.23294480445572632,
+        "probabilities": [
+          0.4995700418949127,
+          0.5004299879074097
+        ]
+      },
+      "O4_after_F1": {
+        "critic_error": 0.03998424199378456,
+        "critic_value": -0.20150628685951233,
+        "entropy": 0.6931259632110596,
+        "expected_return_under_policy": -0.2414905288532969,
+        "probabilities": [
+          0.49674007296562195,
+          0.5032599568367004
+        ]
+      },
+      "O4_after_F2": {
+        "critic_error": 0.02343691757877303,
+        "critic_value": -0.20097683370113373,
+        "entropy": 0.6931036114692688,
+        "expected_return_under_policy": -0.22441375127990676,
+        "probabilities": [
+          0.5046682357788086,
+          0.4953317940235138
+        ]
+      }
+    },
+    "update": {
+      "actor_delta": 0.021700695157051086,
+      "actor_grad_norm_mean": 0.0012124754139222205,
+      "critic_delta": 0.006758835166692734,
+      "critic_grad_norm_mean": 0.02677529351785779,
+      "loss": -0.0017545783193781972,
+      "max_grad_norm": 0.032868076115846634,
+      "optimizer_steps": 8,
+      "return_mean": -0.21865440905094147,
+      "return_std": 0.03367387503385544
+    }
+  },
+  {
+    "episode": 88,
+    "greedy_Cmax": 61,
+    "greedy_assignments": {
+      "O1": "F1",
+      "O2": "F2",
+      "O3": "F2",
+      "O4": "F1"
+    },
+    "probes": {
+      "O3": {
+        "critic_error": -0.0132761086664262,
+        "critic_value": -0.24618689715862274,
+        "entropy": 0.6931469440460205,
+        "expected_return_under_policy": -0.23291078849219654,
+        "probabilities": [
+          0.4996195435523987,
+          0.5003804564476013
+        ]
+      },
+      "O4_after_F1": {
+        "critic_error": 0.02402486818463795,
+        "critic_value": -0.21745096147060394,
+        "entropy": 0.6931191682815552,
+        "expected_return_under_policy": -0.2414758296552419,
+        "probabilities": [
+          0.4962596297264099,
+          0.5037403702735901
+        ]
+      },
+      "O4_after_F2": {
+        "critic_error": 0.007458378552296835,
+        "critic_value": -0.21690039336681366,
+        "entropy": 0.6930891275405884,
+        "expected_return_under_policy": -0.2243587719191105,
+        "probabilities": [
+          0.5053873658180237,
+          0.4946126639842987
+        ]
+      }
+    },
+    "update": {
+      "actor_delta": 0.02627631463110447,
+      "actor_grad_norm_mean": 0.0007966377888806164,
+      "critic_delta": 0.0163109190762043,
+      "critic_grad_norm_mean": 0.04040379775688052,
+      "loss": 0.018303681164979935,
+      "max_grad_norm": 0.05567553639411926,
+      "optimizer_steps": 8,
+      "return_mean": -0.24694187939167023,
+      "return_std": 0.016163896769285202
+    }
+  },
+  {
+    "episode": 96,
+    "greedy_Cmax": 74,
+    "greedy_assignments": {
+      "O1": "F1",
+      "O2": "F2",
+      "O3": "F1",
+      "O4": "F2"
+    },
+    "probes": {
+      "O3": {
+        "critic_error": -0.018790771148669727,
+        "critic_value": -0.2516609728336334,
+        "entropy": 0.6931470036506653,
+        "expected_return_under_policy": -0.2328702016849637,
+        "probabilities": [
+          0.5002738237380981,
+          0.49972620606422424
+        ]
+      },
+      "O4_after_F1": {
+        "critic_error": 0.017730980519125583,
+        "critic_value": -0.22374369204044342,
+        "entropy": 0.6931185722351074,
+        "expected_return_under_policy": -0.241474672559569,
+        "probabilities": [
+          0.4962215721607208,
+          0.5037784576416016
+        ]
+      },
+      "O4_after_F2": {
+        "critic_error": 0.0010728198545059409,
+        "critic_value": -0.22318346798419952,
+        "entropy": 0.6930566430091858,
+        "expected_return_under_policy": -0.22425628783870546,
+        "probabilities": [
+          0.5067277550697327,
+          0.49327224493026733
+        ]
+      }
+    },
+    "update": {
+      "actor_delta": 0.028546489775180817,
+      "actor_grad_norm_mean": 0.0009815146840992384,
+      "critic_delta": 0.006736584939062595,
+      "critic_grad_norm_mean": 0.024967190402094275,
+      "loss": -0.016141684725880623,
+      "max_grad_norm": 0.04594392329454422,
+      "optimizer_steps": 8,
+      "return_mean": -0.22553516924381256,
+      "return_std": 0.027040885761380196
+    }
+  },
+  {
+    "episode": 104,
+    "greedy_Cmax": 74,
+    "greedy_assignments": {
+      "O1": "F1",
+      "O2": "F2",
+      "O3": "F1",
+      "O4": "F2"
+    },
+    "probes": {
+      "O3": {
+        "critic_error": -0.023246247173716594,
+        "critic_value": -0.25606656074523926,
+        "entropy": 0.6931438446044922,
+        "expected_return_under_policy": -0.23282031357152266,
+        "probabilities": [
+          0.5013006329536438,
+          0.4986993670463562
+        ]
+      },
+      "O4_after_F1": {
+        "critic_error": 0.012543547590938176,
+        "critic_value": -0.22893470525741577,
+        "entropy": 0.6931203603744507,
+        "expected_return_under_policy": -0.24147825284835395,
+        "probabilities": [
+          0.496338427066803,
+          0.5036616325378418
+        ]
+      },
+      "O4_after_F2": {
+        "critic_error": -0.00425080048199461,
+        "critic_value": -0.22836801409721375,
+        "entropy": 0.6930010318756104,
+        "expected_return_under_policy": -0.22411721361521914,
+        "probabilities": [
+          0.5085469484329224,
+          0.4914530813694
+        ]
+      }
+    },
+    "update": {
+      "actor_delta": 0.03478455916047096,
+      "actor_grad_norm_mean": 0.0009081551979761571,
+      "critic_delta": 0.00582948699593544,
+      "critic_grad_norm_mean": 0.019991622073575854,
+      "loss": 0.007188387680798769,
+      "max_grad_norm": 0.02372240088880062,
+      "optimizer_steps": 8,
+      "return_mean": -0.2515290379524231,
+      "return_std": 0.01480498444288969
+    }
+  },
+  {
+    "episode": 112,
+    "greedy_Cmax": 74,
+    "greedy_assignments": {
+      "O1": "F1",
+      "O2": "F2",
+      "O3": "F1",
+      "O4": "F2"
+    },
+    "probes": {
+      "O3": {
+        "critic_error": -0.02932973220252788,
+        "critic_value": -0.262090265750885,
+        "entropy": 0.6931346654891968,
+        "expected_return_under_policy": -0.23276053354835713,
+        "probabilities": [
+          0.5024987459182739,
+          0.4975012540817261
+        ]
+      },
+      "O4_after_F1": {
+        "critic_error": 0.005692043891375953,
+        "critic_value": -0.23578909039497375,
+        "entropy": 0.6931217312812805,
+        "expected_return_under_policy": -0.2414811342863497,
+        "probabilities": [
+          0.4964328706264496,
+          0.5035671591758728
+        ]
+      },
+      "O4_after_F2": {
+        "critic_error": -0.011263703671070435,
+        "critic_value": -0.23521603643894196,
+        "entropy": 0.692918062210083,
+        "expected_return_under_policy": -0.22395233276787152,
+        "probabilities": [
+          0.5107033848762512,
+          0.4892965853214264
+        ]
+      }
+    },
+    "update": {
+      "actor_delta": 0.04102637618780136,
+      "actor_grad_norm_mean": 0.0009485282789682969,
+      "critic_delta": 0.007334028836339712,
+      "critic_grad_norm_mean": 0.010336884995922446,
+      "loss": -0.003142871195450425,
+      "max_grad_norm": 0.015376073308289051,
+      "optimizer_steps": 8,
+      "return_mean": -0.2473241686820984,
+      "return_std": 0.025742510333657265
+    }
+  },
+  {
+    "episode": 120,
+    "greedy_Cmax": 74,
+    "greedy_assignments": {
+      "O1": "F1",
+      "O2": "F2",
+      "O3": "F1",
+      "O4": "F2"
+    },
+    "probes": {
+      "O3": {
+        "critic_error": -0.021345957951879213,
+        "critic_value": -0.25405189394950867,
+        "entropy": 0.6931167840957642,
+        "expected_return_under_policy": -0.23270593599762945,
+        "probabilities": [
+          0.5038986802101135,
+          0.4961013197898865
+        ]
+      },
+      "O4_after_F1": {
+        "critic_error": 0.01331726555066004,
+        "critic_value": -0.22817263007164001,
+        "entropy": 0.6931256651878357,
+        "expected_return_under_policy": -0.24148989562230005,
+        "probabilities": [
+          0.4967198073863983,
+          0.5032801628112793
+        ]
+      },
+      "O4_after_F2": {
+        "critic_error": -0.0038247791543284115,
+        "critic_value": -0.22760869562625885,
+        "entropy": 0.6928139925003052,
+        "expected_return_under_policy": -0.22378391647193044,
+        "probabilities": [
+          0.5129063725471497,
+          0.48709362745285034
+        ]
+      }
+    },
+    "update": {
+      "actor_delta": 0.038870684802532196,
+      "actor_grad_norm_mean": 0.0008572445003665052,
+      "critic_delta": 0.009368233382701874,
+      "critic_grad_norm_mean": 0.026763413508888334,
+      "loss": -0.017298836261034012,
+      "max_grad_norm": 0.045764997601509094,
+      "optimizer_steps": 8,
+      "return_mean": -0.23394492268562317,
+      "return_std": 0.013241979293525219
+    }
+  },
+  {
+    "episode": 128,
+    "greedy_Cmax": 74,
+    "greedy_assignments": {
+      "O1": "F1",
+      "O2": "F2",
+      "O3": "F1",
+      "O4": "F2"
+    },
+    "probes": {
+      "O3": {
+        "critic_error": -0.015691761530222448,
+        "critic_value": -0.24833917617797852,
+        "entropy": 0.6930904388427734,
+        "expected_return_under_policy": -0.23264741464775607,
+        "probabilities": [
+          0.5053277611732483,
+          0.4946722686290741
+        ]
+      },
+      "O4_after_F1": {
+        "critic_error": 0.01854754834000122,
+        "critic_value": -0.22294935584068298,
+        "entropy": 0.6931285858154297,
+        "expected_return_under_policy": -0.2414969041806842,
+        "probabilities": [
+          0.4969489872455597,
+          0.5030509829521179
+        ]
+      },
+      "O4_after_F2": {
+        "critic_error": 0.001214967955143087,
+        "critic_value": -0.22239232063293457,
+        "entropy": 0.69268399477005,
+        "expected_return_under_policy": -0.22360728858807766,
+        "probabilities": [
+          0.5152167677879333,
+          0.48478326201438904
+        ]
+      }
+    },
+    "update": {
+      "actor_delta": 0.0408923476934433,
+      "actor_grad_norm_mean": 0.0010143100153072737,
+      "critic_delta": 0.007062352728098631,
+      "critic_grad_norm_mean": 0.014602442679461092,
+      "loss": 0.00018080492736771703,
+      "max_grad_norm": 0.024948379024863243,
+      "optimizer_steps": 8,
+      "return_mean": -0.24273699522018433,
+      "return_std": 0.025810537859797478
+    }
+  },
+  {
+    "episode": 136,
+    "greedy_Cmax": 74,
+    "greedy_assignments": {
+      "O1": "F1",
+      "O2": "F2",
+      "O3": "F1",
+      "O4": "F2"
+    },
+    "probes": {
+      "O3": {
+        "critic_error": -0.01187259743678637,
+        "critic_value": -0.24445559084415436,
+        "entropy": 0.6930742263793945,
+        "expected_return_under_policy": -0.232582993407368,
+        "probabilities": [
+          0.5060381889343262,
+          0.49396181106567383
+        ]
+      },
+      "O4_after_F1": {
+        "critic_error": 0.021866926359474126,
+        "critic_value": -0.21961557865142822,
+        "entropy": 0.6931223273277283,
+        "expected_return_under_policy": -0.24148250501090235,
+        "probabilities": [
+          0.4964776933193207,
+          0.5035223364830017
+        ]
+      },
+      "O4_after_F2": {
+        "critic_error": 0.004403205685294731,
+        "critic_value": -0.2190627008676529,
+        "entropy": 0.6925646066665649,
+        "expected_return_under_policy": -0.22346590655294762,
+        "probabilities": [
+          0.5170659422874451,
+          0.48293405771255493
+        ]
+      }
+    },
+    "update": {
+      "actor_delta": 0.041052620857954025,
+      "actor_grad_norm_mean": 0.000860758766066283,
+      "critic_delta": 0.005399737507104874,
+      "critic_grad_norm_mean": 0.0063998182595241815,
+      "loss": -0.006321480497717857,
+      "max_grad_norm": 0.010590377263724804,
+      "optimizer_steps": 8,
+      "return_mean": -0.23241591453552246,
+      "return_std": 0.029609963297843933
+    }
+  },
+  {
+    "episode": 144,
+    "greedy_Cmax": 74,
+    "greedy_assignments": {
+      "O1": "F1",
+      "O2": "F2",
+      "O3": "F1",
+      "O4": "F2"
+    },
+    "probes": {
+      "O3": {
+        "critic_error": -0.001936643441466962,
+        "critic_value": -0.23445627093315125,
+        "entropy": 0.6930696368217468,
+        "expected_return_under_policy": -0.23251962749168428,
+        "probabilities": [
+          0.5062259435653687,
+          0.4937741160392761
+        ]
+      },
+      "O4_after_F1": {
+        "critic_error": 0.03145922971063436,
+        "critic_value": -0.2099972665309906,
+        "entropy": 0.6931089162826538,
+        "expected_return_under_policy": -0.24145649624162496,
+        "probabilities": [
+          0.4956269860267639,
+          0.5043730735778809
+        ]
+      },
+      "O4_after_F2": {
+        "critic_error": 0.01390315514821161,
+        "critic_value": -0.20945420861244202,
+        "entropy": 0.6924635171890259,
+        "expected_return_under_policy": -0.22335736376065363,
+        "probabilities": [
+          0.5184857845306396,
+          0.48151424527168274
+        ]
+      }
+    },
+    "update": {
+      "actor_delta": 0.04103356599807739,
+      "actor_grad_norm_mean": 0.0007140943889680784,
+      "critic_delta": 0.011473116464912891,
+      "critic_grad_norm_mean": 0.019042177824303508,
+      "loss": -0.013088777661323547,
+      "max_grad_norm": 0.031220026314258575,
+      "optimizer_steps": 8,
+      "return_mean": -0.21980124711990356,
+      "return_std": 0.02890828251838684
+    }
+  },
+  {
+    "episode": 152,
+    "greedy_Cmax": 74,
+    "greedy_assignments": {
+      "O1": "F1",
+      "O2": "F2",
+      "O3": "F1",
+      "O4": "F2"
+    },
+    "probes": {
+      "O3": {
+        "critic_error": -0.0010173452556458407,
+        "critic_value": -0.23346811532974243,
+        "entropy": 0.6930587887763977,
+        "expected_return_under_policy": -0.2324507700740966,
+        "probabilities": [
+          0.506647527217865,
+          0.493352472782135
+        ]
+      },
+      "O4_after_F1": {
+        "critic_error": 0.03178034504072383,
+        "critic_value": -0.2096548229455948,
+        "entropy": 0.6930958032608032,
+        "expected_return_under_policy": -0.24143516798631862,
+        "probabilities": [
+          0.49492955207824707,
+          0.5050705075263977
+        ]
+      },
+      "O4_after_F2": {
+        "critic_error": 0.014112655996182638,
+        "critic_value": -0.20911160111427307,
+        "entropy": 0.692328691482544,
+        "expected_return_under_policy": -0.2232242571104557,
+        "probabilities": [
+          0.5202267169952393,
+          0.47977328300476074
+        ]
+      }
+    },
+    "update": {
+      "actor_delta": 0.04241573438048363,
+      "actor_grad_norm_mean": 0.0012814871879527345,
+      "critic_delta": 0.0036353503819555044,
+      "critic_grad_norm_mean": 0.02094083183328621,
+      "loss": 0.00814901478588581,
+      "max_grad_norm": 0.036670565605163574,
+      "optimizer_steps": 8,
+      "return_mean": -0.233180433511734,
+      "return_std": 0.030302630737423897
+    }
+  },
+  {
+    "episode": 160,
+    "greedy_Cmax": 74,
+    "greedy_assignments": {
+      "O1": "F1",
+      "O2": "F2",
+      "O3": "F1",
+      "O4": "F2"
+    },
+    "probes": {
+      "O3": {
+        "critic_error": -0.007733428428055772,
+        "critic_value": -0.24010668694972992,
+        "entropy": 0.6930344104766846,
+        "expected_return_under_policy": -0.23237325852167415,
+        "probabilities": [
+          0.5075070858001709,
+          0.4924929738044739
+        ]
+      },
+      "O4_after_F1": {
+        "critic_error": 0.024259325378896274,
+        "critic_value": -0.21716231107711792,
+        "entropy": 0.6930863857269287,
+        "expected_return_under_policy": -0.2414216364560142,
+        "probabilities": [
+          0.4944877326488495,
+          0.5055122375488281
+        ]
+      },
+      "O4_after_F2": {
+        "critic_error": 0.006437991327102044,
+        "critic_value": -0.21661101281642914,
+        "entropy": 0.6921325922012329,
+        "expected_return_under_policy": -0.22304900414353118,
+        "probabilities": [
+          0.5225192308425903,
+          0.47748082876205444
+        ]
+      }
+    },
+    "update": {
+      "actor_delta": 0.045630283653736115,
+      "actor_grad_norm_mean": 0.0010134026342711877,
+      "critic_delta": 0.008138366974890232,
+      "critic_grad_norm_mean": 0.023892091820016503,
+      "loss": 0.0003010373329743743,
+      "max_grad_norm": 0.035014428198337555,
+      "optimizer_steps": 8,
+      "return_mean": -0.2293577790260315,
+      "return_std": 0.028971398249268532
+    }
+  },
+  {
+    "episode": 168,
+    "greedy_Cmax": 74,
+    "greedy_assignments": {
+      "O1": "F1",
+      "O2": "F2",
+      "O3": "F1",
+      "O4": "F2"
+    },
+    "probes": {
+      "O3": {
+        "critic_error": -0.017581792068455115,
+        "critic_value": -0.24987336993217468,
+        "entropy": 0.6930257081985474,
+        "expected_return_under_policy": -0.23229157786371957,
+        "probabilities": [
+          0.5077929496765137,
+          0.49220705032348633
+        ]
+      },
+      "O4_after_F1": {
+        "critic_error": 0.01350352168083191,
+        "critic_value": -0.22788527607917786,
+        "entropy": 0.6930603981018066,
+        "expected_return_under_policy": -0.24138879776000977,
+        "probabilities": [
+          0.49341368675231934,
+          0.5065863132476807
+        ]
+      },
+      "O4_after_F2": {
+        "critic_error": -0.004416555166244507,
+        "critic_value": -0.22732284665107727,
+        "entropy": 0.6919573545455933,
+        "expected_return_under_policy": -0.22290629148483276,
+        "probabilities": [
+          0.5243858098983765,
+          0.4756142199039459
+        ]
+      }
+    },
+    "update": {
+      "actor_delta": 0.045129820704460144,
+      "actor_grad_norm_mean": 0.0008363008637388702,
+      "critic_delta": 0.011326216161251068,
+      "critic_grad_norm_mean": 0.03156972490251064,
+      "loss": 0.0045105768367648125,
+      "max_grad_norm": 0.05277285724878311,
+      "optimizer_steps": 8,
+      "return_mean": -0.24120794236660004,
+      "return_std": 0.02472328580915928
+    }
+  },
+  {
+    "episode": 176,
+    "greedy_Cmax": 74,
+    "greedy_assignments": {
+      "O1": "F1",
+      "O2": "F2",
+      "O3": "F1",
+      "O4": "F2"
+    },
+    "probes": {
+      "O3": {
+        "critic_error": -0.022294503633546014,
+        "critic_value": -0.25450417399406433,
+        "entropy": 0.6930280327796936,
+        "expected_return_under_policy": -0.23220967036051832,
+        "probabilities": [
+          0.5077176094055176,
+          0.4922824203968048
+        ]
+      },
+      "O4_after_F1": {
+        "critic_error": 0.008039872899697098,
+        "critic_value": -0.23330365121364594,
+        "entropy": 0.6930170059204102,
+        "expected_return_under_policy": -0.24134352411334303,
+        "probabilities": [
+          0.49193301796913147,
+          0.5080670118331909
+        ]
+      },
+      "O4_after_F2": {
+        "critic_error": -0.009947394422434891,
+        "critic_value": -0.23273681104183197,
+        "entropy": 0.6918034553527832,
+        "expected_return_under_policy": -0.22278941661939708,
+        "probabilities": [
+          0.5259144306182861,
+          0.47408556938171387
+        ]
+      }
+    },
+    "update": {
+      "actor_delta": 0.04364636540412903,
+      "actor_grad_norm_mean": 0.0006484268196800258,
+      "critic_delta": 0.006114976480603218,
+      "critic_grad_norm_mean": 0.011086240425356664,
+      "loss": -0.00838103611022234,
+      "max_grad_norm": 0.02104576677083969,
+      "optimizer_steps": 8,
+      "return_mean": -0.2373853325843811,
+      "return_std": 0.02436608076095581
+    }
+  },
+  {
+    "episode": 184,
+    "greedy_Cmax": 74,
+    "greedy_assignments": {
+      "O1": "F1",
+      "O2": "F2",
+      "O3": "F1",
+      "O4": "F2"
+    },
+    "probes": {
+      "O3": {
+        "critic_error": -0.01711991025606374,
+        "critic_value": -0.24923619627952576,
+        "entropy": 0.6930086612701416,
+        "expected_return_under_policy": -0.23211628602346202,
+        "probabilities": [
+          0.508321225643158,
+          0.49167877435684204
+        ]
+      },
+      "O4_after_F1": {
+        "critic_error": 0.012802887719341016,
+        "critic_value": -0.22850750386714935,
+        "entropy": 0.6929796934127808,
+        "expected_return_under_policy": -0.24131039158649037,
+        "probabilities": [
+          0.4908495843410492,
+          0.5091504454612732
+        ]
+      },
+      "O4_after_F2": {
+        "critic_error": -0.005337540253951278,
+        "critic_value": -0.22794851660728455,
+        "entropy": 0.6915503740310669,
+        "expected_return_under_policy": -0.22261097635333327,
+        "probabilities": [
+          0.5282484292984009,
+          0.4717515707015991
+        ]
+      }
+    },
+    "update": {
+      "actor_delta": 0.046054378151893616,
+      "actor_grad_norm_mean": 0.0009320598765043542,
+      "critic_delta": 0.0065215397626161575,
+      "critic_grad_norm_mean": 0.010404871034552343,
+      "loss": -0.007104753516614437,
+      "max_grad_norm": 0.02066577598452568,
+      "optimizer_steps": 8,
+      "return_mean": -0.23814986646175385,
+      "return_std": 0.025052083656191826
+    }
+  },
+  {
+    "episode": 192,
+    "greedy_Cmax": 74,
+    "greedy_assignments": {
+      "O1": "F1",
+      "O2": "F2",
+      "O3": "F1",
+      "O4": "F2"
+    },
+    "probes": {
+      "O3": {
+        "critic_error": -0.016312047530176788,
+        "critic_value": -0.2483290284872055,
+        "entropy": 0.6930023431777954,
+        "expected_return_under_policy": -0.23201698095702872,
+        "probabilities": [
+          0.5085096955299377,
+          0.49149030447006226
+        ]
+      },
+      "O4_after_F1": {
+        "critic_error": 0.013063841775652119,
+        "critic_value": -0.22819821536540985,
+        "entropy": 0.6929168701171875,
+        "expected_return_under_policy": -0.24126205714106197,
+        "probabilities": [
+          0.48926904797554016,
+          0.5107309818267822
+        ]
+      },
+      "O4_after_F2": {
+        "critic_error": -0.005190696601473949,
+        "critic_value": -0.2276424616575241,
+        "entropy": 0.6913061141967773,
+        "expected_return_under_policy": -0.22245176505605016,
+        "probabilities": [
+          0.530331015586853,
+          0.46966901421546936
+        ]
+      }
+    },
+    "update": {
+      "actor_delta": 0.046951498836278915,
+      "actor_grad_norm_mean": 0.0010278338158968836,
+      "critic_delta": 0.00331514491699636,
+      "critic_grad_norm_mean": 0.015134381130337715,
+      "loss": -0.0005138071719557047,
+      "max_grad_norm": 0.02078409120440483,
+      "optimizer_steps": 8,
+      "return_mean": -0.24120797216892242,
+      "return_std": 0.02472328580915928
+    }
+  },
+  {
+    "episode": 200,
+    "greedy_Cmax": 74,
+    "greedy_assignments": {
+      "O1": "F1",
+      "O2": "F2",
+      "O3": "F1",
+      "O4": "F2"
+    },
+    "probes": {
+      "O3": {
+        "critic_error": -0.0015367596467339706,
+        "critic_value": -0.23344680666923523,
+        "entropy": 0.6929879188537598,
+        "expected_return_under_policy": -0.23191004702250126,
+        "probabilities": [
+          0.5089232325553894,
+          0.491076797246933
+        ]
+      },
+      "O4_after_F1": {
+        "critic_error": 0.02773598857246773,
+        "critic_value": -0.213483065366745,
+        "entropy": 0.6928524971008301,
+        "expected_return_under_policy": -0.24121905393921272,
+        "probabilities": [
+          0.48786306381225586,
+          0.5121369361877441
+        ]
+      },
+      "O4_after_F2": {
+        "critic_error": 0.009317157784368646,
+        "critic_value": -0.21294556558132172,
+        "entropy": 0.6909935474395752,
+        "expected_return_under_policy": -0.22226272336569036,
+        "probabilities": [
+          0.532803475856781,
+          0.4671964943408966
+        ]
+      }
+    },
+    "update": {
+      "actor_delta": 0.04865415021777153,
+      "actor_grad_norm_mean": 0.0009042526107805315,
+      "critic_delta": 0.016698790714144707,
+      "critic_grad_norm_mean": 0.03396471275482327,
+      "loss": -0.02098933421075344,
+      "max_grad_norm": 0.060172971338033676,
+      "optimizer_steps": 8,
+      "return_mean": -0.21597859263420105,
+      "return_std": 0.02558307535946369
+    }
+  },
+  {
+    "episode": 208,
+    "greedy_Cmax": 74,
+    "greedy_assignments": {
+      "O1": "F1",
+      "O2": "F2",
+      "O3": "F1",
+      "O4": "F2"
+    },
+    "probes": {
+      "O3": {
+        "critic_error": -0.002878471547076933,
+        "critic_value": -0.234634667634964,
+        "entropy": 0.6929582953453064,
+        "expected_return_under_policy": -0.23175619608788706,
+        "probabilities": [
+          0.5097180604934692,
+          0.4902819097042084
+        ]
+      },
+      "O4_after_F1": {
+        "critic_error": 0.025836946038295727,
+        "critic_value": -0.2153264284133911,
+        "entropy": 0.6927574872970581,
+        "expected_return_under_policy": -0.24116337445168684,
+        "probabilities": [
+          0.4860419034957886,
+          0.5139581561088562
+        ]
+      },
+      "O4_after_F2": {
+        "critic_error": 0.007187548762796869,
+        "critic_value": -0.214788556098938,
+        "entropy": 0.6904726028442383,
+        "expected_return_under_policy": -0.22197610486173486,
+        "probabilities": [
+          0.5365525484085083,
+          0.4634474515914917
+        ]
+      }
+    },
+    "update": {
+      "actor_delta": 0.06644835323095322,
+      "actor_grad_norm_mean": 0.0018901092116720974,
+      "critic_delta": 0.0034402674064040184,
+      "critic_grad_norm_mean": 0.03651809459552169,
+      "loss": 0.01669664867222309,
+      "max_grad_norm": 0.04067334160208702,
+      "optimizer_steps": 8,
+      "return_mean": -0.241590216755867,
+      "return_std": 0.031890906393527985
+    }
+  },
+  {
+    "episode": 216,
+    "greedy_Cmax": 74,
+    "greedy_assignments": {
+      "O1": "F1",
+      "O2": "F2",
+      "O3": "F1",
+      "O4": "F2"
+    },
+    "probes": {
+      "O3": {
+        "critic_error": -0.018507578641051015,
+        "critic_value": -0.25007662177085876,
+        "entropy": 0.6929555535316467,
+        "expected_return_under_policy": -0.23156904312980775,
+        "probabilities": [
+          0.5097877979278564,
+          0.49021217226982117
+        ]
+      },
+      "O4_after_F1": {
+        "critic_error": 0.009209721141269833,
+        "critic_value": -0.23186077177524567,
+        "entropy": 0.692569375038147,
+        "expected_return_under_policy": -0.2410704929165155,
+        "probabilities": [
+          0.4830048978328705,
+          0.5169951319694519
+        ]
+      },
+      "O4_after_F2": {
+        "critic_error": -0.009618128111603064,
+        "critic_value": -0.2313063144683838,
+        "entropy": 0.6898924112319946,
+        "expected_return_under_policy": -0.22168818635678073,
+        "probabilities": [
+          0.5403187274932861,
+          0.45968133211135864
+        ]
+      }
+    },
+    "update": {
+      "actor_delta": 0.07522093504667282,
+      "actor_grad_norm_mean": 0.0012433198062353767,
+      "critic_delta": 0.017413485795259476,
+      "critic_grad_norm_mean": 0.027885130955837667,
+      "loss": 0.0009694609325379133,
+      "max_grad_norm": 0.046951908618211746,
+      "optimizer_steps": 8,
+      "return_mean": -0.23700304329395294,
+      "return_std": 0.03111160360276699
+    }
+  },
+  {
+    "episode": 224,
+    "greedy_Cmax": 74,
+    "greedy_assignments": {
+      "O1": "F1",
+      "O2": "F2",
+      "O3": "F1",
+      "O4": "F2"
+    },
+    "probes": {
+      "O3": {
+        "critic_error": -0.017488444722606272,
+        "critic_value": -0.24884530901908875,
+        "entropy": 0.6929542422294617,
+        "expected_return_under_policy": -0.23135686429648247,
+        "probabilities": [
+          0.5098214149475098,
+          0.4901786148548126
+        ]
+      },
+      "O4_after_F1": {
+        "critic_error": 0.00977958725133074,
+        "critic_value": -0.23118799924850464,
+        "entropy": 0.6923178434371948,
+        "expected_return_under_policy": -0.24096758649983538,
+        "probabilities": [
+          0.47963985800743103,
+          0.5203601717948914
+        ]
+      },
+      "O4_after_F2": {
+        "critic_error": -0.009275537018382213,
+        "critic_value": -0.23063653707504272,
+        "entropy": 0.689163863658905,
+        "expected_return_under_policy": -0.2213610000566605,
+        "probabilities": [
+          0.5445982217788696,
+          0.45540180802345276
+        ]
+      }
+    },
+    "update": {
+      "actor_delta": 0.08057025074958801,
+      "actor_grad_norm_mean": 0.0021190448169363663,
+      "critic_delta": 0.003320056712254882,
+      "critic_grad_norm_mean": 0.021273325255606323,
+      "loss": -0.011976931244134903,
+      "max_grad_norm": 0.04007934406399727,
+      "optimizer_steps": 8,
+      "return_mean": -0.23279815912246704,
+      "return_std": 0.03590627759695053
+    }
+  },
+  {
+    "episode": 232,
+    "greedy_Cmax": 74,
+    "greedy_assignments": {
+      "O1": "F1",
+      "O2": "F2",
+      "O3": "F1",
+      "O4": "F2"
+    },
+    "probes": {
+      "O3": {
+        "critic_error": 0.02075121383857914,
+        "critic_value": -0.21039195358753204,
+        "entropy": 0.693023681640625,
+        "expected_return_under_policy": -0.23114316742611118,
+        "probabilities": [
+          0.5078564882278442,
+          0.49214351177215576
+        ]
+      },
+      "O4_after_F1": {
+        "critic_error": 0.04871304524601053,
+        "critic_value": -0.1921052485704422,
+        "entropy": 0.6918723583221436,
+        "expected_return_under_policy": -0.24081829381645273,
+        "probabilities": [
+          0.47475820779800415,
+          0.5252417922019958
+        ]
+      },
+      "O4_after_F2": {
+        "critic_error": 0.029561645667487313,
+        "critic_value": -0.19159749150276184,
+        "entropy": 0.6886775493621826,
+        "expected_return_under_policy": -0.22115913717024915,
+        "probabilities": [
+          0.5472385883331299,
+          0.4527614414691925
+        ]
+      }
+    },
+    "update": {
+      "actor_delta": 0.08459121733903885,
+      "actor_grad_norm_mean": 0.0015486726551898755,
+      "critic_delta": 0.042997680604457855,
+      "critic_grad_norm_mean": 0.06481092516332865,
+      "loss": -0.03727809712290764,
+      "max_grad_norm": 0.09634353220462799,
+      "optimizer_steps": 8,
+      "return_mean": -0.19151374697685242,
+      "return_std": 0.01314784400165081
+    }
+  },
+  {
+    "episode": 240,
+    "greedy_Cmax": 74,
+    "greedy_assignments": {
+      "O1": "F1",
+      "O2": "F2",
+      "O3": "F1",
+      "O4": "F2"
+    },
+    "probes": {
+      "O3": {
+        "critic_error": 0.022827903886978917,
+        "critic_value": -0.20811663568019867,
+        "entropy": 0.6929256916046143,
+        "expected_return_under_policy": -0.2309445395671776,
+        "probabilities": [
+          0.5105233788490295,
+          0.48947659134864807
+        ]
+      },
+      "O4_after_F1": {
+        "critic_error": 0.05049384209905561,
+        "critic_value": -0.1903037577867508,
+        "entropy": 0.6918030381202698,
+        "expected_return_under_policy": -0.2407975998858064,
+        "probabilities": [
+          0.47408151626586914,
+          0.5259184837341309
+        ]
+      },
+      "O4_after_F2": {
+        "critic_error": 0.030871512282878988,
+        "critic_value": -0.1897963136434555,
+        "entropy": 0.6873762011528015,
+        "expected_return_under_policy": -0.2206678259263345,
+        "probabilities": [
+          0.553665041923523,
+          0.4463350176811218
+        ]
+      }
+    },
+    "update": {
+      "actor_delta": 0.07383833825588226,
+      "actor_grad_norm_mean": 0.004400367630296387,
+      "critic_delta": 0.004675616975873709,
+      "critic_grad_norm_mean": 0.0615318208001554,
+      "loss": 0.0308211762458086,
+      "max_grad_norm": 0.0927136093378067,
+      "optimizer_steps": 8,
+      "return_mean": -0.23012232780456543,
+      "return_std": 0.02975764498114586
+    }
+  },
+  {
+    "episode": 248,
+    "greedy_Cmax": 74,
+    "greedy_assignments": {
+      "O1": "F1",
+      "O2": "F2",
+      "O3": "F1",
+      "O4": "F2"
+    },
+    "probes": {
+      "O3": {
+        "critic_error": 0.0031694292065798657,
+        "critic_value": -0.22763481736183167,
+        "entropy": 0.6928951740264893,
+        "expected_return_under_policy": -0.23080424656841153,
+        "probabilities": [
+          0.5112245678901672,
+          0.4887754023075104
+        ]
+      },
+      "O4_after_F1": {
+        "critic_error": 0.02977036609562167,
+        "critic_value": -0.21098273992538452,
+        "entropy": 0.6916478276252747,
+        "expected_return_under_policy": -0.2407531060210062,
+        "probabilities": [
+          0.47262656688690186,
+          0.5273734331130981
+        ]
+      },
+      "O4_after_F2": {
+        "critic_error": 0.009950071664396043,
+        "critic_value": -0.21044838428497314,
+        "entropy": 0.6865918636322021,
+        "expected_return_under_policy": -0.2203984559493692,
+        "probabilities": [
+          0.557188093662262,
+          0.44281187653541565
+        ]
+      }
+    },
+    "update": {
+      "actor_delta": 0.04812799394130707,
+      "actor_grad_norm_mean": 0.002031087060458958,
+      "critic_delta": 0.02127039059996605,
+      "critic_grad_norm_mean": 0.010684777756978292,
+      "loss": 0.001109149307012558,
+      "max_grad_norm": 0.024748867377638817,
+      "optimizer_steps": 8,
+      "return_mean": -0.2140672504901886,
+      "return_std": 0.029570454731583595
+    }
+  },
+  {
+    "episode": 256,
+    "greedy_Cmax": 74,
+    "greedy_assignments": {
+      "O1": "F1",
+      "O2": "F2",
+      "O3": "F1",
+      "O4": "F2"
+    },
+    "probes": {
+      "O3": {
+        "critic_error": -0.00756667270224598,
+        "critic_value": -0.23831266164779663,
+        "entropy": 0.6928913593292236,
+        "expected_return_under_policy": -0.23074598894555065,
+        "probabilities": [
+          0.5113091468811035,
+          0.48869088292121887
+        ]
+      },
+      "O4_after_F1": {
+        "critic_error": 0.01817411813167258,
+        "critic_value": -0.22255858778953552,
+        "entropy": 0.6915737986564636,
+        "expected_return_under_policy": -0.2407327059212081,
+        "probabilities": [
+          0.47195926308631897,
+          0.5280407667160034
+        ]
+      },
+      "O4_after_F2": {
+        "critic_error": -0.001712634794938106,
+        "critic_value": -0.22200967371463776,
+        "entropy": 0.6862834692001343,
+        "expected_return_under_policy": -0.22029703891969965,
+        "probabilities": [
+          0.5585148334503174,
+          0.441485196352005
+        ]
+      }
+    },
+    "update": {
+      "actor_delta": 0.023218370974063873,
+      "actor_grad_norm_mean": 0.001051402956363745,
+      "critic_delta": 0.011842263862490654,
+      "critic_grad_norm_mean": 0.00550288016529521,
+      "loss": -0.0022615939378738403,
+      "max_grad_norm": 0.012134048156440258,
+      "optimizer_steps": 8,
+      "return_mean": -0.22629967331886292,
+      "return_std": 1.4901161193847656e-08
+    }
+  },
+  {
+    "episode": 264,
+    "greedy_Cmax": 74,
+    "greedy_assignments": {
+      "O1": "F1",
+      "O2": "F2",
+      "O3": "F1",
+      "O4": "F2"
+    },
+    "probes": {
+      "O3": {
+        "critic_error": -0.010058683209343555,
+        "critic_value": -0.24074706435203552,
+        "entropy": 0.6928190588951111,
+        "expected_return_under_policy": -0.23068838114269197,
+        "probabilities": [
+          0.5128079056739807,
+          0.4871920645236969
+        ]
+      },
+      "O4_after_F1": {
+        "critic_error": 0.015133722203951733,
+        "critic_value": -0.22561076283454895,
+        "entropy": 0.6916166543960571,
+        "expected_return_under_policy": -0.24074448503850068,
+        "probabilities": [
+          0.47234421968460083,
+          0.527655839920044
+        ]
+      },
+      "O4_after_F2": {
+        "critic_error": -0.004956608700825149,
+        "critic_value": -0.22506016492843628,
+        "entropy": 0.6856753826141357,
+        "expected_return_under_policy": -0.22010355622761113,
+        "probabilities": [
+          0.5610455870628357,
+          0.4389544427394867
+        ]
+      }
+    },
+    "update": {
+      "actor_delta": 0.023659946396946907,
+      "actor_grad_norm_mean": 0.0009956299181794748,
+      "critic_delta": 0.003804474603384733,
+      "critic_grad_norm_mean": 0.008307851967401803,
+      "loss": -0.005591163877397776,
+      "max_grad_norm": 0.01415950246155262,
+      "optimizer_steps": 8,
+      "return_mean": -0.22974008321762085,
+      "return_std": 0.02170163206756115
+    }
+  },
+  {
+    "episode": 272,
+    "greedy_Cmax": 74,
+    "greedy_assignments": {
+      "O1": "F1",
+      "O2": "F2",
+      "O3": "F1",
+      "O4": "F2"
+    },
+    "probes": {
+      "O3": {
+        "critic_error": 0.0028865763482348594,
+        "critic_value": -0.2276875376701355,
+        "entropy": 0.6927111744880676,
+        "expected_return_under_policy": -0.23057411401837036,
+        "probabilities": [
+          0.5147637724876404,
+          0.4852362275123596
+        ]
+      },
+      "O4_after_F1": {
+        "critic_error": 0.028092949215425267,
+        "critic_value": -0.21264666318893433,
+        "entropy": 0.6915990710258484,
+        "expected_return_under_policy": -0.2407396124043596,
+        "probabilities": [
+          0.4721851050853729,
+          0.5278149247169495
+        ]
+      },
+      "O4_after_F2": {
+        "critic_error": 0.007676198303881776,
+        "critic_value": -0.21211382746696472,
+        "entropy": 0.684634804725647,
+        "expected_return_under_policy": -0.2197900257708465,
+        "probabilities": [
+          0.5651465654373169,
+          0.4348534643650055
+        ]
+      }
+    },
+    "update": {
+      "actor_delta": 0.038880012929439545,
+      "actor_grad_norm_mean": 0.0012449455534806475,
+      "critic_delta": 0.014483911916613579,
+      "critic_grad_norm_mean": 0.02423216839088127,
+      "loss": -0.01573028415441513,
+      "max_grad_norm": 0.048943594098091125,
+      "optimizer_steps": 8,
+      "return_mean": -0.21597857773303986,
+      "return_std": 0.02558307535946369
+    }
+  },
+  {
+    "episode": 280,
+    "greedy_Cmax": 74,
+    "greedy_assignments": {
+      "O1": "F1",
+      "O2": "F2",
+      "O3": "F1",
+      "O4": "F2"
+    },
+    "probes": {
+      "O3": {
+        "critic_error": 0.01628074588208045,
+        "critic_value": -0.2141491323709488,
+        "entropy": 0.6926724314689636,
+        "expected_return_under_policy": -0.23042987825302924,
+        "probabilities": [
+          0.5154054164886475,
+          0.48459455370903015
+        ]
+      },
+      "O4_after_F1": {
+        "critic_error": 0.041494349593051705,
+        "critic_value": -0.19919519126415253,
+        "entropy": 0.6914113163948059,
+        "expected_return_under_policy": -0.24068954085720423,
+        "probabilities": [
+          0.47054776549339294,
+          0.5294522643089294
+        ]
+      },
+      "O4_after_F2": {
+        "critic_error": 0.02083848097820168,
+        "critic_value": -0.19867943227291107,
+        "entropy": 0.6836762428283691,
+        "expected_return_under_policy": -0.21951791325111275,
+        "probabilities": [
+          0.5687057971954346,
+          0.4312942326068878
+        ]
+      }
+    },
+    "update": {
+      "actor_delta": 0.04381113499403,
+      "actor_grad_norm_mean": 0.0013650571054313332,
+      "critic_delta": 0.015134822577238083,
+      "critic_grad_norm_mean": 0.03592780674807727,
+      "loss": -0.0014174636453390121,
+      "max_grad_norm": 0.04689401760697365,
+      "optimizer_steps": 8,
+      "return_mean": -0.21483178436756134,
+      "return_std": 0.03072405233979225
+    }
+  },
+  {
+    "episode": 288,
+    "greedy_Cmax": 74,
+    "greedy_assignments": {
+      "O1": "F1",
+      "O2": "F2",
+      "O3": "F1",
+      "O4": "F2"
+    },
+    "probes": {
+      "O3": {
+        "critic_error": -0.004773090717465678,
+        "critic_value": -0.23508331179618835,
+        "entropy": 0.6928054094314575,
+        "expected_return_under_policy": -0.23031022107872268,
+        "probabilities": [
+          0.5130711793899536,
+          0.4869288504123688
+        ]
+      },
+      "O4_after_F1": {
+        "critic_error": 0.0192536225924069,
+        "critic_value": -0.2213224470615387,
+        "entropy": 0.6909459829330444,
+        "expected_return_under_policy": -0.2405760696539456,
+        "probabilities": [
+          0.4668372571468353,
+          0.5331627726554871
+        ]
+      },
+      "O4_after_F2": {
+        "critic_error": -0.00128615576921981,
+        "critic_value": -0.22077935934066772,
+        "entropy": 0.6835867166519165,
+        "expected_return_under_policy": -0.21949320357144791,
+        "probabilities": [
+          0.5690287947654724,
+          0.4309711754322052
+        ]
+      }
+    },
+    "update": {
+      "actor_delta": 0.043980084359645844,
+      "actor_grad_norm_mean": 0.0017350080597680062,
+      "critic_delta": 0.023146403953433037,
+      "critic_grad_norm_mean": 0.04391793813556433,
+      "loss": 0.02057577297091484,
+      "max_grad_norm": 0.06221616268157959,
+      "optimizer_steps": 8,
+      "return_mean": -0.2377675473690033,
+      "return_std": 0.014804983511567116
+    }
+  },
+  {
+    "episode": 296,
+    "greedy_Cmax": 74,
+    "greedy_assignments": {
+      "O1": "F1",
+      "O2": "F2",
+      "O3": "F1",
+      "O4": "F2"
+    },
+    "probes": {
+      "O3": {
+        "critic_error": -0.015863586770830274,
+        "critic_value": -0.24595889449119568,
+        "entropy": 0.6929346323013306,
+        "expected_return_under_policy": -0.2300953077203654,
+        "probabilities": [
+          0.5103078484535217,
+          0.48969218134880066
+        ]
+      },
+      "O4_after_F1": {
+        "critic_error": 0.007365784422702387,
+        "critic_value": -0.23303696513175964,
+        "entropy": 0.6901285648345947,
+        "expected_return_under_policy": -0.24040274955446203,
+        "probabilities": [
+          0.46116968989372253,
+          0.5388303399085999
+        ]
+      },
+      "O4_after_F2": {
+        "critic_error": -0.013125760156080274,
+        "critic_value": -0.23247967660427094,
+        "entropy": 0.6830736994743347,
+        "expected_return_under_policy": -0.21935391644819066,
+        "probabilities": [
+          0.570850670337677,
+          0.4291492998600006
+        ]
+      }
+    },
+    "update": {
+      "actor_delta": 0.06445658951997757,
+      "actor_grad_norm_mean": 0.002658680605236441,
+      "critic_delta": 0.011973178014159203,
+      "critic_grad_norm_mean": 0.03776195255341008,
+      "loss": -0.0155470697209239,
+      "max_grad_norm": 0.06715284287929535,
+      "optimizer_steps": 8,
+      "return_mean": -0.22324158251285553,
+      "return_std": 0.03676090016961098
+    }
+  },
+  {
+    "episode": 300,
+    "greedy_Cmax": 74,
+    "greedy_assignments": {
+      "O1": "F1",
+      "O2": "F2",
+      "O3": "F1",
+      "O4": "F2"
+    },
+    "probes": {
+      "O3": {
+        "critic_error": -0.016174685891447604,
+        "critic_value": -0.24613115191459656,
+        "entropy": 0.6929794549942017,
+        "expected_return_under_policy": -0.22995646602314895,
+        "probabilities": [
+          0.5091578364372253,
+          0.49084219336509705
+        ]
+      },
+      "O4_after_F1": {
+        "critic_error": 0.006861136047118299,
+        "critic_value": -0.23344391584396362,
+        "entropy": 0.6896108388900757,
+        "expected_return_under_policy": -0.24030505189108192,
+        "probabilities": [
+          0.4579754173755646,
+          0.542024552822113
+        ]
+      },
+      "O4_after_F2": {
+        "critic_error": -0.013665198915230742,
+        "critic_value": -0.2328869104385376,
+        "entropy": 0.6825740337371826,
+        "expected_return_under_policy": -0.21922171152330686,
+        "probabilities": [
+          0.5725802183151245,
+          0.42741984128952026
+        ]
+      }
+    },
+    "update": {
+      "actor_delta": 0.036753010004758835,
+      "actor_grad_norm_mean": 0.0013730851060245186,
+      "critic_delta": 0.0012333389604464173,
+      "critic_grad_norm_mean": 0.0232513640075922,
+      "loss": 0.009094145148992538,
+      "max_grad_norm": 0.023805029690265656,
+      "optimizer_steps": 4,
+      "return_mean": -0.25076451897621155,
+      "return_std": 0.01434378046542406
+    }
+  }
+]
