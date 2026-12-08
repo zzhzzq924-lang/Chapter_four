@@ -1,0 +1,1 @@
+{"seeds":[20261251,20261252,20261253],"episodes":300,"episodes_per_update":12,"hidden_dim":32,"eval_samples":2,"ppo":{"lr":0.0008,"betas":[0.9,0.999],"gamma":1.0,"eps_clip":0.2,"K_epochs":4,"A_coeff":1.0,"vf_coeff":0.5,"entropy_coeff":0.005,"minibatch_size":128,"advantage_mode":"fixed_active_normalized"}}

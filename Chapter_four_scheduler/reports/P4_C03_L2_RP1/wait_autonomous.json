@@ -1,0 +1,78 @@
+{
+  "case": "C-stage WAIT14/16 instance",
+  "scripted_paths": {
+    "without_reservation": 16,
+    "with_reservation": 14
+  },
+  "runs": [
+    {
+      "checkpoint": "D:\\河海研究生\\大论文\\第四章\\代码\\Chapter_four_scheduler\\reports\\P4_C03_L2_RP1\\quality\\seed_20261251\\final_policy.json",
+      "checkpoint_sha256": "31ba99491b16732d869fd2c1a97b9325357817129b2e993aa92c9bfb569ae3b0",
+      "greedy_Cmax": 13,
+      "sampled_Cmax": [
+        13,
+        13,
+        14,
+        14,
+        13
+      ],
+      "greedy_valid": true,
+      "greedy_complete": true,
+      "greedy_passes": 10,
+      "greedy_global_waits": 4,
+      "sampled_valid_complete": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "checkpoint": "D:\\河海研究生\\大论文\\第四章\\代码\\Chapter_four_scheduler\\reports\\P4_C03_L2_RP1\\quality\\seed_20261252\\final_policy.json",
+      "checkpoint_sha256": "2e9d78fe99cd31c2b5cd654c7c89eaea93890346ede5eb0d86354f7810f99538",
+      "greedy_Cmax": 13,
+      "sampled_Cmax": [
+        13,
+        13,
+        13,
+        13,
+        13
+      ],
+      "greedy_valid": true,
+      "greedy_complete": true,
+      "greedy_passes": 10,
+      "greedy_global_waits": 4,
+      "sampled_valid_complete": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "checkpoint": "D:\\河海研究生\\大论文\\第四章\\代码\\Chapter_four_scheduler\\reports\\P4_C03_L2_RP1\\quality\\seed_20261253\\final_policy.json",
+      "checkpoint_sha256": "39dfb0631187b344f11d8c94b719444ee7cdc37d7bdeb8a4aea799a8de027871",
+      "greedy_Cmax": 13,
+      "sampled_Cmax": [
+        13,
+        13,
+        16,
+        16,
+        16
+      ],
+      "greedy_valid": true,
+      "greedy_complete": true,
+      "greedy_passes": 10,
+      "greedy_global_waits": 4,
+      "sampled_valid_complete": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ]
+}

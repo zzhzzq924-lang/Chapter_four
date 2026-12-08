@@ -79,10 +79,15 @@ class FactoryCoordinator:
                 finish.append(0)
                 continue
             if self.lower_policy == 'mappo':
-                from lower.variable import VariableStationEnv
-                from lower.variable_io import load_policy
+                from lower.variable_io import checkpoint_format as variable_format
+                if variable_format(self.lower_checkpoint) == 'l2-rp1-quality-v2':
+                    from lower.quality import QualityStationEnv as LowerStationEnv
+                    from lower.quality_io import load_policy
+                else:
+                    from lower.variable import VariableStationEnv as LowerStationEnv
+                    from lower.variable_io import load_policy
                 from lower.train import run_episode
-                station_env = VariableStationEnv(projected)
+                station_env = LowerStationEnv(projected)
                 policy = load_policy(self.lower_checkpoint, station_env)
                 execution = run_episode(station_env, policy, sample=False)
                 env = station_env.event_env

@@ -60,3 +60,7 @@ def load_policy(path,env):
 
 def checkpoint_sha256(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+
+
+def checkpoint_format(path):
+    return json.loads(Path(path).read_text(encoding='utf-8')).get('format')

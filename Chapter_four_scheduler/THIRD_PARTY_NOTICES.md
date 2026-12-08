@@ -1,5 +1,11 @@
 # 第三方来源及本阶段实际复用说明
 
+## P4-C03-L2-RP1 实际复用补充
+
+`lower/quality.py` 继续实例化已 vendored 的 `third_party.fjsp_gnn_drl.mlp.MLPActor`，并继承既有 `upper/ppo.py:PPO.update`、Adam、裁剪目标、掩码分布和 `VariableStationEnv` 的事件交互；RP1 新增的 8 个候选级特征只是观测适配，不是另一套 PPO。`lower/quality_io.py` 使用独立的 `l2-rp1-quality-v2` 结构/特征版本检查，旧 L1/L2 检查点仍走原加载器。四种 U1 分配由 `allocation/coordinator.py` 继续实际调用 C 阶段 EventEnv；没有把训练结果查表作为奖励，也没有用固定策略替换 MAPPO 动作。
+
+FlexHRCA 仍只作为 B/C 已采用的人机组合、资源资格和独立工时的领域表示来源，没有复制或导入 GPLv3 源码；原 GPLv3 文本和来源记录保持不变。job_shop_lib 本轮没有实际移植或调用。Apache-2.0 的 FJSP-GNN-DRL 来源、原文和许可证文件保持不变。
+
 ## P4-C03-L2 实际复用补充
 
 保留L1全部MLP和PPO运行路径。新增`lower/variable.py`直接实例化原vendored MLPActor作为候选Actor与共享实体编码器，MLPCritic作为池化后的价值头；继承`AllocationPolicy.distribution/act`和`PPO.update`，不覆写更新器。动作/实体补齐及掩码池化是新增接口适配，不是另一强化学习算法。原PPO、Adam、裁剪、RP1优势逻辑源码未改；L1固定尺寸模型/检查点入口继续保留。
