@@ -178,3 +178,24 @@ save_instance(i, "instances/custom.json")
 B阶段支持M01—M07、M14、M15的**静态部分**：唯一归属契约、阶段覆盖及候选资格、工时、DAG、释放/上界域、抽象冲突组引用、同厂资源。B的静态校验不宣称完整排程可行性证明。
 
 C新增M02/M05—M16所需单厂执行机制及M18/M19指标；M17仍是目标定义，本阶段没有优化器。D阶段的独立排程验证、CP等尚未实现。早期[模型映射](reports/P4_C02_B_约束实现映射.md)是B阶段边界归档，C阶段覆盖以新报告为准。
+# P4-C03-L1：工作站共享 Actor / 集中 Critic MAPPO
+
+基于RP1提交`81bd84da8573d53a39649b08b5ea512cd4cbdfab`，本轮只训练单工厂、多个工作站智能体。沿用同一个C阶段EventEnv与日历，未训练上层PPO、未开展上下层联合训练，也未开发CP-SAT或GA。
+
+下层Actor实际复用FJSP已移植MLPActor以及U1的掩码/采样方法；Critic实际复用MLPCritic，输入工厂全局状态。MAPPO直接继承U1/RP1的PPO.update及Adam，只有策略类注入和局部/集中观测适配。原上层默认路径不变。
+
+按工作站ID排序逐个采样并即时提交START，每次提交后重新计算共享资源掩码。同一轮中各站一次决策；有START则在原时间继续下一轮，零START整轮才推进真实事件。有未来事件时允许全部PASS；无未来事件时，最后一个仍有合法START的站点屏蔽PASS，采样前公开此掩码，不事后改写动作。该协议含中央资源仲裁，不声称是无通信的同时决策。
+
+```powershell
+# 环境包含PyTorch、NumPy、Matplotlib和pytest；当前实际验证使用.venv-u1
+python -m pip install -e ".[lower,test]"
+python -m pytest tests/test_schema.py tests/test_event_env.py tests/test_upper_ppo.py tests/test_rp1.py tests/test_lower_mappo.py -q
+python -m lower.train --config configs/l1_small.json --output reports/P4_C03_L1/train
+python -m lower.audit --root reports/P4_C03_L1/train
+python -m lower.evaluate --instance reports/P4_C03_L1/train/fixed_instance.json --checkpoint reports/P4_C03_L1/train/seed_20261211/final_policy.json --output reports/P4_C03_L1/inference_seed_20261211.json --seed 20261221 --samples 5
+```
+
+本轮实例为`lower/examples.py:training_instance`显式配方（3站、2工人、2机器人、8阶段），不是工业实测数据；生成后的固定JSON由全部种子复用。局部23维候选特征、全局262维状态，候选填充至5项并屏蔽非法位。内存保存完整观测/动作轨迹；磁盘保存每回合完整排程、事件、资源占用和决策，各次更新保存工作站ID、实际时间、掩码、旧log-prob、回报/优势及参数变化。模型JSON绑定实例摘要、候选顺序和协议；不同规模实例应重新构建并训练，本轮不宣称跨规模泛化。检查点是推断权重，不含优化器恢复状态。
+
+奖励仅在所有阶段真实完成、独立最终记录检查通过后产生一次`-Cmax/Tref`，gamma=1，不按工作站重复发终局奖励，也不按零时长START折扣。每次更新后重新执行贪心排程。完整结果与边界见`reports/P4_C03_L1/`。
+
