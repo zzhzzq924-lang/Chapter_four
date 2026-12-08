@@ -175,7 +175,7 @@ def load_instance(path):
 
 def save_instance(instance, path):
     Path(path).parent.mkdir(parents=True, exist_ok=True)
-    Path(path).write_text(instance.to_json(), encoding='utf-8')
+    Path(path).write_text(instance.to_json(), encoding='utf-8', newline='\n')
 
 
 def _integer(value, minimum=0):

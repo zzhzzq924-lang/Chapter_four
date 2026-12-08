@@ -182,6 +182,14 @@ def test_conflict_group_roundtrip_and_errors(hrc, tmp_path):
     assert 'INVALID_ID_LIST' in codes(validate_instance(replace(hrc, object_ids=('G_A', 'G_A'))))
 
 
+def test_saved_json_byte_digest_is_cross_platform(hrc, tmp_path):
+    import hashlib
+    p = tmp_path / 'lf.json'
+    save_instance(hrc, p)
+    assert b'\r\n' not in p.read_bytes()
+    assert hashlib.sha256(p.read_bytes()).hexdigest() == hrc.digest
+
+
 @pytest.mark.parametrize('duration', [0, -1, 1.5, True, '3', None])
 def test_invalid_duration(hrc, duration):
     bad = change_alt(hrc, duration=duration)
