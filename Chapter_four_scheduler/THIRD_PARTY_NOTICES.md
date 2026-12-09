@@ -1,5 +1,9 @@
 # 第三方来源及本阶段实际复用说明
 
+## P4-C03-H1 实际复用补充
+
+H1 不新增强化学习算法：上层继续使用已移植的 FJSP-GNN-DRL `MLPActor/MLPCritic`、`upper/ppo.py:PPO.update`、动作掩码和 RP1 优势处理；下层直接加载 RP1 `l2-rp1-quality-v2` 检查点并调用现有 `FactoryCoordinator`/`EventEnv`。H1 仅新增冻结权重校验、两种上层初始化、真实反馈训练入口和结果整理脚本，没有修改三个原始开源项目。
+
 ## P4-C03-L2-RP1 实际复用补充
 
 `lower/quality.py` 继续实例化已 vendored 的 `third_party.fjsp_gnn_drl.mlp.MLPActor`，并继承既有 `upper/ppo.py:PPO.update`、Adam、裁剪目标、掩码分布和 `VariableStationEnv` 的事件交互；RP1 新增的 8 个候选级特征只是观测适配，不是另一套 PPO。`lower/quality_io.py` 使用独立的 `l2-rp1-quality-v2` 结构/特征版本检查，旧 L1/L2 检查点仍走原加载器。四种 U1 分配由 `allocation/coordinator.py` 继续实际调用 C 阶段 EventEnv；没有把训练结果查表作为奖励，也没有用固定策略替换 MAPPO 动作。

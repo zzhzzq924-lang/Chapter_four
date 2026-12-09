@@ -1,0 +1,43 @@
+{
+  "actor_updated": true,
+  "best_checkpoint_Cmax": 50,
+  "best_checkpoint_episode": 0,
+  "completion_rate": 1.0,
+  "critic_updated": true,
+  "episodes": 300,
+  "final_greedy_Cmax": 60,
+  "first_target_assignment_episode": 1,
+  "init_mode": "random",
+  "initial_greedy_Cmax": 50,
+  "lower_checkpoint": "reports/P4_C03_L2_RP1/quality/seed_20261253/final_policy.json",
+  "lower_sha256_after": "39dfb0631187b344f11d8c94b719444ee7cdc37d7bdeb8a4aea799a8de027871",
+  "lower_sha256_before": "39dfb0631187b344f11d8c94b719444ee7cdc37d7bdeb8a4aea799a8de027871",
+  "posthoc_target_assignment": {
+    "Cmax": 50,
+    "O3": "F1",
+    "O4": "F2"
+  },
+  "updates": 25,
+  "upper_seed": 20261273,
+  "lower": "seed53",
+  "allocation_sampling": {
+    "O3_F1_O4_F1": 29,
+    "O3_F1_O4_F2": 67,
+    "O3_F2_O4_F1": 100,
+    "O3_F2_O4_F2": 104
+  },
+  "final_action_probabilities": {
+    "O3": [
+      0.36690762639045715,
+      0.6330924034118652
+    ],
+    "O4_after_F1": [
+      0.11705611646175385,
+      0.882943868637085
+    ],
+    "O4_after_F2": [
+      0.5882729291915894,
+      0.41172704100608826
+    ]
+  }
+}
