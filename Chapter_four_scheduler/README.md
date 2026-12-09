@@ -1,5 +1,17 @@
 # Chapter Four Scheduler — B / C / U1 / RP1
 
+## P4-C03-H1：上层PPO基于冻结下层MAPPO真实反馈的协同优化
+
+H1 从 RP1 提交 `54a3c83e3ad0963753be6d56fb2008a9ba91c246` 建立，分别冻结三个 RP1 质量模型，用随机上层初始化和 RP1 上层模型微调各训练三个上层种子，每个300回合。训练链路为 `AllocationEnv → FactoryCoordinator → QualityStationEnv/EventEnv → global Cmax → PPO terminal reward`；四种分配的已知结果只用于训练后验收，不进入 reward、动作概率或监督标签。
+
+```powershell
+.\.venv-u1\Scripts\python.exe -m evaluation.h1_train --config configs/h1_full.json --output reports/P4_C03_H1/runs
+.\.venv-u1\Scripts\python.exe -m evaluation.h1_report
+.\.venv-u1\Scripts\python.exe -m pytest -q
+```
+
+共完成18个任务、5400个上层回合，所有任务真实完成且下层 checkpoint 前后 SHA256 一致；新增H1测试后全量测试为239 passed。seed51和seed52的三个上层种子均达到对应下层的最佳分配；seed53为3/6个任务达到目标50，另有1个微调任务和2个随机初始化任务末模型仍为60，均没有隐藏。完整采样频次、O3/O4末策略概率、首次发现回合、阶段排程和报告位于 `reports/P4_C03_H1/`。
+
 ## L2-RP1：下层 MAPPO 调度质量诊断与改进（当前）
 
 本轮从 L2 提交 `732300e138508909db38ba5f893554570e06fd5f` 建立独立实验分支，保留原 FJSP-GNN-DRL MLPActor、集中 Critic、PPO clipped 更新、动作掩码和 C 阶段 EventEnv。`lower/quality.py` 增加候选相对工时、后继负担、资源竞争度和忙碌度特征；`lower/quality_train.py` 在 3 个固定种子上各训练 300 回合，使用 2 个未参与选择的测试实例；`evaluation/quality_diagnosis.py` 对原 U1 F2 退化进行候选/排序交叉重放；`evaluation/quality_hierarchical.py` 重新执行四种工厂分配并保存真实事件、阶段记录和资源占用。
