@@ -1,0 +1,1 @@
+{"seed":20261313,"episodes":120,"update_every":12,"ppo":{"lr":0.001,"betas":[0.9,0.999],"gamma":1.0,"eps_clip":0.2,"K_epochs":4,"A_coeff":1.0,"vf_coeff":0.5,"entropy_coeff":0.01,"minibatch_size":64,"advantage_mode":"fixed_active_normalized"}}

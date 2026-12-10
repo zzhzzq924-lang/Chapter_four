@@ -1,5 +1,20 @@
 # Chapter Four Scheduler — B / C / U1 / RP1
 
+## H2：多实例与真实部分排程反馈
+
+`upper/h2.py` 保留原逐工厂Actor、MLPCritic、掩码采样及PPO更新路径，新增版本化观测和仅对实际工厂进行mean/max池化的Critic适配。每次分配后，冻结下层MAPPO在仅含已分配订单的子实例中完成真实EventEnv排程，回传每厂Cmax、资源时间占用及变化量；这是离线前缀重排，不对部分排程时间作不可撤销承诺。
+
+```powershell
+python -m evaluation.h2_train --freeze
+python -m evaluation.h2_train --seed 20261311 --episodes 120
+python -m evaluation.h2_train --seed 20261312 --episodes 120
+python -m evaluation.h2_train --seed 20261313 --episodes 120
+python -m evaluation.h2_report
+python -m pytest -q
+```
+
+固定3训练/2验证/2测试实例，2—3厂、4—8订单、多种DAG；每种子统一上层权重在下层51/52上轮换训练，验证集51/52选择最佳检查点，测试实例和下层53只用于最终评估。旧检查点加载接口保留，新H2权重使用`h2-real-partial-feedback-v1`并核对特征、池化语义和网络结构。结果、失败条目和真实反馈敏感性诊断见`reports/P4_C03_H2/`。运行目录必须是新目录，拒绝向已有训练JSONL追加。
+
 ## P4-C03-H1：上层PPO基于冻结下层MAPPO真实反馈的协同优化
 
 H1 从 RP1 提交 `54a3c83e3ad0963753be6d56fb2008a9ba91c246` 建立，分别冻结三个 RP1 质量模型，用随机上层初始化和 RP1 上层模型微调各训练三个上层种子，每个300回合。训练链路为 `AllocationEnv → FactoryCoordinator → QualityStationEnv/EventEnv → global Cmax → PPO terminal reward`；四种分配的已知结果只用于训练后验收，不进入 reward、动作概率或监督标签。

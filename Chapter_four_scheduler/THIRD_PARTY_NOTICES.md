@@ -1,5 +1,9 @@
 # 第三方来源及本阶段实际复用说明
 
+## P4-C03-H2
+
+`FeedbackPolicy`继承`upper.policy.AllocationPolicy`，其Actor和Critic构造直接使用已移植FJSP-GNN-DRL的MLPActor/MLPCritic，继承原distribution/act和Categorical动作掩码。仅evaluate的工厂池化加入实体有效位以排除填充。`evaluation.h2_train`直接构造原`PPO(..., policy_class=FeedbackPolicy)`并调用未改的`PPO.update`和Adam；`FeedbackMemory`仅构造混合工厂数的填充视图。领域模型、生成器、独立检查器及冻结质量MAPPO沿用现有模块。未复制FlexHRCA GPL源码；原许可文本、来源manifest和三个参考项目保持原样。
+
 ## P4-C03-H1 实际复用补充
 
 H1 不新增强化学习算法：上层继续使用已移植的 FJSP-GNN-DRL `MLPActor/MLPCritic`、`upper/ppo.py:PPO.update`、动作掩码和 RP1 优势处理；下层直接加载 RP1 `l2-rp1-quality-v2` 检查点并调用现有 `FactoryCoordinator`/`EventEnv`。H1 仅新增冻结权重校验、两种上层初始化、真实反馈训练入口和结果整理脚本，没有修改三个原始开源项目。
