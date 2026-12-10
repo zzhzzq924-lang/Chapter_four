@@ -1,5 +1,18 @@
 # Chapter Four Scheduler — B / C / U1 / RP1
 
+## H3：受控交替优化
+
+```powershell
+python -m evaluation.h3 --diagnose
+python -m evaluation.h3 --seed 20261411 --episodes 24
+python -m evaluation.h3 --seed 20261412 --episodes 24
+python -m evaluation.h3 --seed 20261413 --episodes 24
+python -m evaluation.h3_report
+python -m pytest -q
+```
+
+H3沿用H2冻结实例划分，单轮依次执行A（冻结下层更新上层）、B（冻结A最佳上层更新下层）、C（冻结B最佳下层更新上层）。另有从初始上层独立生成分配的下层更新对照。各阶段24回合，每12回合以真实全局验证Cmax选择检查点，保留初始模型和最早同分；所有测试均在训练阶段结束后执行，测试不参与选择。各阶段使用新Adam、加载已有网络参数；继续调用既有PPO.update/QualityMAPPO/EventEnv。`reports/P4_C03_H3/`保存原始回合、实例投影、全局评估、冻结SHA和参数变化，报告同时披露最佳/末模型、退化和回退。H2及更早模型接口保持兼容。
+
 ## H2：多实例与真实部分排程反馈
 
 `upper/h2.py` 保留原逐工厂Actor、MLPCritic、掩码采样及PPO更新路径，新增版本化观测和仅对实际工厂进行mean/max池化的Critic适配。每次分配后，冻结下层MAPPO在仅含已分配订单的子实例中完成真实EventEnv排程，回传每厂Cmax、资源时间占用及变化量；这是离线前缀重排，不对部分排程时间作不可撤销承诺。
