@@ -31,7 +31,7 @@ def freeze():
         save_instance(instance,path); splits.setdefault(split,[]).append(name)
     write(ROOT/'splits.json',splits); return splits
 
-def episode(instance, lower, policy, sample=False, memory=None):
+def episode(instance, lower, policy, sample=False, memory=None, include_events=False):
     env=FeedbackEnv(instance,lower_policy='mappo',lower_checkpoint=LOWERS[lower]); obs,mask=env.reset()
     transitions=[]; reward_sum=0
     while not env.terminated:
@@ -43,7 +43,8 @@ def episode(instance, lower, policy, sample=False, memory=None):
     return dict(Cmax=env.feedback.Cmax,reward=reward_sum,valid=env.feedback.metrics['independent_validation'],
                 assignments=env.assignments,schedule=env.feedback.schedule.to_dict(),
                 prefixes=[dict(assigned_orders=p['assigned_orders'],schedule=p['schedule'],partial=p['partial']) for p in env.prefix_feedback],
-                transitions=transitions)
+                transitions=transitions, **({'factory_runs':env.feedback.factory_runs,
+                    'prefix_factory_runs':[p['factories'] for p in env.prefix_feedback]} if include_events else {}))
 
 def evaluate(policy,names,lowers):
     return {f'{name}/lower{lower}':episode(load_instance(ROOT/'instances'/(name+'.json')),lower,policy)
