@@ -1,5 +1,9 @@
 # 第三方来源及本阶段实际复用说明
 
+## P4-C03-H3
+
+H3直接构造原`PPO(..., policy_class=FeedbackPolicy)`及`QualityMAPPO`，调用继承的FJSP移植裁剪PPO更新和Adam，不覆盖更新逻辑。冻结、验证、切换、真实上层分配到厂内子实例的投影和记录审计为新增编排代码。网络来自既有FJSP MLPActor/MLPCritic；调度继续调用FactoryCoordinator/QualityStationEnv/EventEnv。原始三个参考项目和许可文本均未修改，无新增FlexHRCA GPL源码复制。
+
 ## P4-C03-H2
 
 `FeedbackPolicy`继承`upper.policy.AllocationPolicy`，其Actor和Critic构造直接使用已移植FJSP-GNN-DRL的MLPActor/MLPCritic，继承原distribution/act和Categorical动作掩码。仅evaluate的工厂池化加入实体有效位以排除填充。`evaluation.h2_train`直接构造原`PPO(..., policy_class=FeedbackPolicy)`并调用未改的`PPO.update`和Adam；`FeedbackMemory`仅构造混合工厂数的填充视图。领域模型、生成器、独立检查器及冻结质量MAPPO沿用现有模块。未复制FlexHRCA GPL源码；原许可文本、来源manifest和三个参考项目保持原样。
