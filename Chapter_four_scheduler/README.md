@@ -1,5 +1,24 @@
 # Chapter Four Scheduler — B / C / U1 / RP1
 
+## H3-RP1：瓶颈采样的最终针对性验证
+
+```powershell
+python -m evaluation.h3_rp1_diagnose
+python -m evaluation.h3_rp1 --freeze
+python -m evaluation.h3_rp1 --seed 7 --smoke
+python -m evaluation.h3_rp1 --seed 20261611
+python -m evaluation.h3_rp1 --seed 20261612
+python -m evaluation.h3_rp1 --seed 20261613
+python -m evaluation.h3_rp1_report
+python -m pytest -q
+```
+
+protocol.json预先固定7训练、6验证、4全新测试及2历史回归实例。A/B/C各120回合；仅上层对照240，单独下层与均匀采样对照各120。B每回合用当前冻结下层和上层真实执行完整分配，按各厂实际Cmax识别瓶颈，60%从并列瓶颈均匀采样、40%从其他活动厂采样；全部并列时在全部活动厂中均匀采样。均匀对照从全部活动厂均匀抽取。所有局部及系统决策仍使用原MAPPO/EventEnv，奖励不变。每12回合PPO更新、每24回合验证，以验证全局Cmax严格下降选择最佳模型，初始/最佳/末模型都保存。
+
+实际完成三种子共2520回合，258项回归测试通过，4965份训练/验证/评价记录独立复核通过。新测试正式选优均值：初始114.58、仅上层103.08、仅下层115.42、交替104.92；瓶颈与均匀下层采样对照为104.92/104.33。未获得稳定的额外交替收益，建议保留冻结下层的H2反馈框架，停止继续增加交替机制。完整证据及负向结果见[最终验收报告](reports/P4_C03_H3_RP1/H3_RP1_验收与算法定型报告.md)。
+
+原始事件及完整排程采用gzip JSONL保存（`gzip.open(path,'rt')`逐行读取），报告和`per_instance_comparison.json`提供快速索引。`factory_executions`统计协调器调用，`event_envs`和`event_steps`统计真实事件环境工作量；阶段与评价时间单独记录。旧H3结果仅历史参考，不能跨不同测试集宣称优越。单独推断入口：`python -m evaluation.h3_rp1_evaluate --upper <upper.json> --lower <lower.json> --split test --output <new.jsonl.gz>`。
+
 ## H3：受控交替优化
 
 ```powershell

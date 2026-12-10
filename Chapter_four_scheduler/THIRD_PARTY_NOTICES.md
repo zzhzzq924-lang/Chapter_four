@@ -1,5 +1,9 @@
 # 第三方来源及本阶段实际复用说明
 
+## H3-RP1
+
+继承H3的原PPO、QualityMAPPO、FJSP MLPActor/MLPCritic和Adam更新路径；新增瓶颈子实例抽样、冻结数据集、控制组和原始事件归档。`evaluation/h2_train.py:episode`仅增加默认关闭的include_events记录选项，原调用返回行为保持兼容。没有修改网络、事件环境及原始参考项目，没有复制新增GPL代码或更改数学约束。
+
 ## P4-C03-H3
 
 H3直接构造原`PPO(..., policy_class=FeedbackPolicy)`及`QualityMAPPO`，调用继承的FJSP移植裁剪PPO更新和Adam，不覆盖更新逻辑。冻结、验证、切换、真实上层分配到厂内子实例的投影和记录审计为新增编排代码。网络来自既有FJSP MLPActor/MLPCritic；调度继续调用FactoryCoordinator/QualityStationEnv/EventEnv。原始三个参考项目和许可文本均未修改，无新增FlexHRCA GPL源码复制。
