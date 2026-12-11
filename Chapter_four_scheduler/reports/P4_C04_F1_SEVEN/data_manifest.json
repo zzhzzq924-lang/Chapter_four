@@ -1,0 +1,238 @@
+{
+  "version": "p4-c04-f1-seven-v1",
+  "base_commit": "639f7589db684408e56792d158441140581136fe",
+  "algorithms": [
+    "GA",
+    "DE",
+    "DQN",
+    "D3QN",
+    "PPO-IPPO",
+    "Discrete SAC",
+    "PPO-MAPPO"
+  ],
+  "seeds": [
+    20268411,
+    20268412,
+    20268413
+  ],
+  "train": [
+    "aligned_train_00",
+    "aligned_train_01",
+    "aligned_train_02",
+    "aligned_train_03",
+    "aligned_train_04",
+    "aligned_train_05",
+    "aligned_train_06",
+    "aligned_train_07",
+    "aligned_train_08",
+    "aligned_train_09",
+    "aligned_train_10",
+    "aligned_train_11"
+  ],
+  "validation": [
+    "aligned_validation_00",
+    "aligned_validation_01",
+    "aligned_validation_02",
+    "aligned_validation_03",
+    "aligned_validation_04",
+    "aligned_validation_05"
+  ],
+  "tests": [
+    {
+      "id": "f1_test_00",
+      "path": "instances/f1_test_00.json",
+      "seed": 20268300,
+      "sha256": "4f2583031b960cc62c56e2006748e96fea3d990672f885fb3cf1111176c5fa21",
+      "content_digest": "ee3ba76c6a89d42ced377248027c87a7cd30069462cbc9deafff428a30bd4f92",
+      "orders": 4,
+      "stages": 12,
+      "factories": 2
+    },
+    {
+      "id": "f1_test_01",
+      "path": "instances/f1_test_01.json",
+      "seed": 20268301,
+      "sha256": "09ce2437daed78169a2291b2572f3d0122b5026b45056465dff5c8096edd9db8",
+      "content_digest": "63fda224ec6560f5a01fc9b88bdf4cbe223a36f1058e06b8c14465ceb9f0608f",
+      "orders": 5,
+      "stages": 20,
+      "factories": 3
+    },
+    {
+      "id": "f1_test_02",
+      "path": "instances/f1_test_02.json",
+      "seed": 20268302,
+      "sha256": "1dbae7bc0d5024b381aa1c6c09f5457f68245af651cb6a9365aa228f40c53657",
+      "content_digest": "373c7089dfeaadd53cba15eb5cffcda125b5bf5f6dac132f509a9c0b415f7feb",
+      "orders": 6,
+      "stages": 30,
+      "factories": 2
+    },
+    {
+      "id": "f1_test_03",
+      "path": "instances/f1_test_03.json",
+      "seed": 20268303,
+      "sha256": "73527770f50639879217ce53ee69916874a1a3bbf86e1115eb2524426c1d7352",
+      "content_digest": "a08c4fe6eba7d2a43528c666f022eb937c1a58ea4ad924a7156bf69ce924440d",
+      "orders": 7,
+      "stages": 42,
+      "factories": 3
+    },
+    {
+      "id": "f1_test_04",
+      "path": "instances/f1_test_04.json",
+      "seed": 20268304,
+      "sha256": "a75e74a601967156d54f5f5acfc0362a2f8d359296bcd33fea1f18913d10dc06",
+      "content_digest": "42a86117a4f0ab6bf32cd39ed9fac97a8e986c20e5681a38d26b52774811f2e3",
+      "orders": 8,
+      "stages": 24,
+      "factories": 2
+    },
+    {
+      "id": "f1_test_05",
+      "path": "instances/f1_test_05.json",
+      "seed": 20268305,
+      "sha256": "2334a3acf833ddef5bbb129e2b5790a2e3029f326a896ca819232dcad7c10f23",
+      "content_digest": "d08f30a98e19a1468bab6399a9fc398d23997f81871ea052a7a5c2e784f05d40",
+      "orders": 4,
+      "stages": 16,
+      "factories": 3
+    },
+    {
+      "id": "f1_test_06",
+      "path": "instances/f1_test_06.json",
+      "seed": 20268306,
+      "sha256": "88d3823dc0f347f6ef2d5cbcfe51fc656f0d254e4de111e2bfab6ab2715aa08e",
+      "content_digest": "26996c4dc1cbce667ecdb8ef2a3198c2fb98858ec86462ade935fb1f2a823aee",
+      "orders": 5,
+      "stages": 25,
+      "factories": 2
+    },
+    {
+      "id": "f1_test_07",
+      "path": "instances/f1_test_07.json",
+      "seed": 20268307,
+      "sha256": "1190f54f2391e31e8af1ca2f93af9ecba324aa69b0f341d25f88d2160825cd91",
+      "content_digest": "e5662d9be381b73165d2f62aa7a5d39ee2550030c1aa66da4256176506820a9c",
+      "orders": 6,
+      "stages": 36,
+      "factories": 3
+    },
+    {
+      "id": "f1_test_08",
+      "path": "instances/f1_test_08.json",
+      "seed": 20268308,
+      "sha256": "bcbc016e59cedca14e0e2bd3a5c94d7d11fc2266e2c95e6d33ab7d734e2a6ca3",
+      "content_digest": "2e1bb7629978daeded97af10c2fad93288a1a05eb3673539d02e3daf28dd8ef3",
+      "orders": 7,
+      "stages": 21,
+      "factories": 2
+    },
+    {
+      "id": "f1_test_09",
+      "path": "instances/f1_test_09.json",
+      "seed": 20268309,
+      "sha256": "2da064577f3ea3181291ccf65613a1fa760f40a48ea324d87d6194d757c9f591",
+      "content_digest": "4e8b8734886178f9b603c57a899c3b4d982e0510f4a5ae955d629fd7f310257f",
+      "orders": 8,
+      "stages": 32,
+      "factories": 3
+    },
+    {
+      "id": "f1_test_10",
+      "path": "instances/f1_test_10.json",
+      "seed": 20268310,
+      "sha256": "c79b0fb6c0160180646122cc3f7ff28c9ed2afa6e4e0ca87037d5418bd8c4d51",
+      "content_digest": "bee62675df53254c04d6f1b90e8c9713c04952021dbf6e29f39884208e489cec",
+      "orders": 4,
+      "stages": 20,
+      "factories": 2
+    },
+    {
+      "id": "f1_test_11",
+      "path": "instances/f1_test_11.json",
+      "seed": 20268311,
+      "sha256": "0f1a5aa91ca05e6900e128d932f3b1df7e8e9b1968ac975f72ae0582367f86bb",
+      "content_digest": "4a674066eb2f680596062ccae1ba9c4da187e8d4d64e82548603f7c0be24c44a",
+      "orders": 5,
+      "stages": 30,
+      "factories": 3
+    },
+    {
+      "id": "f1_test_12",
+      "path": "instances/f1_test_12.json",
+      "seed": 20268312,
+      "sha256": "e9813de1af1f0862951bd09e47cac7517c59b9f5c4e46f93fe0f87bf43f24351",
+      "content_digest": "c572207930ef572fa2296f64fbf41a126c206d92d0a7a88c8b09630256ef6753",
+      "orders": 6,
+      "stages": 18,
+      "factories": 2
+    },
+    {
+      "id": "f1_test_13",
+      "path": "instances/f1_test_13.json",
+      "seed": 20268313,
+      "sha256": "ebe1e3d497f87a10e44250caaf2bbc35103e59a158319f4aca9a4925e93d0f1c",
+      "content_digest": "f6a8525edd449536421dd3e1a4f4292da84e02fb984d2859a8ffdab17581e8b8",
+      "orders": 7,
+      "stages": 28,
+      "factories": 3
+    },
+    {
+      "id": "f1_test_14",
+      "path": "instances/f1_test_14.json",
+      "seed": 20268314,
+      "sha256": "046113702f5ecbe27514d99812e706f93582841d480d2261dc7e5e4d28d3a0ab",
+      "content_digest": "ee5ce875f1b56a92986a2b646dd3bf07a5e857055e9b57d35f7a65ebf1bfa519",
+      "orders": 8,
+      "stages": 40,
+      "factories": 2
+    },
+    {
+      "id": "f1_test_15",
+      "path": "instances/f1_test_15.json",
+      "seed": 20268315,
+      "sha256": "3a244e13bca81d7947445b7ea9f4b391d55aeb1408d2156110c019b8a316030b",
+      "content_digest": "752bed5ff3c164516e51049ccac0e150c32bdc9dc1530fe7ab81093a51f3cb25",
+      "orders": 4,
+      "stages": 24,
+      "factories": 3
+    },
+    {
+      "id": "f1_test_16",
+      "path": "instances/f1_test_16.json",
+      "seed": 20268316,
+      "sha256": "d7c6703aefdb91c399f260f8d1fc841855bfe20fa5242674ce0517050c6ab655",
+      "content_digest": "0196f45cedb30656d02dc392112a5f7197cc4a027d0b7f1daf8ba64b2de467a4",
+      "orders": 5,
+      "stages": 15,
+      "factories": 2
+    },
+    {
+      "id": "f1_test_17",
+      "path": "instances/f1_test_17.json",
+      "seed": 20268317,
+      "sha256": "ac3c53c6a16dc76f813e044bdf5f057b498b39a246d7c91007123ef062a4406c",
+      "content_digest": "3c89ba28a5ec3741d296b377efd803321a109a9ec1f0d1ad7585f92fd1788532",
+      "orders": 6,
+      "stages": 24,
+      "factories": 3
+    }
+  ],
+  "allocations": [
+    "round_robin",
+    "seeded_uniform",
+    "reverse_round_robin"
+  ],
+  "budget": {
+    "lower_event_steps": 6000,
+    "upper_episodes": 240,
+    "ga_population": 24,
+    "ga_generations": 20,
+    "de_population": 24,
+    "de_generations": 20
+  },
+  "selection": "validation mean global Cmax, strict lower and earliest tie; test locked until all checkpoints frozen",
+  "test_scores_revealed": true,
+  "selection_complete": true
+}

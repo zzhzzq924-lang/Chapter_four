@@ -1,0 +1,58 @@
+[
+  {
+    "algorithm": "GA",
+    "records": 54,
+    "valid_rate": 1.0,
+    "search_seconds": 819.1563940000124,
+    "objective_evaluations": 27270,
+    "inference_seconds": 0.0
+  },
+  {
+    "algorithm": "DE",
+    "records": 54,
+    "valid_rate": 1.0,
+    "search_seconds": 815.3548785000021,
+    "objective_evaluations": 27216,
+    "inference_seconds": 0.0
+  },
+  {
+    "algorithm": "DQN",
+    "records": 54,
+    "valid_rate": 1.0,
+    "search_seconds": 0.0,
+    "objective_evaluations": 0,
+    "inference_seconds": 51.38029369999276
+  },
+  {
+    "algorithm": "D3QN",
+    "records": 54,
+    "valid_rate": 1.0,
+    "search_seconds": 0.0,
+    "objective_evaluations": 0,
+    "inference_seconds": 56.612805800003116
+  },
+  {
+    "algorithm": "PPO-IPPO",
+    "records": 54,
+    "valid_rate": 1.0,
+    "search_seconds": 0.0,
+    "objective_evaluations": 0,
+    "inference_seconds": 18.050278300011996
+  },
+  {
+    "algorithm": "Discrete SAC",
+    "records": 54,
+    "valid_rate": 1.0,
+    "search_seconds": 0.0,
+    "objective_evaluations": 0,
+    "inference_seconds": 12.453339600007894
+  },
+  {
+    "algorithm": "PPO-MAPPO",
+    "records": 54,
+    "valid_rate": 1.0,
+    "search_seconds": 0.0,
+    "objective_evaluations": 0,
+    "inference_seconds": 20.77903049998349
+  }
+]
