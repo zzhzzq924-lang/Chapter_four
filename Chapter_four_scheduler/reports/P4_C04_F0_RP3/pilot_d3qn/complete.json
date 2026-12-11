@@ -1,0 +1,43 @@
+{
+  "algorithm": "d3qn",
+  "seed": 7,
+  "pilot": true,
+  "wall_seconds": 11.398865299997851,
+  "lower_best_sha": "f1bd87b36ddc9a7bc0d6d88e2b262abdbadb6c9d6fb8037d902087617d3fe463",
+  "upper_best_sha": "5e17f4987b6c744740e3968fbc64ec2b566c95d26db4b576652a27708c1e5347",
+  "counters": {
+    "lower_validation": {
+      "event_env_constructs": 10,
+      "event_env_resets": 10,
+      "event_step_attempts": 133,
+      "successful_event_steps": 133,
+      "START": 64,
+      "WAIT": 69
+    },
+    "lower_train": {
+      "event_env_constructs": 11,
+      "event_env_resets": 11,
+      "event_step_attempts": 128,
+      "successful_event_steps": 128,
+      "START": 66,
+      "WAIT": 62
+    },
+    "upper_validation": {
+      "event_env_constructs": 24,
+      "event_env_resets": 24,
+      "event_step_attempts": 369,
+      "successful_event_steps": 369,
+      "START": 180,
+      "WAIT": 189
+    },
+    "upper_train": {
+      "event_env_constructs": 55,
+      "event_env_resets": 55,
+      "event_step_attempts": 751,
+      "successful_event_steps": 751,
+      "START": 360,
+      "WAIT": 391
+    }
+  },
+  "protocol_sha": null
+}

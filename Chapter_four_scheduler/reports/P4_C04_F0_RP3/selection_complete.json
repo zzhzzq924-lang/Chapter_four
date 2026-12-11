@@ -1,0 +1,49 @@
+{
+  "all_six_verified": true,
+  "models": [
+    {
+      "algorithm": "proposed",
+      "seed": 20262111,
+      "complete_sha": "46e9a0a6acf27ac02ba5633efc1385537d7c79ef12b417df3d033d8714f177ef",
+      "lower_sha": "2b09bff0f0cc8b5ce00c779256619ddea7c7ff68023fa167cb96ef95628307a6",
+      "upper_sha": "87eb3598b97c276a0c9ba2a4f74cf809282442c702cfaf29d5f8a1cb470bb680"
+    },
+    {
+      "algorithm": "proposed",
+      "seed": 20262112,
+      "complete_sha": "b0c3e1e7f60a8ad3c789e7d0af1df78c891788adca82f557a134e0e9acd41a3d",
+      "lower_sha": "fc989bfe026e05322897ad0ba10d0bc678ba7a7150abe0ffb567ce24707e9c88",
+      "upper_sha": "6b097fa02e471d22348c9aecea01f3b8779685716f32aa8e6632fea61d772648"
+    },
+    {
+      "algorithm": "proposed",
+      "seed": 20262113,
+      "complete_sha": "bccbfca02b98aae1de390601b4e959c4ebe79c0ea5f7ef765095ab468ba74351",
+      "lower_sha": "2846fab3db658cfb7d54da030a3aaf9843dae30d76a3f32ae9366d6b7c552840",
+      "upper_sha": "928eb5ea31458209304ab535a3a3ece65f57034019aa3ee603b3f41b114ae85a"
+    },
+    {
+      "algorithm": "d3qn",
+      "seed": 20262111,
+      "complete_sha": "e3e3bf00bb1a1fa43e92fb73725efdf0d7ae8bc3a3f1d478c104517d1cea0623",
+      "lower_sha": "dcdf80410e8f823a59a6ba0e5b3caf3f9c2457e055c95e34002da4e8ec1f1b90",
+      "upper_sha": "d59ac079ca5b0d2fe11cccd3c9f3264ea4d378136d8a715a0dd6304830231415"
+    },
+    {
+      "algorithm": "d3qn",
+      "seed": 20262112,
+      "complete_sha": "dad8bfb3e3ef7ece4a247bc8ff46993440ac486512ec8caeff8f18d604a0ae6c",
+      "lower_sha": "a0e6557bbf25a3b75f431d8575327cd412a3255211b39eaceff263ff55d413f6",
+      "upper_sha": "1231b5e6620c68505c7692b9d0d6b69cdafd49de2b98522aeaff2916e7241ada"
+    },
+    {
+      "algorithm": "d3qn",
+      "seed": 20262113,
+      "complete_sha": "edff625f1a542fc9770e7af31c49252893098918b5818e25deaa4ed72eea4a45",
+      "lower_sha": "1e288aee63fd7800e9df952047067970e16a08aa4f3aafb8bc73f59b4209f936",
+      "upper_sha": "7312b6d7f81c7b0bc304749866a00240d2770337aa96f4e1c402fe1f82cab243"
+    }
+  ],
+  "protocol_sha": "38d1ec90d2a2deabb1adcee39175e6dc54c3ac9dd4a0824ddca5b4cd33f66986",
+  "rule": "written before first test scheduling"
+}

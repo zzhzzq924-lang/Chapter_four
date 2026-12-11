@@ -1,0 +1,69 @@
+{
+  "version": "p4-c04-f0-rp3-aligned-1",
+  "base_commit": "a5f8594be30ca161fbe25cf8fe2cac54c6c76179",
+  "seeds": [
+    20262111,
+    20262112,
+    20262113
+  ],
+  "lower_event_budget": 6000,
+  "lower_validate_every": 1000,
+  "lower_update_event_interval": 200,
+  "upper_episodes": 240,
+  "upper_validate_every": 48,
+  "upper_update_episodes": 12,
+  "lower_capacity": 256,
+  "upper_capacity": 3,
+  "lower_ppo": {
+    "lr": 0.0008,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "gamma": 1.0,
+    "eps_clip": 0.2,
+    "K_epochs": 4,
+    "A_coeff": 1.0,
+    "vf_coeff": 0.5,
+    "entropy_coeff": 0.005,
+    "minibatch_size": 128,
+    "advantage_mode": "fixed_active_normalized"
+  },
+  "upper_ppo": {
+    "lr": 0.0003,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "gamma": 1.0,
+    "eps_clip": 0.2,
+    "K_epochs": 4,
+    "A_coeff": 1.0,
+    "vf_coeff": 0.5,
+    "entropy_coeff": 0.01,
+    "minibatch_size": 64,
+    "advantage_mode": "fixed_active_normalized"
+  },
+  "d3qn": {
+    "lr": 0.0003,
+    "hidden": 64,
+    "buffer_size": 1024,
+    "batch_size": 32,
+    "target_update": 100,
+    "n_step": 3
+  },
+  "initialization": "all fresh random; lower seed, upper seed+1000; pilot and historical weights never loaded",
+  "primary_budget": "successful EventEnv START/WAIT, complete local episodes; at most one episode overshoot; raw station choices also recorded",
+  "lower_sampling": "same frozen local bank, same cyclic order, stop only after common physical-event budget",
+  "selection": "same six validation originals, raw mean global Cmax; lower uses same round-robin assignments, upper uses own frozen lower; strict minimum earliest tie including initial",
+  "upper_sampling": "same12 raw instances cyclically, each20 episodes",
+  "evaluation": "test execution blocked until all six complete.json audits and checkpoint hashes verified",
+  "diagnostic": "round_robin, seeded_uniform, actual PPO and actual D3QN assignments; both trained lowers on every assignment, no score substitution",
+  "DE": "historical only; no new search or mixed DE column",
+  "pilot_timing": {
+    "proposed": 10.925754700030666,
+    "d3qn": 11.398865299997851
+  },
+  "budget_reason": "small CPU pilots verified runtime and gradient updates; fixed6000 physical steps and240 upper episodes, one run, no extension based on validation/test performance; static candidate maximum228 fits256 (pilot used conservative512), network parameters unchanged",
+  "data_manifest_sha": "76fdbbb6cf76eb38baf928fd42f6218433b15fbac684a5bce19992f0b01c0bba"
+}

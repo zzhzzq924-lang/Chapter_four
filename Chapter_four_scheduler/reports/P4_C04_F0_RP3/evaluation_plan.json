@@ -1,0 +1,18 @@
+{
+  "primary": "best upper + validation-best lower; initial pair and final upper+best lower diagnostic only",
+  "lower_diagnostics": [
+    "round_robin",
+    "seeded_uniform",
+    "actual_proposed",
+    "actual_d3qn"
+  ],
+  "historical": "all three RP2 proposed and both RP2 D3QN pretrained pairs on same new test bank; no per-instance selection",
+  "interpretation": "old-to-aligned gap change on fixed data is not a pure training-domain causal effect; budgets/initializations also differ",
+  "seed_pairing": [
+    20262111,
+    20262112,
+    20262113
+  ],
+  "no_DE": true,
+  "no_test_checkpoint_selection": true
+}

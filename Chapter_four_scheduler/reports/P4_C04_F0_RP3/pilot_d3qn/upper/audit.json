@@ -1,0 +1,86 @@
+{
+  "initial_hash": "2fc6a130df71936d3450841e55bbafcff3d6fce5385193d69eab1d474ed6e7fa",
+  "final_hash": "e1b72c737534866bc733ce08ac652820bbf6d5e6a80a4b940acd875a47a074ec",
+  "updated": true,
+  "episodes": 8,
+  "frequency": {
+    "aligned_train_00": 4,
+    "aligned_train_01": 4
+  },
+  "best_episode": 8,
+  "best_validation": 37.0,
+  "checkpoints": [
+    {
+      "point": 0,
+      "mean_Cmax": 142.0,
+      "accepted": true
+    },
+    {
+      "point": 8,
+      "mean_Cmax": 37.0,
+      "accepted": true
+    }
+  ],
+  "updates": [
+    {
+      "update": 1,
+      "loss": 0.03455860912799835,
+      "parameter_delta_l1": 4.682577044703066,
+      "gradient_norm": 0.7049982962198555,
+      "target_iteration": 1,
+      "target_sync": true
+    },
+    {
+      "update": 2,
+      "loss": 0.0721491202712059,
+      "parameter_delta_l1": 4.304713827557862,
+      "gradient_norm": 1.1016487292945385,
+      "target_iteration": 2,
+      "target_sync": false
+    },
+    {
+      "update": 3,
+      "loss": 0.0554630346596241,
+      "parameter_delta_l1": 4.1670828284695745,
+      "gradient_norm": 0.8554982533678412,
+      "target_iteration": 3,
+      "target_sync": false
+    },
+    {
+      "update": 4,
+      "loss": 0.03705068677663803,
+      "parameter_delta_l1": 3.9910595174878836,
+      "gradient_norm": 0.5127687454223633,
+      "target_iteration": 4,
+      "target_sync": false
+    },
+    {
+      "update": 5,
+      "loss": 0.030763115733861923,
+      "parameter_delta_l1": 3.8721217792481184,
+      "gradient_norm": 0.503073506988585,
+      "target_iteration": 5,
+      "target_sync": false
+    }
+  ],
+  "seconds": 4.733679199998733,
+  "counters_train": {
+    "event_env_constructs": 55,
+    "event_env_resets": 55,
+    "event_step_attempts": 751,
+    "successful_event_steps": 751,
+    "START": 360,
+    "WAIT": 391
+  },
+  "counters_validation": {
+    "event_env_constructs": 24,
+    "event_env_resets": 24,
+    "event_step_attempts": 369,
+    "successful_event_steps": 369,
+    "START": 180,
+    "WAIT": 189
+  },
+  "lower_sha_before": "f1bd87b36ddc9a7bc0d6d88e2b262abdbadb6c9d6fb8037d902087617d3fe463",
+  "lower_sha_after": "f1bd87b36ddc9a7bc0d6d88e2b262abdbadb6c9d6fb8037d902087617d3fe463",
+  "initialization": "fresh random with seed+1000; trained lower frozen"
+}

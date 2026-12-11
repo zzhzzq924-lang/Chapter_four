@@ -1,0 +1,74 @@
+[
+  {
+    "allocation": "round_robin",
+    "lower": "proposed",
+    "selected_duration_sum": 180.14814814814815,
+    "candidate_excess_sum": 15.925925925925926,
+    "active_WAIT_elapsed": 18.85185185185185,
+    "global_WAIT_count": 29.62962962962963,
+    "local_PASS_count": 82.5925925925926
+  },
+  {
+    "allocation": "round_robin",
+    "lower": "d3qn",
+    "selected_duration_sum": 177.5185185185185,
+    "candidate_excess_sum": 13.296296296296296,
+    "active_WAIT_elapsed": 15.37037037037037,
+    "global_WAIT_count": 29.22222222222222,
+    "local_PASS_count": 0
+  },
+  {
+    "allocation": "seeded_uniform",
+    "lower": "proposed",
+    "selected_duration_sum": 186.5185185185185,
+    "candidate_excess_sum": 16.85185185185185,
+    "active_WAIT_elapsed": 30.77777777777778,
+    "global_WAIT_count": 29.296296296296298,
+    "local_PASS_count": 87.96296296296296
+  },
+  {
+    "allocation": "seeded_uniform",
+    "lower": "d3qn",
+    "selected_duration_sum": 180.77777777777777,
+    "candidate_excess_sum": 11.11111111111111,
+    "active_WAIT_elapsed": 19.59259259259259,
+    "global_WAIT_count": 29.37037037037037,
+    "local_PASS_count": 0
+  },
+  {
+    "allocation": "actual_proposed",
+    "lower": "proposed",
+    "selected_duration_sum": 160.7037037037037,
+    "candidate_excess_sum": 13,
+    "active_WAIT_elapsed": 15.666666666666666,
+    "global_WAIT_count": 29.296296296296298,
+    "local_PASS_count": 89.70370370370371
+  },
+  {
+    "allocation": "actual_proposed",
+    "lower": "d3qn",
+    "selected_duration_sum": 157.74074074074073,
+    "candidate_excess_sum": 10.037037037037036,
+    "active_WAIT_elapsed": 16.074074074074073,
+    "global_WAIT_count": 29.74074074074074,
+    "local_PASS_count": 0
+  },
+  {
+    "allocation": "actual_d3qn",
+    "lower": "proposed",
+    "selected_duration_sum": 155.2962962962963,
+    "candidate_excess_sum": 14.88888888888889,
+    "active_WAIT_elapsed": 22.74074074074074,
+    "global_WAIT_count": 29.14814814814815,
+    "local_PASS_count": 92.48148148148148
+  },
+  {
+    "allocation": "actual_d3qn",
+    "lower": "d3qn",
+    "selected_duration_sum": 148.22222222222223,
+    "candidate_excess_sum": 7.814814814814815,
+    "active_WAIT_elapsed": 15.11111111111111,
+    "global_WAIT_count": 28.74074074074074,
+    "local_PASS_count": 0
+  }
+]
