@@ -1,0 +1,18 @@
+{
+  "Cmax": 42,
+  "valid": true,
+  "physical_steps": 11,
+  "arbitrations": 4,
+  "changed_priorities": 2,
+  "transition_count": 4,
+  "update": {
+    "actor_delta": 0.14486265368759632,
+    "critic_delta": 0.19069844391196966,
+    "active_samples": 4,
+    "loss": -0.009896919131278992,
+    "return_mean": -0.41999998688697815,
+    "advantage_mean": 1.4901161193847656e-07
+  },
+  "actor_parameter_count": 2369,
+  "value_parameter_count": 2369
+}
