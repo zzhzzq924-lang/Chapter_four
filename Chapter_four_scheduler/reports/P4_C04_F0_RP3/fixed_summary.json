@@ -1,0 +1,50 @@
+[
+  {
+    "allocation": "round_robin",
+    "lower": "proposed",
+    "mean_Cmax": 93.92592592592592,
+    "n": 27
+  },
+  {
+    "allocation": "round_robin",
+    "lower": "d3qn",
+    "mean_Cmax": 84.66666666666667,
+    "n": 27
+  },
+  {
+    "allocation": "seeded_uniform",
+    "lower": "proposed",
+    "mean_Cmax": 105.44444444444444,
+    "n": 27
+  },
+  {
+    "allocation": "seeded_uniform",
+    "lower": "d3qn",
+    "mean_Cmax": 96.74074074074075,
+    "n": 27
+  },
+  {
+    "allocation": "actual_proposed",
+    "lower": "proposed",
+    "mean_Cmax": 76.81481481481481,
+    "n": 27
+  },
+  {
+    "allocation": "actual_proposed",
+    "lower": "d3qn",
+    "mean_Cmax": 72.03703703703704,
+    "n": 27
+  },
+  {
+    "allocation": "actual_d3qn",
+    "lower": "proposed",
+    "mean_Cmax": 74.33333333333333,
+    "n": 27
+  },
+  {
+    "allocation": "actual_d3qn",
+    "lower": "d3qn",
+    "mean_Cmax": 66.62962962962963,
+    "n": 27
+  }
+]

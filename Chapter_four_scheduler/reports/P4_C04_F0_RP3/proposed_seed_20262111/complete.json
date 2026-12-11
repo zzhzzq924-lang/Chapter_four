@@ -1,0 +1,45 @@
+{
+  "algorithm": "proposed",
+  "seed": 20262111,
+  "pilot": false,
+  "wall_seconds": 1073.8829313000315,
+  "lower_best_sha": "2b09bff0f0cc8b5ce00c779256619ddea7c7ff68023fa167cb96ef95628307a6",
+  "upper_best_sha": "87eb3598b97c276a0c9ba2a4f74cf809282442c702cfaf29d5f8a1cb470bb680",
+  "counters": {
+    "lower_validation": {
+      "event_env_constructs": 105,
+      "event_env_resets": 315,
+      "event_step_attempts": 2364,
+      "successful_event_steps": 2364,
+      "START": 1148,
+      "WAIT": 1216
+    },
+    "lower_train": {
+      "event_env_constructs": 240,
+      "event_env_resets": 720,
+      "event_step_attempts": 6021,
+      "successful_event_steps": 6021,
+      "START": 2936,
+      "WAIT": 3085
+    },
+    "upper_validation": {
+      "coordinator_execute_calls": 234,
+      "event_env_constructs": 471,
+      "event_env_resets": 1413,
+      "event_step_attempts": 8004,
+      "successful_event_steps": 8004,
+      "START": 3906,
+      "WAIT": 4098
+    },
+    "upper_train": {
+      "coordinator_execute_calls": 1580,
+      "event_env_constructs": 3089,
+      "event_env_resets": 9267,
+      "event_step_attempts": 60262,
+      "successful_event_steps": 60262,
+      "START": 29420,
+      "WAIT": 30842
+    }
+  },
+  "protocol_sha": "38d1ec90d2a2deabb1adcee39175e6dc54c3ac9dd4a0824ddca5b4cd33f66986"
+}

@@ -1,5 +1,9 @@
 # 第三方来源及本阶段实际复用说明
 
+## P4-C04-F0-RP3
+
+本轮新增冻结数据/厂内投影库、交互计数、同域训练编排与诊断报告。PPO/MAPPO直接调用既有FJSP移植`PPO.update`、MLPActor/MLPCritic及Adam；QualityMAPPO保持站点共享Actor和实体池化集中Critic。D3QN继续执行原Tianshou快照的Double、Dueling适配、Replay/target/Q更新，无另写核心。初始权重全部新随机生成，没有历史预训练当作同域训练。原EventEnv、数学模型与三个/新增两个下载参考项目不修改；DE不训练、不重跑或改编码。原Apache/MIT/BSD/GPL边界保持，无新增GPL源码移植。
+
 ## P4-C04-F0-RP2
 
 本轮只增加统一评测、历史验证选优核对、冻结检查及诊断/报告代码。继续运行H2的FJSP移植PPO与L2-RP1 QualityMAPPO；D3QN仍调用原Tianshou快照，DE仅复用既有SciPy搜索归档并使用未修改解码器复核最佳向量。没有新增算法源码移植、训练更新、DE搜索或GPL代码复制，原许可和来源清单保持。固定分配重放只作事后诊断，不替换任一算法主结果。

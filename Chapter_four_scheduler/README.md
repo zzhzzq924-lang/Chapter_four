@@ -1,5 +1,24 @@
 # Chapter Four Scheduler — B / C / U1 / RP1
 
+## P4-C04-F0-RP3：同域、随机初始化训练与公平性验证
+
+```powershell
+python -m formal_benchmark.run_aligned_training --pilot
+python -m formal_benchmark.run_aligned_training --freeze
+python -m formal_benchmark.run_aligned_training --algorithm proposed --seed 20262111
+python -m formal_benchmark.run_aligned_training --algorithm d3qn --seed 20262111
+# 两个算法另运行20262112、20262113；全部六个任务完成后才可测试。
+python -m formal_benchmark.run_aligned_training --evaluate
+python -m pytest -q
+python -m formal_benchmark.aligned_report
+```
+
+输出`reports/P4_C04_F0_RP3/`。新冻结12/6/9原始实例和共同58个厂内训练子实例，严格按内容去重及独立生成seed隔离。正式模型全部新随机初始化，保留既有H2/QualityMAPPO和Tianshou D3QN结构及更新路径。预检后冻结每种子6000个成功EventEnv START/WAIT、240个上层完整回合；在完整局部回合边界停止，允许一个回合内的物理步超额。MAPPO站点PASS另计，不充当物理事件。初始/验证最佳/末模型及全部训练/验证排程保存。
+
+相同六例验证集选优，下层固定round_robin比较真实全局Cmax，上层使用各自冻结最佳下层。测试门禁要求六份真实训练和选择凭据完成；测试后不追加预算。原算法源码哈希不变。已有完整种子任务只校验并跳过，正在执行的同一任务等待其凭据，不覆盖或自动重启失败任务。默认无参数命令也可在全新输出目录依次执行预检、冻结、六个训练和评价。
+
+固定分配只作诊断，不改主成绩。旧RP2模型在新测试银行上的推断另标为历史迁移诊断，旧DE不混入本轮；相同测试银行上的旧/新差距变化同时受重新训练、预算和初始化影响，不冒称纯训练域因果比例。报告与原始预算计数见本阶段目录。
+
 ## P4-C04-F0-RP2：冻结算法统一评测预检
 
 ```powershell

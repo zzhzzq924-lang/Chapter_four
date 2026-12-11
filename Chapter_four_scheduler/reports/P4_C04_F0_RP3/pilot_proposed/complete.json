@@ -1,0 +1,45 @@
+{
+  "algorithm": "proposed",
+  "seed": 7,
+  "pilot": true,
+  "wall_seconds": 10.925754700030666,
+  "lower_best_sha": "1fa3e2bb28b151f508512366e4ce0aec38aa1b23bb388b1648613bb425e6f73b",
+  "upper_best_sha": "68bfb2026c0bb762a544c84e4cf53c880558046e6363b92af587e408a4b07087",
+  "counters": {
+    "lower_validation": {
+      "event_env_constructs": 10,
+      "event_env_resets": 30,
+      "event_step_attempts": 132,
+      "successful_event_steps": 132,
+      "START": 64,
+      "WAIT": 68
+    },
+    "lower_train": {
+      "event_env_constructs": 11,
+      "event_env_resets": 33,
+      "event_step_attempts": 130,
+      "successful_event_steps": 130,
+      "START": 66,
+      "WAIT": 64
+    },
+    "upper_validation": {
+      "coordinator_execute_calls": 18,
+      "event_env_constructs": 38,
+      "event_env_resets": 114,
+      "event_step_attempts": 374,
+      "successful_event_steps": 374,
+      "START": 180,
+      "WAIT": 194
+    },
+    "upper_train": {
+      "coordinator_execute_calls": 36,
+      "event_env_constructs": 67,
+      "event_env_resets": 201,
+      "event_step_attempts": 742,
+      "successful_event_steps": 742,
+      "START": 360,
+      "WAIT": 382
+    }
+  },
+  "protocol_sha": null
+}

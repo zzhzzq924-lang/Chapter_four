@@ -1,0 +1,2690 @@
+[
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_00",
+    "allocation": "round_robin",
+    "lower_algorithm": "proposed",
+    "execution_id": 0,
+    "Cmax": 48,
+    "factory_Cmax": {
+      "F1": 27,
+      "F2": 48
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_00",
+    "allocation": "round_robin",
+    "lower_algorithm": "d3qn",
+    "execution_id": 1,
+    "Cmax": 44,
+    "factory_Cmax": {
+      "F1": 27,
+      "F2": 44
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_00",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "proposed",
+    "execution_id": 2,
+    "Cmax": 64,
+    "factory_Cmax": {
+      "F1": 0,
+      "F2": 64
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_00",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "d3qn",
+    "execution_id": 3,
+    "Cmax": 62,
+    "factory_Cmax": {
+      "F1": 0,
+      "F2": 62
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_00",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "proposed",
+    "execution_id": 4,
+    "Cmax": 34,
+    "factory_Cmax": {
+      "F1": 34,
+      "F2": 34
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_00",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "d3qn",
+    "execution_id": 5,
+    "Cmax": 34,
+    "factory_Cmax": {
+      "F1": 34,
+      "F2": 34
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_00",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "proposed",
+    "execution_id": 6,
+    "Cmax": 38,
+    "factory_Cmax": {
+      "F1": 31,
+      "F2": 38
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_00",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "d3qn",
+    "execution_id": 7,
+    "Cmax": 31,
+    "factory_Cmax": {
+      "F1": 31,
+      "F2": 30
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_01",
+    "allocation": "round_robin",
+    "lower_algorithm": "proposed",
+    "execution_id": 8,
+    "Cmax": 92,
+    "factory_Cmax": {
+      "F1": 30,
+      "F2": 92,
+      "F3": 15
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_01",
+    "allocation": "round_robin",
+    "lower_algorithm": "d3qn",
+    "execution_id": 9,
+    "Cmax": 94,
+    "factory_Cmax": {
+      "F1": 33,
+      "F2": 94,
+      "F3": 14
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_01",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "proposed",
+    "execution_id": 10,
+    "Cmax": 90,
+    "factory_Cmax": {
+      "F1": 46,
+      "F2": 90,
+      "F3": 0
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_01",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "d3qn",
+    "execution_id": 11,
+    "Cmax": 90,
+    "factory_Cmax": {
+      "F1": 38,
+      "F2": 90,
+      "F3": 0
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_01",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "proposed",
+    "execution_id": 12,
+    "Cmax": 44,
+    "factory_Cmax": {
+      "F1": 44,
+      "F2": 34,
+      "F3": 31
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_01",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "d3qn",
+    "execution_id": 13,
+    "Cmax": 45,
+    "factory_Cmax": {
+      "F1": 45,
+      "F2": 38,
+      "F3": 32
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_01",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "proposed",
+    "execution_id": 14,
+    "Cmax": 43,
+    "factory_Cmax": {
+      "F1": 34,
+      "F2": 0,
+      "F3": 43
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_01",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "d3qn",
+    "execution_id": 15,
+    "Cmax": 38,
+    "factory_Cmax": {
+      "F1": 32,
+      "F2": 0,
+      "F3": 38
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_02",
+    "allocation": "round_robin",
+    "lower_algorithm": "proposed",
+    "execution_id": 16,
+    "Cmax": 97,
+    "factory_Cmax": {
+      "F1": 50,
+      "F2": 97
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_02",
+    "allocation": "round_robin",
+    "lower_algorithm": "d3qn",
+    "execution_id": 17,
+    "Cmax": 87,
+    "factory_Cmax": {
+      "F1": 46,
+      "F2": 87
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_02",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "proposed",
+    "execution_id": 18,
+    "Cmax": 74,
+    "factory_Cmax": {
+      "F1": 74,
+      "F2": 29
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_02",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "d3qn",
+    "execution_id": 19,
+    "Cmax": 64,
+    "factory_Cmax": {
+      "F1": 64,
+      "F2": 29
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_02",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "proposed",
+    "execution_id": 20,
+    "Cmax": 70,
+    "factory_Cmax": {
+      "F1": 68,
+      "F2": 70
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_02",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "d3qn",
+    "execution_id": 21,
+    "Cmax": 61,
+    "factory_Cmax": {
+      "F1": 61,
+      "F2": 55
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_02",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "proposed",
+    "execution_id": 22,
+    "Cmax": 75,
+    "factory_Cmax": {
+      "F1": 75,
+      "F2": 50
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_02",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "d3qn",
+    "execution_id": 23,
+    "Cmax": 75,
+    "factory_Cmax": {
+      "F1": 75,
+      "F2": 48
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_03",
+    "allocation": "round_robin",
+    "lower_algorithm": "proposed",
+    "execution_id": 24,
+    "Cmax": 111,
+    "factory_Cmax": {
+      "F1": 111,
+      "F2": 80,
+      "F3": 58
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_03",
+    "allocation": "round_robin",
+    "lower_algorithm": "d3qn",
+    "execution_id": 25,
+    "Cmax": 113,
+    "factory_Cmax": {
+      "F1": 113,
+      "F2": 68,
+      "F3": 55
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_03",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "proposed",
+    "execution_id": 26,
+    "Cmax": 95,
+    "factory_Cmax": {
+      "F1": 29,
+      "F2": 88,
+      "F3": 95
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_03",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "d3qn",
+    "execution_id": 27,
+    "Cmax": 97,
+    "factory_Cmax": {
+      "F1": 29,
+      "F2": 82,
+      "F3": 97
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_03",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "proposed",
+    "execution_id": 28,
+    "Cmax": 88,
+    "factory_Cmax": {
+      "F1": 67,
+      "F2": 88,
+      "F3": 73
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_03",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "d3qn",
+    "execution_id": 29,
+    "Cmax": 80,
+    "factory_Cmax": {
+      "F1": 67,
+      "F2": 80,
+      "F3": 65
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_03",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "proposed",
+    "execution_id": 30,
+    "Cmax": 88,
+    "factory_Cmax": {
+      "F1": 62,
+      "F2": 88,
+      "F3": 82
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_03",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "d3qn",
+    "execution_id": 31,
+    "Cmax": 76,
+    "factory_Cmax": {
+      "F1": 64,
+      "F2": 62,
+      "F3": 76
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_04",
+    "allocation": "round_robin",
+    "lower_algorithm": "proposed",
+    "execution_id": 32,
+    "Cmax": 129,
+    "factory_Cmax": {
+      "F1": 29,
+      "F2": 129
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_04",
+    "allocation": "round_robin",
+    "lower_algorithm": "d3qn",
+    "execution_id": 33,
+    "Cmax": 131,
+    "factory_Cmax": {
+      "F1": 29,
+      "F2": 131
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_04",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "proposed",
+    "execution_id": 34,
+    "Cmax": 105,
+    "factory_Cmax": {
+      "F1": 27,
+      "F2": 105
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_04",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "d3qn",
+    "execution_id": 35,
+    "Cmax": 107,
+    "factory_Cmax": {
+      "F1": 29,
+      "F2": 107
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_04",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "proposed",
+    "execution_id": 36,
+    "Cmax": 57,
+    "factory_Cmax": {
+      "F1": 48,
+      "F2": 57
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_04",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "d3qn",
+    "execution_id": 37,
+    "Cmax": 57,
+    "factory_Cmax": {
+      "F1": 43,
+      "F2": 57
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_04",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "proposed",
+    "execution_id": 38,
+    "Cmax": 63,
+    "factory_Cmax": {
+      "F1": 63,
+      "F2": 40
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_04",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "d3qn",
+    "execution_id": 39,
+    "Cmax": 52,
+    "factory_Cmax": {
+      "F1": 52,
+      "F2": 42
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_05",
+    "allocation": "round_robin",
+    "lower_algorithm": "proposed",
+    "execution_id": 40,
+    "Cmax": 76,
+    "factory_Cmax": {
+      "F1": 36,
+      "F2": 58,
+      "F3": 76
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_05",
+    "allocation": "round_robin",
+    "lower_algorithm": "d3qn",
+    "execution_id": 41,
+    "Cmax": 79,
+    "factory_Cmax": {
+      "F1": 31,
+      "F2": 52,
+      "F3": 79
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_05",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "proposed",
+    "execution_id": 42,
+    "Cmax": 164,
+    "factory_Cmax": {
+      "F1": 44,
+      "F2": 164,
+      "F3": 24
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_05",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "d3qn",
+    "execution_id": 43,
+    "Cmax": 156,
+    "factory_Cmax": {
+      "F1": 33,
+      "F2": 156,
+      "F3": 24
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_05",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "proposed",
+    "execution_id": 44,
+    "Cmax": 58,
+    "factory_Cmax": {
+      "F1": 49,
+      "F2": 58,
+      "F3": 47
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_05",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "d3qn",
+    "execution_id": 45,
+    "Cmax": 52,
+    "factory_Cmax": {
+      "F1": 47,
+      "F2": 52,
+      "F3": 49
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_05",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "proposed",
+    "execution_id": 46,
+    "Cmax": 68,
+    "factory_Cmax": {
+      "F1": 68,
+      "F2": 50,
+      "F3": 37
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_05",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "d3qn",
+    "execution_id": 47,
+    "Cmax": 57,
+    "factory_Cmax": {
+      "F1": 57,
+      "F2": 48,
+      "F3": 37
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_06",
+    "allocation": "round_robin",
+    "lower_algorithm": "proposed",
+    "execution_id": 48,
+    "Cmax": 184,
+    "factory_Cmax": {
+      "F1": 121,
+      "F2": 184
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_06",
+    "allocation": "round_robin",
+    "lower_algorithm": "d3qn",
+    "execution_id": 49,
+    "Cmax": 130,
+    "factory_Cmax": {
+      "F1": 121,
+      "F2": 130
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_06",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "proposed",
+    "execution_id": 50,
+    "Cmax": 158,
+    "factory_Cmax": {
+      "F1": 133,
+      "F2": 158
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_06",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "d3qn",
+    "execution_id": 51,
+    "Cmax": 133,
+    "factory_Cmax": {
+      "F1": 133,
+      "F2": 132
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_06",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "proposed",
+    "execution_id": 52,
+    "Cmax": 182,
+    "factory_Cmax": {
+      "F1": 137,
+      "F2": 182
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_06",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "d3qn",
+    "execution_id": 53,
+    "Cmax": 140,
+    "factory_Cmax": {
+      "F1": 137,
+      "F2": 140
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_06",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "proposed",
+    "execution_id": 54,
+    "Cmax": 160,
+    "factory_Cmax": {
+      "F1": 110,
+      "F2": 160
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_06",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "d3qn",
+    "execution_id": 55,
+    "Cmax": 134,
+    "factory_Cmax": {
+      "F1": 110,
+      "F2": 134
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_07",
+    "allocation": "round_robin",
+    "lower_algorithm": "proposed",
+    "execution_id": 56,
+    "Cmax": 50,
+    "factory_Cmax": {
+      "F1": 48,
+      "F2": 50,
+      "F3": 30
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_07",
+    "allocation": "round_robin",
+    "lower_algorithm": "d3qn",
+    "execution_id": 57,
+    "Cmax": 50,
+    "factory_Cmax": {
+      "F1": 48,
+      "F2": 50,
+      "F3": 30
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_07",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "proposed",
+    "execution_id": 58,
+    "Cmax": 78,
+    "factory_Cmax": {
+      "F1": 26,
+      "F2": 78,
+      "F3": 39
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_07",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "d3qn",
+    "execution_id": 59,
+    "Cmax": 78,
+    "factory_Cmax": {
+      "F1": 26,
+      "F2": 78,
+      "F3": 39
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_07",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "proposed",
+    "execution_id": 60,
+    "Cmax": 78,
+    "factory_Cmax": {
+      "F1": 42,
+      "F2": 78,
+      "F3": 31
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_07",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "d3qn",
+    "execution_id": 61,
+    "Cmax": 78,
+    "factory_Cmax": {
+      "F1": 49,
+      "F2": 78,
+      "F3": 24
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_07",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "proposed",
+    "execution_id": 62,
+    "Cmax": 49,
+    "factory_Cmax": {
+      "F1": 49,
+      "F2": 0,
+      "F3": 49
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_07",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "d3qn",
+    "execution_id": 63,
+    "Cmax": 48,
+    "factory_Cmax": {
+      "F1": 48,
+      "F2": 0,
+      "F3": 46
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_08",
+    "allocation": "round_robin",
+    "lower_algorithm": "proposed",
+    "execution_id": 64,
+    "Cmax": 31,
+    "factory_Cmax": {
+      "F1": 31,
+      "F2": 25
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_08",
+    "allocation": "round_robin",
+    "lower_algorithm": "d3qn",
+    "execution_id": 65,
+    "Cmax": 39,
+    "factory_Cmax": {
+      "F1": 23,
+      "F2": 39
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_08",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "proposed",
+    "execution_id": 66,
+    "Cmax": 53,
+    "factory_Cmax": {
+      "F1": 16,
+      "F2": 53
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_08",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "d3qn",
+    "execution_id": 67,
+    "Cmax": 55,
+    "factory_Cmax": {
+      "F1": 14,
+      "F2": 55
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_08",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "proposed",
+    "execution_id": 68,
+    "Cmax": 37,
+    "factory_Cmax": {
+      "F1": 37,
+      "F2": 30
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_08",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "d3qn",
+    "execution_id": 69,
+    "Cmax": 31,
+    "factory_Cmax": {
+      "F1": 31,
+      "F2": 28
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_08",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "proposed",
+    "execution_id": 70,
+    "Cmax": 44,
+    "factory_Cmax": {
+      "F1": 44,
+      "F2": 13
+    }
+  },
+  {
+    "seed": 20262111,
+    "instance": "aligned_test_08",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "d3qn",
+    "execution_id": 71,
+    "Cmax": 39,
+    "factory_Cmax": {
+      "F1": 39,
+      "F2": 13
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_00",
+    "allocation": "round_robin",
+    "lower_algorithm": "proposed",
+    "execution_id": 72,
+    "Cmax": 50,
+    "factory_Cmax": {
+      "F1": 27,
+      "F2": 50
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_00",
+    "allocation": "round_robin",
+    "lower_algorithm": "d3qn",
+    "execution_id": 73,
+    "Cmax": 34,
+    "factory_Cmax": {
+      "F1": 33,
+      "F2": 34
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_00",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "proposed",
+    "execution_id": 74,
+    "Cmax": 90,
+    "factory_Cmax": {
+      "F1": 0,
+      "F2": 90
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_00",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "d3qn",
+    "execution_id": 75,
+    "Cmax": 58,
+    "factory_Cmax": {
+      "F1": 0,
+      "F2": 58
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_00",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "proposed",
+    "execution_id": 76,
+    "Cmax": 70,
+    "factory_Cmax": {
+      "F1": 15,
+      "F2": 70
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_00",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "d3qn",
+    "execution_id": 77,
+    "Cmax": 42,
+    "factory_Cmax": {
+      "F1": 21,
+      "F2": 42
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_00",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "proposed",
+    "execution_id": 78,
+    "Cmax": 52,
+    "factory_Cmax": {
+      "F1": 34,
+      "F2": 52
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_00",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "d3qn",
+    "execution_id": 79,
+    "Cmax": 42,
+    "factory_Cmax": {
+      "F1": 34,
+      "F2": 42
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_01",
+    "allocation": "round_robin",
+    "lower_algorithm": "proposed",
+    "execution_id": 80,
+    "Cmax": 92,
+    "factory_Cmax": {
+      "F1": 32,
+      "F2": 92,
+      "F3": 17
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_01",
+    "allocation": "round_robin",
+    "lower_algorithm": "d3qn",
+    "execution_id": 81,
+    "Cmax": 94,
+    "factory_Cmax": {
+      "F1": 35,
+      "F2": 94,
+      "F3": 16
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_01",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "proposed",
+    "execution_id": 82,
+    "Cmax": 90,
+    "factory_Cmax": {
+      "F1": 38,
+      "F2": 90,
+      "F3": 0
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_01",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "d3qn",
+    "execution_id": 83,
+    "Cmax": 90,
+    "factory_Cmax": {
+      "F1": 42,
+      "F2": 90,
+      "F3": 0
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_01",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "proposed",
+    "execution_id": 84,
+    "Cmax": 48,
+    "factory_Cmax": {
+      "F1": 25,
+      "F2": 0,
+      "F3": 48
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_01",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "d3qn",
+    "execution_id": 85,
+    "Cmax": 51,
+    "factory_Cmax": {
+      "F1": 31,
+      "F2": 0,
+      "F3": 51
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_01",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "proposed",
+    "execution_id": 86,
+    "Cmax": 41,
+    "factory_Cmax": {
+      "F1": 24,
+      "F2": 0,
+      "F3": 41
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_01",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "d3qn",
+    "execution_id": 87,
+    "Cmax": 39,
+    "factory_Cmax": {
+      "F1": 27,
+      "F2": 0,
+      "F3": 39
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_02",
+    "allocation": "round_robin",
+    "lower_algorithm": "proposed",
+    "execution_id": 88,
+    "Cmax": 99,
+    "factory_Cmax": {
+      "F1": 40,
+      "F2": 99
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_02",
+    "allocation": "round_robin",
+    "lower_algorithm": "d3qn",
+    "execution_id": 89,
+    "Cmax": 95,
+    "factory_Cmax": {
+      "F1": 60,
+      "F2": 95
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_02",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "proposed",
+    "execution_id": 90,
+    "Cmax": 69,
+    "factory_Cmax": {
+      "F1": 69,
+      "F2": 29
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_02",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "d3qn",
+    "execution_id": 91,
+    "Cmax": 97,
+    "factory_Cmax": {
+      "F1": 97,
+      "F2": 37
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_02",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "proposed",
+    "execution_id": 92,
+    "Cmax": 75,
+    "factory_Cmax": {
+      "F1": 75,
+      "F2": 30
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_02",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "d3qn",
+    "execution_id": 93,
+    "Cmax": 97,
+    "factory_Cmax": {
+      "F1": 97,
+      "F2": 20
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_02",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "proposed",
+    "execution_id": 94,
+    "Cmax": 71,
+    "factory_Cmax": {
+      "F1": 71,
+      "F2": 50
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_02",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "d3qn",
+    "execution_id": 95,
+    "Cmax": 82,
+    "factory_Cmax": {
+      "F1": 82,
+      "F2": 52
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_03",
+    "allocation": "round_robin",
+    "lower_algorithm": "proposed",
+    "execution_id": 96,
+    "Cmax": 111,
+    "factory_Cmax": {
+      "F1": 111,
+      "F2": 80,
+      "F3": 60
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_03",
+    "allocation": "round_robin",
+    "lower_algorithm": "d3qn",
+    "execution_id": 97,
+    "Cmax": 113,
+    "factory_Cmax": {
+      "F1": 113,
+      "F2": 78,
+      "F3": 59
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_03",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "proposed",
+    "execution_id": 98,
+    "Cmax": 99,
+    "factory_Cmax": {
+      "F1": 29,
+      "F2": 80,
+      "F3": 99
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_03",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "d3qn",
+    "execution_id": 99,
+    "Cmax": 91,
+    "factory_Cmax": {
+      "F1": 38,
+      "F2": 86,
+      "F3": 91
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_03",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "proposed",
+    "execution_id": 100,
+    "Cmax": 124,
+    "factory_Cmax": {
+      "F1": 38,
+      "F2": 124,
+      "F3": 70
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_03",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "d3qn",
+    "execution_id": 101,
+    "Cmax": 116,
+    "factory_Cmax": {
+      "F1": 38,
+      "F2": 116,
+      "F3": 69
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_03",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "proposed",
+    "execution_id": 102,
+    "Cmax": 104,
+    "factory_Cmax": {
+      "F1": 60,
+      "F2": 104,
+      "F3": 83
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_03",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "d3qn",
+    "execution_id": 103,
+    "Cmax": 106,
+    "factory_Cmax": {
+      "F1": 60,
+      "F2": 106,
+      "F3": 88
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_04",
+    "allocation": "round_robin",
+    "lower_algorithm": "proposed",
+    "execution_id": 104,
+    "Cmax": 129,
+    "factory_Cmax": {
+      "F1": 31,
+      "F2": 129
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_04",
+    "allocation": "round_robin",
+    "lower_algorithm": "d3qn",
+    "execution_id": 105,
+    "Cmax": 131,
+    "factory_Cmax": {
+      "F1": 41,
+      "F2": 131
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_04",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "proposed",
+    "execution_id": 106,
+    "Cmax": 107,
+    "factory_Cmax": {
+      "F1": 28,
+      "F2": 107
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_04",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "d3qn",
+    "execution_id": 107,
+    "Cmax": 107,
+    "factory_Cmax": {
+      "F1": 37,
+      "F2": 107
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_04",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "proposed",
+    "execution_id": 108,
+    "Cmax": 71,
+    "factory_Cmax": {
+      "F1": 71,
+      "F2": 18
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_04",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "d3qn",
+    "execution_id": 109,
+    "Cmax": 89,
+    "factory_Cmax": {
+      "F1": 89,
+      "F2": 20
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_04",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "proposed",
+    "execution_id": 110,
+    "Cmax": 57,
+    "factory_Cmax": {
+      "F1": 57,
+      "F2": 35
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_04",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "d3qn",
+    "execution_id": 111,
+    "Cmax": 71,
+    "factory_Cmax": {
+      "F1": 71,
+      "F2": 35
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_05",
+    "allocation": "round_robin",
+    "lower_algorithm": "proposed",
+    "execution_id": 112,
+    "Cmax": 76,
+    "factory_Cmax": {
+      "F1": 44,
+      "F2": 48,
+      "F3": 76
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_05",
+    "allocation": "round_robin",
+    "lower_algorithm": "d3qn",
+    "execution_id": 113,
+    "Cmax": 76,
+    "factory_Cmax": {
+      "F1": 28,
+      "F2": 70,
+      "F3": 76
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_05",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "proposed",
+    "execution_id": 114,
+    "Cmax": 160,
+    "factory_Cmax": {
+      "F1": 43,
+      "F2": 160,
+      "F3": 24
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_05",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "d3qn",
+    "execution_id": 115,
+    "Cmax": 192,
+    "factory_Cmax": {
+      "F1": 46,
+      "F2": 192,
+      "F3": 24
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_05",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "proposed",
+    "execution_id": 116,
+    "Cmax": 69,
+    "factory_Cmax": {
+      "F1": 69,
+      "F2": 46,
+      "F3": 63
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_05",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "d3qn",
+    "execution_id": 117,
+    "Cmax": 66,
+    "factory_Cmax": {
+      "F1": 62,
+      "F2": 56,
+      "F3": 66
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_05",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "proposed",
+    "execution_id": 118,
+    "Cmax": 62,
+    "factory_Cmax": {
+      "F1": 54,
+      "F2": 32,
+      "F3": 62
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_05",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "d3qn",
+    "execution_id": 119,
+    "Cmax": 63,
+    "factory_Cmax": {
+      "F1": 52,
+      "F2": 36,
+      "F3": 63
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_06",
+    "allocation": "round_robin",
+    "lower_algorithm": "proposed",
+    "execution_id": 120,
+    "Cmax": 206,
+    "factory_Cmax": {
+      "F1": 121,
+      "F2": 206
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_06",
+    "allocation": "round_robin",
+    "lower_algorithm": "d3qn",
+    "execution_id": 121,
+    "Cmax": 128,
+    "factory_Cmax": {
+      "F1": 125,
+      "F2": 128
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_06",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "proposed",
+    "execution_id": 122,
+    "Cmax": 164,
+    "factory_Cmax": {
+      "F1": 133,
+      "F2": 164
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_06",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "d3qn",
+    "execution_id": 123,
+    "Cmax": 148,
+    "factory_Cmax": {
+      "F1": 134,
+      "F2": 148
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_06",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "proposed",
+    "execution_id": 124,
+    "Cmax": 146,
+    "factory_Cmax": {
+      "F1": 146,
+      "F2": 126
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_06",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "d3qn",
+    "execution_id": 125,
+    "Cmax": 150,
+    "factory_Cmax": {
+      "F1": 150,
+      "F2": 116
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_06",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "proposed",
+    "execution_id": 126,
+    "Cmax": 130,
+    "factory_Cmax": {
+      "F1": 130,
+      "F2": 116
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_06",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "d3qn",
+    "execution_id": 127,
+    "Cmax": 134,
+    "factory_Cmax": {
+      "F1": 134,
+      "F2": 102
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_07",
+    "allocation": "round_robin",
+    "lower_algorithm": "proposed",
+    "execution_id": 128,
+    "Cmax": 50,
+    "factory_Cmax": {
+      "F1": 49,
+      "F2": 50,
+      "F3": 35
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_07",
+    "allocation": "round_robin",
+    "lower_algorithm": "d3qn",
+    "execution_id": 129,
+    "Cmax": 55,
+    "factory_Cmax": {
+      "F1": 55,
+      "F2": 54,
+      "F3": 30
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_07",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "proposed",
+    "execution_id": 130,
+    "Cmax": 78,
+    "factory_Cmax": {
+      "F1": 29,
+      "F2": 78,
+      "F3": 37
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_07",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "d3qn",
+    "execution_id": 131,
+    "Cmax": 78,
+    "factory_Cmax": {
+      "F1": 26,
+      "F2": 78,
+      "F3": 42
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_07",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "proposed",
+    "execution_id": 132,
+    "Cmax": 60,
+    "factory_Cmax": {
+      "F1": 43,
+      "F2": 0,
+      "F3": 60
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_07",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "d3qn",
+    "execution_id": 133,
+    "Cmax": 51,
+    "factory_Cmax": {
+      "F1": 51,
+      "F2": 0,
+      "F3": 46
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_07",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "proposed",
+    "execution_id": 134,
+    "Cmax": 68,
+    "factory_Cmax": {
+      "F1": 34,
+      "F2": 68,
+      "F3": 45
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_07",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "d3qn",
+    "execution_id": 135,
+    "Cmax": 68,
+    "factory_Cmax": {
+      "F1": 35,
+      "F2": 68,
+      "F3": 48
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_08",
+    "allocation": "round_robin",
+    "lower_algorithm": "proposed",
+    "execution_id": 136,
+    "Cmax": 30,
+    "factory_Cmax": {
+      "F1": 30,
+      "F2": 25
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_08",
+    "allocation": "round_robin",
+    "lower_algorithm": "d3qn",
+    "execution_id": 137,
+    "Cmax": 33,
+    "factory_Cmax": {
+      "F1": 33,
+      "F2": 27
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_08",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "proposed",
+    "execution_id": 138,
+    "Cmax": 51,
+    "factory_Cmax": {
+      "F1": 17,
+      "F2": 51
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_08",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "d3qn",
+    "execution_id": 139,
+    "Cmax": 63,
+    "factory_Cmax": {
+      "F1": 15,
+      "F2": 63
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_08",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "proposed",
+    "execution_id": 140,
+    "Cmax": 53,
+    "factory_Cmax": {
+      "F1": 53,
+      "F2": 0
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_08",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "d3qn",
+    "execution_id": 141,
+    "Cmax": 58,
+    "factory_Cmax": {
+      "F1": 58,
+      "F2": 0
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_08",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "proposed",
+    "execution_id": 142,
+    "Cmax": 43,
+    "factory_Cmax": {
+      "F1": 43,
+      "F2": 12
+    }
+  },
+  {
+    "seed": 20262112,
+    "instance": "aligned_test_08",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "d3qn",
+    "execution_id": 143,
+    "Cmax": 49,
+    "factory_Cmax": {
+      "F1": 49,
+      "F2": 20
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_00",
+    "allocation": "round_robin",
+    "lower_algorithm": "proposed",
+    "execution_id": 144,
+    "Cmax": 48,
+    "factory_Cmax": {
+      "F1": 27,
+      "F2": 48
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_00",
+    "allocation": "round_robin",
+    "lower_algorithm": "d3qn",
+    "execution_id": 145,
+    "Cmax": 46,
+    "factory_Cmax": {
+      "F1": 33,
+      "F2": 46
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_00",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "proposed",
+    "execution_id": 146,
+    "Cmax": 108,
+    "factory_Cmax": {
+      "F1": 0,
+      "F2": 108
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_00",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "d3qn",
+    "execution_id": 147,
+    "Cmax": 62,
+    "factory_Cmax": {
+      "F1": 0,
+      "F2": 62
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_00",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "proposed",
+    "execution_id": 148,
+    "Cmax": 43,
+    "factory_Cmax": {
+      "F1": 43,
+      "F2": 22
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_00",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "d3qn",
+    "execution_id": 149,
+    "Cmax": 49,
+    "factory_Cmax": {
+      "F1": 49,
+      "F2": 20
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_00",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "proposed",
+    "execution_id": 150,
+    "Cmax": 58,
+    "factory_Cmax": {
+      "F1": 36,
+      "F2": 58
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_00",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "d3qn",
+    "execution_id": 151,
+    "Cmax": 46,
+    "factory_Cmax": {
+      "F1": 34,
+      "F2": 46
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_01",
+    "allocation": "round_robin",
+    "lower_algorithm": "proposed",
+    "execution_id": 152,
+    "Cmax": 92,
+    "factory_Cmax": {
+      "F1": 37,
+      "F2": 92,
+      "F3": 20
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_01",
+    "allocation": "round_robin",
+    "lower_algorithm": "d3qn",
+    "execution_id": 153,
+    "Cmax": 94,
+    "factory_Cmax": {
+      "F1": 32,
+      "F2": 94,
+      "F3": 14
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_01",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "proposed",
+    "execution_id": 154,
+    "Cmax": 90,
+    "factory_Cmax": {
+      "F1": 44,
+      "F2": 90,
+      "F3": 0
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_01",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "d3qn",
+    "execution_id": 155,
+    "Cmax": 90,
+    "factory_Cmax": {
+      "F1": 37,
+      "F2": 90,
+      "F3": 0
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_01",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "proposed",
+    "execution_id": 156,
+    "Cmax": 42,
+    "factory_Cmax": {
+      "F1": 42,
+      "F2": 34,
+      "F3": 36
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_01",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "d3qn",
+    "execution_id": 157,
+    "Cmax": 44,
+    "factory_Cmax": {
+      "F1": 44,
+      "F2": 34,
+      "F3": 29
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_01",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "proposed",
+    "execution_id": 158,
+    "Cmax": 40,
+    "factory_Cmax": {
+      "F1": 26,
+      "F2": 38,
+      "F3": 40
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_01",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "d3qn",
+    "execution_id": 159,
+    "Cmax": 40,
+    "factory_Cmax": {
+      "F1": 23,
+      "F2": 40,
+      "F3": 36
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_02",
+    "allocation": "round_robin",
+    "lower_algorithm": "proposed",
+    "execution_id": 160,
+    "Cmax": 93,
+    "factory_Cmax": {
+      "F1": 51,
+      "F2": 93
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_02",
+    "allocation": "round_robin",
+    "lower_algorithm": "d3qn",
+    "execution_id": 161,
+    "Cmax": 85,
+    "factory_Cmax": {
+      "F1": 57,
+      "F2": 85
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_02",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "proposed",
+    "execution_id": 162,
+    "Cmax": 92,
+    "factory_Cmax": {
+      "F1": 92,
+      "F2": 29
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_02",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "d3qn",
+    "execution_id": 163,
+    "Cmax": 68,
+    "factory_Cmax": {
+      "F1": 68,
+      "F2": 29
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_02",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "proposed",
+    "execution_id": 164,
+    "Cmax": 104,
+    "factory_Cmax": {
+      "F1": 104,
+      "F2": 58
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_02",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "d3qn",
+    "execution_id": 165,
+    "Cmax": 74,
+    "factory_Cmax": {
+      "F1": 74,
+      "F2": 56
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_02",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "proposed",
+    "execution_id": 166,
+    "Cmax": 118,
+    "factory_Cmax": {
+      "F1": 118,
+      "F2": 30
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_02",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "d3qn",
+    "execution_id": 167,
+    "Cmax": 83,
+    "factory_Cmax": {
+      "F1": 83,
+      "F2": 32
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_03",
+    "allocation": "round_robin",
+    "lower_algorithm": "proposed",
+    "execution_id": 168,
+    "Cmax": 115,
+    "factory_Cmax": {
+      "F1": 115,
+      "F2": 92,
+      "F3": 70
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_03",
+    "allocation": "round_robin",
+    "lower_algorithm": "d3qn",
+    "execution_id": 169,
+    "Cmax": 113,
+    "factory_Cmax": {
+      "F1": 113,
+      "F2": 68,
+      "F3": 55
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_03",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "proposed",
+    "execution_id": 170,
+    "Cmax": 118,
+    "factory_Cmax": {
+      "F1": 30,
+      "F2": 108,
+      "F3": 118
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_03",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "d3qn",
+    "execution_id": 171,
+    "Cmax": 94,
+    "factory_Cmax": {
+      "F1": 29,
+      "F2": 86,
+      "F3": 94
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_03",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "proposed",
+    "execution_id": 172,
+    "Cmax": 106,
+    "factory_Cmax": {
+      "F1": 59,
+      "F2": 106,
+      "F3": 84
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_03",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "d3qn",
+    "execution_id": 173,
+    "Cmax": 86,
+    "factory_Cmax": {
+      "F1": 58,
+      "F2": 86,
+      "F3": 63
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_03",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "proposed",
+    "execution_id": 174,
+    "Cmax": 121,
+    "factory_Cmax": {
+      "F1": 38,
+      "F2": 108,
+      "F3": 121
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_03",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "d3qn",
+    "execution_id": 175,
+    "Cmax": 93,
+    "factory_Cmax": {
+      "F1": 38,
+      "F2": 68,
+      "F3": 93
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_04",
+    "allocation": "round_robin",
+    "lower_algorithm": "proposed",
+    "execution_id": 176,
+    "Cmax": 129,
+    "factory_Cmax": {
+      "F1": 30,
+      "F2": 129
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_04",
+    "allocation": "round_robin",
+    "lower_algorithm": "d3qn",
+    "execution_id": 177,
+    "Cmax": 133,
+    "factory_Cmax": {
+      "F1": 31,
+      "F2": 133
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_04",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "proposed",
+    "execution_id": 178,
+    "Cmax": 105,
+    "factory_Cmax": {
+      "F1": 28,
+      "F2": 105
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_04",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "d3qn",
+    "execution_id": 179,
+    "Cmax": 109,
+    "factory_Cmax": {
+      "F1": 28,
+      "F2": 109
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_04",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "proposed",
+    "execution_id": 180,
+    "Cmax": 63,
+    "factory_Cmax": {
+      "F1": 63,
+      "F2": 50
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_04",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "d3qn",
+    "execution_id": 181,
+    "Cmax": 70,
+    "factory_Cmax": {
+      "F1": 70,
+      "F2": 50
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_04",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "proposed",
+    "execution_id": 182,
+    "Cmax": 75,
+    "factory_Cmax": {
+      "F1": 75,
+      "F2": 24
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_04",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "d3qn",
+    "execution_id": 183,
+    "Cmax": 75,
+    "factory_Cmax": {
+      "F1": 75,
+      "F2": 24
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_05",
+    "allocation": "round_robin",
+    "lower_algorithm": "proposed",
+    "execution_id": 184,
+    "Cmax": 76,
+    "factory_Cmax": {
+      "F1": 48,
+      "F2": 48,
+      "F3": 76
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_05",
+    "allocation": "round_robin",
+    "lower_algorithm": "d3qn",
+    "execution_id": 185,
+    "Cmax": 76,
+    "factory_Cmax": {
+      "F1": 32,
+      "F2": 62,
+      "F3": 76
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_05",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "proposed",
+    "execution_id": 186,
+    "Cmax": 178,
+    "factory_Cmax": {
+      "F1": 37,
+      "F2": 178,
+      "F3": 24
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_05",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "d3qn",
+    "execution_id": 187,
+    "Cmax": 150,
+    "factory_Cmax": {
+      "F1": 43,
+      "F2": 150,
+      "F3": 24
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_05",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "proposed",
+    "execution_id": 188,
+    "Cmax": 76,
+    "factory_Cmax": {
+      "F1": 57,
+      "F2": 76,
+      "F3": 76
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_05",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "d3qn",
+    "execution_id": 189,
+    "Cmax": 76,
+    "factory_Cmax": {
+      "F1": 41,
+      "F2": 70,
+      "F3": 76
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_05",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "proposed",
+    "execution_id": 190,
+    "Cmax": 59,
+    "factory_Cmax": {
+      "F1": 59,
+      "F2": 52,
+      "F3": 34
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_05",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "d3qn",
+    "execution_id": 191,
+    "Cmax": 46,
+    "factory_Cmax": {
+      "F1": 43,
+      "F2": 46,
+      "F3": 34
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_06",
+    "allocation": "round_robin",
+    "lower_algorithm": "proposed",
+    "execution_id": 192,
+    "Cmax": 230,
+    "factory_Cmax": {
+      "F1": 122,
+      "F2": 230
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_06",
+    "allocation": "round_robin",
+    "lower_algorithm": "d3qn",
+    "execution_id": 193,
+    "Cmax": 126,
+    "factory_Cmax": {
+      "F1": 122,
+      "F2": 126
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_06",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "proposed",
+    "execution_id": 194,
+    "Cmax": 236,
+    "factory_Cmax": {
+      "F1": 135,
+      "F2": 236
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_06",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "d3qn",
+    "execution_id": 195,
+    "Cmax": 146,
+    "factory_Cmax": {
+      "F1": 133,
+      "F2": 146
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_06",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "proposed",
+    "execution_id": 196,
+    "Cmax": 174,
+    "factory_Cmax": {
+      "F1": 162,
+      "F2": 174
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_06",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "d3qn",
+    "execution_id": 197,
+    "Cmax": 160,
+    "factory_Cmax": {
+      "F1": 160,
+      "F2": 114
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_06",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "proposed",
+    "execution_id": 198,
+    "Cmax": 182,
+    "factory_Cmax": {
+      "F1": 137,
+      "F2": 182
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_06",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "d3qn",
+    "execution_id": 199,
+    "Cmax": 137,
+    "factory_Cmax": {
+      "F1": 137,
+      "F2": 108
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_07",
+    "allocation": "round_robin",
+    "lower_algorithm": "proposed",
+    "execution_id": 200,
+    "Cmax": 60,
+    "factory_Cmax": {
+      "F1": 60,
+      "F2": 50,
+      "F3": 36
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_07",
+    "allocation": "round_robin",
+    "lower_algorithm": "d3qn",
+    "execution_id": 201,
+    "Cmax": 60,
+    "factory_Cmax": {
+      "F1": 60,
+      "F2": 50,
+      "F3": 28
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_07",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "proposed",
+    "execution_id": 202,
+    "Cmax": 80,
+    "factory_Cmax": {
+      "F1": 33,
+      "F2": 80,
+      "F3": 58
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_07",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "d3qn",
+    "execution_id": 203,
+    "Cmax": 78,
+    "factory_Cmax": {
+      "F1": 26,
+      "F2": 78,
+      "F3": 45
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_07",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "proposed",
+    "execution_id": 204,
+    "Cmax": 58,
+    "factory_Cmax": {
+      "F1": 36,
+      "F2": 50,
+      "F3": 58
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_07",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "d3qn",
+    "execution_id": 205,
+    "Cmax": 50,
+    "factory_Cmax": {
+      "F1": 38,
+      "F2": 50,
+      "F3": 45
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_07",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "proposed",
+    "execution_id": 206,
+    "Cmax": 61,
+    "factory_Cmax": {
+      "F1": 52,
+      "F2": 0,
+      "F3": 61
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_07",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "d3qn",
+    "execution_id": 207,
+    "Cmax": 48,
+    "factory_Cmax": {
+      "F1": 46,
+      "F2": 0,
+      "F3": 48
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_08",
+    "allocation": "round_robin",
+    "lower_algorithm": "proposed",
+    "execution_id": 208,
+    "Cmax": 32,
+    "factory_Cmax": {
+      "F1": 32,
+      "F2": 25
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_08",
+    "allocation": "round_robin",
+    "lower_algorithm": "d3qn",
+    "execution_id": 209,
+    "Cmax": 27,
+    "factory_Cmax": {
+      "F1": 25,
+      "F2": 27
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_08",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "proposed",
+    "execution_id": 210,
+    "Cmax": 51,
+    "factory_Cmax": {
+      "F1": 20,
+      "F2": 51
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_08",
+    "allocation": "seeded_uniform",
+    "lower_algorithm": "d3qn",
+    "execution_id": 211,
+    "Cmax": 49,
+    "factory_Cmax": {
+      "F1": 14,
+      "F2": 49
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_08",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "proposed",
+    "execution_id": 212,
+    "Cmax": 44,
+    "factory_Cmax": {
+      "F1": 44,
+      "F2": 13
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_08",
+    "allocation": "actual_proposed",
+    "lower_algorithm": "d3qn",
+    "execution_id": 213,
+    "Cmax": 38,
+    "factory_Cmax": {
+      "F1": 38,
+      "F2": 15
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_08",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "proposed",
+    "execution_id": 214,
+    "Cmax": 37,
+    "factory_Cmax": {
+      "F1": 37,
+      "F2": 21
+    }
+  },
+  {
+    "seed": 20262113,
+    "instance": "aligned_test_08",
+    "allocation": "actual_d3qn",
+    "lower_algorithm": "d3qn",
+    "execution_id": 215,
+    "Cmax": 27,
+    "factory_Cmax": {
+      "F1": 27,
+      "F2": 17
+    }
+  }
+]
