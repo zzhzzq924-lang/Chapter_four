@@ -1,0 +1,17 @@
+{
+  "schedules": 7332,
+  "stages": 122240,
+  "lower_training_episodes": 600,
+  "factory_schedules": 12203,
+  "lower_validation": 66,
+  "prefixes_no_future_leak": 3030,
+  "upper_training": 480,
+  "upper_validation": 54,
+  "evaluation": 72,
+  "de_fitness_evaluations": 3024,
+  "de_final_rechecks": 6,
+  "illegal": 0,
+  "incomplete": 0,
+  "resource_conflicts": 0,
+  "note": "Independent original-instance/final-record checker; this is not a full trace auditor or optimality proof. Repeat load inference executions are identical and not counted twice in archived schedule count."
+}

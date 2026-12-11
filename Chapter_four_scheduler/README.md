@@ -1,5 +1,32 @@
 # Chapter Four Scheduler — B / C / U1 / RP1
 
+## P4-C04-F0-RP1：源码驱动的 D3QN 与 DE 完整调度
+
+新增`formal_benchmark`，没有改写B/C数据和事件内核、PPO/MAPPO或原参考工程。D3QN直接运行保留的Tianshou 2.1.0快照的Double DQN/回放/目标网络/Adam；新增候选Dueling网络与上下层调度适配。DE直接运行保留的SciPy下载源码中的differential_evolution；独立随机键解码，不调用MAPPO。完整来源、许可证、论文相关页与改造边界见[源码对应说明](reports/P4_C04_F0_RP1/SOURCE_REUSE.md)。
+
+使用Python 3.12，现有环境为`.venv-u1`。新环境安装：`python -m pip install -e ".[benchmark,test]"`。Tianshou源快照随工程保留，不必安装另一个PyPI Tianshou；SciPy下载版本为2.0.0.dev0纯Python优化器，实际支持库为SciPy 1.18.0，已做兼容验证，不声称编译了整个main。
+
+```powershell
+python -m formal_benchmark.experiment --freeze
+python -m formal_benchmark.experiment --algorithm d3qn --seed 7 --smoke
+python -m formal_benchmark.experiment --algorithm de --seed 7 --smoke
+python -m formal_benchmark.experiment --algorithm d3qn --seed 20261811
+python -m formal_benchmark.experiment --algorithm d3qn --seed 20261812
+python -m formal_benchmark.experiment --algorithm de --seed 20261811
+python -m formal_benchmark.experiment --algorithm de --seed 20261812
+python -m pytest -q
+python -m formal_benchmark.report
+```
+
+训练/搜索目录存在时拒绝覆盖；要复现实验，请在全新checkout运行，并将已有归档移至另一个保留位置后再运行，不能把多次运行追加混为同一次。`--freeze`只验证已冻结实例，不修改它们。日志为标准gzip JSONL，使用`gzip.open(path, 'rt', encoding='utf-8')`读取。
+
+```powershell
+python -m formal_benchmark.evaluate --algorithm d3qn --instance reports/P4_C04_F0_RP1/instances/test_1.json --upper reports/P4_C04_F0_RP1/d3qn_seed_20261811/upper_best.pt --lower reports/P4_C04_F0_RP1/d3qn_seed_20261811/lower_best.pt --output reports/P4_C04_F0_RP1/independent_d3qn.json
+python -m formal_benchmark.evaluate --algorithm de --instance reports/P4_C04_F0_RP1/instances/test_1.json --seed 20261811 --population 24 --generations 20 --output independent_de.json
+```
+
+本轮预定每种子下层300、上层240回合；上层训练冻结下层最佳，真实前缀反馈不包含未来订单。DE每实例每种子24个体×(初始+20代)=504次实际完整排程评价。结论与全部退化结果见[验收报告](reports/P4_C04_F0_RP1/F0_RP1_验收报告.md)。该小实验不提供等算力正式优越性或广泛泛化结论。
+
 ## H3-RP1：瓶颈采样的最终针对性验证
 
 ```powershell

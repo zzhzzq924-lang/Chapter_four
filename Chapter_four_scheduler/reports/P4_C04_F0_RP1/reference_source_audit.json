@@ -1,0 +1,746 @@
+[
+  {
+    "path": "tianshou/config.py",
+    "original_sha256": "a80520eb6a1919f3afd22e9841427320ad6995c8ba31d824ba9eb74784258b22",
+    "snapshot_sha256": "a80520eb6a1919f3afd22e9841427320ad6995c8ba31d824ba9eb74784258b22",
+    "equal": true
+  },
+  {
+    "path": "tianshou/trainer.py",
+    "original_sha256": "bf65dd260119368c773513d47794bc3377d7b7dcc9522bc2eac31ec4b95eac5b",
+    "snapshot_sha256": "bf65dd260119368c773513d47794bc3377d7b7dcc9522bc2eac31ec4b95eac5b",
+    "equal": true
+  },
+  {
+    "path": "tianshou/__init__.py",
+    "original_sha256": "01365e252ce241a1bc9b14f231f69757c8f2e6ad290f144c78be8dcb1f92f721",
+    "snapshot_sha256": "01365e252ce241a1bc9b14f231f69757c8f2e6ad290f144c78be8dcb1f92f721",
+    "equal": true
+  },
+  {
+    "path": "tianshou/algorithm/algorithm_base.py",
+    "original_sha256": "b9c66c9ef7b91a7258d4db5ce8ad1c71abad0beb8a6c1b9464a5976af2f3ec8c",
+    "snapshot_sha256": "b9c66c9ef7b91a7258d4db5ce8ad1c71abad0beb8a6c1b9464a5976af2f3ec8c",
+    "equal": true
+  },
+  {
+    "path": "tianshou/algorithm/optim.py",
+    "original_sha256": "251957853a27bcac83b9dca8e467c9e842169e8037d386d84351de37186bfe0a",
+    "snapshot_sha256": "251957853a27bcac83b9dca8e467c9e842169e8037d386d84351de37186bfe0a",
+    "equal": true
+  },
+  {
+    "path": "tianshou/algorithm/random.py",
+    "original_sha256": "0dce367fcc76c56d1f08a6a78e0876d24c4efff0544655df906878d1618a6911",
+    "snapshot_sha256": "0dce367fcc76c56d1f08a6a78e0876d24c4efff0544655df906878d1618a6911",
+    "equal": true
+  },
+  {
+    "path": "tianshou/algorithm/__init__.py",
+    "original_sha256": "9d8b9c3d54cd692327284d495f4779f4e167d4506bb9b8773da3da93d96be46a",
+    "snapshot_sha256": "9d8b9c3d54cd692327284d495f4779f4e167d4506bb9b8773da3da93d96be46a",
+    "equal": true
+  },
+  {
+    "path": "tianshou/data/batch.py",
+    "original_sha256": "8025fb6d5dad6d028b806f8d46ffc9e8b0c55121adad6ee69c8e11e9aaf39dd3",
+    "snapshot_sha256": "8025fb6d5dad6d028b806f8d46ffc9e8b0c55121adad6ee69c8e11e9aaf39dd3",
+    "equal": true
+  },
+  {
+    "path": "tianshou/data/collector.py",
+    "original_sha256": "0f1e24b76261df770491c8ea91591d43ae9fce837395846058c32a45e1e8d419",
+    "snapshot_sha256": "0f1e24b76261df770491c8ea91591d43ae9fce837395846058c32a45e1e8d419",
+    "equal": true
+  },
+  {
+    "path": "tianshou/data/stats.py",
+    "original_sha256": "b338f29b5f51acb7713864e32e6d33ca1beb5478fb447448cd963b1d9c1b5245",
+    "snapshot_sha256": "b338f29b5f51acb7713864e32e6d33ca1beb5478fb447448cd963b1d9c1b5245",
+    "equal": true
+  },
+  {
+    "path": "tianshou/data/types.py",
+    "original_sha256": "a83db6fd2babcf9aa03fc994147db52ced9b04ea7306cad100054cb16205c479",
+    "snapshot_sha256": "a83db6fd2babcf9aa03fc994147db52ced9b04ea7306cad100054cb16205c479",
+    "equal": true
+  },
+  {
+    "path": "tianshou/data/__init__.py",
+    "original_sha256": "591e29cc2668c58e858b60726196c4f160d7c0b2bcae7d01eff2e5f7187dab70",
+    "snapshot_sha256": "591e29cc2668c58e858b60726196c4f160d7c0b2bcae7d01eff2e5f7187dab70",
+    "equal": true
+  },
+  {
+    "path": "tianshou/env/gym_wrappers.py",
+    "original_sha256": "7d8e03506c3001518677194fa9cda90539b1f1399ce259560724afaf6b13c82d",
+    "snapshot_sha256": "7d8e03506c3001518677194fa9cda90539b1f1399ce259560724afaf6b13c82d",
+    "equal": true
+  },
+  {
+    "path": "tianshou/env/pettingzoo_env.py",
+    "original_sha256": "3298fb8b02f9a86d40d885f211849356ef610cf47fe8aabb8e09a707e255b17d",
+    "snapshot_sha256": "3298fb8b02f9a86d40d885f211849356ef610cf47fe8aabb8e09a707e255b17d",
+    "equal": true
+  },
+  {
+    "path": "tianshou/env/utils.py",
+    "original_sha256": "eda6b9955a5325df3f994c0bd1de78eeca70dd95b674fd6b37c4123a33f6d8cc",
+    "snapshot_sha256": "eda6b9955a5325df3f994c0bd1de78eeca70dd95b674fd6b37c4123a33f6d8cc",
+    "equal": true
+  },
+  {
+    "path": "tianshou/env/venvs.py",
+    "original_sha256": "05b401004cbf7d6848381b5bc813fa176bf4d22575c2d899caf181eca19c3aa1",
+    "snapshot_sha256": "05b401004cbf7d6848381b5bc813fa176bf4d22575c2d899caf181eca19c3aa1",
+    "equal": true
+  },
+  {
+    "path": "tianshou/env/venv_wrappers.py",
+    "original_sha256": "1a2b2a558304a04abd05cb2ab84122289512897ea2b5d20f9e635c231892f8cc",
+    "snapshot_sha256": "1a2b2a558304a04abd05cb2ab84122289512897ea2b5d20f9e635c231892f8cc",
+    "equal": true
+  },
+  {
+    "path": "tianshou/env/__init__.py",
+    "original_sha256": "2a1f201e565d5d0194552e10a7da9344c43c7f5e2df68350be4f1600e71be26c",
+    "snapshot_sha256": "2a1f201e565d5d0194552e10a7da9344c43c7f5e2df68350be4f1600e71be26c",
+    "equal": true
+  },
+  {
+    "path": "tianshou/evaluation/launcher.py",
+    "original_sha256": "edba65da19c211863249420542f195c32100e4152d25831ee4266a0de9cb1cde",
+    "snapshot_sha256": "edba65da19c211863249420542f195c32100e4152d25831ee4266a0de9cb1cde",
+    "equal": true
+  },
+  {
+    "path": "tianshou/evaluation/rliable_evaluation.py",
+    "original_sha256": "02a31ba3ea92fd82180fedadf706f2b73834a7bfa3d946fef78a152a5021e07a",
+    "snapshot_sha256": "02a31ba3ea92fd82180fedadf706f2b73834a7bfa3d946fef78a152a5021e07a",
+    "equal": true
+  },
+  {
+    "path": "tianshou/evaluation/__init__.py",
+    "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "snapshot_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "equal": true
+  },
+  {
+    "path": "tianshou/exploration/random.py",
+    "original_sha256": "9788794826a364424e67024554a5ffe09ce4f43db711c9eb786ccb23e779749b",
+    "snapshot_sha256": "9788794826a364424e67024554a5ffe09ce4f43db711c9eb786ccb23e779749b",
+    "equal": true
+  },
+  {
+    "path": "tianshou/exploration/__init__.py",
+    "original_sha256": "628fa3364e7e392e9c2aef7fb1a80f4012aef8486baab4dcbe3a757166dd2b65",
+    "snapshot_sha256": "628fa3364e7e392e9c2aef7fb1a80f4012aef8486baab4dcbe3a757166dd2b65",
+    "equal": true
+  },
+  {
+    "path": "tianshou/highlevel/algorithm.py",
+    "original_sha256": "d428f2bd5cb2a1086bd33281edda9d1b4f7f247882e37fd2bfe3d7f4a1d44efa",
+    "snapshot_sha256": "d428f2bd5cb2a1086bd33281edda9d1b4f7f247882e37fd2bfe3d7f4a1d44efa",
+    "equal": true
+  },
+  {
+    "path": "tianshou/highlevel/config.py",
+    "original_sha256": "97d5991f35417d78cbd27e58576a5fc11c8b04d1729fbb843d6575432c088e02",
+    "snapshot_sha256": "97d5991f35417d78cbd27e58576a5fc11c8b04d1729fbb843d6575432c088e02",
+    "equal": true
+  },
+  {
+    "path": "tianshou/highlevel/env.py",
+    "original_sha256": "ba9708d9107c1ec69df93916f4a27fd0e498635c898d5c0c1019c7bc84fa32c9",
+    "snapshot_sha256": "ba9708d9107c1ec69df93916f4a27fd0e498635c898d5c0c1019c7bc84fa32c9",
+    "equal": true
+  },
+  {
+    "path": "tianshou/highlevel/experiment.py",
+    "original_sha256": "e662e61248877f72af84c7b37fec6dc6d7d83679904b0a5b68e2b04236894772",
+    "snapshot_sha256": "e662e61248877f72af84c7b37fec6dc6d7d83679904b0a5b68e2b04236894772",
+    "equal": true
+  },
+  {
+    "path": "tianshou/highlevel/logger.py",
+    "original_sha256": "dafe45adeb282ce3544ae123ef9d593f188aa1805db29984ca20bd15d69410d3",
+    "snapshot_sha256": "dafe45adeb282ce3544ae123ef9d593f188aa1805db29984ca20bd15d69410d3",
+    "equal": true
+  },
+  {
+    "path": "tianshou/highlevel/persistence.py",
+    "original_sha256": "9fe70d84f4e0db5507501969e38ef60367aa129f8b8da2e91b263e9e3560e83b",
+    "snapshot_sha256": "9fe70d84f4e0db5507501969e38ef60367aa129f8b8da2e91b263e9e3560e83b",
+    "equal": true
+  },
+  {
+    "path": "tianshou/highlevel/trainer.py",
+    "original_sha256": "3f63884b2c5aa3527eec55469dfd3c1641b6f45c6743cddd43b7dbd0ca25d8c2",
+    "snapshot_sha256": "3f63884b2c5aa3527eec55469dfd3c1641b6f45c6743cddd43b7dbd0ca25d8c2",
+    "equal": true
+  },
+  {
+    "path": "tianshou/highlevel/world.py",
+    "original_sha256": "9b6ef9733e1020c2cb699dd1a20edd834556d0782030c89110c51a2988f3067f",
+    "snapshot_sha256": "9b6ef9733e1020c2cb699dd1a20edd834556d0782030c89110c51a2988f3067f",
+    "equal": true
+  },
+  {
+    "path": "tianshou/highlevel/__init__.py",
+    "original_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "snapshot_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "equal": true
+  },
+  {
+    "path": "tianshou/utils/conversion.py",
+    "original_sha256": "ec61784a215ff1c7bd055ea7127a0a1ebf75111f17862027952ea9564cfedb9b",
+    "snapshot_sha256": "ec61784a215ff1c7bd055ea7127a0a1ebf75111f17862027952ea9564cfedb9b",
+    "equal": true
+  },
+  {
+    "path": "tianshou/utils/determinism.py",
+    "original_sha256": "d36e121cdaad8d8833830034054bdd7848c196fd05df168d470348b67292e9a9",
+    "snapshot_sha256": "d36e121cdaad8d8833830034054bdd7848c196fd05df168d470348b67292e9a9",
+    "equal": true
+  },
+  {
+    "path": "tianshou/utils/lagged_network.py",
+    "original_sha256": "89875699185c1cddfb30fee9573a2c65117e8401ab2a05c7febbfe35d173359e",
+    "snapshot_sha256": "89875699185c1cddfb30fee9573a2c65117e8401ab2a05c7febbfe35d173359e",
+    "equal": true
+  },
+  {
+    "path": "tianshou/utils/logging.py",
+    "original_sha256": "907736e752bf1418e064c5823b9bbc6068ff7486c65dcf5b6993f592ee78460b",
+    "snapshot_sha256": "907736e752bf1418e064c5823b9bbc6068ff7486c65dcf5b6993f592ee78460b",
+    "equal": true
+  },
+  {
+    "path": "tianshou/utils/print.py",
+    "original_sha256": "3a32ec2ffa34a5b515cd781e603c1393e21d8e4dd545b47203ccbe02c7324c6c",
+    "snapshot_sha256": "3a32ec2ffa34a5b515cd781e603c1393e21d8e4dd545b47203ccbe02c7324c6c",
+    "equal": true
+  },
+  {
+    "path": "tianshou/utils/progress_bar.py",
+    "original_sha256": "3ddb9eb38a83bc2106708a1f2d9835743433f23fb0d372be2bda6f89cf00a2b2",
+    "snapshot_sha256": "3ddb9eb38a83bc2106708a1f2d9835743433f23fb0d372be2bda6f89cf00a2b2",
+    "equal": true
+  },
+  {
+    "path": "tianshou/utils/space_info.py",
+    "original_sha256": "9fd68cb81fb9b4ec4e7431a55e983605dff5964a93845e520a44eca645e96a42",
+    "snapshot_sha256": "9fd68cb81fb9b4ec4e7431a55e983605dff5964a93845e520a44eca645e96a42",
+    "equal": true
+  },
+  {
+    "path": "tianshou/utils/statistics.py",
+    "original_sha256": "9539d14320cc6ad7aef413be0cea6c55b9ab4a490fba50b5951acdf372814f3d",
+    "snapshot_sha256": "9539d14320cc6ad7aef413be0cea6c55b9ab4a490fba50b5951acdf372814f3d",
+    "equal": true
+  },
+  {
+    "path": "tianshou/utils/torch_utils.py",
+    "original_sha256": "8ec5170d073078bd739e98ff727687e459325b2a35e188f7b2d53cedda238d7f",
+    "snapshot_sha256": "8ec5170d073078bd739e98ff727687e459325b2a35e188f7b2d53cedda238d7f",
+    "equal": true
+  },
+  {
+    "path": "tianshou/utils/warning.py",
+    "original_sha256": "b7d462bdda3646cd369e1f24e50856ab5b353102e63f361b2d1e9e5b2e58c52b",
+    "snapshot_sha256": "b7d462bdda3646cd369e1f24e50856ab5b353102e63f361b2d1e9e5b2e58c52b",
+    "equal": true
+  },
+  {
+    "path": "tianshou/utils/__init__.py",
+    "original_sha256": "76a758be08c419223bdb0dce854adcb09e33fcbec3f967d0ae60c4feb755d858",
+    "snapshot_sha256": "76a758be08c419223bdb0dce854adcb09e33fcbec3f967d0ae60c4feb755d858",
+    "equal": true
+  },
+  {
+    "path": "tianshou/algorithm/imitation/bcq.py",
+    "original_sha256": "30a0c7d9142aaf549381ba9afe3f6d4ae079a557c7cd8270fc2357bdafcbdfc4",
+    "snapshot_sha256": "30a0c7d9142aaf549381ba9afe3f6d4ae079a557c7cd8270fc2357bdafcbdfc4",
+    "equal": true
+  },
+  {
+    "path": "tianshou/algorithm/imitation/cql.py",
+    "original_sha256": "1040e1c1e8502036d90fff5c4851abcbda4ef818445683af811b5318a45c5802",
+    "snapshot_sha256": "1040e1c1e8502036d90fff5c4851abcbda4ef818445683af811b5318a45c5802",
+    "equal": true
+  },
+  {
+    "path": "tianshou/algorithm/imitation/discrete_bcq.py",
+    "original_sha256": "43390899c7590434d149eb08ac3b4d73cce2f9b08b7330e2b38071afbba47be0",
+    "snapshot_sha256": "43390899c7590434d149eb08ac3b4d73cce2f9b08b7330e2b38071afbba47be0",
+    "equal": true
+  },
+  {
+    "path": "tianshou/algorithm/imitation/discrete_cql.py",
+    "original_sha256": "03354b1d4be8ba31c206294c0dd8e93c2ae2e52088b012f6107a39d7ce749ff1",
+    "snapshot_sha256": "03354b1d4be8ba31c206294c0dd8e93c2ae2e52088b012f6107a39d7ce749ff1",
+    "equal": true
+  },
+  {
+    "path": "tianshou/algorithm/imitation/discrete_crr.py",
+    "original_sha256": "81097deecf3dd9f97f69b5f62a9e6369fae7a5e1b843bf1d448ef48687b1b6b6",
+    "snapshot_sha256": "81097deecf3dd9f97f69b5f62a9e6369fae7a5e1b843bf1d448ef48687b1b6b6",
+    "equal": true
+  },
+  {
+    "path": "tianshou/algorithm/imitation/gail.py",
+    "original_sha256": "8e3d5896041051dcdb9fa0a2609caa57936eed57b2d13b07116d943386be4af9",
+    "snapshot_sha256": "8e3d5896041051dcdb9fa0a2609caa57936eed57b2d13b07116d943386be4af9",
+    "equal": true
+  },
+  {
+    "path": "tianshou/algorithm/imitation/imitation_base.py",
+    "original_sha256": "d53174fe16254d1af824c5cd51b3cffec863e5adea7d346e09625a520ecbd7b9",
+    "snapshot_sha256": "d53174fe16254d1af824c5cd51b3cffec863e5adea7d346e09625a520ecbd7b9",
+    "equal": true
+  },
+  {
+    "path": "tianshou/algorithm/imitation/td3_bc.py",
+    "original_sha256": "d8ebe19c87d6f94be67d9855fce75afb4842c91fc9867acff485820f19623361",
+    "snapshot_sha256": "d8ebe19c87d6f94be67d9855fce75afb4842c91fc9867acff485820f19623361",
+    "equal": true
+  },
+  {
+    "path": "tianshou/algorithm/imitation/__init__.py",
+    "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "snapshot_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "equal": true
+  },
+  {
+    "path": "tianshou/algorithm/modelbased/icm.py",
+    "original_sha256": "4bd53edf6f5b2f7e0264de518d918e26f06c8e25c4ed57c5018091ec3930c56e",
+    "snapshot_sha256": "4bd53edf6f5b2f7e0264de518d918e26f06c8e25c4ed57c5018091ec3930c56e",
+    "equal": true
+  },
+  {
+    "path": "tianshou/algorithm/modelbased/psrl.py",
+    "original_sha256": "0e3a96e524e360757706164a56521fe4052830f6a2fc8419bec767a26598ba60",
+    "snapshot_sha256": "0e3a96e524e360757706164a56521fe4052830f6a2fc8419bec767a26598ba60",
+    "equal": true
+  },
+  {
+    "path": "tianshou/algorithm/modelbased/__init__.py",
+    "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "snapshot_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "equal": true
+  },
+  {
+    "path": "tianshou/algorithm/modelfree/a2c.py",
+    "original_sha256": "4509011f505a015547190f773b2def3fbaf20829202f9ab93514ddbd62ca6c7c",
+    "snapshot_sha256": "4509011f505a015547190f773b2def3fbaf20829202f9ab93514ddbd62ca6c7c",
+    "equal": true
+  },
+  {
+    "path": "tianshou/algorithm/modelfree/bdqn.py",
+    "original_sha256": "327c79e3050b9b9e852d4c070ea99f1bccec59f6a2f5c3eef63e2db55cc6b361",
+    "snapshot_sha256": "327c79e3050b9b9e852d4c070ea99f1bccec59f6a2f5c3eef63e2db55cc6b361",
+    "equal": true
+  },
+  {
+    "path": "tianshou/algorithm/modelfree/c51.py",
+    "original_sha256": "5d190f612715375cea4219b5fa8c29b54103d61b73c97eb965683d939bfec857",
+    "snapshot_sha256": "5d190f612715375cea4219b5fa8c29b54103d61b73c97eb965683d939bfec857",
+    "equal": true
+  },
+  {
+    "path": "tianshou/algorithm/modelfree/ddpg.py",
+    "original_sha256": "a66387318bf95ae00a9977644d6eb3855e5302250a8e8c20f4d050a527e08c76",
+    "snapshot_sha256": "a66387318bf95ae00a9977644d6eb3855e5302250a8e8c20f4d050a527e08c76",
+    "equal": true
+  },
+  {
+    "path": "tianshou/algorithm/modelfree/discrete_sac.py",
+    "original_sha256": "6fa584d85f8e8bf8cc2bce41a8961ce05678bc01e722a3e466f99d45262c04c0",
+    "snapshot_sha256": "6fa584d85f8e8bf8cc2bce41a8961ce05678bc01e722a3e466f99d45262c04c0",
+    "equal": true
+  },
+  {
+    "path": "tianshou/algorithm/modelfree/dqn.py",
+    "original_sha256": "23ef43ab6aa8fb68fd5f4b8dd2187c78375dc7d5369b115fab3562d302000036",
+    "snapshot_sha256": "23ef43ab6aa8fb68fd5f4b8dd2187c78375dc7d5369b115fab3562d302000036",
+    "equal": true
+  },
+  {
+    "path": "tianshou/algorithm/modelfree/fqf.py",
+    "original_sha256": "b9e4e39ba4b934d72e24c0ff68ed55f22a87514b156054b3d789aee0b91b426d",
+    "snapshot_sha256": "b9e4e39ba4b934d72e24c0ff68ed55f22a87514b156054b3d789aee0b91b426d",
+    "equal": true
+  },
+  {
+    "path": "tianshou/algorithm/modelfree/iqn.py",
+    "original_sha256": "2b2646793cf91728f7db7738ac08418f547c1264638074727af0729b82bf295b",
+    "snapshot_sha256": "2b2646793cf91728f7db7738ac08418f547c1264638074727af0729b82bf295b",
+    "equal": true
+  },
+  {
+    "path": "tianshou/algorithm/modelfree/npg.py",
+    "original_sha256": "20e595499caa44e22b820d1aa9770c1efa5f763166e530352393905a11ef79e8",
+    "snapshot_sha256": "20e595499caa44e22b820d1aa9770c1efa5f763166e530352393905a11ef79e8",
+    "equal": true
+  },
+  {
+    "path": "tianshou/algorithm/modelfree/ppo.py",
+    "original_sha256": "fbf43cc55955dc3ecd0f923127f71383e75773cc766d04c62e61aeae3217e1ac",
+    "snapshot_sha256": "fbf43cc55955dc3ecd0f923127f71383e75773cc766d04c62e61aeae3217e1ac",
+    "equal": true
+  },
+  {
+    "path": "tianshou/algorithm/modelfree/qrdqn.py",
+    "original_sha256": "672a9014135d55d405296d11d77e751850f3b25c2fc1298adfc20fc9fdf6a192",
+    "snapshot_sha256": "672a9014135d55d405296d11d77e751850f3b25c2fc1298adfc20fc9fdf6a192",
+    "equal": true
+  },
+  {
+    "path": "tianshou/algorithm/modelfree/rainbow.py",
+    "original_sha256": "99ec141c219dd5f0105266ba84a92ac222ca9b8a81adcf2a79bf4411e45a2bff",
+    "snapshot_sha256": "99ec141c219dd5f0105266ba84a92ac222ca9b8a81adcf2a79bf4411e45a2bff",
+    "equal": true
+  },
+  {
+    "path": "tianshou/algorithm/modelfree/redq.py",
+    "original_sha256": "200ae5435b36526561783ca3f1dde17922ba050d653a374a17858b1f7282f757",
+    "snapshot_sha256": "200ae5435b36526561783ca3f1dde17922ba050d653a374a17858b1f7282f757",
+    "equal": true
+  },
+  {
+    "path": "tianshou/algorithm/modelfree/reinforce.py",
+    "original_sha256": "40cd8d4817253985ec4062cc7386455a8952e652ec6d8424eeb8c6e20599c160",
+    "snapshot_sha256": "40cd8d4817253985ec4062cc7386455a8952e652ec6d8424eeb8c6e20599c160",
+    "equal": true
+  },
+  {
+    "path": "tianshou/algorithm/modelfree/sac.py",
+    "original_sha256": "e675fdf1d156b0dbdea1e877961368f049f97ff25f7681e656c4f75afbdb1140",
+    "snapshot_sha256": "e675fdf1d156b0dbdea1e877961368f049f97ff25f7681e656c4f75afbdb1140",
+    "equal": true
+  },
+  {
+    "path": "tianshou/algorithm/modelfree/td3.py",
+    "original_sha256": "b04bc537ed8ab1b3b9d16848647e3c8773c00aae947b8aff62be4130303536b2",
+    "snapshot_sha256": "b04bc537ed8ab1b3b9d16848647e3c8773c00aae947b8aff62be4130303536b2",
+    "equal": true
+  },
+  {
+    "path": "tianshou/algorithm/modelfree/trpo.py",
+    "original_sha256": "fba995159b8446dbe27388186de5020e6bc8f7da22a119f863bd1ea2c79b8786",
+    "snapshot_sha256": "fba995159b8446dbe27388186de5020e6bc8f7da22a119f863bd1ea2c79b8786",
+    "equal": true
+  },
+  {
+    "path": "tianshou/algorithm/modelfree/__init__.py",
+    "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "snapshot_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "equal": true
+  },
+  {
+    "path": "tianshou/algorithm/multiagent/marl.py",
+    "original_sha256": "e78daedec1568a288aeca1670369dc6faa9779cba33f0587d420a4cff4915f33",
+    "snapshot_sha256": "e78daedec1568a288aeca1670369dc6faa9779cba33f0587d420a4cff4915f33",
+    "equal": true
+  },
+  {
+    "path": "tianshou/algorithm/multiagent/__init__.py",
+    "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "snapshot_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "equal": true
+  },
+  {
+    "path": "tianshou/data/buffer/buffer_base.py",
+    "original_sha256": "5ecf7b0a97071e05b7acdbed90202e8022da94dc18f1c65795eede08f7274fa1",
+    "snapshot_sha256": "5ecf7b0a97071e05b7acdbed90202e8022da94dc18f1c65795eede08f7274fa1",
+    "equal": true
+  },
+  {
+    "path": "tianshou/data/buffer/cached.py",
+    "original_sha256": "5581635af5d5afaa758e71e5c522638fcad8e0e0baba72baa6e5d67bf83982e0",
+    "snapshot_sha256": "5581635af5d5afaa758e71e5c522638fcad8e0e0baba72baa6e5d67bf83982e0",
+    "equal": true
+  },
+  {
+    "path": "tianshou/data/buffer/her.py",
+    "original_sha256": "865df75fdabe571982c19598fd9e2a644a79669e90ee13da31664f7b23e398af",
+    "snapshot_sha256": "865df75fdabe571982c19598fd9e2a644a79669e90ee13da31664f7b23e398af",
+    "equal": true
+  },
+  {
+    "path": "tianshou/data/buffer/manager.py",
+    "original_sha256": "9c061b217d19dbb3c99132341bdb5d838f7c95d8c12e5b0f73ffb843ab287fcd",
+    "snapshot_sha256": "9c061b217d19dbb3c99132341bdb5d838f7c95d8c12e5b0f73ffb843ab287fcd",
+    "equal": true
+  },
+  {
+    "path": "tianshou/data/buffer/prio.py",
+    "original_sha256": "389b80e68cce453471696160bbc7e7b8a420de834577e470a4e365a950ab2155",
+    "snapshot_sha256": "389b80e68cce453471696160bbc7e7b8a420de834577e470a4e365a950ab2155",
+    "equal": true
+  },
+  {
+    "path": "tianshou/data/buffer/vecbuf.py",
+    "original_sha256": "917738c21df93914f09ab0623b7d1cf8482dfeb7138f7f36f3526e5e637a68e0",
+    "snapshot_sha256": "917738c21df93914f09ab0623b7d1cf8482dfeb7138f7f36f3526e5e637a68e0",
+    "equal": true
+  },
+  {
+    "path": "tianshou/data/buffer/__init__.py",
+    "original_sha256": "8e9dffa151e59305265bb7e51659ac053ac320ca895fc76b2cd95b7b37594bba",
+    "snapshot_sha256": "8e9dffa151e59305265bb7e51659ac053ac320ca895fc76b2cd95b7b37594bba",
+    "equal": true
+  },
+  {
+    "path": "tianshou/data/utils/converter.py",
+    "original_sha256": "bddac7ef16257b77754d9f4e3614e2222b5466f8333d5197cd1aea7f0761da46",
+    "snapshot_sha256": "bddac7ef16257b77754d9f4e3614e2222b5466f8333d5197cd1aea7f0761da46",
+    "equal": true
+  },
+  {
+    "path": "tianshou/data/utils/segtree.py",
+    "original_sha256": "e2f3882680079e075a1053c13e3daee4c81ef69393760e94e7ebc810fde6e0f0",
+    "snapshot_sha256": "e2f3882680079e075a1053c13e3daee4c81ef69393760e94e7ebc810fde6e0f0",
+    "equal": true
+  },
+  {
+    "path": "tianshou/data/utils/__init__.py",
+    "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "snapshot_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "equal": true
+  },
+  {
+    "path": "tianshou/env/atari/atari_network.py",
+    "original_sha256": "268535d2329648c68947a6c93e2baa75b5550044bb96f8a7886ac4806ff3ab59",
+    "snapshot_sha256": "268535d2329648c68947a6c93e2baa75b5550044bb96f8a7886ac4806ff3ab59",
+    "equal": true
+  },
+  {
+    "path": "tianshou/env/atari/atari_wrapper.py",
+    "original_sha256": "fd72a776ffc8a84ae35d5f2265b820ec4daf040d2bac1d9e6ae4f45dc43c4791",
+    "snapshot_sha256": "fd72a776ffc8a84ae35d5f2265b820ec4daf040d2bac1d9e6ae4f45dc43c4791",
+    "equal": true
+  },
+  {
+    "path": "tianshou/env/atari/__init__.py",
+    "original_sha256": "f0fe36302123d084cda781764d3bb2d2522ed16d6cc7724f31a39647afff343b",
+    "snapshot_sha256": "f0fe36302123d084cda781764d3bb2d2522ed16d6cc7724f31a39647afff343b",
+    "equal": true
+  },
+  {
+    "path": "tianshou/env/mujoco/mujoco_env.py",
+    "original_sha256": "a35187082034eef6c3c2331bee6b1731ed862437affc8924acde1e806e828e6f",
+    "snapshot_sha256": "a35187082034eef6c3c2331bee6b1731ed862437affc8924acde1e806e828e6f",
+    "equal": true
+  },
+  {
+    "path": "tianshou/env/mujoco/__init__.py",
+    "original_sha256": "0f3099547aeb14bf5cf3ecec3961bd87295b8131c9184197f60ee581c715c274",
+    "snapshot_sha256": "0f3099547aeb14bf5cf3ecec3961bd87295b8131c9184197f60ee581c715c274",
+    "equal": true
+  },
+  {
+    "path": "tianshou/env/worker/dummy.py",
+    "original_sha256": "0cee1da70fbae16ec63042377ada0141c4a3d2b4deb00a7b09b1d1ae62a2a275",
+    "snapshot_sha256": "0cee1da70fbae16ec63042377ada0141c4a3d2b4deb00a7b09b1d1ae62a2a275",
+    "equal": true
+  },
+  {
+    "path": "tianshou/env/worker/ray.py",
+    "original_sha256": "c7b0487259314a7c733d106617e7043222f08ad2ad5e4260101027ef2bdb13ff",
+    "snapshot_sha256": "c7b0487259314a7c733d106617e7043222f08ad2ad5e4260101027ef2bdb13ff",
+    "equal": true
+  },
+  {
+    "path": "tianshou/env/worker/subproc.py",
+    "original_sha256": "3af80951eb634424da452903bd5a0b75d164b97de96c40712c1f689ff29b41f3",
+    "snapshot_sha256": "3af80951eb634424da452903bd5a0b75d164b97de96c40712c1f689ff29b41f3",
+    "equal": true
+  },
+  {
+    "path": "tianshou/env/worker/worker_base.py",
+    "original_sha256": "772ec4398c4001098fe304fcf422a0125d29c673fca79e0270b1cabb95f90842",
+    "snapshot_sha256": "772ec4398c4001098fe304fcf422a0125d29c673fca79e0270b1cabb95f90842",
+    "equal": true
+  },
+  {
+    "path": "tianshou/env/worker/__init__.py",
+    "original_sha256": "fb67c956affec382b0c62d65de189c7a90cb68960f4625e4fb8c798a9d8e1038",
+    "snapshot_sha256": "fb67c956affec382b0c62d65de189c7a90cb68960f4625e4fb8c798a9d8e1038",
+    "equal": true
+  },
+  {
+    "path": "tianshou/highlevel/module/actor.py",
+    "original_sha256": "6694a412c2b7e6d35e69507895b6648f6d1574815453ee54b4d231c59cb4a8a7",
+    "snapshot_sha256": "6694a412c2b7e6d35e69507895b6648f6d1574815453ee54b4d231c59cb4a8a7",
+    "equal": true
+  },
+  {
+    "path": "tianshou/highlevel/module/core.py",
+    "original_sha256": "3b497261ef4ff2487029c99ed1d9d6757d9bf9957daa3d758520910f79d847ec",
+    "snapshot_sha256": "3b497261ef4ff2487029c99ed1d9d6757d9bf9957daa3d758520910f79d847ec",
+    "equal": true
+  },
+  {
+    "path": "tianshou/highlevel/module/critic.py",
+    "original_sha256": "0f5a735e4d1855bd53af4a437e937f4f9f5ff88a85882dfd8c52a4be32cbf42d",
+    "snapshot_sha256": "0f5a735e4d1855bd53af4a437e937f4f9f5ff88a85882dfd8c52a4be32cbf42d",
+    "equal": true
+  },
+  {
+    "path": "tianshou/highlevel/module/intermediate.py",
+    "original_sha256": "77c97bf062cd7c08684f3e5d09a34ce5c34bcbc52bab8eeeb4e1baf929c706dd",
+    "snapshot_sha256": "77c97bf062cd7c08684f3e5d09a34ce5c34bcbc52bab8eeeb4e1baf929c706dd",
+    "equal": true
+  },
+  {
+    "path": "tianshou/highlevel/module/special.py",
+    "original_sha256": "ba43e01e7dd54ad253f3b5e9b8a7a441d60944f8488bfa3ae90d2cb6cdcf513a",
+    "snapshot_sha256": "ba43e01e7dd54ad253f3b5e9b8a7a441d60944f8488bfa3ae90d2cb6cdcf513a",
+    "equal": true
+  },
+  {
+    "path": "tianshou/highlevel/module/__init__.py",
+    "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "snapshot_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "equal": true
+  },
+  {
+    "path": "tianshou/highlevel/params/algorithm_params.py",
+    "original_sha256": "38cfb7da70bab8e5b9cf4372d47a43b449c045208fa8b923c3c4b3e6eda2ad99",
+    "snapshot_sha256": "38cfb7da70bab8e5b9cf4372d47a43b449c045208fa8b923c3c4b3e6eda2ad99",
+    "equal": true
+  },
+  {
+    "path": "tianshou/highlevel/params/algorithm_wrapper.py",
+    "original_sha256": "bb17fcbab69170c792db19a929b397fa3445b32bdaf6cb1ddc9d049447c449c8",
+    "snapshot_sha256": "bb17fcbab69170c792db19a929b397fa3445b32bdaf6cb1ddc9d049447c449c8",
+    "equal": true
+  },
+  {
+    "path": "tianshou/highlevel/params/alpha.py",
+    "original_sha256": "b1fb211d4c71bf87c57473522610277f0585b7654cdba5bd6a19bc7d6f6dc62b",
+    "snapshot_sha256": "b1fb211d4c71bf87c57473522610277f0585b7654cdba5bd6a19bc7d6f6dc62b",
+    "equal": true
+  },
+  {
+    "path": "tianshou/highlevel/params/collector.py",
+    "original_sha256": "2392077a24fa93b66433d55ebb81d0050cbe30d8a29a29d54c7a5917647b9139",
+    "snapshot_sha256": "2392077a24fa93b66433d55ebb81d0050cbe30d8a29a29d54c7a5917647b9139",
+    "equal": true
+  },
+  {
+    "path": "tianshou/highlevel/params/dist_fn.py",
+    "original_sha256": "0c0c27e6c6819ab33b493dc7a42ef3b1572d10f3249b295875b8e17e645c2348",
+    "snapshot_sha256": "0c0c27e6c6819ab33b493dc7a42ef3b1572d10f3249b295875b8e17e645c2348",
+    "equal": true
+  },
+  {
+    "path": "tianshou/highlevel/params/env_param.py",
+    "original_sha256": "77eff159cdfc26b884b9a526bbd34082da35410833b7fc0fc2604027aee7fc1b",
+    "snapshot_sha256": "77eff159cdfc26b884b9a526bbd34082da35410833b7fc0fc2604027aee7fc1b",
+    "equal": true
+  },
+  {
+    "path": "tianshou/highlevel/params/lr_scheduler.py",
+    "original_sha256": "485b355e9221529cf86fd88252e701347251c039a4787542fbd439baf774f3d2",
+    "snapshot_sha256": "485b355e9221529cf86fd88252e701347251c039a4787542fbd439baf774f3d2",
+    "equal": true
+  },
+  {
+    "path": "tianshou/highlevel/params/noise.py",
+    "original_sha256": "dbf92a9129ad0f3e9296b2fc1bf9ee6f8a17f3b5f583866be11f7f99c71d8604",
+    "snapshot_sha256": "dbf92a9129ad0f3e9296b2fc1bf9ee6f8a17f3b5f583866be11f7f99c71d8604",
+    "equal": true
+  },
+  {
+    "path": "tianshou/highlevel/params/optim.py",
+    "original_sha256": "841d21d68e35064c7ad77d352674cb4be1599a1257ddc60beae74dc5fe2c0ce5",
+    "snapshot_sha256": "841d21d68e35064c7ad77d352674cb4be1599a1257ddc60beae74dc5fe2c0ce5",
+    "equal": true
+  },
+  {
+    "path": "tianshou/highlevel/params/__init__.py",
+    "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "snapshot_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "equal": true
+  },
+  {
+    "path": "tianshou/utils/logger/logger_base.py",
+    "original_sha256": "1401750b1980721ac08e0e67ecbdb7bbaa23c6f2d791451b64fad88c8f5359fd",
+    "snapshot_sha256": "1401750b1980721ac08e0e67ecbdb7bbaa23c6f2d791451b64fad88c8f5359fd",
+    "equal": true
+  },
+  {
+    "path": "tianshou/utils/logger/tensorboard.py",
+    "original_sha256": "d376413d5a51aca08ef0cfae40bc83cd1c13005cfed0e4f2789f2238b23a64ea",
+    "snapshot_sha256": "d376413d5a51aca08ef0cfae40bc83cd1c13005cfed0e4f2789f2238b23a64ea",
+    "equal": true
+  },
+  {
+    "path": "tianshou/utils/logger/wandb.py",
+    "original_sha256": "ab2d058b730eab738a6f54cdd1d17d101fb7e5ef5bdfdaf7b4ef5c26760e7d37",
+    "snapshot_sha256": "ab2d058b730eab738a6f54cdd1d17d101fb7e5ef5bdfdaf7b4ef5c26760e7d37",
+    "equal": true
+  },
+  {
+    "path": "tianshou/utils/logger/__init__.py",
+    "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "snapshot_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "equal": true
+  },
+  {
+    "path": "tianshou/utils/net/common.py",
+    "original_sha256": "61e5cd008a1ac6cd40e5d1410d2aa41a252fe3210b3342027c6d476cc47fdcf4",
+    "snapshot_sha256": "61e5cd008a1ac6cd40e5d1410d2aa41a252fe3210b3342027c6d476cc47fdcf4",
+    "equal": true
+  },
+  {
+    "path": "tianshou/utils/net/continuous.py",
+    "original_sha256": "1406947c20219892f7f34aa30a45fe120ae4a338bd4a2b32b400c2a2c4032d2c",
+    "snapshot_sha256": "1406947c20219892f7f34aa30a45fe120ae4a338bd4a2b32b400c2a2c4032d2c",
+    "equal": true
+  },
+  {
+    "path": "tianshou/utils/net/discrete.py",
+    "original_sha256": "2205fe9d93170ef32bea443fe99ce3d446c61783b293b4a6cf0ffe1dd8142d09",
+    "snapshot_sha256": "2205fe9d93170ef32bea443fe99ce3d446c61783b293b4a6cf0ffe1dd8142d09",
+    "equal": true
+  },
+  {
+    "path": "tianshou/utils/net/__init__.py",
+    "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "snapshot_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "equal": true
+  },
+  {
+    "path": "TIANSHOU_LICENSE",
+    "original_sha256": "188d969c83a76ba895ec8866827142f33b6c512461bfdcf1ca0c46dcdf57aacc",
+    "snapshot_sha256": "188d969c83a76ba895ec8866827142f33b6c512461bfdcf1ca0c46dcdf57aacc",
+    "equal": true
+  },
+  {
+    "path": "tianshou_pyproject.toml",
+    "original_sha256": "22448bb5b206f2e4039e9024d5748500435c56be8b2ed224e7c5da5524bcf9a1",
+    "snapshot_sha256": "22448bb5b206f2e4039e9024d5748500435c56be8b2ed224e7c5da5524bcf9a1",
+    "equal": true
+  },
+  {
+    "path": "SCIPY_LICENSE.txt",
+    "original_sha256": "221e59f5e910fd7f94e44f0dac77436a11338c285c6346232e4a850a50da0e94",
+    "snapshot_sha256": "221e59f5e910fd7f94e44f0dac77436a11338c285c6346232e4a850a50da0e94",
+    "equal": true
+  },
+  {
+    "path": "scipy_pyproject.toml",
+    "original_sha256": "b6c0ccd30f00a33fe6a3ec897234052d32af27d1a5acbc07e4d4d4da6263d4af",
+    "snapshot_sha256": "b6c0ccd30f00a33fe6a3ec897234052d32af27d1a5acbc07e4d4d4da6263d4af",
+    "equal": true
+  },
+  {
+    "path": "scipy_differentialevolution.py",
+    "original_sha256": "0d8b4d2de1381a7e96afa16a873c542bbe485c611dd388db3cfb909ea93b75ea",
+    "snapshot_sha256": "0d8b4d2de1381a7e96afa16a873c542bbe485c611dd388db3cfb909ea93b75ea",
+    "equal": true
+  }
+]
