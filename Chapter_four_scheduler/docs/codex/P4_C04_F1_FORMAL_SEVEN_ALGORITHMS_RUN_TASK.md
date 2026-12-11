@@ -4,7 +4,7 @@
 
 ## 0. 固定研究对象和确切七算法清单
 
-仓库 zz hzzq924-lang/Chapter_four（使用时删除名字中间用于防自动格式化的空格，正确仓库名为 zzhzzq924-lang/Chapter_four）。
+仓库：zzhzzq924-lang/Chapter_four。
 代码基线为 PR #18 experiment/p4-c04-f0-rp7-rotating-order-controlled-training 的固定 commit 639f7589db684408e56792d158441140581136fe。
 RP8 PR #19 和 RP9 PR #20 已失败并明确停止下层开发；**原正式下层固定31维 QualityMAPPO + B0站序+原Critic/PPO/终局奖励**。RP8显式仲裁和RP9时间增量奖励均不加入正式Proposed。任务书分支 docs/p4-c04-f1-formal-seven-algorithms-task 只用于读取，**不是实验分支base**。
 
