@@ -1,0 +1,128 @@
+{
+  "cross_test_00": {
+    "orders": 4,
+    "stages": 12,
+    "factories": 2,
+    "stations": 4,
+    "release_times": [
+      0
+    ],
+    "cross_station_pairs": 600,
+    "conflicting_pairs": 264,
+    "density": 0.44
+  },
+  "cross_test_01": {
+    "orders": 5,
+    "stages": 20,
+    "factories": 3,
+    "stations": 6,
+    "release_times": [
+      0,
+      2,
+      4,
+      6
+    ],
+    "cross_station_pairs": 4559,
+    "conflicting_pairs": 2825,
+    "density": 0.6196534327703443
+  },
+  "cross_test_02": {
+    "orders": 6,
+    "stages": 30,
+    "factories": 2,
+    "stations": 5,
+    "release_times": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "cross_station_pairs": 7666,
+    "conflicting_pairs": 5269,
+    "density": 0.6873206365770936
+  },
+  "cross_test_03": {
+    "orders": 7,
+    "stages": 42,
+    "factories": 3,
+    "stations": 6,
+    "release_times": [
+      0
+    ],
+    "cross_station_pairs": 17080,
+    "conflicting_pairs": 8353,
+    "density": 0.48905152224824355
+  },
+  "cross_test_04": {
+    "orders": 8,
+    "stages": 24,
+    "factories": 2,
+    "stations": 3,
+    "release_times": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "cross_station_pairs": 1388,
+    "conflicting_pairs": 826,
+    "density": 0.5951008645533141
+  },
+  "cross_test_05": {
+    "orders": 9,
+    "stages": 36,
+    "factories": 3,
+    "stations": 6,
+    "release_times": [
+      0,
+      2,
+      4,
+      6
+    ],
+    "cross_station_pairs": 6457,
+    "conflicting_pairs": 4153,
+    "density": 0.6431779464147437
+  },
+  "cross_test_06": {
+    "orders": 10,
+    "stages": 50,
+    "factories": 2,
+    "stations": 4,
+    "release_times": [
+      0
+    ],
+    "cross_station_pairs": 13764,
+    "conflicting_pairs": 6758,
+    "density": 0.49099099099099097
+  },
+  "cross_test_07": {
+    "orders": 4,
+    "stages": 24,
+    "factories": 3,
+    "stations": 6,
+    "release_times": [
+      0,
+      2,
+      4,
+      6
+    ],
+    "cross_station_pairs": 6329,
+    "conflicting_pairs": 3631,
+    "density": 0.5737083267498815
+  },
+  "cross_test_08": {
+    "orders": 5,
+    "stages": 15,
+    "factories": 2,
+    "stations": 5,
+    "release_times": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "cross_station_pairs": 1923,
+    "conflicting_pairs": 1326,
+    "density": 0.6895475819032761
+  }
+}

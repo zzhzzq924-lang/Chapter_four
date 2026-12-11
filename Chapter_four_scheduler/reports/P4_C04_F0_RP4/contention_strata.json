@@ -1,0 +1,29 @@
+[
+  {
+    "group": "higher_contention",
+    "instances": [
+      "cross_test_01",
+      "cross_test_02",
+      "cross_test_04",
+      "cross_test_05",
+      "cross_test_08"
+    ],
+    "threshold": 0.5951008645533141,
+    "pairs": 45,
+    "delta_cross_minus_old": 7.711111111111111,
+    "mean_instance_relative_improvement": -8.308126072901887
+  },
+  {
+    "group": "lower_contention",
+    "instances": [
+      "cross_test_00",
+      "cross_test_03",
+      "cross_test_06",
+      "cross_test_07"
+    ],
+    "threshold": 0.5951008645533141,
+    "pairs": 36,
+    "delta_cross_minus_old": 2.8055555555555554,
+    "mean_instance_relative_improvement": -5.660431074147391
+  }
+]

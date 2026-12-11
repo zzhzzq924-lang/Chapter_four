@@ -1,0 +1,42 @@
+[
+  {
+    "arm": "old_best",
+    "mean_Cmax": 102.09876543209876,
+    "SD": 46.006871450882905,
+    "n": 81,
+    "mean_inference_seconds": 0.7517175395048891,
+    "feasible_rate": 1
+  },
+  {
+    "arm": "cross_best",
+    "mean_Cmax": 107.62962962962963,
+    "SD": 47.64204089201735,
+    "n": 81,
+    "mean_inference_seconds": 1.5113976703680776,
+    "feasible_rate": 1
+  },
+  {
+    "arm": "d3qn_best",
+    "mean_Cmax": 95.39506172839506,
+    "SD": 36.24732566119578,
+    "n": 81,
+    "mean_inference_seconds": 0.38216745308787203,
+    "feasible_rate": 1
+  },
+  {
+    "arm": "cross_initial",
+    "mean_Cmax": 116.17283950617283,
+    "SD": 54.94122339136319,
+    "n": 81,
+    "mean_inference_seconds": 1.5647864555566353,
+    "feasible_rate": 1
+  },
+  {
+    "arm": "cross_final",
+    "mean_Cmax": 110.27160493827161,
+    "SD": 52.98963615085012,
+    "n": 81,
+    "mean_inference_seconds": 1.4869011234568237,
+    "feasible_rate": 1
+  }
+]

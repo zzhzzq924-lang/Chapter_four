@@ -1,5 +1,9 @@
 # 第三方来源及本阶段实际复用说明
 
+## P4-C04-F0-RP4
+
+新跨站Actor的局部、上下文、融合评分三支直接使用既有FJSP移植`MLPActor`，集中Critic继续用`MaskedEntityCritic/MLPCritic`，`CrossMAPPO`继承原`PPO`构造、裁剪更新和Adam；掩码Softmax与act沿用AllocationPolicy。新增仅为动态信息、融合组装、内存偏移、Checkpoint及对照实验适配。未改原FJSP快照、QualityMAPPO、Tianshou D3QN或SciPy；本轮未新增FlexHRCA GPL源码复制，原GPLv3来源及已有许可边界保留，未重标许可。实际复用与仅参考的区分见`reports/P4_C04_F0_RP4/跨站特征与源码复用说明.md`。
+
 ## P4-C04-F0-RP3
 
 本轮新增冻结数据/厂内投影库、交互计数、同域训练编排与诊断报告。PPO/MAPPO直接调用既有FJSP移植`PPO.update`、MLPActor/MLPCritic及Adam；QualityMAPPO保持站点共享Actor和实体池化集中Critic。D3QN继续执行原Tianshou快照的Double、Dueling适配、Replay/target/Q更新，无另写核心。初始权重全部新随机生成，没有历史预训练当作同域训练。原EventEnv、数学模型与三个/新增两个下载参考项目不修改；DE不训练、不重跑或改编码。原Apache/MIT/BSD/GPL边界保持，无新增GPL源码移植。

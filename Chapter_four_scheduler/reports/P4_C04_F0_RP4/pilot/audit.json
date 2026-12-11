@@ -1,0 +1,73 @@
+{
+  "initial_hash": "2aa7f9f183c227087069b42e02b8b7cf3f069df2afa4a2b9eaa51b4546b9de33",
+  "final_hash": "4fa1b9289b6bb18ff46b8eb864dc04cc175e781db40e3722a381ed8aa903cc47",
+  "updated": true,
+  "parameters": {
+    "actor": 2745,
+    "critic": 5473
+  },
+  "successful_event_steps": 130,
+  "episodes": 11,
+  "frequency": {
+    "aligned_train_00_round_robin_F1": 6,
+    "aligned_train_00_round_robin_F2": 5
+  },
+  "bank_order": [
+    "aligned_train_00_round_robin_F1",
+    "aligned_train_00_round_robin_F2"
+  ],
+  "best_point": 130,
+  "best_validation": 82.0,
+  "checkpoints": [
+    {
+      "point": 0,
+      "mean_Cmax": 86.0,
+      "accepted": true
+    },
+    {
+      "point": 130,
+      "mean_Cmax": 82.0,
+      "accepted": true
+    }
+  ],
+  "updates": [
+    {
+      "point": 130,
+      "loss": 0.32125481963157654,
+      "optimizer_steps": 8,
+      "max_grad_norm": 1.2550088167190552,
+      "actor_delta": 0.25421175360679626,
+      "critic_delta": 0.4371379315853119,
+      "actor_grad_norm_mean": 0.0378194039221853,
+      "critic_grad_norm_mean": 1.0878234282135963,
+      "return_mean": -0.616385817527771,
+      "return_std": 0.15753939747810364,
+      "advantage_mode": "fixed_active_normalized",
+      "active_samples": 79,
+      "maximum_value_drift_during_update": 0.23916766047477722,
+      "value_mse_before": 0.6745842695236206,
+      "value_mse_after": 0.32742029428482056,
+      "old_logprob_max_error": 1.1920928955078125e-07
+    }
+  ],
+  "counters_train": {
+    "event_env_constructs": 11,
+    "event_env_resets": 33,
+    "event_step_attempts": 130,
+    "successful_event_steps": 130,
+    "START": 66,
+    "WAIT": 64
+  },
+  "counters_validation": {
+    "event_env_constructs": 10,
+    "event_env_resets": 30,
+    "event_step_attempts": 134,
+    "successful_event_steps": 134,
+    "START": 64,
+    "WAIT": 70
+  },
+  "seconds": 2.5974690000293776,
+  "wall_seconds": 3.512004500022158,
+  "initialization": "fresh random, identical seed values; no old weights or pilot initialization",
+  "pilot": true
+}

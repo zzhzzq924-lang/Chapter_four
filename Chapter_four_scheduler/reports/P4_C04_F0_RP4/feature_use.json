@@ -1,0 +1,32 @@
+{
+  "active_decisions": 3494,
+  "mean_probability_L1": 0.012771223695723753,
+  "maximum_probability_L1": 0.21402022242546082,
+  "changed_argmax": 595,
+  "decisions_with_resource_conflict": 2218,
+  "conflict_PASS": 974,
+  "caveat": "zeroing only RP4 inputs holding old31 and mask fixed is sensitivity, not new trained ablation or counterfactual Cmax",
+  "per_seed": [
+    {
+      "seed": 20262111,
+      "selected_training_point": 5009,
+      "active_decisions": 794,
+      "mean_probability_L1": 0.031508487327873556,
+      "changed_argmax": 17
+    },
+    {
+      "seed": 20262112,
+      "selected_training_point": 0,
+      "active_decisions": 1612,
+      "mean_probability_L1": 0.009136847536964688,
+      "changed_argmax": 398
+    },
+    {
+      "seed": 20262113,
+      "selected_training_point": 0,
+      "active_decisions": 1088,
+      "mean_probability_L1": 0.004481910317040542,
+      "changed_argmax": 180
+    }
+  ]
+}
