@@ -1,0 +1,65 @@
+[
+  {
+    "algorithm": "PPO-MAPPO",
+    "seed": 20261611,
+    "known_training_s": 692.4168737999862,
+    "training_scope": "仅上层继续训练240回合含验证；H2和MAPPO预训练耗时未归档",
+    "mean_single_inference_s": 1.14878396668549,
+    "inference_timing_source": "separate sequential timing pass",
+    "mean_original_search_s": null
+  },
+  {
+    "algorithm": "PPO-MAPPO",
+    "seed": 20261612,
+    "known_training_s": 660.2166753000347,
+    "training_scope": "仅上层继续训练240回合含验证；H2和MAPPO预训练耗时未归档",
+    "mean_single_inference_s": 1.2076136666776922,
+    "inference_timing_source": "separate sequential timing pass",
+    "mean_original_search_s": null
+  },
+  {
+    "algorithm": "PPO-MAPPO",
+    "seed": 20261613,
+    "known_training_s": 686.6154048999888,
+    "training_scope": "仅上层继续训练240回合含验证；H2和MAPPO预训练耗时未归档",
+    "mean_single_inference_s": 1.1961386999852646,
+    "inference_timing_source": "separate sequential timing pass",
+    "mean_original_search_s": null
+  },
+  {
+    "algorithm": "D3QN",
+    "seed": 20261811,
+    "known_training_s": 341.3341703999904,
+    "training_scope": "下层300+上层240，含周期验证，初始验证不在计时内",
+    "mean_single_inference_s": 0.6652113333305655,
+    "inference_timing_source": "separate sequential timing pass",
+    "mean_original_search_s": null
+  },
+  {
+    "algorithm": "D3QN",
+    "seed": 20261812,
+    "known_training_s": 339.79394010000397,
+    "training_scope": "下层300+上层240，含周期验证，初始验证不在计时内",
+    "mean_single_inference_s": 0.6350677000009455,
+    "inference_timing_source": "separate sequential timing pass",
+    "mean_original_search_s": null
+  },
+  {
+    "algorithm": "DE",
+    "seed": 20261811,
+    "known_training_s": null,
+    "training_scope": "无神经训练；报告原PR12完整搜索计时",
+    "mean_single_inference_s": null,
+    "inference_timing_source": "original primary execution/archive",
+    "mean_original_search_s": 18.309700866676092
+  },
+  {
+    "algorithm": "DE",
+    "seed": 20261812,
+    "known_training_s": null,
+    "training_scope": "无神经训练；报告原PR12完整搜索计时",
+    "mean_single_inference_s": null,
+    "inference_timing_source": "original primary execution/archive",
+    "mean_original_search_s": 18.314017766640365
+  }
+]

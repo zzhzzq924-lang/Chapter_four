@@ -1,0 +1,250 @@
+{
+  "base_commit": "63120cf593b343f1e2c185b61a2e85f45af5dd1b",
+  "current_change": "evaluation wrappers only, no algorithm updates",
+  "models": [
+    {
+      "seed": 20261611,
+      "source": "H3-RP1 upper_only historical validation best",
+      "upper": "reports/P4_C03_H3_RP1/seed_20261611/upper_only/best.json",
+      "lower": "reports/P4_C03_L2_RP1/quality/seed_20261251/final_policy.json",
+      "upper_sha256": "94e3229258cec2309f5b9f70388fe54d8e60968bc52e27e86e94d898a8905b74",
+      "lower_sha256": "31ba99491b16732d869fd2c1a97b9325357817129b2e993aa92c9bfb569ae3b0",
+      "format": "h2-real-partial-feedback-v1",
+      "selection": {
+        "episode": 24,
+        "mean": 88.66666666666667
+      },
+      "preflight": [
+        {
+          "instance": "validation_3",
+          "Cmax": 35
+        },
+        {
+          "instance": "validation_4",
+          "Cmax": 74
+        },
+        {
+          "instance": "rp1_validation_0",
+          "Cmax": 60
+        },
+        {
+          "instance": "rp1_validation_1",
+          "Cmax": 110
+        },
+        {
+          "instance": "rp1_validation_2",
+          "Cmax": 170
+        },
+        {
+          "instance": "rp1_validation_3",
+          "Cmax": 83
+        }
+      ],
+      "upper_continuation_training_s": 692.4168737999862,
+      "training_time_scope": "upper_only 240 episodes including historical validation; H2 initialization and MAPPO pretraining timings not archived",
+      "total_historical_training_s": null,
+      "evidence": [
+        "reports/P4_C03_H3_RP1/seed_20261611/upper_only/audit.json",
+        "reports/P4_C03_H3_RP1/seed_20261611/upper_only/model_references.json",
+        "reports/P4_C03_H3_RP1/seed_20261611/upper_only/validation.jsonl.gz"
+      ],
+      "paired_lower_format": "l2-rp1-quality-v2"
+    },
+    {
+      "seed": 20261612,
+      "source": "H3-RP1 upper_only historical validation best",
+      "upper": "reports/P4_C03_H3_RP1/seed_20261612/upper_only/best.json",
+      "lower": "reports/P4_C03_L2_RP1/quality/seed_20261251/final_policy.json",
+      "upper_sha256": "5eef4ec7ff4865e11426ce18fd8df278c824d620b04f4f9b679d362b4167cd61",
+      "lower_sha256": "31ba99491b16732d869fd2c1a97b9325357817129b2e993aa92c9bfb569ae3b0",
+      "format": "h2-real-partial-feedback-v1",
+      "selection": {
+        "episode": 24,
+        "mean": 84.0
+      },
+      "preflight": [
+        {
+          "instance": "validation_3",
+          "Cmax": 43
+        },
+        {
+          "instance": "validation_4",
+          "Cmax": 66
+        },
+        {
+          "instance": "rp1_validation_0",
+          "Cmax": 74
+        },
+        {
+          "instance": "rp1_validation_1",
+          "Cmax": 96
+        },
+        {
+          "instance": "rp1_validation_2",
+          "Cmax": 142
+        },
+        {
+          "instance": "rp1_validation_3",
+          "Cmax": 83
+        }
+      ],
+      "upper_continuation_training_s": 660.2166753000347,
+      "training_time_scope": "upper_only 240 episodes including historical validation; H2 initialization and MAPPO pretraining timings not archived",
+      "total_historical_training_s": null,
+      "evidence": [
+        "reports/P4_C03_H3_RP1/seed_20261612/upper_only/audit.json",
+        "reports/P4_C03_H3_RP1/seed_20261612/upper_only/model_references.json",
+        "reports/P4_C03_H3_RP1/seed_20261612/upper_only/validation.jsonl.gz"
+      ],
+      "paired_lower_format": "l2-rp1-quality-v2"
+    },
+    {
+      "seed": 20261613,
+      "source": "H3-RP1 upper_only historical validation best",
+      "upper": "reports/P4_C03_H3_RP1/seed_20261613/upper_only/best.json",
+      "lower": "reports/P4_C03_L2_RP1/quality/seed_20261251/final_policy.json",
+      "upper_sha256": "2002dbfba975247ac764ddefd2acdc4cafa4bd177ad607b6520d8e69f503dc3c",
+      "lower_sha256": "31ba99491b16732d869fd2c1a97b9325357817129b2e993aa92c9bfb569ae3b0",
+      "format": "h2-real-partial-feedback-v1",
+      "selection": {
+        "episode": 192,
+        "mean": 101.33333333333333
+      },
+      "preflight": [
+        {
+          "instance": "validation_3",
+          "Cmax": 43
+        },
+        {
+          "instance": "validation_4",
+          "Cmax": 74
+        },
+        {
+          "instance": "rp1_validation_0",
+          "Cmax": 77
+        },
+        {
+          "instance": "rp1_validation_1",
+          "Cmax": 96
+        },
+        {
+          "instance": "rp1_validation_2",
+          "Cmax": 194
+        },
+        {
+          "instance": "rp1_validation_3",
+          "Cmax": 124
+        }
+      ],
+      "upper_continuation_training_s": 686.6154048999888,
+      "training_time_scope": "upper_only 240 episodes including historical validation; H2 initialization and MAPPO pretraining timings not archived",
+      "total_historical_training_s": null,
+      "evidence": [
+        "reports/P4_C03_H3_RP1/seed_20261613/upper_only/audit.json",
+        "reports/P4_C03_H3_RP1/seed_20261613/upper_only/model_references.json",
+        "reports/P4_C03_H3_RP1/seed_20261613/upper_only/validation.jsonl.gz"
+      ],
+      "paired_lower_format": "l2-rp1-quality-v2"
+    },
+    {
+      "seed": 20261811,
+      "upper": "reports/P4_C04_F0_RP1/d3qn_seed_20261811/upper_best.pt",
+      "lower": "reports/P4_C04_F0_RP1/d3qn_seed_20261811/lower_best.pt",
+      "upper_sha256": "e99ba8969ecd302505eadb974bfcaf567b3179a0bc08ac5946873ce6c4726093",
+      "lower_sha256": "e0d815c2ee2b8a88d3ac7b86130cc7b046a8b93e8d7d261021eebcddebc8a6df",
+      "original_training_s": {
+        "lower": 141.63831239996944,
+        "upper": 199.69585800002096
+      },
+      "selection": [
+        {
+          "seed": 20261811,
+          "layer": "lower",
+          "updated": true,
+          "selected_episode": 270,
+          "initial_validation": 98.0,
+          "best_validation": 75.0,
+          "final_validation": 78.66666666666667,
+          "gradient_updates": 1677,
+          "nonzero_gradient_updates": 1677,
+          "target_syncs": 17
+        },
+        {
+          "seed": 20261811,
+          "layer": "upper",
+          "updated": true,
+          "selected_episode": 240,
+          "initial_validation": 91.33333333333333,
+          "best_validation": 72.66666666666667,
+          "final_validation": 72.66666666666667,
+          "gradient_updates": 1169,
+          "nonzero_gradient_updates": 1169,
+          "target_syncs": 12
+        }
+      ],
+      "evidence": "reports/P4_C04_F0_RP1/d3qn_seed_20261811/evaluation.jsonl.gz"
+    },
+    {
+      "seed": 20261812,
+      "upper": "reports/P4_C04_F0_RP1/d3qn_seed_20261812/upper_best.pt",
+      "lower": "reports/P4_C04_F0_RP1/d3qn_seed_20261812/lower_best.pt",
+      "upper_sha256": "c665f5340818d803b9c4d7c2236fc25034f7ee36b8829b7a6ec2954c8c2b92ce",
+      "lower_sha256": "1ee0ca58b67fe5de99e25f6dd8d7d648036cedef3fb15571f386302c68a2641b",
+      "original_training_s": {
+        "lower": 137.30386260000523,
+        "upper": 202.49007749999873
+      },
+      "selection": [
+        {
+          "seed": 20261812,
+          "layer": "lower",
+          "updated": true,
+          "selected_episode": 270,
+          "initial_validation": 96.66666666666667,
+          "best_validation": 75.5,
+          "final_validation": 80.5,
+          "gradient_updates": 1629,
+          "nonzero_gradient_updates": 1629,
+          "target_syncs": 17
+        },
+        {
+          "seed": 20261812,
+          "layer": "upper",
+          "updated": true,
+          "selected_episode": 180,
+          "initial_validation": 164.0,
+          "best_validation": 67.33333333333333,
+          "final_validation": 68.66666666666667,
+          "gradient_updates": 1169,
+          "nonzero_gradient_updates": 1169,
+          "target_syncs": 12
+        }
+      ],
+      "evidence": "reports/P4_C04_F0_RP1/d3qn_seed_20261812/evaluation.jsonl.gz"
+    }
+  ],
+  "protected_sources": {
+    "allocation/coordinator.py": "15c094e3bc6b66b03cbcfc6e5e06a0fac7ade404776baa29a58770402c81c54d",
+    "engine/calendars.py": "7330760d1678ad9cd1f47acb4a7a5c67c92c3285413f54d9d5bf0b3df21c8b98",
+    "engine/event_env.py": "326c0afeb14cdd19bb675f5aa075277549927b2616fc799018d5f097024d9d4d",
+    "formal_benchmark/algorithms/d3qn.py": "5f54d83be72fa35ce36bdd5826c99bbfb15c67e7a3ee9d3e0900db718f5c7e4d",
+    "formal_benchmark/algorithms/de.py": "ba2119c291046ccaa6f7e23f2d5d55ffd50196368b67cd669f5b2ee7a1f5ada0",
+    "formal_benchmark/decoders/d3qn_env.py": "5e9e12c9e9900d634bc149742ca113bd1941ac92668707890fb5ef52b9f136e6",
+    "formal_benchmark/decoders/random_key_decoder.py": "2bc7fdbe1844cf752da7da247988d49bdae748e7be89da53ae775b4456385e7d",
+    "lower/quality.py": "6eaa5e5c1aeb731dd19c0002b7cd41d6eb4db3e510bc8859d2057d157f074bb2",
+    "lower/quality_io.py": "547c96a3b0a30fcb086f317ba6ba53467c69ffbb52a003161016f6a5c3b4ec51",
+    "lower/train.py": "e587cfe22bc50c8192dbd7c381e1cba6a22a0c2a97f0f80f072abcd4718ddcd3",
+    "model/alternatives.py": "43c6b794dac50b3f268e02c1b223fa53954f1d060fac9bf8605384dbb9e84cf6",
+    "model/instance.py": "22f828b5a3eb2c8be62c39526321cfebc6e35a50f905ce720655ae7052ca27ff",
+    "model/records.py": "bc9b09e542650533a6bf6eccf683ca01744881c0ce1c3c6a46ae0a1d8cae0021",
+    "upper/h2.py": "42a03d4bf52131ccaff94c32d007b3bb9e5916635833ad2c8328d05fdfc7ef4c",
+    "upper/ppo.py": "53fec683e6a27d683014b331a1863a1c76753dbc0f8e4af0038130b49eeae635",
+    "validation/consistency.py": "3b0416f640446ed48f77b4cfd5622c921c62d341973d4edff47659709bcbc11c"
+  },
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "torch": "2.13.0+cpu",
+  "numpy": "2.5.1",
+  "tianshou": "local source snapshot 2.1.0; unchanged",
+  "scipy_optimizer": "local pure-Python 2.0.0.dev0 snapshot; unchanged"
+}

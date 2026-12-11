@@ -1,0 +1,431 @@
+[
+  {
+    "split": "historical_upper_train",
+    "path": "reports\\P4_C03_H2\\instances\\train_0.json",
+    "id": "generated",
+    "orders": 4,
+    "stages": 16,
+    "factories": 2,
+    "factory_resources": [
+      {
+        "factory": "F1",
+        "workers": 1,
+        "robots": 2,
+        "stations": 1
+      },
+      {
+        "factory": "F2",
+        "workers": 2,
+        "robots": 1,
+        "stations": 2
+      }
+    ],
+    "release_times": [
+      0
+    ],
+    "duration_range": [
+      1,
+      24
+    ]
+  },
+  {
+    "split": "historical_upper_train",
+    "path": "reports\\P4_C03_H2\\instances\\train_1.json",
+    "id": "generated",
+    "orders": 6,
+    "stages": 30,
+    "factories": 3,
+    "factory_resources": [
+      {
+        "factory": "F1",
+        "workers": 1,
+        "robots": 2,
+        "stations": 1
+      },
+      {
+        "factory": "F2",
+        "workers": 2,
+        "robots": 1,
+        "stations": 2
+      },
+      {
+        "factory": "F3",
+        "workers": 1,
+        "robots": 2,
+        "stations": 1
+      }
+    ],
+    "release_times": [
+      0
+    ],
+    "duration_range": [
+      1,
+      24
+    ]
+  },
+  {
+    "split": "historical_upper_train",
+    "path": "reports\\P4_C03_H2\\instances\\train_2.json",
+    "id": "generated",
+    "orders": 8,
+    "stages": 32,
+    "factories": 2,
+    "factory_resources": [
+      {
+        "factory": "F1",
+        "workers": 1,
+        "robots": 2,
+        "stations": 1
+      },
+      {
+        "factory": "F2",
+        "workers": 2,
+        "robots": 1,
+        "stations": 2
+      }
+    ],
+    "release_times": [
+      0
+    ],
+    "duration_range": [
+      1,
+      24
+    ]
+  },
+  {
+    "split": "historical_upper_train",
+    "path": "reports\\P4_C03_H3_RP1\\instances\\rp1_train_0.json",
+    "id": "generated",
+    "orders": 4,
+    "stages": 16,
+    "factories": 2,
+    "factory_resources": [
+      {
+        "factory": "F1",
+        "workers": 1,
+        "robots": 2,
+        "stations": 1
+      },
+      {
+        "factory": "F2",
+        "workers": 2,
+        "robots": 1,
+        "stations": 2
+      }
+    ],
+    "release_times": [
+      0
+    ],
+    "duration_range": [
+      1,
+      28
+    ]
+  },
+  {
+    "split": "historical_upper_train",
+    "path": "reports\\P4_C03_H3_RP1\\instances\\rp1_train_1.json",
+    "id": "generated",
+    "orders": 6,
+    "stages": 30,
+    "factories": 3,
+    "factory_resources": [
+      {
+        "factory": "F1",
+        "workers": 2,
+        "robots": 2,
+        "stations": 1
+      },
+      {
+        "factory": "F2",
+        "workers": 1,
+        "robots": 1,
+        "stations": 2
+      },
+      {
+        "factory": "F3",
+        "workers": 2,
+        "robots": 2,
+        "stations": 1
+      }
+    ],
+    "release_times": [
+      0
+    ],
+    "duration_range": [
+      1,
+      28
+    ]
+  },
+  {
+    "split": "historical_upper_train",
+    "path": "reports\\P4_C03_H3_RP1\\instances\\rp1_train_2.json",
+    "id": "generated",
+    "orders": 8,
+    "stages": 40,
+    "factories": 2,
+    "factory_resources": [
+      {
+        "factory": "F1",
+        "workers": 1,
+        "robots": 2,
+        "stations": 1
+      },
+      {
+        "factory": "F2",
+        "workers": 2,
+        "robots": 1,
+        "stations": 2
+      }
+    ],
+    "release_times": [
+      0
+    ],
+    "duration_range": [
+      1,
+      28
+    ]
+  },
+  {
+    "split": "historical_upper_train",
+    "path": "reports\\P4_C03_H3_RP1\\instances\\rp1_train_3.json",
+    "id": "generated",
+    "orders": 5,
+    "stages": 30,
+    "factories": 3,
+    "factory_resources": [
+      {
+        "factory": "F1",
+        "workers": 2,
+        "robots": 2,
+        "stations": 1
+      },
+      {
+        "factory": "F2",
+        "workers": 1,
+        "robots": 1,
+        "stations": 2
+      },
+      {
+        "factory": "F3",
+        "workers": 2,
+        "robots": 2,
+        "stations": 1
+      }
+    ],
+    "release_times": [
+      0
+    ],
+    "duration_range": [
+      1,
+      28
+    ]
+  },
+  {
+    "split": "historical_lower_archive_train_or_heldout",
+    "path": "reports\\P4_C03_L2_RP1\\quality\\instances\\H_M2_S14.json",
+    "id": "generated",
+    "orders": 2,
+    "stages": 14,
+    "factories": 1,
+    "factory_resources": [
+      {
+        "factory": "F1",
+        "workers": 3,
+        "robots": 2,
+        "stations": 2
+      }
+    ],
+    "release_times": [
+      0
+    ],
+    "duration_range": [
+      1,
+      20
+    ]
+  },
+  {
+    "split": "historical_lower_archive_train_or_heldout",
+    "path": "reports\\P4_C03_L2_RP1\\quality\\instances\\H_M3_S15.json",
+    "id": "generated",
+    "orders": 3,
+    "stages": 15,
+    "factories": 1,
+    "factory_resources": [
+      {
+        "factory": "F1",
+        "workers": 3,
+        "robots": 3,
+        "stations": 3
+      }
+    ],
+    "release_times": [
+      0
+    ],
+    "duration_range": [
+      1,
+      20
+    ]
+  },
+  {
+    "split": "historical_lower_archive_train_or_heldout",
+    "path": "reports\\P4_C03_L2_RP1\\quality\\instances\\M2_S12.json",
+    "id": "generated",
+    "orders": 2,
+    "stages": 12,
+    "factories": 1,
+    "factory_resources": [
+      {
+        "factory": "F1",
+        "workers": 3,
+        "robots": 2,
+        "stations": 3
+      }
+    ],
+    "release_times": [
+      0
+    ],
+    "duration_range": [
+      1,
+      18
+    ]
+  },
+  {
+    "split": "historical_lower_archive_train_or_heldout",
+    "path": "reports\\P4_C03_L2_RP1\\quality\\instances\\M2_S16.json",
+    "id": "generated",
+    "orders": 2,
+    "stages": 16,
+    "factories": 1,
+    "factory_resources": [
+      {
+        "factory": "F1",
+        "workers": 2,
+        "robots": 2,
+        "stations": 3
+      }
+    ],
+    "release_times": [
+      0
+    ],
+    "duration_range": [
+      1,
+      20
+    ]
+  },
+  {
+    "split": "historical_lower_archive_train_or_heldout",
+    "path": "reports\\P4_C03_L2_RP1\\quality\\instances\\M3_S18.json",
+    "id": "generated",
+    "orders": 3,
+    "stages": 18,
+    "factories": 1,
+    "factory_resources": [
+      {
+        "factory": "F1",
+        "workers": 3,
+        "robots": 2,
+        "stations": 3
+      }
+    ],
+    "release_times": [
+      0
+    ],
+    "duration_range": [
+      1,
+      18
+    ]
+  },
+  {
+    "split": "F0_precheck",
+    "path": "reports\\P4_C04_F0_RP1\\instances\\test_1.json",
+    "id": "f0_test_1",
+    "orders": 4,
+    "stages": 12,
+    "factories": 2,
+    "factory_resources": [
+      {
+        "factory": "F1",
+        "workers": 1,
+        "robots": 2,
+        "stations": 2
+      },
+      {
+        "factory": "F2",
+        "workers": 2,
+        "robots": 1,
+        "stations": 2
+      }
+    ],
+    "release_times": [
+      0,
+      1,
+      2
+    ],
+    "duration_range": [
+      2,
+      24
+    ]
+  },
+  {
+    "split": "F0_precheck",
+    "path": "reports\\P4_C04_F0_RP1\\instances\\test_2.json",
+    "id": "f0_test_2",
+    "orders": 5,
+    "stages": 20,
+    "factories": 2,
+    "factory_resources": [
+      {
+        "factory": "F1",
+        "workers": 1,
+        "robots": 2,
+        "stations": 2
+      },
+      {
+        "factory": "F2",
+        "workers": 2,
+        "robots": 1,
+        "stations": 2
+      }
+    ],
+    "release_times": [
+      0,
+      1,
+      2
+    ],
+    "duration_range": [
+      2,
+      24
+    ]
+  },
+  {
+    "split": "F0_precheck",
+    "path": "reports\\P4_C04_F0_RP1\\instances\\test_3.json",
+    "id": "f0_test_3",
+    "orders": 6,
+    "stages": 30,
+    "factories": 2,
+    "factory_resources": [
+      {
+        "factory": "F1",
+        "workers": 1,
+        "robots": 2,
+        "stations": 2
+      },
+      {
+        "factory": "F2",
+        "workers": 2,
+        "robots": 1,
+        "stations": 2
+      }
+    ],
+    "release_times": [
+      0,
+      1,
+      2
+    ],
+    "duration_range": [
+      2,
+      24
+    ]
+  }
+]

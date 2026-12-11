@@ -1,0 +1,123 @@
+[
+  {
+    "algorithm": "PPO-MAPPO",
+    "seed_count": 3,
+    "attempts": 9,
+    "valid": 9,
+    "feasibility": 1.0,
+    "per_instance": [
+      {
+        "instance": "f0_test_1",
+        "n": 3,
+        "mean": 50.333333333333336,
+        "std_population": 8.73053390247253
+      },
+      {
+        "instance": "f0_test_2",
+        "n": 3,
+        "mean": 63.333333333333336,
+        "std_population": 3.2998316455372216
+      },
+      {
+        "instance": "f0_test_3",
+        "n": 3,
+        "mean": 114.33333333333333,
+        "std_population": 8.806563209081938
+      }
+    ],
+    "per_seed": [
+      {
+        "seed": 20261611,
+        "mean": 72.66666666666667
+      },
+      {
+        "seed": 20261612,
+        "mean": 73.66666666666667
+      },
+      {
+        "seed": 20261613,
+        "mean": 81.66666666666667
+      }
+    ],
+    "mean_Cmax": 76.0,
+    "std_seed_mean_population": 4.0276819911981905
+  },
+  {
+    "algorithm": "D3QN",
+    "seed_count": 2,
+    "attempts": 6,
+    "valid": 6,
+    "feasibility": 1.0,
+    "per_instance": [
+      {
+        "instance": "f0_test_1",
+        "n": 2,
+        "mean": 42,
+        "std_population": 2.0
+      },
+      {
+        "instance": "f0_test_2",
+        "n": 2,
+        "mean": 59,
+        "std_population": 6.0
+      },
+      {
+        "instance": "f0_test_3",
+        "n": 2,
+        "mean": 114.5,
+        "std_population": 4.5
+      }
+    ],
+    "per_seed": [
+      {
+        "seed": 20261811,
+        "mean": 70.66666666666667
+      },
+      {
+        "seed": 20261812,
+        "mean": 73
+      }
+    ],
+    "mean_Cmax": 71.83333333333334,
+    "std_seed_mean_population": 1.1666666666666643
+  },
+  {
+    "algorithm": "DE",
+    "seed_count": 2,
+    "attempts": 6,
+    "valid": 6,
+    "feasibility": 1.0,
+    "per_instance": [
+      {
+        "instance": "f0_test_1",
+        "n": 2,
+        "mean": 37,
+        "std_population": 4.0
+      },
+      {
+        "instance": "f0_test_2",
+        "n": 2,
+        "mean": 59.5,
+        "std_population": 3.5
+      },
+      {
+        "instance": "f0_test_3",
+        "n": 2,
+        "mean": 102.5,
+        "std_population": 0.5
+      }
+    ],
+    "per_seed": [
+      {
+        "seed": 20261811,
+        "mean": 69
+      },
+      {
+        "seed": 20261812,
+        "mean": 63.666666666666664
+      }
+    ],
+    "mean_Cmax": 66.33333333333333,
+    "std_seed_mean_population": 2.666666666666668
+  }
+]
