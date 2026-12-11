@@ -12,7 +12,13 @@ from formal_benchmark.unified import read, sha256, write
 
 OUT = ROOT / 'reports/P4_C04_F0_RP8'
 RP3 = ROOT / 'reports/P4_C04_F0_RP3'
-RP7 = ROOT / 'reports/P4_C04_F0_RP7'
+# PR18 stored the RP7 artifacts at repository-root ``reports/`` while the
+# canonical package lives below ``Chapter_four_scheduler/``.  Prefer a future
+# canonical copy but retain a read-only fallback so a clean PR18 checkout is
+# runnable without relocating historical results.
+_RP7_CANONICAL = ROOT / 'reports/P4_C04_F0_RP7'
+_RP7_LEGACY = ROOT.parent / 'reports/P4_C04_F0_RP7'
+RP7 = _RP7_CANONICAL if _RP7_CANONICAL.exists() else _RP7_LEGACY
 BASE = '639f7589db684408e56792d158441140581136fe'
 SEEDS = (20262111, 20262112, 20262113)
 ARMS = ('B0', 'RP8')
