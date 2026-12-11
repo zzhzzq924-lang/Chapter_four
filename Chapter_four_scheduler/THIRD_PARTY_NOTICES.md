@@ -1,5 +1,9 @@
 # 第三方来源及本阶段实际复用说明
 
+## P4-C04-F0-RP5
+
+直接复用FJSP移植MLPActor，保持三层tanh/32隐藏，仅首层扩为40维并精确继承旧31列及其余Actor/Critic。更新继承既有PPO.update/Adam；共享资源、CTDE token、掩码、事件协议和Memory padding沿用原实现。40维pack复用RP4布局函数，使用独立修正特征和Checkpoint版本，不调用RP4 FusionActor。原Apache/MIT/GPL许可边界不变，未新增FlexHRCA源代码复制或改动参考目录。任务书与源码审计列出实际复用，原MAPPO、D3QN、DE及历史归档保持。
+
 ## P4-C04-F0-RP4
 
 新跨站Actor的局部、上下文、融合评分三支直接使用既有FJSP移植`MLPActor`，集中Critic继续用`MaskedEntityCritic/MLPCritic`，`CrossMAPPO`继承原`PPO`构造、裁剪更新和Adam；掩码Softmax与act沿用AllocationPolicy。新增仅为动态信息、融合组装、内存偏移、Checkpoint及对照实验适配。未改原FJSP快照、QualityMAPPO、Tianshou D3QN或SciPy；本轮未新增FlexHRCA GPL源码复制，原GPLv3来源及已有许可边界保留，未重标许可。实际复用与仅参考的区分见`reports/P4_C04_F0_RP4/跨站特征与源码复用说明.md`。

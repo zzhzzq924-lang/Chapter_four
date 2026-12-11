@@ -1,0 +1,16 @@
+{
+  "base_task_commit": "728d79a0614541e767bb3125413fbe052f3a69b5",
+  "code_baseline": "66fe2765503ade093ee1f90e2088a3898c1b181a",
+  "new_sources": {
+    "lower/cross_stage_features.py": "23dd693d70084a654497bb8163a4a92f7ee0e0e79f1dfd9ff7c617f1cd2be367",
+    "lower/cross_warmstart.py": "564d0158914aa0d801ef48b4f0b88368d75ab7e8374eddb49a29f802c3bc67c3",
+    "lower/cross_warmstart_io.py": "27eb6f0ebae5889ff8b91ee7db9946f65dc2f0a3d5e1079b98c6bf7df266291a",
+    "formal_benchmark/cross_stage_data.py": "275eef30f83bc93731b8d5765979d036a0bf1f7892aa8a4dacee50d1237f9f80",
+    "formal_benchmark/run_cross_stage_warmstart.py": "a7f23474cc9e843590e98595d38145eb684730d4f6cecc06b9a1cd3bd564b3d5",
+    "formal_benchmark/cross_stage_evaluate.py": "62f616beca69366a5ccc23c7cec1d604645c67d5a69e6e1789766646e67528c3",
+    "formal_benchmark/cross_stage_report.py": "3630db07bdf7451696c19ccd00be897044a204fa9a3038e00db14a969510037b",
+    "tests/test_cross_stage_warmstart.py": "f0b6fadeef0fe147f49853377a42c7230a5921ffc2be40b109d1737f4570d30a"
+  },
+  "historical_protected_count": 387,
+  "all_historical_unchanged": true
+}

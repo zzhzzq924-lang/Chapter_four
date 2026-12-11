@@ -1,0 +1,5095 @@
+{
+  "base_commit": "728d79a0614541e767bb3125413fbe052f3a69b5",
+  "train_manifest_sha": "76fdbbb6cf76eb38baf928fd42f6218433b15fbac684a5bce19992f0b01c0bba",
+  "training": [
+    {
+      "id": "aligned_train_00",
+      "split": "train",
+      "path": "instances/aligned_train_00.json",
+      "seed": 20263000,
+      "config": {
+        "orders": 4,
+        "stages_per_order": 3,
+        "topology": "chain",
+        "duration_range": [
+          2,
+          10
+        ],
+        "release_time": 0,
+        "qualification_probability": 0.75,
+        "conflict_probability": 0.3,
+        "mode_weights": {
+          "H": 1,
+          "R": 1,
+          "H/R": 1,
+          "H&R": 1
+        },
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 3,
+            "duration_multiplier": 2
+          }
+        ]
+      },
+      "sha256": "16760e9ffe28836530dacf00d4030ad20ac19c7433d124b7bf7e5de54d2779c7",
+      "instance_digest": "16760e9ffe28836530dacf00d4030ad20ac19c7433d124b7bf7e5de54d2779c7",
+      "content_digest": "5201a15f6019aa4a66c29d46a98a8624423cc3f37230012dc8a23bab46fa79c0",
+      "orders": 4,
+      "stages": 12,
+      "factories": 2,
+      "max_candidates": 52,
+      "release_times": [
+        0
+      ]
+    },
+    {
+      "id": "aligned_train_01",
+      "split": "train",
+      "path": "instances/aligned_train_01.json",
+      "seed": 20263001,
+      "config": {
+        "orders": 5,
+        "stages_per_order": 4,
+        "topology": "fork_join",
+        "duration_range": [
+          2,
+          10
+        ],
+        "release_time": 8,
+        "qualification_probability": 0.8,
+        "conflict_probability": 0.6,
+        "mode_weights": {
+          "H": 1,
+          "R": 1,
+          "H/R": 1,
+          "H&R": 2
+        },
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 3,
+            "duration_multiplier": 1
+          }
+        ]
+      },
+      "sha256": "0ef451c53829e06b1b12ca3f7373ebda25d301ec4c509d21b6a296b5c5b41afc",
+      "instance_digest": "0ef451c53829e06b1b12ca3f7373ebda25d301ec4c509d21b6a296b5c5b41afc",
+      "content_digest": "402ec9202393a7770e2289e795c4d45e8474b3e650ce6a16cca4f2ef6d7096cd",
+      "orders": 5,
+      "stages": 20,
+      "factories": 3,
+      "max_candidates": 75,
+      "release_times": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "id": "aligned_train_02",
+      "split": "train",
+      "path": "instances/aligned_train_02.json",
+      "seed": 20263002,
+      "config": {
+        "orders": 6,
+        "stages_per_order": 5,
+        "topology": "random",
+        "duration_range": [
+          2,
+          10
+        ],
+        "release_time": 8,
+        "qualification_probability": 0.85,
+        "conflict_probability": 0.3,
+        "mode_weights": {
+          "H": 1,
+          "R": 1,
+          "H/R": 1,
+          "H&R": 3
+        },
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 3,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ]
+      },
+      "sha256": "07189349c989b6e51abc6ddf137338a15fffbcc415926e566cf04b2cc560af6c",
+      "instance_digest": "07189349c989b6e51abc6ddf137338a15fffbcc415926e566cf04b2cc560af6c",
+      "content_digest": "8b58d3cf591790f8da6eae3a42f037f24e8edd46a2ca0c592d055e6742512517",
+      "orders": 6,
+      "stages": 30,
+      "factories": 2,
+      "max_candidates": 145,
+      "release_times": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "aligned_train_03",
+      "split": "train",
+      "path": "instances/aligned_train_03.json",
+      "seed": 20263003,
+      "config": {
+        "orders": 7,
+        "stages_per_order": 6,
+        "topology": "chain",
+        "duration_range": [
+          2,
+          10
+        ],
+        "release_time": 0,
+        "qualification_probability": 0.75,
+        "conflict_probability": 0.6,
+        "mode_weights": {
+          "H": 1,
+          "R": 1,
+          "H/R": 1,
+          "H&R": 1
+        },
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 3,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 1
+          }
+        ]
+      },
+      "sha256": "c95fb85410743ca90d6e8840ff153f151553c353cfb5da0cac2ee7c980b7938b",
+      "instance_digest": "c95fb85410743ca90d6e8840ff153f151553c353cfb5da0cac2ee7c980b7938b",
+      "content_digest": "706a58b437d236f49477f55acee09e31c8af93c2947563a7f0cff8e3d31e1f82",
+      "orders": 7,
+      "stages": 42,
+      "factories": 3,
+      "max_candidates": 180,
+      "release_times": [
+        0
+      ]
+    },
+    {
+      "id": "aligned_train_04",
+      "split": "train",
+      "path": "instances/aligned_train_04.json",
+      "seed": 20263004,
+      "config": {
+        "orders": 8,
+        "stages_per_order": 3,
+        "topology": "fork_join",
+        "duration_range": [
+          2,
+          10
+        ],
+        "release_time": 8,
+        "qualification_probability": 0.8,
+        "conflict_probability": 0.3,
+        "mode_weights": {
+          "H": 1,
+          "R": 1,
+          "H/R": 1,
+          "H&R": 2
+        },
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          }
+        ]
+      },
+      "sha256": "05d834835443e08239c4db5ebc315a73ad8d236d5a4330416eeaef979a462895",
+      "instance_digest": "05d834835443e08239c4db5ebc315a73ad8d236d5a4330416eeaef979a462895",
+      "content_digest": "8828f1545e7474fd523b52a01656a44d74e3ed0ba086dd5396d88621a25d1e14",
+      "orders": 8,
+      "stages": 24,
+      "factories": 2,
+      "max_candidates": 81,
+      "release_times": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "aligned_train_05",
+      "split": "train",
+      "path": "instances/aligned_train_05.json",
+      "seed": 20263005,
+      "config": {
+        "orders": 9,
+        "stages_per_order": 4,
+        "topology": "random",
+        "duration_range": [
+          2,
+          10
+        ],
+        "release_time": 8,
+        "qualification_probability": 0.85,
+        "conflict_probability": 0.6,
+        "mode_weights": {
+          "H": 1,
+          "R": 1,
+          "H/R": 1,
+          "H&R": 3
+        },
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 3,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 1
+          }
+        ]
+      },
+      "sha256": "e9fcb862cb17258fa016dddc3c98d17d24e4049e041a84831eba9033b1cca893",
+      "instance_digest": "e9fcb862cb17258fa016dddc3c98d17d24e4049e041a84831eba9033b1cca893",
+      "content_digest": "9751a63807077dcaa112d417a1e8a131eef88df62f190d07253f9a496f928611",
+      "orders": 9,
+      "stages": 36,
+      "factories": 3,
+      "max_candidates": 148,
+      "release_times": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "id": "aligned_train_06",
+      "split": "train",
+      "path": "instances/aligned_train_06.json",
+      "seed": 20263006,
+      "config": {
+        "orders": 10,
+        "stages_per_order": 5,
+        "topology": "chain",
+        "duration_range": [
+          2,
+          10
+        ],
+        "release_time": 0,
+        "qualification_probability": 0.75,
+        "conflict_probability": 0.3,
+        "mode_weights": {
+          "H": 1,
+          "R": 1,
+          "H/R": 1,
+          "H&R": 1
+        },
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 3,
+            "duration_multiplier": 2
+          }
+        ]
+      },
+      "sha256": "b7cfb2a3c8a1815f6845a08ae99a562318bdb2dd4c61e3ad1d8dbd47d557efc7",
+      "instance_digest": "b7cfb2a3c8a1815f6845a08ae99a562318bdb2dd4c61e3ad1d8dbd47d557efc7",
+      "content_digest": "33be246510af0f58ab6acb3d79d23724185d0a8c43150776f559305bec9f5dec",
+      "orders": 10,
+      "stages": 50,
+      "factories": 2,
+      "max_candidates": 176,
+      "release_times": [
+        0
+      ]
+    },
+    {
+      "id": "aligned_train_07",
+      "split": "train",
+      "path": "instances/aligned_train_07.json",
+      "seed": 20263007,
+      "config": {
+        "orders": 4,
+        "stages_per_order": 6,
+        "topology": "fork_join",
+        "duration_range": [
+          2,
+          10
+        ],
+        "release_time": 8,
+        "qualification_probability": 0.8,
+        "conflict_probability": 0.6,
+        "mode_weights": {
+          "H": 1,
+          "R": 1,
+          "H/R": 1,
+          "H&R": 2
+        },
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 3,
+            "duration_multiplier": 1
+          }
+        ]
+      },
+      "sha256": "af47c28b6fe7d363861d6ea3aa78ed320814f24579503e9d831cb09588ef7969",
+      "instance_digest": "af47c28b6fe7d363861d6ea3aa78ed320814f24579503e9d831cb09588ef7969",
+      "content_digest": "a3efd9fc7699829a396f666d169f31e29431e247eb119e2f9a6096cad86523e2",
+      "orders": 4,
+      "stages": 24,
+      "factories": 3,
+      "max_candidates": 114,
+      "release_times": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "id": "aligned_train_08",
+      "split": "train",
+      "path": "instances/aligned_train_08.json",
+      "seed": 20263008,
+      "config": {
+        "orders": 5,
+        "stages_per_order": 3,
+        "topology": "random",
+        "duration_range": [
+          2,
+          10
+        ],
+        "release_time": 8,
+        "qualification_probability": 0.85,
+        "conflict_probability": 0.3,
+        "mode_weights": {
+          "H": 1,
+          "R": 1,
+          "H/R": 1,
+          "H&R": 3
+        },
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 3,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ]
+      },
+      "sha256": "ca559e07bcf140a362a0ff825c9e80df3a3a50ce8137e2adf6f1e8e98ee5832a",
+      "instance_digest": "ca559e07bcf140a362a0ff825c9e80df3a3a50ce8137e2adf6f1e8e98ee5832a",
+      "content_digest": "00010a0e9a9ddd730b4ab909cfcf9c259714d711c8918215d85a0a7ceb67972a",
+      "orders": 5,
+      "stages": 15,
+      "factories": 2,
+      "max_candidates": 69,
+      "release_times": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "aligned_train_09",
+      "split": "train",
+      "path": "instances/aligned_train_09.json",
+      "seed": 20263009,
+      "config": {
+        "orders": 6,
+        "stages_per_order": 4,
+        "topology": "chain",
+        "duration_range": [
+          2,
+          10
+        ],
+        "release_time": 0,
+        "qualification_probability": 0.75,
+        "conflict_probability": 0.6,
+        "mode_weights": {
+          "H": 1,
+          "R": 1,
+          "H/R": 1,
+          "H&R": 1
+        },
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 3,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 1
+          }
+        ]
+      },
+      "sha256": "42dafff1b002bc718058418b3779f020e92e0b1c3fccca6dfcd0a501e5f0f22f",
+      "instance_digest": "42dafff1b002bc718058418b3779f020e92e0b1c3fccca6dfcd0a501e5f0f22f",
+      "content_digest": "e74497fb7936cd210a92ca878587fa2d5e15e2e2da1928b0746aa1444fad1b08",
+      "orders": 6,
+      "stages": 24,
+      "factories": 3,
+      "max_candidates": 105,
+      "release_times": [
+        0
+      ]
+    },
+    {
+      "id": "aligned_train_10",
+      "split": "train",
+      "path": "instances/aligned_train_10.json",
+      "seed": 20263010,
+      "config": {
+        "orders": 7,
+        "stages_per_order": 5,
+        "topology": "fork_join",
+        "duration_range": [
+          2,
+          10
+        ],
+        "release_time": 8,
+        "qualification_probability": 0.8,
+        "conflict_probability": 0.3,
+        "mode_weights": {
+          "H": 1,
+          "R": 1,
+          "H/R": 1,
+          "H&R": 2
+        },
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          }
+        ]
+      },
+      "sha256": "924b6288d49300550d4659970c437c6db53ea95535170e76039d73ea19bad271",
+      "instance_digest": "924b6288d49300550d4659970c437c6db53ea95535170e76039d73ea19bad271",
+      "content_digest": "2477e584b7803b004352fecfad90e96052b494943c5552406d90e6a1dab0e81d",
+      "orders": 7,
+      "stages": 35,
+      "factories": 2,
+      "max_candidates": 118,
+      "release_times": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "aligned_train_11",
+      "split": "train",
+      "path": "instances/aligned_train_11.json",
+      "seed": 20263011,
+      "config": {
+        "orders": 8,
+        "stages_per_order": 6,
+        "topology": "random",
+        "duration_range": [
+          2,
+          10
+        ],
+        "release_time": 8,
+        "qualification_probability": 0.85,
+        "conflict_probability": 0.6,
+        "mode_weights": {
+          "H": 1,
+          "R": 1,
+          "H/R": 1,
+          "H&R": 3
+        },
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 3,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 1
+          }
+        ]
+      },
+      "sha256": "5d7bd86b301000006360dce101199d7d2d88b45a6563ed52aae8f47d08200da2",
+      "instance_digest": "5d7bd86b301000006360dce101199d7d2d88b45a6563ed52aae8f47d08200da2",
+      "content_digest": "e9af67b3b8af01b3ebc9498892893ff46e7d30c5681a8153a9253922aeeff144",
+      "orders": 8,
+      "stages": 48,
+      "factories": 3,
+      "max_candidates": 191,
+      "release_times": [
+        0,
+        2,
+        4,
+        6
+      ]
+    }
+  ],
+  "validation": [
+    {
+      "id": "aligned_validation_00",
+      "split": "validation",
+      "path": "instances/aligned_validation_00.json",
+      "seed": 20263100,
+      "config": {
+        "orders": 4,
+        "stages_per_order": 3,
+        "topology": "chain",
+        "duration_range": [
+          2,
+          10
+        ],
+        "release_time": 0,
+        "qualification_probability": 0.75,
+        "conflict_probability": 0.3,
+        "mode_weights": {
+          "H": 1,
+          "R": 1,
+          "H/R": 1,
+          "H&R": 1
+        },
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 3,
+            "duration_multiplier": 2
+          }
+        ]
+      },
+      "sha256": "cc000d23320b715c56ea5bd5379487c8ddca2619cdecab63725efc56a2553eee",
+      "instance_digest": "cc000d23320b715c56ea5bd5379487c8ddca2619cdecab63725efc56a2553eee",
+      "content_digest": "1497b197b12b81e674070632f36ccdfcb54e704d5476af561b24fcfb94e6314c",
+      "orders": 4,
+      "stages": 12,
+      "factories": 2,
+      "max_candidates": 58,
+      "release_times": [
+        0
+      ]
+    },
+    {
+      "id": "aligned_validation_01",
+      "split": "validation",
+      "path": "instances/aligned_validation_01.json",
+      "seed": 20263101,
+      "config": {
+        "orders": 5,
+        "stages_per_order": 4,
+        "topology": "fork_join",
+        "duration_range": [
+          2,
+          10
+        ],
+        "release_time": 8,
+        "qualification_probability": 0.8,
+        "conflict_probability": 0.6,
+        "mode_weights": {
+          "H": 1,
+          "R": 1,
+          "H/R": 1,
+          "H&R": 2
+        },
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 3,
+            "duration_multiplier": 1
+          }
+        ]
+      },
+      "sha256": "be12c9613328b0fe07e511e40d3ac2f92f84cd09070b54b07b805c8b3f37d08a",
+      "instance_digest": "be12c9613328b0fe07e511e40d3ac2f92f84cd09070b54b07b805c8b3f37d08a",
+      "content_digest": "7e7bbacde6e8b2569047cf2f0d3c8cf85d84022e0c861dbc506033439549c3eb",
+      "orders": 5,
+      "stages": 20,
+      "factories": 3,
+      "max_candidates": 78,
+      "release_times": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "id": "aligned_validation_02",
+      "split": "validation",
+      "path": "instances/aligned_validation_02.json",
+      "seed": 20263102,
+      "config": {
+        "orders": 6,
+        "stages_per_order": 5,
+        "topology": "random",
+        "duration_range": [
+          2,
+          10
+        ],
+        "release_time": 8,
+        "qualification_probability": 0.85,
+        "conflict_probability": 0.3,
+        "mode_weights": {
+          "H": 1,
+          "R": 1,
+          "H/R": 1,
+          "H&R": 3
+        },
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 3,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ]
+      },
+      "sha256": "34dd96d4a18a15512c007de70a567868e1d1b8147ceafcbd3550a253cc8d3979",
+      "instance_digest": "34dd96d4a18a15512c007de70a567868e1d1b8147ceafcbd3550a253cc8d3979",
+      "content_digest": "c104e2ea497b5346ecb419408359551ce27eed88f225514cfe0f9e1cdebd929d",
+      "orders": 6,
+      "stages": 30,
+      "factories": 2,
+      "max_candidates": 142,
+      "release_times": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "aligned_validation_03",
+      "split": "validation",
+      "path": "instances/aligned_validation_03.json",
+      "seed": 20263103,
+      "config": {
+        "orders": 7,
+        "stages_per_order": 6,
+        "topology": "chain",
+        "duration_range": [
+          2,
+          10
+        ],
+        "release_time": 0,
+        "qualification_probability": 0.75,
+        "conflict_probability": 0.6,
+        "mode_weights": {
+          "H": 1,
+          "R": 1,
+          "H/R": 1,
+          "H&R": 1
+        },
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 3,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 1
+          }
+        ]
+      },
+      "sha256": "0d47678136cf43041a068bc3ab2abb5822c566e44a355174cc33dcb57955e6e1",
+      "instance_digest": "0d47678136cf43041a068bc3ab2abb5822c566e44a355174cc33dcb57955e6e1",
+      "content_digest": "c05009992a9aa4fcec581255dab6382d5498d62212ddc22b9e4d716ccf400db8",
+      "orders": 7,
+      "stages": 42,
+      "factories": 3,
+      "max_candidates": 196,
+      "release_times": [
+        0
+      ]
+    },
+    {
+      "id": "aligned_validation_04",
+      "split": "validation",
+      "path": "instances/aligned_validation_04.json",
+      "seed": 20263104,
+      "config": {
+        "orders": 8,
+        "stages_per_order": 3,
+        "topology": "fork_join",
+        "duration_range": [
+          2,
+          10
+        ],
+        "release_time": 8,
+        "qualification_probability": 0.8,
+        "conflict_probability": 0.3,
+        "mode_weights": {
+          "H": 1,
+          "R": 1,
+          "H/R": 1,
+          "H&R": 2
+        },
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          }
+        ]
+      },
+      "sha256": "3b3ee4227a107eb72ae67083807dd1c0f3eb0e70e2bb930654e0b3e6710827e8",
+      "instance_digest": "3b3ee4227a107eb72ae67083807dd1c0f3eb0e70e2bb930654e0b3e6710827e8",
+      "content_digest": "cb662cef6c37a7764a46f0d00df329ec263d2a4947294b0a09e0f781f517e4b9",
+      "orders": 8,
+      "stages": 24,
+      "factories": 2,
+      "max_candidates": 62,
+      "release_times": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "aligned_validation_05",
+      "split": "validation",
+      "path": "instances/aligned_validation_05.json",
+      "seed": 20263105,
+      "config": {
+        "orders": 9,
+        "stages_per_order": 4,
+        "topology": "random",
+        "duration_range": [
+          2,
+          10
+        ],
+        "release_time": 8,
+        "qualification_probability": 0.85,
+        "conflict_probability": 0.6,
+        "mode_weights": {
+          "H": 1,
+          "R": 1,
+          "H/R": 1,
+          "H&R": 3
+        },
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 3,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 1
+          }
+        ]
+      },
+      "sha256": "bd628ffc07ed3aaf9c832996068842a8dde6d62442d25e045842e9b4aeaf9e36",
+      "instance_digest": "bd628ffc07ed3aaf9c832996068842a8dde6d62442d25e045842e9b4aeaf9e36",
+      "content_digest": "34a75109f4060423684de4c156fc5cc3e5716f19ae5d27246020cf5432795a5f",
+      "orders": 9,
+      "stages": 36,
+      "factories": 3,
+      "max_candidates": 186,
+      "release_times": [
+        0,
+        2,
+        4,
+        6
+      ]
+    }
+  ],
+  "local_train": [
+    {
+      "id": "aligned_train_00_round_robin_F1",
+      "path": "local_train/aligned_train_00_round_robin_F1.json",
+      "parent": "aligned_train_00",
+      "variant": "round_robin",
+      "factory": "F1",
+      "assignment": [
+        [
+          "O1",
+          "F1"
+        ],
+        [
+          "O2",
+          "F2"
+        ],
+        [
+          "O3",
+          "F1"
+        ],
+        [
+          "O4",
+          "F2"
+        ]
+      ],
+      "sha256": "133560b0542cd241c878e8cde26cf3c37336ff5abe8938c93b224e046f9ba6f2",
+      "instance_digest": "133560b0542cd241c878e8cde26cf3c37336ff5abe8938c93b224e046f9ba6f2"
+    },
+    {
+      "id": "aligned_train_00_round_robin_F2",
+      "path": "local_train/aligned_train_00_round_robin_F2.json",
+      "parent": "aligned_train_00",
+      "variant": "round_robin",
+      "factory": "F2",
+      "assignment": [
+        [
+          "O1",
+          "F1"
+        ],
+        [
+          "O2",
+          "F2"
+        ],
+        [
+          "O3",
+          "F1"
+        ],
+        [
+          "O4",
+          "F2"
+        ]
+      ],
+      "sha256": "433c5ecc65ae8120b52e7a6bf0f495d77691df43a25f48b5ba3a971697c7081a",
+      "instance_digest": "433c5ecc65ae8120b52e7a6bf0f495d77691df43a25f48b5ba3a971697c7081a"
+    },
+    {
+      "id": "aligned_train_00_seeded_uniform_F1",
+      "path": "local_train/aligned_train_00_seeded_uniform_F1.json",
+      "parent": "aligned_train_00",
+      "variant": "seeded_uniform",
+      "factory": "F1",
+      "assignment": [
+        [
+          "O1",
+          "F1"
+        ],
+        [
+          "O2",
+          "F1"
+        ],
+        [
+          "O3",
+          "F1"
+        ],
+        [
+          "O4",
+          "F2"
+        ]
+      ],
+      "sha256": "6ab1f58e09a86bd00b47b2831c5a149e56fe5d41f6f0a5c41ec222250f7f884f",
+      "instance_digest": "6ab1f58e09a86bd00b47b2831c5a149e56fe5d41f6f0a5c41ec222250f7f884f"
+    },
+    {
+      "id": "aligned_train_00_seeded_uniform_F2",
+      "path": "local_train/aligned_train_00_seeded_uniform_F2.json",
+      "parent": "aligned_train_00",
+      "variant": "seeded_uniform",
+      "factory": "F2",
+      "assignment": [
+        [
+          "O1",
+          "F1"
+        ],
+        [
+          "O2",
+          "F1"
+        ],
+        [
+          "O3",
+          "F1"
+        ],
+        [
+          "O4",
+          "F2"
+        ]
+      ],
+      "sha256": "bd1bb967456c9523085f378b5ec6a7e349966776842dbdab302ff63f170ba333",
+      "instance_digest": "bd1bb967456c9523085f378b5ec6a7e349966776842dbdab302ff63f170ba333"
+    },
+    {
+      "id": "aligned_train_01_round_robin_F1",
+      "path": "local_train/aligned_train_01_round_robin_F1.json",
+      "parent": "aligned_train_01",
+      "variant": "round_robin",
+      "factory": "F1",
+      "assignment": [
+        [
+          "O1",
+          "F1"
+        ],
+        [
+          "O2",
+          "F2"
+        ],
+        [
+          "O3",
+          "F3"
+        ],
+        [
+          "O4",
+          "F1"
+        ],
+        [
+          "O5",
+          "F2"
+        ]
+      ],
+      "sha256": "bda5eaa7d4593b919a60aa0b526e8084b1aaaed2fe7bc90e2c2e922e00aac3ca",
+      "instance_digest": "bda5eaa7d4593b919a60aa0b526e8084b1aaaed2fe7bc90e2c2e922e00aac3ca"
+    },
+    {
+      "id": "aligned_train_01_round_robin_F2",
+      "path": "local_train/aligned_train_01_round_robin_F2.json",
+      "parent": "aligned_train_01",
+      "variant": "round_robin",
+      "factory": "F2",
+      "assignment": [
+        [
+          "O1",
+          "F1"
+        ],
+        [
+          "O2",
+          "F2"
+        ],
+        [
+          "O3",
+          "F3"
+        ],
+        [
+          "O4",
+          "F1"
+        ],
+        [
+          "O5",
+          "F2"
+        ]
+      ],
+      "sha256": "331f0309229f64a6b620a90a667712a92d0657597e6be0b85d06dc9fe8c2d7fe",
+      "instance_digest": "331f0309229f64a6b620a90a667712a92d0657597e6be0b85d06dc9fe8c2d7fe"
+    },
+    {
+      "id": "aligned_train_01_round_robin_F3",
+      "path": "local_train/aligned_train_01_round_robin_F3.json",
+      "parent": "aligned_train_01",
+      "variant": "round_robin",
+      "factory": "F3",
+      "assignment": [
+        [
+          "O1",
+          "F1"
+        ],
+        [
+          "O2",
+          "F2"
+        ],
+        [
+          "O3",
+          "F3"
+        ],
+        [
+          "O4",
+          "F1"
+        ],
+        [
+          "O5",
+          "F2"
+        ]
+      ],
+      "sha256": "63bf0b502c8cf40171cbfb77ddce360dc1a453a6f593d6ecc8f50f97eaea70d1",
+      "instance_digest": "63bf0b502c8cf40171cbfb77ddce360dc1a453a6f593d6ecc8f50f97eaea70d1"
+    },
+    {
+      "id": "aligned_train_01_seeded_uniform_F2",
+      "path": "local_train/aligned_train_01_seeded_uniform_F2.json",
+      "parent": "aligned_train_01",
+      "variant": "seeded_uniform",
+      "factory": "F2",
+      "assignment": [
+        [
+          "O1",
+          "F2"
+        ],
+        [
+          "O2",
+          "F2"
+        ],
+        [
+          "O3",
+          "F3"
+        ],
+        [
+          "O4",
+          "F2"
+        ],
+        [
+          "O5",
+          "F3"
+        ]
+      ],
+      "sha256": "d6a478e01b3531a69461a6cf2ce16e579ee1a7fae8a93f10fcf9da562aa39c5d",
+      "instance_digest": "d6a478e01b3531a69461a6cf2ce16e579ee1a7fae8a93f10fcf9da562aa39c5d"
+    },
+    {
+      "id": "aligned_train_01_seeded_uniform_F3",
+      "path": "local_train/aligned_train_01_seeded_uniform_F3.json",
+      "parent": "aligned_train_01",
+      "variant": "seeded_uniform",
+      "factory": "F3",
+      "assignment": [
+        [
+          "O1",
+          "F2"
+        ],
+        [
+          "O2",
+          "F2"
+        ],
+        [
+          "O3",
+          "F3"
+        ],
+        [
+          "O4",
+          "F2"
+        ],
+        [
+          "O5",
+          "F3"
+        ]
+      ],
+      "sha256": "d9624c19594a0ea01b97cda63a5db1a041824f225d52484a760e0e358fd02192",
+      "instance_digest": "d9624c19594a0ea01b97cda63a5db1a041824f225d52484a760e0e358fd02192"
+    },
+    {
+      "id": "aligned_train_02_round_robin_F1",
+      "path": "local_train/aligned_train_02_round_robin_F1.json",
+      "parent": "aligned_train_02",
+      "variant": "round_robin",
+      "factory": "F1",
+      "assignment": [
+        [
+          "O1",
+          "F1"
+        ],
+        [
+          "O2",
+          "F2"
+        ],
+        [
+          "O3",
+          "F1"
+        ],
+        [
+          "O4",
+          "F2"
+        ],
+        [
+          "O5",
+          "F1"
+        ],
+        [
+          "O6",
+          "F2"
+        ]
+      ],
+      "sha256": "b968a6886482960bd16401ac46a4d3934e2de340050f009d8ba8261ec4f65ed5",
+      "instance_digest": "b968a6886482960bd16401ac46a4d3934e2de340050f009d8ba8261ec4f65ed5"
+    },
+    {
+      "id": "aligned_train_02_round_robin_F2",
+      "path": "local_train/aligned_train_02_round_robin_F2.json",
+      "parent": "aligned_train_02",
+      "variant": "round_robin",
+      "factory": "F2",
+      "assignment": [
+        [
+          "O1",
+          "F1"
+        ],
+        [
+          "O2",
+          "F2"
+        ],
+        [
+          "O3",
+          "F1"
+        ],
+        [
+          "O4",
+          "F2"
+        ],
+        [
+          "O5",
+          "F1"
+        ],
+        [
+          "O6",
+          "F2"
+        ]
+      ],
+      "sha256": "75b8b30ce0c835c5332a29321d6faf8e9a43df6d4b16e9c8bb1f9f36b6cc7199",
+      "instance_digest": "75b8b30ce0c835c5332a29321d6faf8e9a43df6d4b16e9c8bb1f9f36b6cc7199"
+    },
+    {
+      "id": "aligned_train_02_seeded_uniform_F1",
+      "path": "local_train/aligned_train_02_seeded_uniform_F1.json",
+      "parent": "aligned_train_02",
+      "variant": "seeded_uniform",
+      "factory": "F1",
+      "assignment": [
+        [
+          "O1",
+          "F2"
+        ],
+        [
+          "O2",
+          "F1"
+        ],
+        [
+          "O3",
+          "F1"
+        ],
+        [
+          "O4",
+          "F1"
+        ],
+        [
+          "O5",
+          "F2"
+        ],
+        [
+          "O6",
+          "F2"
+        ]
+      ],
+      "sha256": "3c6ff179d268c33e68b86cafe49230e4c719a10a089955b7aee9d15ad753c68e",
+      "instance_digest": "3c6ff179d268c33e68b86cafe49230e4c719a10a089955b7aee9d15ad753c68e"
+    },
+    {
+      "id": "aligned_train_02_seeded_uniform_F2",
+      "path": "local_train/aligned_train_02_seeded_uniform_F2.json",
+      "parent": "aligned_train_02",
+      "variant": "seeded_uniform",
+      "factory": "F2",
+      "assignment": [
+        [
+          "O1",
+          "F2"
+        ],
+        [
+          "O2",
+          "F1"
+        ],
+        [
+          "O3",
+          "F1"
+        ],
+        [
+          "O4",
+          "F1"
+        ],
+        [
+          "O5",
+          "F2"
+        ],
+        [
+          "O6",
+          "F2"
+        ]
+      ],
+      "sha256": "a97277da86085f3d226ad9c9aa4a3a9a1104dde731c0ca042b270f7a842ef981",
+      "instance_digest": "a97277da86085f3d226ad9c9aa4a3a9a1104dde731c0ca042b270f7a842ef981"
+    },
+    {
+      "id": "aligned_train_03_round_robin_F1",
+      "path": "local_train/aligned_train_03_round_robin_F1.json",
+      "parent": "aligned_train_03",
+      "variant": "round_robin",
+      "factory": "F1",
+      "assignment": [
+        [
+          "O1",
+          "F1"
+        ],
+        [
+          "O2",
+          "F2"
+        ],
+        [
+          "O3",
+          "F3"
+        ],
+        [
+          "O4",
+          "F1"
+        ],
+        [
+          "O5",
+          "F2"
+        ],
+        [
+          "O6",
+          "F3"
+        ],
+        [
+          "O7",
+          "F1"
+        ]
+      ],
+      "sha256": "8e37ba0ff2ddd2f0db1702b6d93c6523d399083f31c2c1e82edd8a3da57d3441",
+      "instance_digest": "8e37ba0ff2ddd2f0db1702b6d93c6523d399083f31c2c1e82edd8a3da57d3441"
+    },
+    {
+      "id": "aligned_train_03_round_robin_F2",
+      "path": "local_train/aligned_train_03_round_robin_F2.json",
+      "parent": "aligned_train_03",
+      "variant": "round_robin",
+      "factory": "F2",
+      "assignment": [
+        [
+          "O1",
+          "F1"
+        ],
+        [
+          "O2",
+          "F2"
+        ],
+        [
+          "O3",
+          "F3"
+        ],
+        [
+          "O4",
+          "F1"
+        ],
+        [
+          "O5",
+          "F2"
+        ],
+        [
+          "O6",
+          "F3"
+        ],
+        [
+          "O7",
+          "F1"
+        ]
+      ],
+      "sha256": "f4fc2bee836a31c783d928d96dfcaee8f717be5fa54947c92bdd0596d7df6493",
+      "instance_digest": "f4fc2bee836a31c783d928d96dfcaee8f717be5fa54947c92bdd0596d7df6493"
+    },
+    {
+      "id": "aligned_train_03_round_robin_F3",
+      "path": "local_train/aligned_train_03_round_robin_F3.json",
+      "parent": "aligned_train_03",
+      "variant": "round_robin",
+      "factory": "F3",
+      "assignment": [
+        [
+          "O1",
+          "F1"
+        ],
+        [
+          "O2",
+          "F2"
+        ],
+        [
+          "O3",
+          "F3"
+        ],
+        [
+          "O4",
+          "F1"
+        ],
+        [
+          "O5",
+          "F2"
+        ],
+        [
+          "O6",
+          "F3"
+        ],
+        [
+          "O7",
+          "F1"
+        ]
+      ],
+      "sha256": "c6e582d4de06764aae6bbe8f1e4a834f0f6bebb8f14dc7a4db619342255bdefe",
+      "instance_digest": "c6e582d4de06764aae6bbe8f1e4a834f0f6bebb8f14dc7a4db619342255bdefe"
+    },
+    {
+      "id": "aligned_train_03_seeded_uniform_F1",
+      "path": "local_train/aligned_train_03_seeded_uniform_F1.json",
+      "parent": "aligned_train_03",
+      "variant": "seeded_uniform",
+      "factory": "F1",
+      "assignment": [
+        [
+          "O1",
+          "F2"
+        ],
+        [
+          "O2",
+          "F1"
+        ],
+        [
+          "O3",
+          "F1"
+        ],
+        [
+          "O4",
+          "F1"
+        ],
+        [
+          "O5",
+          "F3"
+        ],
+        [
+          "O6",
+          "F1"
+        ],
+        [
+          "O7",
+          "F3"
+        ]
+      ],
+      "sha256": "0a148b5590513160d98600cd7a3a55a1360d54b5b8c97868ec7265753e15db6f",
+      "instance_digest": "0a148b5590513160d98600cd7a3a55a1360d54b5b8c97868ec7265753e15db6f"
+    },
+    {
+      "id": "aligned_train_03_seeded_uniform_F2",
+      "path": "local_train/aligned_train_03_seeded_uniform_F2.json",
+      "parent": "aligned_train_03",
+      "variant": "seeded_uniform",
+      "factory": "F2",
+      "assignment": [
+        [
+          "O1",
+          "F2"
+        ],
+        [
+          "O2",
+          "F1"
+        ],
+        [
+          "O3",
+          "F1"
+        ],
+        [
+          "O4",
+          "F1"
+        ],
+        [
+          "O5",
+          "F3"
+        ],
+        [
+          "O6",
+          "F1"
+        ],
+        [
+          "O7",
+          "F3"
+        ]
+      ],
+      "sha256": "1b0e458e22b6766a7b2a14289286ebe20d5a7657b4824213b845f6ebc75f42f9",
+      "instance_digest": "1b0e458e22b6766a7b2a14289286ebe20d5a7657b4824213b845f6ebc75f42f9"
+    },
+    {
+      "id": "aligned_train_03_seeded_uniform_F3",
+      "path": "local_train/aligned_train_03_seeded_uniform_F3.json",
+      "parent": "aligned_train_03",
+      "variant": "seeded_uniform",
+      "factory": "F3",
+      "assignment": [
+        [
+          "O1",
+          "F2"
+        ],
+        [
+          "O2",
+          "F1"
+        ],
+        [
+          "O3",
+          "F1"
+        ],
+        [
+          "O4",
+          "F1"
+        ],
+        [
+          "O5",
+          "F3"
+        ],
+        [
+          "O6",
+          "F1"
+        ],
+        [
+          "O7",
+          "F3"
+        ]
+      ],
+      "sha256": "599ccc8e93c9e7aaaaeee52ac05839288f7b27065000247ef0bbe5a8b84d7aeb",
+      "instance_digest": "599ccc8e93c9e7aaaaeee52ac05839288f7b27065000247ef0bbe5a8b84d7aeb"
+    },
+    {
+      "id": "aligned_train_04_round_robin_F1",
+      "path": "local_train/aligned_train_04_round_robin_F1.json",
+      "parent": "aligned_train_04",
+      "variant": "round_robin",
+      "factory": "F1",
+      "assignment": [
+        [
+          "O1",
+          "F1"
+        ],
+        [
+          "O2",
+          "F2"
+        ],
+        [
+          "O3",
+          "F1"
+        ],
+        [
+          "O4",
+          "F2"
+        ],
+        [
+          "O5",
+          "F1"
+        ],
+        [
+          "O6",
+          "F2"
+        ],
+        [
+          "O7",
+          "F1"
+        ],
+        [
+          "O8",
+          "F2"
+        ]
+      ],
+      "sha256": "c04e9f5f263b7ef00bea0c3d7e43a2790dfdbb637e0756ed9ad3464c38262f7c",
+      "instance_digest": "c04e9f5f263b7ef00bea0c3d7e43a2790dfdbb637e0756ed9ad3464c38262f7c"
+    },
+    {
+      "id": "aligned_train_04_round_robin_F2",
+      "path": "local_train/aligned_train_04_round_robin_F2.json",
+      "parent": "aligned_train_04",
+      "variant": "round_robin",
+      "factory": "F2",
+      "assignment": [
+        [
+          "O1",
+          "F1"
+        ],
+        [
+          "O2",
+          "F2"
+        ],
+        [
+          "O3",
+          "F1"
+        ],
+        [
+          "O4",
+          "F2"
+        ],
+        [
+          "O5",
+          "F1"
+        ],
+        [
+          "O6",
+          "F2"
+        ],
+        [
+          "O7",
+          "F1"
+        ],
+        [
+          "O8",
+          "F2"
+        ]
+      ],
+      "sha256": "ec823e6817c1c092fa39b52b4fc9eb6fcb4a236ab9918838e9954dab49dcf07a",
+      "instance_digest": "ec823e6817c1c092fa39b52b4fc9eb6fcb4a236ab9918838e9954dab49dcf07a"
+    },
+    {
+      "id": "aligned_train_04_seeded_uniform_F1",
+      "path": "local_train/aligned_train_04_seeded_uniform_F1.json",
+      "parent": "aligned_train_04",
+      "variant": "seeded_uniform",
+      "factory": "F1",
+      "assignment": [
+        [
+          "O1",
+          "F2"
+        ],
+        [
+          "O2",
+          "F1"
+        ],
+        [
+          "O3",
+          "F1"
+        ],
+        [
+          "O4",
+          "F1"
+        ],
+        [
+          "O5",
+          "F2"
+        ],
+        [
+          "O6",
+          "F1"
+        ],
+        [
+          "O7",
+          "F1"
+        ],
+        [
+          "O8",
+          "F2"
+        ]
+      ],
+      "sha256": "03d2be6b53924054d234ec3284f96b3f21f00a0189498e0a20aa2b3d1b1bf076",
+      "instance_digest": "03d2be6b53924054d234ec3284f96b3f21f00a0189498e0a20aa2b3d1b1bf076"
+    },
+    {
+      "id": "aligned_train_04_seeded_uniform_F2",
+      "path": "local_train/aligned_train_04_seeded_uniform_F2.json",
+      "parent": "aligned_train_04",
+      "variant": "seeded_uniform",
+      "factory": "F2",
+      "assignment": [
+        [
+          "O1",
+          "F2"
+        ],
+        [
+          "O2",
+          "F1"
+        ],
+        [
+          "O3",
+          "F1"
+        ],
+        [
+          "O4",
+          "F1"
+        ],
+        [
+          "O5",
+          "F2"
+        ],
+        [
+          "O6",
+          "F1"
+        ],
+        [
+          "O7",
+          "F1"
+        ],
+        [
+          "O8",
+          "F2"
+        ]
+      ],
+      "sha256": "8ffb7b9822a4d6c3d8c1f8d8f74d6f728b6846c9bf87a4cc875b7d1210f6d590",
+      "instance_digest": "8ffb7b9822a4d6c3d8c1f8d8f74d6f728b6846c9bf87a4cc875b7d1210f6d590"
+    },
+    {
+      "id": "aligned_train_05_round_robin_F1",
+      "path": "local_train/aligned_train_05_round_robin_F1.json",
+      "parent": "aligned_train_05",
+      "variant": "round_robin",
+      "factory": "F1",
+      "assignment": [
+        [
+          "O1",
+          "F1"
+        ],
+        [
+          "O2",
+          "F2"
+        ],
+        [
+          "O3",
+          "F3"
+        ],
+        [
+          "O4",
+          "F1"
+        ],
+        [
+          "O5",
+          "F2"
+        ],
+        [
+          "O6",
+          "F3"
+        ],
+        [
+          "O7",
+          "F1"
+        ],
+        [
+          "O8",
+          "F2"
+        ],
+        [
+          "O9",
+          "F3"
+        ]
+      ],
+      "sha256": "dc26c22cf31ac6d61a1d29082f4608ad1d91dc34dbe602b371cc12655c9838da",
+      "instance_digest": "dc26c22cf31ac6d61a1d29082f4608ad1d91dc34dbe602b371cc12655c9838da"
+    },
+    {
+      "id": "aligned_train_05_round_robin_F2",
+      "path": "local_train/aligned_train_05_round_robin_F2.json",
+      "parent": "aligned_train_05",
+      "variant": "round_robin",
+      "factory": "F2",
+      "assignment": [
+        [
+          "O1",
+          "F1"
+        ],
+        [
+          "O2",
+          "F2"
+        ],
+        [
+          "O3",
+          "F3"
+        ],
+        [
+          "O4",
+          "F1"
+        ],
+        [
+          "O5",
+          "F2"
+        ],
+        [
+          "O6",
+          "F3"
+        ],
+        [
+          "O7",
+          "F1"
+        ],
+        [
+          "O8",
+          "F2"
+        ],
+        [
+          "O9",
+          "F3"
+        ]
+      ],
+      "sha256": "8ff3d9b8ae3cbd27b79e4d78ee6a69a0e054c5a76d821401c58bb1cf63de99e2",
+      "instance_digest": "8ff3d9b8ae3cbd27b79e4d78ee6a69a0e054c5a76d821401c58bb1cf63de99e2"
+    },
+    {
+      "id": "aligned_train_05_round_robin_F3",
+      "path": "local_train/aligned_train_05_round_robin_F3.json",
+      "parent": "aligned_train_05",
+      "variant": "round_robin",
+      "factory": "F3",
+      "assignment": [
+        [
+          "O1",
+          "F1"
+        ],
+        [
+          "O2",
+          "F2"
+        ],
+        [
+          "O3",
+          "F3"
+        ],
+        [
+          "O4",
+          "F1"
+        ],
+        [
+          "O5",
+          "F2"
+        ],
+        [
+          "O6",
+          "F3"
+        ],
+        [
+          "O7",
+          "F1"
+        ],
+        [
+          "O8",
+          "F2"
+        ],
+        [
+          "O9",
+          "F3"
+        ]
+      ],
+      "sha256": "3be4da4f8c6c88eefce6673accf15d7fb8d43b2a767cced948123bb8740292af",
+      "instance_digest": "3be4da4f8c6c88eefce6673accf15d7fb8d43b2a767cced948123bb8740292af"
+    },
+    {
+      "id": "aligned_train_05_seeded_uniform_F1",
+      "path": "local_train/aligned_train_05_seeded_uniform_F1.json",
+      "parent": "aligned_train_05",
+      "variant": "seeded_uniform",
+      "factory": "F1",
+      "assignment": [
+        [
+          "O1",
+          "F1"
+        ],
+        [
+          "O2",
+          "F1"
+        ],
+        [
+          "O3",
+          "F1"
+        ],
+        [
+          "O4",
+          "F2"
+        ],
+        [
+          "O5",
+          "F1"
+        ],
+        [
+          "O6",
+          "F3"
+        ],
+        [
+          "O7",
+          "F1"
+        ],
+        [
+          "O8",
+          "F1"
+        ],
+        [
+          "O9",
+          "F3"
+        ]
+      ],
+      "sha256": "ebd0d877e033919053a7aec4dfb4c7ef1be9a42dcefab732cfe648c70ac1ba78",
+      "instance_digest": "ebd0d877e033919053a7aec4dfb4c7ef1be9a42dcefab732cfe648c70ac1ba78"
+    },
+    {
+      "id": "aligned_train_05_seeded_uniform_F2",
+      "path": "local_train/aligned_train_05_seeded_uniform_F2.json",
+      "parent": "aligned_train_05",
+      "variant": "seeded_uniform",
+      "factory": "F2",
+      "assignment": [
+        [
+          "O1",
+          "F1"
+        ],
+        [
+          "O2",
+          "F1"
+        ],
+        [
+          "O3",
+          "F1"
+        ],
+        [
+          "O4",
+          "F2"
+        ],
+        [
+          "O5",
+          "F1"
+        ],
+        [
+          "O6",
+          "F3"
+        ],
+        [
+          "O7",
+          "F1"
+        ],
+        [
+          "O8",
+          "F1"
+        ],
+        [
+          "O9",
+          "F3"
+        ]
+      ],
+      "sha256": "8237907d742e2e63257d5a7b97da88451247c372b2da9158183fc526bc14013f",
+      "instance_digest": "8237907d742e2e63257d5a7b97da88451247c372b2da9158183fc526bc14013f"
+    },
+    {
+      "id": "aligned_train_05_seeded_uniform_F3",
+      "path": "local_train/aligned_train_05_seeded_uniform_F3.json",
+      "parent": "aligned_train_05",
+      "variant": "seeded_uniform",
+      "factory": "F3",
+      "assignment": [
+        [
+          "O1",
+          "F1"
+        ],
+        [
+          "O2",
+          "F1"
+        ],
+        [
+          "O3",
+          "F1"
+        ],
+        [
+          "O4",
+          "F2"
+        ],
+        [
+          "O5",
+          "F1"
+        ],
+        [
+          "O6",
+          "F3"
+        ],
+        [
+          "O7",
+          "F1"
+        ],
+        [
+          "O8",
+          "F1"
+        ],
+        [
+          "O9",
+          "F3"
+        ]
+      ],
+      "sha256": "8df4080217a56f6d2a91a4a5927db72365d9bb9ebf8b9e202e6efbb99058f42f",
+      "instance_digest": "8df4080217a56f6d2a91a4a5927db72365d9bb9ebf8b9e202e6efbb99058f42f"
+    },
+    {
+      "id": "aligned_train_06_round_robin_F1",
+      "path": "local_train/aligned_train_06_round_robin_F1.json",
+      "parent": "aligned_train_06",
+      "variant": "round_robin",
+      "factory": "F1",
+      "assignment": [
+        [
+          "O1",
+          "F1"
+        ],
+        [
+          "O2",
+          "F2"
+        ],
+        [
+          "O3",
+          "F1"
+        ],
+        [
+          "O4",
+          "F2"
+        ],
+        [
+          "O5",
+          "F1"
+        ],
+        [
+          "O6",
+          "F2"
+        ],
+        [
+          "O7",
+          "F1"
+        ],
+        [
+          "O8",
+          "F2"
+        ],
+        [
+          "O9",
+          "F1"
+        ],
+        [
+          "O10",
+          "F2"
+        ]
+      ],
+      "sha256": "bb6eecb6357e36de76eabdb586ec5c5e01e704f34e261a9043498126fe091a5a",
+      "instance_digest": "bb6eecb6357e36de76eabdb586ec5c5e01e704f34e261a9043498126fe091a5a"
+    },
+    {
+      "id": "aligned_train_06_round_robin_F2",
+      "path": "local_train/aligned_train_06_round_robin_F2.json",
+      "parent": "aligned_train_06",
+      "variant": "round_robin",
+      "factory": "F2",
+      "assignment": [
+        [
+          "O1",
+          "F1"
+        ],
+        [
+          "O2",
+          "F2"
+        ],
+        [
+          "O3",
+          "F1"
+        ],
+        [
+          "O4",
+          "F2"
+        ],
+        [
+          "O5",
+          "F1"
+        ],
+        [
+          "O6",
+          "F2"
+        ],
+        [
+          "O7",
+          "F1"
+        ],
+        [
+          "O8",
+          "F2"
+        ],
+        [
+          "O9",
+          "F1"
+        ],
+        [
+          "O10",
+          "F2"
+        ]
+      ],
+      "sha256": "cfc9f766c9018aada01603eb291f0f83d1914895e02042d5f7c134e293cd606c",
+      "instance_digest": "cfc9f766c9018aada01603eb291f0f83d1914895e02042d5f7c134e293cd606c"
+    },
+    {
+      "id": "aligned_train_06_seeded_uniform_F1",
+      "path": "local_train/aligned_train_06_seeded_uniform_F1.json",
+      "parent": "aligned_train_06",
+      "variant": "seeded_uniform",
+      "factory": "F1",
+      "assignment": [
+        [
+          "O1",
+          "F1"
+        ],
+        [
+          "O2",
+          "F2"
+        ],
+        [
+          "O3",
+          "F1"
+        ],
+        [
+          "O4",
+          "F2"
+        ],
+        [
+          "O5",
+          "F2"
+        ],
+        [
+          "O6",
+          "F1"
+        ],
+        [
+          "O7",
+          "F2"
+        ],
+        [
+          "O8",
+          "F2"
+        ],
+        [
+          "O9",
+          "F2"
+        ],
+        [
+          "O10",
+          "F2"
+        ]
+      ],
+      "sha256": "c3327217cb42b3f99ba2d1a8dd270c70a2ee370d15599e548faa679a5b265ad3",
+      "instance_digest": "c3327217cb42b3f99ba2d1a8dd270c70a2ee370d15599e548faa679a5b265ad3"
+    },
+    {
+      "id": "aligned_train_06_seeded_uniform_F2",
+      "path": "local_train/aligned_train_06_seeded_uniform_F2.json",
+      "parent": "aligned_train_06",
+      "variant": "seeded_uniform",
+      "factory": "F2",
+      "assignment": [
+        [
+          "O1",
+          "F1"
+        ],
+        [
+          "O2",
+          "F2"
+        ],
+        [
+          "O3",
+          "F1"
+        ],
+        [
+          "O4",
+          "F2"
+        ],
+        [
+          "O5",
+          "F2"
+        ],
+        [
+          "O6",
+          "F1"
+        ],
+        [
+          "O7",
+          "F2"
+        ],
+        [
+          "O8",
+          "F2"
+        ],
+        [
+          "O9",
+          "F2"
+        ],
+        [
+          "O10",
+          "F2"
+        ]
+      ],
+      "sha256": "8ea661fbb365f75c9a997145179042267af079f638e4ed316086b019d457c99b",
+      "instance_digest": "8ea661fbb365f75c9a997145179042267af079f638e4ed316086b019d457c99b"
+    },
+    {
+      "id": "aligned_train_07_round_robin_F1",
+      "path": "local_train/aligned_train_07_round_robin_F1.json",
+      "parent": "aligned_train_07",
+      "variant": "round_robin",
+      "factory": "F1",
+      "assignment": [
+        [
+          "O1",
+          "F1"
+        ],
+        [
+          "O2",
+          "F2"
+        ],
+        [
+          "O3",
+          "F3"
+        ],
+        [
+          "O4",
+          "F1"
+        ]
+      ],
+      "sha256": "1ba817e2543568c62bdd8f72b554cf37cd78c8827f313fdd06f878931d5a9bc5",
+      "instance_digest": "1ba817e2543568c62bdd8f72b554cf37cd78c8827f313fdd06f878931d5a9bc5"
+    },
+    {
+      "id": "aligned_train_07_round_robin_F2",
+      "path": "local_train/aligned_train_07_round_robin_F2.json",
+      "parent": "aligned_train_07",
+      "variant": "round_robin",
+      "factory": "F2",
+      "assignment": [
+        [
+          "O1",
+          "F1"
+        ],
+        [
+          "O2",
+          "F2"
+        ],
+        [
+          "O3",
+          "F3"
+        ],
+        [
+          "O4",
+          "F1"
+        ]
+      ],
+      "sha256": "029c2053dcc6da9f2687ea638ad5e69a09e3d46b388fecb00a47a386451569b9",
+      "instance_digest": "029c2053dcc6da9f2687ea638ad5e69a09e3d46b388fecb00a47a386451569b9"
+    },
+    {
+      "id": "aligned_train_07_round_robin_F3",
+      "path": "local_train/aligned_train_07_round_robin_F3.json",
+      "parent": "aligned_train_07",
+      "variant": "round_robin",
+      "factory": "F3",
+      "assignment": [
+        [
+          "O1",
+          "F1"
+        ],
+        [
+          "O2",
+          "F2"
+        ],
+        [
+          "O3",
+          "F3"
+        ],
+        [
+          "O4",
+          "F1"
+        ]
+      ],
+      "sha256": "6757e68bcb81ca7f44d69b36bb48ff584768b019b2bde7e2fbb581496efc206d",
+      "instance_digest": "6757e68bcb81ca7f44d69b36bb48ff584768b019b2bde7e2fbb581496efc206d"
+    },
+    {
+      "id": "aligned_train_07_seeded_uniform_F1",
+      "path": "local_train/aligned_train_07_seeded_uniform_F1.json",
+      "parent": "aligned_train_07",
+      "variant": "seeded_uniform",
+      "factory": "F1",
+      "assignment": [
+        [
+          "O1",
+          "F1"
+        ],
+        [
+          "O2",
+          "F1"
+        ],
+        [
+          "O3",
+          "F3"
+        ],
+        [
+          "O4",
+          "F1"
+        ]
+      ],
+      "sha256": "fad19d13665cef4ff7f298dedda2c84eae17a44e311079f527842cae073d6881",
+      "instance_digest": "fad19d13665cef4ff7f298dedda2c84eae17a44e311079f527842cae073d6881"
+    },
+    {
+      "id": "aligned_train_07_seeded_uniform_F3",
+      "path": "local_train/aligned_train_07_seeded_uniform_F3.json",
+      "parent": "aligned_train_07",
+      "variant": "seeded_uniform",
+      "factory": "F3",
+      "assignment": [
+        [
+          "O1",
+          "F1"
+        ],
+        [
+          "O2",
+          "F1"
+        ],
+        [
+          "O3",
+          "F3"
+        ],
+        [
+          "O4",
+          "F1"
+        ]
+      ],
+      "sha256": "4ad6cee47f5d1290d5f657b64bf34758ff533568dbb1474723ebfbb954502bb7",
+      "instance_digest": "4ad6cee47f5d1290d5f657b64bf34758ff533568dbb1474723ebfbb954502bb7"
+    },
+    {
+      "id": "aligned_train_08_round_robin_F1",
+      "path": "local_train/aligned_train_08_round_robin_F1.json",
+      "parent": "aligned_train_08",
+      "variant": "round_robin",
+      "factory": "F1",
+      "assignment": [
+        [
+          "O1",
+          "F1"
+        ],
+        [
+          "O2",
+          "F2"
+        ],
+        [
+          "O3",
+          "F1"
+        ],
+        [
+          "O4",
+          "F2"
+        ],
+        [
+          "O5",
+          "F1"
+        ]
+      ],
+      "sha256": "6b5adcb3af1e2af14f89ca6dff6e0e2c5e9a6e2bb912db44eeca31f85c0a08cc",
+      "instance_digest": "6b5adcb3af1e2af14f89ca6dff6e0e2c5e9a6e2bb912db44eeca31f85c0a08cc"
+    },
+    {
+      "id": "aligned_train_08_round_robin_F2",
+      "path": "local_train/aligned_train_08_round_robin_F2.json",
+      "parent": "aligned_train_08",
+      "variant": "round_robin",
+      "factory": "F2",
+      "assignment": [
+        [
+          "O1",
+          "F1"
+        ],
+        [
+          "O2",
+          "F2"
+        ],
+        [
+          "O3",
+          "F1"
+        ],
+        [
+          "O4",
+          "F2"
+        ],
+        [
+          "O5",
+          "F1"
+        ]
+      ],
+      "sha256": "2908e86f585bbb377c2e97a8b6dd95bb3e566ca27e8193f506873641116700d0",
+      "instance_digest": "2908e86f585bbb377c2e97a8b6dd95bb3e566ca27e8193f506873641116700d0"
+    },
+    {
+      "id": "aligned_train_08_seeded_uniform_F1",
+      "path": "local_train/aligned_train_08_seeded_uniform_F1.json",
+      "parent": "aligned_train_08",
+      "variant": "seeded_uniform",
+      "factory": "F1",
+      "assignment": [
+        [
+          "O1",
+          "F1"
+        ],
+        [
+          "O2",
+          "F2"
+        ],
+        [
+          "O3",
+          "F2"
+        ],
+        [
+          "O4",
+          "F1"
+        ],
+        [
+          "O5",
+          "F2"
+        ]
+      ],
+      "sha256": "3ba93e96c6072702e22a26774eae211b0193b3be54169600d1a566f985442586",
+      "instance_digest": "3ba93e96c6072702e22a26774eae211b0193b3be54169600d1a566f985442586"
+    },
+    {
+      "id": "aligned_train_08_seeded_uniform_F2",
+      "path": "local_train/aligned_train_08_seeded_uniform_F2.json",
+      "parent": "aligned_train_08",
+      "variant": "seeded_uniform",
+      "factory": "F2",
+      "assignment": [
+        [
+          "O1",
+          "F1"
+        ],
+        [
+          "O2",
+          "F2"
+        ],
+        [
+          "O3",
+          "F2"
+        ],
+        [
+          "O4",
+          "F1"
+        ],
+        [
+          "O5",
+          "F2"
+        ]
+      ],
+      "sha256": "1e07c8a2b38105e4c74d2a52bd35252bb5f3b9a5270b0d1aad2b23f5219ee1d9",
+      "instance_digest": "1e07c8a2b38105e4c74d2a52bd35252bb5f3b9a5270b0d1aad2b23f5219ee1d9"
+    },
+    {
+      "id": "aligned_train_09_round_robin_F1",
+      "path": "local_train/aligned_train_09_round_robin_F1.json",
+      "parent": "aligned_train_09",
+      "variant": "round_robin",
+      "factory": "F1",
+      "assignment": [
+        [
+          "O1",
+          "F1"
+        ],
+        [
+          "O2",
+          "F2"
+        ],
+        [
+          "O3",
+          "F3"
+        ],
+        [
+          "O4",
+          "F1"
+        ],
+        [
+          "O5",
+          "F2"
+        ],
+        [
+          "O6",
+          "F3"
+        ]
+      ],
+      "sha256": "47fd937f3e29f10a90962c2d0b863be1364f1ce4fece6143c749d1f5e245ad8f",
+      "instance_digest": "47fd937f3e29f10a90962c2d0b863be1364f1ce4fece6143c749d1f5e245ad8f"
+    },
+    {
+      "id": "aligned_train_09_round_robin_F2",
+      "path": "local_train/aligned_train_09_round_robin_F2.json",
+      "parent": "aligned_train_09",
+      "variant": "round_robin",
+      "factory": "F2",
+      "assignment": [
+        [
+          "O1",
+          "F1"
+        ],
+        [
+          "O2",
+          "F2"
+        ],
+        [
+          "O3",
+          "F3"
+        ],
+        [
+          "O4",
+          "F1"
+        ],
+        [
+          "O5",
+          "F2"
+        ],
+        [
+          "O6",
+          "F3"
+        ]
+      ],
+      "sha256": "d01d2e34476b791a056cfc02a14e908f1a30497ab2515f4b3c1ae16629bdc8e0",
+      "instance_digest": "d01d2e34476b791a056cfc02a14e908f1a30497ab2515f4b3c1ae16629bdc8e0"
+    },
+    {
+      "id": "aligned_train_09_round_robin_F3",
+      "path": "local_train/aligned_train_09_round_robin_F3.json",
+      "parent": "aligned_train_09",
+      "variant": "round_robin",
+      "factory": "F3",
+      "assignment": [
+        [
+          "O1",
+          "F1"
+        ],
+        [
+          "O2",
+          "F2"
+        ],
+        [
+          "O3",
+          "F3"
+        ],
+        [
+          "O4",
+          "F1"
+        ],
+        [
+          "O5",
+          "F2"
+        ],
+        [
+          "O6",
+          "F3"
+        ]
+      ],
+      "sha256": "b53a1ac5009c7f980d12908921b06f434e683ffdd75e4c8392fb90ad3c3b0a14",
+      "instance_digest": "b53a1ac5009c7f980d12908921b06f434e683ffdd75e4c8392fb90ad3c3b0a14"
+    },
+    {
+      "id": "aligned_train_09_seeded_uniform_F1",
+      "path": "local_train/aligned_train_09_seeded_uniform_F1.json",
+      "parent": "aligned_train_09",
+      "variant": "seeded_uniform",
+      "factory": "F1",
+      "assignment": [
+        [
+          "O1",
+          "F3"
+        ],
+        [
+          "O2",
+          "F2"
+        ],
+        [
+          "O3",
+          "F2"
+        ],
+        [
+          "O4",
+          "F2"
+        ],
+        [
+          "O5",
+          "F2"
+        ],
+        [
+          "O6",
+          "F1"
+        ]
+      ],
+      "sha256": "485a6d0bc804b55a9c3135294d66e08b7dedc0af1aa8c50abe957755daa5ab4c",
+      "instance_digest": "485a6d0bc804b55a9c3135294d66e08b7dedc0af1aa8c50abe957755daa5ab4c"
+    },
+    {
+      "id": "aligned_train_09_seeded_uniform_F2",
+      "path": "local_train/aligned_train_09_seeded_uniform_F2.json",
+      "parent": "aligned_train_09",
+      "variant": "seeded_uniform",
+      "factory": "F2",
+      "assignment": [
+        [
+          "O1",
+          "F3"
+        ],
+        [
+          "O2",
+          "F2"
+        ],
+        [
+          "O3",
+          "F2"
+        ],
+        [
+          "O4",
+          "F2"
+        ],
+        [
+          "O5",
+          "F2"
+        ],
+        [
+          "O6",
+          "F1"
+        ]
+      ],
+      "sha256": "d9196dc4ca91b15d5de6fade5f49e37fbf2865150365517993c37f4c1209f754",
+      "instance_digest": "d9196dc4ca91b15d5de6fade5f49e37fbf2865150365517993c37f4c1209f754"
+    },
+    {
+      "id": "aligned_train_09_seeded_uniform_F3",
+      "path": "local_train/aligned_train_09_seeded_uniform_F3.json",
+      "parent": "aligned_train_09",
+      "variant": "seeded_uniform",
+      "factory": "F3",
+      "assignment": [
+        [
+          "O1",
+          "F3"
+        ],
+        [
+          "O2",
+          "F2"
+        ],
+        [
+          "O3",
+          "F2"
+        ],
+        [
+          "O4",
+          "F2"
+        ],
+        [
+          "O5",
+          "F2"
+        ],
+        [
+          "O6",
+          "F1"
+        ]
+      ],
+      "sha256": "bb20863e0a652eef9dd71b4e87104b677fa77e9dbbbd579ca055c08bd8fe302e",
+      "instance_digest": "bb20863e0a652eef9dd71b4e87104b677fa77e9dbbbd579ca055c08bd8fe302e"
+    },
+    {
+      "id": "aligned_train_10_round_robin_F1",
+      "path": "local_train/aligned_train_10_round_robin_F1.json",
+      "parent": "aligned_train_10",
+      "variant": "round_robin",
+      "factory": "F1",
+      "assignment": [
+        [
+          "O1",
+          "F1"
+        ],
+        [
+          "O2",
+          "F2"
+        ],
+        [
+          "O3",
+          "F1"
+        ],
+        [
+          "O4",
+          "F2"
+        ],
+        [
+          "O5",
+          "F1"
+        ],
+        [
+          "O6",
+          "F2"
+        ],
+        [
+          "O7",
+          "F1"
+        ]
+      ],
+      "sha256": "78941dcc927a1c65fab8bf58e8589b736b634e7c37b8658ae2ac2c98fc7206ab",
+      "instance_digest": "78941dcc927a1c65fab8bf58e8589b736b634e7c37b8658ae2ac2c98fc7206ab"
+    },
+    {
+      "id": "aligned_train_10_round_robin_F2",
+      "path": "local_train/aligned_train_10_round_robin_F2.json",
+      "parent": "aligned_train_10",
+      "variant": "round_robin",
+      "factory": "F2",
+      "assignment": [
+        [
+          "O1",
+          "F1"
+        ],
+        [
+          "O2",
+          "F2"
+        ],
+        [
+          "O3",
+          "F1"
+        ],
+        [
+          "O4",
+          "F2"
+        ],
+        [
+          "O5",
+          "F1"
+        ],
+        [
+          "O6",
+          "F2"
+        ],
+        [
+          "O7",
+          "F1"
+        ]
+      ],
+      "sha256": "7a96d33d63cda9ba3262f1d6d333422f02e01f980d2425329f158c3289e7352e",
+      "instance_digest": "7a96d33d63cda9ba3262f1d6d333422f02e01f980d2425329f158c3289e7352e"
+    },
+    {
+      "id": "aligned_train_10_seeded_uniform_F1",
+      "path": "local_train/aligned_train_10_seeded_uniform_F1.json",
+      "parent": "aligned_train_10",
+      "variant": "seeded_uniform",
+      "factory": "F1",
+      "assignment": [
+        [
+          "O1",
+          "F1"
+        ],
+        [
+          "O2",
+          "F2"
+        ],
+        [
+          "O3",
+          "F1"
+        ],
+        [
+          "O4",
+          "F2"
+        ],
+        [
+          "O5",
+          "F1"
+        ],
+        [
+          "O6",
+          "F2"
+        ],
+        [
+          "O7",
+          "F2"
+        ]
+      ],
+      "sha256": "8a532d592de68067d606ae37239326d325239eef099b5080341d5c170bc15526",
+      "instance_digest": "8a532d592de68067d606ae37239326d325239eef099b5080341d5c170bc15526"
+    },
+    {
+      "id": "aligned_train_10_seeded_uniform_F2",
+      "path": "local_train/aligned_train_10_seeded_uniform_F2.json",
+      "parent": "aligned_train_10",
+      "variant": "seeded_uniform",
+      "factory": "F2",
+      "assignment": [
+        [
+          "O1",
+          "F1"
+        ],
+        [
+          "O2",
+          "F2"
+        ],
+        [
+          "O3",
+          "F1"
+        ],
+        [
+          "O4",
+          "F2"
+        ],
+        [
+          "O5",
+          "F1"
+        ],
+        [
+          "O6",
+          "F2"
+        ],
+        [
+          "O7",
+          "F2"
+        ]
+      ],
+      "sha256": "a8b653ea37a49e07b80ce180a9dbb97e3bdc6c0a6130817b3861aea35ad910a6",
+      "instance_digest": "a8b653ea37a49e07b80ce180a9dbb97e3bdc6c0a6130817b3861aea35ad910a6"
+    },
+    {
+      "id": "aligned_train_11_round_robin_F1",
+      "path": "local_train/aligned_train_11_round_robin_F1.json",
+      "parent": "aligned_train_11",
+      "variant": "round_robin",
+      "factory": "F1",
+      "assignment": [
+        [
+          "O1",
+          "F1"
+        ],
+        [
+          "O2",
+          "F2"
+        ],
+        [
+          "O3",
+          "F3"
+        ],
+        [
+          "O4",
+          "F1"
+        ],
+        [
+          "O5",
+          "F2"
+        ],
+        [
+          "O6",
+          "F3"
+        ],
+        [
+          "O7",
+          "F1"
+        ],
+        [
+          "O8",
+          "F2"
+        ]
+      ],
+      "sha256": "8b3663f5c57e4303e1ea49478ca6ffd8b17fcb8b38bf257cfa67db86fadf8b2a",
+      "instance_digest": "8b3663f5c57e4303e1ea49478ca6ffd8b17fcb8b38bf257cfa67db86fadf8b2a"
+    },
+    {
+      "id": "aligned_train_11_round_robin_F2",
+      "path": "local_train/aligned_train_11_round_robin_F2.json",
+      "parent": "aligned_train_11",
+      "variant": "round_robin",
+      "factory": "F2",
+      "assignment": [
+        [
+          "O1",
+          "F1"
+        ],
+        [
+          "O2",
+          "F2"
+        ],
+        [
+          "O3",
+          "F3"
+        ],
+        [
+          "O4",
+          "F1"
+        ],
+        [
+          "O5",
+          "F2"
+        ],
+        [
+          "O6",
+          "F3"
+        ],
+        [
+          "O7",
+          "F1"
+        ],
+        [
+          "O8",
+          "F2"
+        ]
+      ],
+      "sha256": "7d6ac47dd8619ddf317b41a3b397c441f9c1b78b8a67c44edd786503b178946f",
+      "instance_digest": "7d6ac47dd8619ddf317b41a3b397c441f9c1b78b8a67c44edd786503b178946f"
+    },
+    {
+      "id": "aligned_train_11_round_robin_F3",
+      "path": "local_train/aligned_train_11_round_robin_F3.json",
+      "parent": "aligned_train_11",
+      "variant": "round_robin",
+      "factory": "F3",
+      "assignment": [
+        [
+          "O1",
+          "F1"
+        ],
+        [
+          "O2",
+          "F2"
+        ],
+        [
+          "O3",
+          "F3"
+        ],
+        [
+          "O4",
+          "F1"
+        ],
+        [
+          "O5",
+          "F2"
+        ],
+        [
+          "O6",
+          "F3"
+        ],
+        [
+          "O7",
+          "F1"
+        ],
+        [
+          "O8",
+          "F2"
+        ]
+      ],
+      "sha256": "39dae839232b3aa0729aa10a15128cf157a611f2d7463c5cebcf97032aec5d82",
+      "instance_digest": "39dae839232b3aa0729aa10a15128cf157a611f2d7463c5cebcf97032aec5d82"
+    },
+    {
+      "id": "aligned_train_11_seeded_uniform_F1",
+      "path": "local_train/aligned_train_11_seeded_uniform_F1.json",
+      "parent": "aligned_train_11",
+      "variant": "seeded_uniform",
+      "factory": "F1",
+      "assignment": [
+        [
+          "O1",
+          "F1"
+        ],
+        [
+          "O2",
+          "F2"
+        ],
+        [
+          "O3",
+          "F1"
+        ],
+        [
+          "O4",
+          "F3"
+        ],
+        [
+          "O5",
+          "F3"
+        ],
+        [
+          "O6",
+          "F3"
+        ],
+        [
+          "O7",
+          "F2"
+        ],
+        [
+          "O8",
+          "F3"
+        ]
+      ],
+      "sha256": "c315be46b2eb8410893f6d06187087b39275a277620387181b89fda49b2561fd",
+      "instance_digest": "c315be46b2eb8410893f6d06187087b39275a277620387181b89fda49b2561fd"
+    },
+    {
+      "id": "aligned_train_11_seeded_uniform_F2",
+      "path": "local_train/aligned_train_11_seeded_uniform_F2.json",
+      "parent": "aligned_train_11",
+      "variant": "seeded_uniform",
+      "factory": "F2",
+      "assignment": [
+        [
+          "O1",
+          "F1"
+        ],
+        [
+          "O2",
+          "F2"
+        ],
+        [
+          "O3",
+          "F1"
+        ],
+        [
+          "O4",
+          "F3"
+        ],
+        [
+          "O5",
+          "F3"
+        ],
+        [
+          "O6",
+          "F3"
+        ],
+        [
+          "O7",
+          "F2"
+        ],
+        [
+          "O8",
+          "F3"
+        ]
+      ],
+      "sha256": "77827cb78238589844fbb24e828ac0de26e789645eb734f3bcc6e4309e45a8fd",
+      "instance_digest": "77827cb78238589844fbb24e828ac0de26e789645eb734f3bcc6e4309e45a8fd"
+    },
+    {
+      "id": "aligned_train_11_seeded_uniform_F3",
+      "path": "local_train/aligned_train_11_seeded_uniform_F3.json",
+      "parent": "aligned_train_11",
+      "variant": "seeded_uniform",
+      "factory": "F3",
+      "assignment": [
+        [
+          "O1",
+          "F1"
+        ],
+        [
+          "O2",
+          "F2"
+        ],
+        [
+          "O3",
+          "F1"
+        ],
+        [
+          "O4",
+          "F3"
+        ],
+        [
+          "O5",
+          "F3"
+        ],
+        [
+          "O6",
+          "F3"
+        ],
+        [
+          "O7",
+          "F2"
+        ],
+        [
+          "O8",
+          "F3"
+        ]
+      ],
+      "sha256": "8eee13c99aa68a1c0c57477d0ab6a4d292be381b33cfb49ed022957974cb1747",
+      "instance_digest": "8eee13c99aa68a1c0c57477d0ab6a4d292be381b33cfb49ed022957974cb1747"
+    }
+  ],
+  "tests": [
+    {
+      "id": "warm_test_00",
+      "path": "instances/warm_test_00.json",
+      "seed": 20267000,
+      "config": {
+        "orders": 4,
+        "stages_per_order": 3,
+        "topology": "chain",
+        "duration_range": [
+          2,
+          10
+        ],
+        "release_time": 0,
+        "qualification_probability": 0.75,
+        "conflict_probability": 0.3,
+        "mode_weights": {
+          "H": 1,
+          "R": 1,
+          "H/R": 1,
+          "H&R": 1
+        },
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 3,
+            "duration_multiplier": 2
+          }
+        ]
+      },
+      "sha256": "a918756801e8696a642c73866a1ec74873a87dee7c53c9ebf9b602588b821be1",
+      "content_digest": "fd6d188e141f9a2a1d57d56047fd8ea769b0a43b973bd5b527b0ee34c6567973",
+      "instance_digest": "a918756801e8696a642c73866a1ec74873a87dee7c53c9ebf9b602588b821be1",
+      "assignments": {
+        "round_robin": [
+          [
+            "O1",
+            "F1"
+          ],
+          [
+            "O2",
+            "F2"
+          ],
+          [
+            "O3",
+            "F1"
+          ],
+          [
+            "O4",
+            "F2"
+          ]
+        ],
+        "seeded_uniform": [
+          [
+            "O1",
+            "F2"
+          ],
+          [
+            "O2",
+            "F2"
+          ],
+          [
+            "O3",
+            "F2"
+          ],
+          [
+            "O4",
+            "F2"
+          ]
+        ],
+        "reverse_round_robin": [
+          [
+            "O1",
+            "F2"
+          ],
+          [
+            "O2",
+            "F1"
+          ],
+          [
+            "O3",
+            "F2"
+          ],
+          [
+            "O4",
+            "F1"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "warm_test_01",
+      "path": "instances/warm_test_01.json",
+      "seed": 20267001,
+      "config": {
+        "orders": 5,
+        "stages_per_order": 4,
+        "topology": "fork_join",
+        "duration_range": [
+          2,
+          10
+        ],
+        "release_time": 8,
+        "qualification_probability": 0.8,
+        "conflict_probability": 0.6,
+        "mode_weights": {
+          "H": 1,
+          "R": 1,
+          "H/R": 1,
+          "H&R": 2
+        },
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 3,
+            "duration_multiplier": 1
+          }
+        ]
+      },
+      "sha256": "a4334f6cadda76d8b888a34eef9535560ce7af63077c8fdd486256430a1cb2fe",
+      "content_digest": "01941b37f101d37e0cbe3af76a6ae7e6757ad4871409331c3838e3dec124fc87",
+      "instance_digest": "a4334f6cadda76d8b888a34eef9535560ce7af63077c8fdd486256430a1cb2fe",
+      "assignments": {
+        "round_robin": [
+          [
+            "O1",
+            "F1"
+          ],
+          [
+            "O2",
+            "F2"
+          ],
+          [
+            "O3",
+            "F3"
+          ],
+          [
+            "O4",
+            "F1"
+          ],
+          [
+            "O5",
+            "F2"
+          ]
+        ],
+        "seeded_uniform": [
+          [
+            "O1",
+            "F3"
+          ],
+          [
+            "O2",
+            "F2"
+          ],
+          [
+            "O3",
+            "F1"
+          ],
+          [
+            "O4",
+            "F3"
+          ],
+          [
+            "O5",
+            "F2"
+          ]
+        ],
+        "reverse_round_robin": [
+          [
+            "O1",
+            "F3"
+          ],
+          [
+            "O2",
+            "F2"
+          ],
+          [
+            "O3",
+            "F1"
+          ],
+          [
+            "O4",
+            "F3"
+          ],
+          [
+            "O5",
+            "F2"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "warm_test_02",
+      "path": "instances/warm_test_02.json",
+      "seed": 20267002,
+      "config": {
+        "orders": 6,
+        "stages_per_order": 5,
+        "topology": "random",
+        "duration_range": [
+          2,
+          10
+        ],
+        "release_time": 8,
+        "qualification_probability": 0.85,
+        "conflict_probability": 0.3,
+        "mode_weights": {
+          "H": 1,
+          "R": 1,
+          "H/R": 1,
+          "H&R": 3
+        },
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 3,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ]
+      },
+      "sha256": "ef26e196099697473adaafba555c2114cb4104227340cec966509d966de3cb64",
+      "content_digest": "314fd5d924fe45afbde197d19b3ecc133e49f47578baeb08bf43b1d3935a6118",
+      "instance_digest": "ef26e196099697473adaafba555c2114cb4104227340cec966509d966de3cb64",
+      "assignments": {
+        "round_robin": [
+          [
+            "O1",
+            "F1"
+          ],
+          [
+            "O2",
+            "F2"
+          ],
+          [
+            "O3",
+            "F1"
+          ],
+          [
+            "O4",
+            "F2"
+          ],
+          [
+            "O5",
+            "F1"
+          ],
+          [
+            "O6",
+            "F2"
+          ]
+        ],
+        "seeded_uniform": [
+          [
+            "O1",
+            "F1"
+          ],
+          [
+            "O2",
+            "F2"
+          ],
+          [
+            "O3",
+            "F2"
+          ],
+          [
+            "O4",
+            "F1"
+          ],
+          [
+            "O5",
+            "F1"
+          ],
+          [
+            "O6",
+            "F1"
+          ]
+        ],
+        "reverse_round_robin": [
+          [
+            "O1",
+            "F2"
+          ],
+          [
+            "O2",
+            "F1"
+          ],
+          [
+            "O3",
+            "F2"
+          ],
+          [
+            "O4",
+            "F1"
+          ],
+          [
+            "O5",
+            "F2"
+          ],
+          [
+            "O6",
+            "F1"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "warm_test_03",
+      "path": "instances/warm_test_03.json",
+      "seed": 20267003,
+      "config": {
+        "orders": 7,
+        "stages_per_order": 6,
+        "topology": "chain",
+        "duration_range": [
+          2,
+          10
+        ],
+        "release_time": 0,
+        "qualification_probability": 0.75,
+        "conflict_probability": 0.6,
+        "mode_weights": {
+          "H": 1,
+          "R": 1,
+          "H/R": 1,
+          "H&R": 1
+        },
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 3,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 1
+          }
+        ]
+      },
+      "sha256": "0e21981a6a507e34b825c0af1ea858beda8252d6fb7c48699c2860ac12d56a41",
+      "content_digest": "ff807ef5820d54d0c06a24d66c79e59749fc2fe1b3900a35b41b95633e5ae577",
+      "instance_digest": "0e21981a6a507e34b825c0af1ea858beda8252d6fb7c48699c2860ac12d56a41",
+      "assignments": {
+        "round_robin": [
+          [
+            "O1",
+            "F1"
+          ],
+          [
+            "O2",
+            "F2"
+          ],
+          [
+            "O3",
+            "F3"
+          ],
+          [
+            "O4",
+            "F1"
+          ],
+          [
+            "O5",
+            "F2"
+          ],
+          [
+            "O6",
+            "F3"
+          ],
+          [
+            "O7",
+            "F1"
+          ]
+        ],
+        "seeded_uniform": [
+          [
+            "O1",
+            "F3"
+          ],
+          [
+            "O2",
+            "F1"
+          ],
+          [
+            "O3",
+            "F3"
+          ],
+          [
+            "O4",
+            "F2"
+          ],
+          [
+            "O5",
+            "F1"
+          ],
+          [
+            "O6",
+            "F3"
+          ],
+          [
+            "O7",
+            "F3"
+          ]
+        ],
+        "reverse_round_robin": [
+          [
+            "O1",
+            "F3"
+          ],
+          [
+            "O2",
+            "F2"
+          ],
+          [
+            "O3",
+            "F1"
+          ],
+          [
+            "O4",
+            "F3"
+          ],
+          [
+            "O5",
+            "F2"
+          ],
+          [
+            "O6",
+            "F1"
+          ],
+          [
+            "O7",
+            "F3"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "warm_test_04",
+      "path": "instances/warm_test_04.json",
+      "seed": 20267004,
+      "config": {
+        "orders": 8,
+        "stages_per_order": 3,
+        "topology": "fork_join",
+        "duration_range": [
+          2,
+          10
+        ],
+        "release_time": 8,
+        "qualification_probability": 0.8,
+        "conflict_probability": 0.3,
+        "mode_weights": {
+          "H": 1,
+          "R": 1,
+          "H/R": 1,
+          "H&R": 2
+        },
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          }
+        ]
+      },
+      "sha256": "9902d2ca2ce69c45e9d6e76fef5184c5bf1001056f82f2370fa45476f206810a",
+      "content_digest": "27f4d64ef8fae3a427db6f1a5be2f29169fc8b3dafef1f7b64ef91c276d98605",
+      "instance_digest": "9902d2ca2ce69c45e9d6e76fef5184c5bf1001056f82f2370fa45476f206810a",
+      "assignments": {
+        "round_robin": [
+          [
+            "O1",
+            "F1"
+          ],
+          [
+            "O2",
+            "F2"
+          ],
+          [
+            "O3",
+            "F1"
+          ],
+          [
+            "O4",
+            "F2"
+          ],
+          [
+            "O5",
+            "F1"
+          ],
+          [
+            "O6",
+            "F2"
+          ],
+          [
+            "O7",
+            "F1"
+          ],
+          [
+            "O8",
+            "F2"
+          ]
+        ],
+        "seeded_uniform": [
+          [
+            "O1",
+            "F2"
+          ],
+          [
+            "O2",
+            "F2"
+          ],
+          [
+            "O3",
+            "F1"
+          ],
+          [
+            "O4",
+            "F2"
+          ],
+          [
+            "O5",
+            "F1"
+          ],
+          [
+            "O6",
+            "F1"
+          ],
+          [
+            "O7",
+            "F2"
+          ],
+          [
+            "O8",
+            "F2"
+          ]
+        ],
+        "reverse_round_robin": [
+          [
+            "O1",
+            "F2"
+          ],
+          [
+            "O2",
+            "F1"
+          ],
+          [
+            "O3",
+            "F2"
+          ],
+          [
+            "O4",
+            "F1"
+          ],
+          [
+            "O5",
+            "F2"
+          ],
+          [
+            "O6",
+            "F1"
+          ],
+          [
+            "O7",
+            "F2"
+          ],
+          [
+            "O8",
+            "F1"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "warm_test_05",
+      "path": "instances/warm_test_05.json",
+      "seed": 20267005,
+      "config": {
+        "orders": 9,
+        "stages_per_order": 4,
+        "topology": "random",
+        "duration_range": [
+          2,
+          10
+        ],
+        "release_time": 8,
+        "qualification_probability": 0.85,
+        "conflict_probability": 0.6,
+        "mode_weights": {
+          "H": 1,
+          "R": 1,
+          "H/R": 1,
+          "H&R": 3
+        },
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 3,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 1
+          }
+        ]
+      },
+      "sha256": "d514c4cc9ceab97ea739e2041b723850a9cb87d1f96204dca25e258cf467452c",
+      "content_digest": "b32074206c8c82e33fb581d96639271babd24c3817a4a4a1375deb0f32c51225",
+      "instance_digest": "d514c4cc9ceab97ea739e2041b723850a9cb87d1f96204dca25e258cf467452c",
+      "assignments": {
+        "round_robin": [
+          [
+            "O1",
+            "F1"
+          ],
+          [
+            "O2",
+            "F2"
+          ],
+          [
+            "O3",
+            "F3"
+          ],
+          [
+            "O4",
+            "F1"
+          ],
+          [
+            "O5",
+            "F2"
+          ],
+          [
+            "O6",
+            "F3"
+          ],
+          [
+            "O7",
+            "F1"
+          ],
+          [
+            "O8",
+            "F2"
+          ],
+          [
+            "O9",
+            "F3"
+          ]
+        ],
+        "seeded_uniform": [
+          [
+            "O1",
+            "F3"
+          ],
+          [
+            "O2",
+            "F3"
+          ],
+          [
+            "O3",
+            "F2"
+          ],
+          [
+            "O4",
+            "F2"
+          ],
+          [
+            "O5",
+            "F2"
+          ],
+          [
+            "O6",
+            "F1"
+          ],
+          [
+            "O7",
+            "F3"
+          ],
+          [
+            "O8",
+            "F1"
+          ],
+          [
+            "O9",
+            "F2"
+          ]
+        ],
+        "reverse_round_robin": [
+          [
+            "O1",
+            "F3"
+          ],
+          [
+            "O2",
+            "F2"
+          ],
+          [
+            "O3",
+            "F1"
+          ],
+          [
+            "O4",
+            "F3"
+          ],
+          [
+            "O5",
+            "F2"
+          ],
+          [
+            "O6",
+            "F1"
+          ],
+          [
+            "O7",
+            "F3"
+          ],
+          [
+            "O8",
+            "F2"
+          ],
+          [
+            "O9",
+            "F1"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "warm_test_06",
+      "path": "instances/warm_test_06.json",
+      "seed": 20267006,
+      "config": {
+        "orders": 10,
+        "stages_per_order": 5,
+        "topology": "chain",
+        "duration_range": [
+          2,
+          10
+        ],
+        "release_time": 0,
+        "qualification_probability": 0.75,
+        "conflict_probability": 0.3,
+        "mode_weights": {
+          "H": 1,
+          "R": 1,
+          "H/R": 1,
+          "H&R": 1
+        },
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 3,
+            "duration_multiplier": 2
+          }
+        ]
+      },
+      "sha256": "a32ed0958429291986977ad813d6856db2a1b21e8bc035ff40ee15c81d542f80",
+      "content_digest": "2a939f4ce8baa56ee769fa263f35f86f4013baada354275492098e9af960a81a",
+      "instance_digest": "a32ed0958429291986977ad813d6856db2a1b21e8bc035ff40ee15c81d542f80",
+      "assignments": {
+        "round_robin": [
+          [
+            "O1",
+            "F1"
+          ],
+          [
+            "O2",
+            "F2"
+          ],
+          [
+            "O3",
+            "F1"
+          ],
+          [
+            "O4",
+            "F2"
+          ],
+          [
+            "O5",
+            "F1"
+          ],
+          [
+            "O6",
+            "F2"
+          ],
+          [
+            "O7",
+            "F1"
+          ],
+          [
+            "O8",
+            "F2"
+          ],
+          [
+            "O9",
+            "F1"
+          ],
+          [
+            "O10",
+            "F2"
+          ]
+        ],
+        "seeded_uniform": [
+          [
+            "O1",
+            "F1"
+          ],
+          [
+            "O2",
+            "F2"
+          ],
+          [
+            "O3",
+            "F2"
+          ],
+          [
+            "O4",
+            "F1"
+          ],
+          [
+            "O5",
+            "F1"
+          ],
+          [
+            "O6",
+            "F2"
+          ],
+          [
+            "O7",
+            "F2"
+          ],
+          [
+            "O8",
+            "F2"
+          ],
+          [
+            "O9",
+            "F1"
+          ],
+          [
+            "O10",
+            "F2"
+          ]
+        ],
+        "reverse_round_robin": [
+          [
+            "O1",
+            "F2"
+          ],
+          [
+            "O2",
+            "F1"
+          ],
+          [
+            "O3",
+            "F2"
+          ],
+          [
+            "O4",
+            "F1"
+          ],
+          [
+            "O5",
+            "F2"
+          ],
+          [
+            "O6",
+            "F1"
+          ],
+          [
+            "O7",
+            "F2"
+          ],
+          [
+            "O8",
+            "F1"
+          ],
+          [
+            "O9",
+            "F2"
+          ],
+          [
+            "O10",
+            "F1"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "warm_test_07",
+      "path": "instances/warm_test_07.json",
+      "seed": 20267007,
+      "config": {
+        "orders": 4,
+        "stages_per_order": 6,
+        "topology": "fork_join",
+        "duration_range": [
+          2,
+          10
+        ],
+        "release_time": 8,
+        "qualification_probability": 0.8,
+        "conflict_probability": 0.6,
+        "mode_weights": {
+          "H": 1,
+          "R": 1,
+          "H/R": 1,
+          "H&R": 2
+        },
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 3,
+            "duration_multiplier": 1
+          }
+        ]
+      },
+      "sha256": "d719de1e978843f0ec0bb0e49278cfa666033bf493bae4d4d0741c23fc6f7694",
+      "content_digest": "463e076c36d3cdf008fa8b3fd3351a29ed7946a09ea931e758077b2b0a61f95a",
+      "instance_digest": "d719de1e978843f0ec0bb0e49278cfa666033bf493bae4d4d0741c23fc6f7694",
+      "assignments": {
+        "round_robin": [
+          [
+            "O1",
+            "F1"
+          ],
+          [
+            "O2",
+            "F2"
+          ],
+          [
+            "O3",
+            "F3"
+          ],
+          [
+            "O4",
+            "F1"
+          ]
+        ],
+        "seeded_uniform": [
+          [
+            "O1",
+            "F1"
+          ],
+          [
+            "O2",
+            "F1"
+          ],
+          [
+            "O3",
+            "F3"
+          ],
+          [
+            "O4",
+            "F1"
+          ]
+        ],
+        "reverse_round_robin": [
+          [
+            "O1",
+            "F3"
+          ],
+          [
+            "O2",
+            "F2"
+          ],
+          [
+            "O3",
+            "F1"
+          ],
+          [
+            "O4",
+            "F3"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "warm_test_08",
+      "path": "instances/warm_test_08.json",
+      "seed": 20267008,
+      "config": {
+        "orders": 5,
+        "stages_per_order": 3,
+        "topology": "random",
+        "duration_range": [
+          2,
+          10
+        ],
+        "release_time": 8,
+        "qualification_probability": 0.85,
+        "conflict_probability": 0.3,
+        "mode_weights": {
+          "H": 1,
+          "R": 1,
+          "H/R": 1,
+          "H&R": 3
+        },
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 3,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ]
+      },
+      "sha256": "7640c6453d88b4de7a4baad47ba7dc59ebc09af74e705103283dac25527cd2fc",
+      "content_digest": "5722926e4f39b5815eff52eaefd1d339f0a5145411e99ed39f9ab17027f5d371",
+      "instance_digest": "7640c6453d88b4de7a4baad47ba7dc59ebc09af74e705103283dac25527cd2fc",
+      "assignments": {
+        "round_robin": [
+          [
+            "O1",
+            "F1"
+          ],
+          [
+            "O2",
+            "F2"
+          ],
+          [
+            "O3",
+            "F1"
+          ],
+          [
+            "O4",
+            "F2"
+          ],
+          [
+            "O5",
+            "F1"
+          ]
+        ],
+        "seeded_uniform": [
+          [
+            "O1",
+            "F1"
+          ],
+          [
+            "O2",
+            "F2"
+          ],
+          [
+            "O3",
+            "F1"
+          ],
+          [
+            "O4",
+            "F2"
+          ],
+          [
+            "O5",
+            "F2"
+          ]
+        ],
+        "reverse_round_robin": [
+          [
+            "O1",
+            "F2"
+          ],
+          [
+            "O2",
+            "F1"
+          ],
+          [
+            "O3",
+            "F2"
+          ],
+          [
+            "O4",
+            "F1"
+          ],
+          [
+            "O5",
+            "F2"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "warm_test_09",
+      "path": "instances/warm_test_09.json",
+      "seed": 20267009,
+      "config": {
+        "orders": 6,
+        "stages_per_order": 4,
+        "topology": "chain",
+        "duration_range": [
+          2,
+          10
+        ],
+        "release_time": 0,
+        "qualification_probability": 0.75,
+        "conflict_probability": 0.6,
+        "mode_weights": {
+          "H": 1,
+          "R": 1,
+          "H/R": 1,
+          "H&R": 1
+        },
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 3,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 1
+          }
+        ]
+      },
+      "sha256": "4aa30b21b746997ea01f9ac3b17d88f5baa2ff9e5cf8d744638e4d71bf60f254",
+      "content_digest": "b555010b63db3c25875dc215f3eacd6d641409620718cd7fb6586a1fb7a68806",
+      "instance_digest": "4aa30b21b746997ea01f9ac3b17d88f5baa2ff9e5cf8d744638e4d71bf60f254",
+      "assignments": {
+        "round_robin": [
+          [
+            "O1",
+            "F1"
+          ],
+          [
+            "O2",
+            "F2"
+          ],
+          [
+            "O3",
+            "F3"
+          ],
+          [
+            "O4",
+            "F1"
+          ],
+          [
+            "O5",
+            "F2"
+          ],
+          [
+            "O6",
+            "F3"
+          ]
+        ],
+        "seeded_uniform": [
+          [
+            "O1",
+            "F2"
+          ],
+          [
+            "O2",
+            "F2"
+          ],
+          [
+            "O3",
+            "F2"
+          ],
+          [
+            "O4",
+            "F1"
+          ],
+          [
+            "O5",
+            "F2"
+          ],
+          [
+            "O6",
+            "F3"
+          ]
+        ],
+        "reverse_round_robin": [
+          [
+            "O1",
+            "F3"
+          ],
+          [
+            "O2",
+            "F2"
+          ],
+          [
+            "O3",
+            "F1"
+          ],
+          [
+            "O4",
+            "F3"
+          ],
+          [
+            "O5",
+            "F2"
+          ],
+          [
+            "O6",
+            "F1"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "warm_test_10",
+      "path": "instances/warm_test_10.json",
+      "seed": 20267010,
+      "config": {
+        "orders": 7,
+        "stages_per_order": 5,
+        "topology": "fork_join",
+        "duration_range": [
+          2,
+          10
+        ],
+        "release_time": 8,
+        "qualification_probability": 0.8,
+        "conflict_probability": 0.3,
+        "mode_weights": {
+          "H": 1,
+          "R": 1,
+          "H/R": 1,
+          "H&R": 2
+        },
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          }
+        ]
+      },
+      "sha256": "d9188a54fb01adf8ad8f154477ed3b9b651a1f0f4a0079c214ce118b33aadc50",
+      "content_digest": "e32ba3c1998c6fc3e0d44d244dc73d2927ad729cd26d332cdf11cf4634d1cdbd",
+      "instance_digest": "d9188a54fb01adf8ad8f154477ed3b9b651a1f0f4a0079c214ce118b33aadc50",
+      "assignments": {
+        "round_robin": [
+          [
+            "O1",
+            "F1"
+          ],
+          [
+            "O2",
+            "F2"
+          ],
+          [
+            "O3",
+            "F1"
+          ],
+          [
+            "O4",
+            "F2"
+          ],
+          [
+            "O5",
+            "F1"
+          ],
+          [
+            "O6",
+            "F2"
+          ],
+          [
+            "O7",
+            "F1"
+          ]
+        ],
+        "seeded_uniform": [
+          [
+            "O1",
+            "F1"
+          ],
+          [
+            "O2",
+            "F2"
+          ],
+          [
+            "O3",
+            "F1"
+          ],
+          [
+            "O4",
+            "F2"
+          ],
+          [
+            "O5",
+            "F2"
+          ],
+          [
+            "O6",
+            "F2"
+          ],
+          [
+            "O7",
+            "F2"
+          ]
+        ],
+        "reverse_round_robin": [
+          [
+            "O1",
+            "F2"
+          ],
+          [
+            "O2",
+            "F1"
+          ],
+          [
+            "O3",
+            "F2"
+          ],
+          [
+            "O4",
+            "F1"
+          ],
+          [
+            "O5",
+            "F2"
+          ],
+          [
+            "O6",
+            "F1"
+          ],
+          [
+            "O7",
+            "F2"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "warm_test_11",
+      "path": "instances/warm_test_11.json",
+      "seed": 20267011,
+      "config": {
+        "orders": 8,
+        "stages_per_order": 6,
+        "topology": "random",
+        "duration_range": [
+          2,
+          10
+        ],
+        "release_time": 8,
+        "qualification_probability": 0.85,
+        "conflict_probability": 0.6,
+        "mode_weights": {
+          "H": 1,
+          "R": 1,
+          "H/R": 1,
+          "H&R": 3
+        },
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 3,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 1
+          }
+        ]
+      },
+      "sha256": "be07b3f7b9a2e8e16fa2c025e4899a7257ccaf9787db49207797142bfc69f734",
+      "content_digest": "839fe4eeea6b3406c2c775128c5201539d5eba567809be71a76e8f55c5b2b5b1",
+      "instance_digest": "be07b3f7b9a2e8e16fa2c025e4899a7257ccaf9787db49207797142bfc69f734",
+      "assignments": {
+        "round_robin": [
+          [
+            "O1",
+            "F1"
+          ],
+          [
+            "O2",
+            "F2"
+          ],
+          [
+            "O3",
+            "F3"
+          ],
+          [
+            "O4",
+            "F1"
+          ],
+          [
+            "O5",
+            "F2"
+          ],
+          [
+            "O6",
+            "F3"
+          ],
+          [
+            "O7",
+            "F1"
+          ],
+          [
+            "O8",
+            "F2"
+          ]
+        ],
+        "seeded_uniform": [
+          [
+            "O1",
+            "F1"
+          ],
+          [
+            "O2",
+            "F2"
+          ],
+          [
+            "O3",
+            "F1"
+          ],
+          [
+            "O4",
+            "F3"
+          ],
+          [
+            "O5",
+            "F3"
+          ],
+          [
+            "O6",
+            "F3"
+          ],
+          [
+            "O7",
+            "F2"
+          ],
+          [
+            "O8",
+            "F1"
+          ]
+        ],
+        "reverse_round_robin": [
+          [
+            "O1",
+            "F3"
+          ],
+          [
+            "O2",
+            "F2"
+          ],
+          [
+            "O3",
+            "F1"
+          ],
+          [
+            "O4",
+            "F3"
+          ],
+          [
+            "O5",
+            "F2"
+          ],
+          [
+            "O6",
+            "F1"
+          ],
+          [
+            "O7",
+            "F3"
+          ],
+          [
+            "O8",
+            "F2"
+          ]
+        ]
+      }
+    }
+  ],
+  "historical_protected": {
+    "reports/P4_C04_F0_RP3/aggregate.json": "b0f1e3b69321c641716cf945cdd81210cc65a39c233870a7c42e6e9cbd2720c1",
+    "reports/P4_C04_F0_RP3/all_degradations.json": "f9e5cbc4ca855eeb8f71f9390b33f58e931722d9d2b746a15974105c750d5ca6",
+    "reports/P4_C04_F0_RP3/Cmax_comparison.png": "b82f9e9136dff9683e1a4486a314299f3ac8c00156a56b85e517d60403185c2b",
+    "reports/P4_C04_F0_RP3/Cmax_comparison.svg": "68c71e32e04ca427ed99da38f7aa8eca4b110a5ca12dcc0c95ece4202f5d10f3",
+    "reports/P4_C04_F0_RP3/data_manifest.json": "76fdbbb6cf76eb38baf928fd42f6218433b15fbac684a5bce19992f0b01c0bba",
+    "reports/P4_C04_F0_RP3/environment.json": "79f695e050c6037637c7131281faa3ca25702c2efb9822a95719dd8104125b78",
+    "reports/P4_C04_F0_RP3/evaluation_audit.json": "16ba6c877d5b82bda7e285e914fd29c6e2d01bdfc8efb02e4c68c3f7bcf40a8c",
+    "reports/P4_C04_F0_RP3/evaluation_plan.json": "52f8a57fac5d98c7f7ca9ae1c4d8d7c3200b631d703be1ba92d3a19437ea9fe9",
+    "reports/P4_C04_F0_RP3/fixed_comparison.csv": "0497df6a0beeb30aaf9fbfc891c5c4c874274139ba0a02ddd3bfa1c7f67ab0d5",
+    "reports/P4_C04_F0_RP3/fixed_comparison.json": "493e94ef8204519fd9ebf5011f961392b7c1ef227bbf5b1606f0c184b8dca313",
+    "reports/P4_C04_F0_RP3/fixed_executions.jsonl.gz": "0550e5d446b4ae710bd540ff0c6fd27e24d25d2db73dbfdd0ae9d387e6c387d6",
+    "reports/P4_C04_F0_RP3/fixed_factory_records.csv": "85adc944ff32c9fabaaa4ab1b10e23ce2f4259bb3ed6ee1fb36d95898506de64",
+    "reports/P4_C04_F0_RP3/fixed_mechanism_summary.json": "1bcc55616d75c9feba7136ad34038c9b83dde2ca12eec64c066b4d55c68ffe72",
+    "reports/P4_C04_F0_RP3/fixed_stage_records.csv": "5736f30f7bff3d30b04b1a68ceb2922bcb395be37d48ff4f39b4ad87b518dae8",
+    "reports/P4_C04_F0_RP3/fixed_summary.json": "3acb7ed8e5640ef089cd70aa241dba4cb2ea7ef78178e4a9d724ccf7821eae49",
+    "reports/P4_C04_F0_RP3/gap_decomposition.json": "0f1aadb947ec6acdc091cd77d30b0b1e8c787f5bce33783de58712b619d207d9",
+    "reports/P4_C04_F0_RP3/gap_summary.json": "88ef656fb84edbffb2e6652ebaa76506dbf3809f8167392bebed70441e0456b0",
+    "reports/P4_C04_F0_RP3/historical_comparison.json": "cffec854dc1c6c96bc3eb29ecbcc09fcca49231bf8d7cd8812c5c088ce05c623",
+    "reports/P4_C04_F0_RP3/historical_same_bank.jsonl.gz": "62df0c5d83fc6f0b1196e3ae16b225b087c467a5424afcf487d71de4dca7dcc9",
+    "reports/P4_C04_F0_RP3/initialization_and_freeze.json": "4dc98084b3815ed1740302681896a7f67e8dc3bcc84da6d81ddab32652fe461a",
+    "reports/P4_C04_F0_RP3/job_wall_times.json": "02eb711ea4de0629105a7bde86d55b2601375519abf6825990d82fbba6eb6add",
+    "reports/P4_C04_F0_RP3/manifest.json": "5b92874931f3c650217515231c1fb8c9e5bbfc22f8b1b731850563edabcdc21a",
+    "reports/P4_C04_F0_RP3/per_case.csv": "f7baa3b2dcf94937f6b00e533e3d48d4c468fb8a4f80f70f2db9c9395541d53e",
+    "reports/P4_C04_F0_RP3/per_case.json": "6b09e5d4fd049892ab7c389052c0a5528d472b139bf2d3b16289080296744bd3",
+    "reports/P4_C04_F0_RP3/per_seed.csv": "d959b6efee100c86d679334de1aa512feae4f14be8f94b90e8119da5f31919c3",
+    "reports/P4_C04_F0_RP3/per_seed.json": "5ebd1f235f1d01769e9e488c64d13c0c971c8fbb40e9326c2feb365a28f197c7",
+    "reports/P4_C04_F0_RP3/primary_factory_records.csv": "55a973317ef28fbe6d87bfb0798f8fa98f69268e578fa7e3396dafae7e3e8d19",
+    "reports/P4_C04_F0_RP3/primary_stage_records.csv": "1a711bddb101ec3583511819a5d85d5c6b43f33bcd14fc67cd480facd8e89d64",
+    "reports/P4_C04_F0_RP3/protocol.json": "38d1ec90d2a2deabb1adcee39175e6dc54c3ac9dd4a0824ddca5b4cd33f66986",
+    "reports/P4_C04_F0_RP3/pytest.txt": "af865b013da6de35da4738046c030ae4807ea22d27c457258a7ae239d67c1e0f",
+    "reports/P4_C04_F0_RP3/schedule_audit.json": "fbd914765b253fe32f4d810a35222f1bb9750db44990e663771670067d734171",
+    "reports/P4_C04_F0_RP3/selection_complete.json": "130db03a43f2be9451ee37e90ef4bafd6c6087d73e3c017a4bbf4dc9e59e544a",
+    "reports/P4_C04_F0_RP3/source_freeze.json": "e79aae943558f0c75057a8ca596b1f77f5af003d27e4f0a0dfa890040f19042a",
+    "reports/P4_C04_F0_RP3/stage_diagnostics.json": "a74ca04959047bfb52df58caddcbdb9ee903c3f2c9c5d1c3e926edf68dddf440",
+    "reports/P4_C04_F0_RP3/strata.csv": "7e5c48e1226c7982ba617ea0b21aa3239bf64596b27509b74f8c77277220e33e",
+    "reports/P4_C04_F0_RP3/strata.json": "e98dfc73745b3517b19b83ea64e734883f223ec3a40b1c440d2d882fd59939f6",
+    "reports/P4_C04_F0_RP3/test_all_checkpoints.csv": "045ba215e71155988bec8b022117bbaa0647d3982c58658218874db787885743",
+    "reports/P4_C04_F0_RP3/test_all_checkpoints.json": "4f332460947be21583fdf98ae51972669e3d3df2a3b4b812c18e3bf9c26b3a79",
+    "reports/P4_C04_F0_RP3/test_runs.jsonl.gz": "6475b76a46a65c2ef04a75f68eba845fb2cd9e1df8cc789148dc6151e080d279",
+    "reports/P4_C04_F0_RP3/training_budget.csv": "40a6215996f2e87ec006c9f739126416965127388f6b61c24f96abb419561633",
+    "reports/P4_C04_F0_RP3/training_budget.json": "d8c67dfc1ee96f090d02bd6ccdb9d79d079e23c75295d4aa7e29cc96f0bcefc7",
+    "reports/P4_C04_F0_RP3/training_curves.json": "0b9a408fd90e67af174b3f1a25e57f26fa847d3bd250c4ced38604e33a901081",
+    "reports/P4_C04_F0_RP3/training_curves.png": "78b07e52c2103031b16e98b3c62b8f5396dd472b1d0b996e9218854b2875c1b5",
+    "reports/P4_C04_F0_RP3/training_curves.svg": "670f73a5180082f35e9a31eb32e41dc762146e5b7fa46058e8bd76c03e6d11fd",
+    "reports/P4_C04_F0_RP3/validation_curves.json": "449946126b9a92630c976be8fb9acd6230ad852042e37f9294bb382d555f015f",
+    "reports/P4_C04_F0_RP3/validation_curves.png": "ebbab56c7da3912754ece6e1cfb9ebe48f669d65f45d912c6c605ef2d5b1054d",
+    "reports/P4_C04_F0_RP3/validation_curves.svg": "f97c929719f507ef9b945dafe8db194419c309b8d0013443c403079cb4c1025b",
+    "reports/P4_C04_F0_RP3/同域训练与公平性验证报告.md": "ba12498885a2f738813708c7eae7c0ed5b08ad79f4a43e3883288672b85781dc",
+    "reports/P4_C04_F0_RP3/d3qn_seed_20262111/complete.json": "e3e3bf00bb1a1fa43e92fb73725efdf0d7ae8bc3a3f1d478c104517d1cea0623",
+    "reports/P4_C04_F0_RP3/d3qn_seed_20262111/progress.json": "6eee8df777512283201de80217e7d0249bc8106c88bdc65af234b705e146c85f",
+    "reports/P4_C04_F0_RP3/d3qn_seed_20262112/complete.json": "dad8bfb3e3ef7ece4a247bc8ff46993440ac486512ec8caeff8f18d604a0ae6c",
+    "reports/P4_C04_F0_RP3/d3qn_seed_20262112/progress.json": "6eee8df777512283201de80217e7d0249bc8106c88bdc65af234b705e146c85f",
+    "reports/P4_C04_F0_RP3/d3qn_seed_20262113/complete.json": "edff625f1a542fc9770e7af31c49252893098918b5818e25deaa4ed72eea4a45",
+    "reports/P4_C04_F0_RP3/d3qn_seed_20262113/progress.json": "6eee8df777512283201de80217e7d0249bc8106c88bdc65af234b705e146c85f",
+    "reports/P4_C04_F0_RP3/instances/aligned_test_00.json": "584a3f597224d736d1c7ca9c2e645a1957659a329c70b70a3a35d16cf01b31ec",
+    "reports/P4_C04_F0_RP3/instances/aligned_test_01.json": "e8d13088bdb60fca27a0938bf0a381931c8ef04bb79e21780ec95ae5a50adf70",
+    "reports/P4_C04_F0_RP3/instances/aligned_test_02.json": "e577da87830d1effc9fd12a5b9e8645e40c8903f5f5c75e25983cc98eb791404",
+    "reports/P4_C04_F0_RP3/instances/aligned_test_03.json": "105346455788bdcefb51fb53bcd895219d51bd42f3157c61378378a2ea30576e",
+    "reports/P4_C04_F0_RP3/instances/aligned_test_04.json": "c1cec1520805eb95100542740a800e72c00525f7be02ab4dbed2a22e33a0b6ca",
+    "reports/P4_C04_F0_RP3/instances/aligned_test_05.json": "5cfd70c6834c222cca2810943e0696b733fc51cadde84ecdd913cd6742817785",
+    "reports/P4_C04_F0_RP3/instances/aligned_test_06.json": "9b1aaaa4f1442180cf4c64b1743bfe3e9dc442cabd36d8e7a56e5b5bb2348fcf",
+    "reports/P4_C04_F0_RP3/instances/aligned_test_07.json": "e48fc8e10a3b172a42c3d3b810e6f10c5a6f6506025f3d5d9e89a506fb5b157a",
+    "reports/P4_C04_F0_RP3/instances/aligned_test_08.json": "9f960d0a4d521f0f078ffa136fa06edef827fe58117d949a27d075ccd38cb1a9",
+    "reports/P4_C04_F0_RP3/instances/aligned_train_00.json": "16760e9ffe28836530dacf00d4030ad20ac19c7433d124b7bf7e5de54d2779c7",
+    "reports/P4_C04_F0_RP3/instances/aligned_train_01.json": "0ef451c53829e06b1b12ca3f7373ebda25d301ec4c509d21b6a296b5c5b41afc",
+    "reports/P4_C04_F0_RP3/instances/aligned_train_02.json": "07189349c989b6e51abc6ddf137338a15fffbcc415926e566cf04b2cc560af6c",
+    "reports/P4_C04_F0_RP3/instances/aligned_train_03.json": "c95fb85410743ca90d6e8840ff153f151553c353cfb5da0cac2ee7c980b7938b",
+    "reports/P4_C04_F0_RP3/instances/aligned_train_04.json": "05d834835443e08239c4db5ebc315a73ad8d236d5a4330416eeaef979a462895",
+    "reports/P4_C04_F0_RP3/instances/aligned_train_05.json": "e9fcb862cb17258fa016dddc3c98d17d24e4049e041a84831eba9033b1cca893",
+    "reports/P4_C04_F0_RP3/instances/aligned_train_06.json": "b7cfb2a3c8a1815f6845a08ae99a562318bdb2dd4c61e3ad1d8dbd47d557efc7",
+    "reports/P4_C04_F0_RP3/instances/aligned_train_07.json": "af47c28b6fe7d363861d6ea3aa78ed320814f24579503e9d831cb09588ef7969",
+    "reports/P4_C04_F0_RP3/instances/aligned_train_08.json": "ca559e07bcf140a362a0ff825c9e80df3a3a50ce8137e2adf6f1e8e98ee5832a",
+    "reports/P4_C04_F0_RP3/instances/aligned_train_09.json": "42dafff1b002bc718058418b3779f020e92e0b1c3fccca6dfcd0a501e5f0f22f",
+    "reports/P4_C04_F0_RP3/instances/aligned_train_10.json": "924b6288d49300550d4659970c437c6db53ea95535170e76039d73ea19bad271",
+    "reports/P4_C04_F0_RP3/instances/aligned_train_11.json": "5d7bd86b301000006360dce101199d7d2d88b45a6563ed52aae8f47d08200da2",
+    "reports/P4_C04_F0_RP3/instances/aligned_validation_00.json": "cc000d23320b715c56ea5bd5379487c8ddca2619cdecab63725efc56a2553eee",
+    "reports/P4_C04_F0_RP3/instances/aligned_validation_01.json": "be12c9613328b0fe07e511e40d3ac2f92f84cd09070b54b07b805c8b3f37d08a",
+    "reports/P4_C04_F0_RP3/instances/aligned_validation_02.json": "34dd96d4a18a15512c007de70a567868e1d1b8147ceafcbd3550a253cc8d3979",
+    "reports/P4_C04_F0_RP3/instances/aligned_validation_03.json": "0d47678136cf43041a068bc3ab2abb5822c566e44a355174cc33dcb57955e6e1",
+    "reports/P4_C04_F0_RP3/instances/aligned_validation_04.json": "3b3ee4227a107eb72ae67083807dd1c0f3eb0e70e2bb930654e0b3e6710827e8",
+    "reports/P4_C04_F0_RP3/instances/aligned_validation_05.json": "bd628ffc07ed3aaf9c832996068842a8dde6d62442d25e045842e9b4aeaf9e36",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_00_round_robin_F1.json": "133560b0542cd241c878e8cde26cf3c37336ff5abe8938c93b224e046f9ba6f2",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_00_round_robin_F2.json": "433c5ecc65ae8120b52e7a6bf0f495d77691df43a25f48b5ba3a971697c7081a",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_00_seeded_uniform_F1.json": "6ab1f58e09a86bd00b47b2831c5a149e56fe5d41f6f0a5c41ec222250f7f884f",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_00_seeded_uniform_F2.json": "bd1bb967456c9523085f378b5ec6a7e349966776842dbdab302ff63f170ba333",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_01_round_robin_F1.json": "bda5eaa7d4593b919a60aa0b526e8084b1aaaed2fe7bc90e2c2e922e00aac3ca",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_01_round_robin_F2.json": "331f0309229f64a6b620a90a667712a92d0657597e6be0b85d06dc9fe8c2d7fe",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_01_round_robin_F3.json": "63bf0b502c8cf40171cbfb77ddce360dc1a453a6f593d6ecc8f50f97eaea70d1",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_01_seeded_uniform_F2.json": "d6a478e01b3531a69461a6cf2ce16e579ee1a7fae8a93f10fcf9da562aa39c5d",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_01_seeded_uniform_F3.json": "d9624c19594a0ea01b97cda63a5db1a041824f225d52484a760e0e358fd02192",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_02_round_robin_F1.json": "b968a6886482960bd16401ac46a4d3934e2de340050f009d8ba8261ec4f65ed5",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_02_round_robin_F2.json": "75b8b30ce0c835c5332a29321d6faf8e9a43df6d4b16e9c8bb1f9f36b6cc7199",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_02_seeded_uniform_F1.json": "3c6ff179d268c33e68b86cafe49230e4c719a10a089955b7aee9d15ad753c68e",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_02_seeded_uniform_F2.json": "a97277da86085f3d226ad9c9aa4a3a9a1104dde731c0ca042b270f7a842ef981",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_03_round_robin_F1.json": "8e37ba0ff2ddd2f0db1702b6d93c6523d399083f31c2c1e82edd8a3da57d3441",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_03_round_robin_F2.json": "f4fc2bee836a31c783d928d96dfcaee8f717be5fa54947c92bdd0596d7df6493",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_03_round_robin_F3.json": "c6e582d4de06764aae6bbe8f1e4a834f0f6bebb8f14dc7a4db619342255bdefe",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_03_seeded_uniform_F1.json": "0a148b5590513160d98600cd7a3a55a1360d54b5b8c97868ec7265753e15db6f",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_03_seeded_uniform_F2.json": "1b0e458e22b6766a7b2a14289286ebe20d5a7657b4824213b845f6ebc75f42f9",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_03_seeded_uniform_F3.json": "599ccc8e93c9e7aaaaeee52ac05839288f7b27065000247ef0bbe5a8b84d7aeb",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_04_round_robin_F1.json": "c04e9f5f263b7ef00bea0c3d7e43a2790dfdbb637e0756ed9ad3464c38262f7c",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_04_round_robin_F2.json": "ec823e6817c1c092fa39b52b4fc9eb6fcb4a236ab9918838e9954dab49dcf07a",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_04_seeded_uniform_F1.json": "03d2be6b53924054d234ec3284f96b3f21f00a0189498e0a20aa2b3d1b1bf076",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_04_seeded_uniform_F2.json": "8ffb7b9822a4d6c3d8c1f8d8f74d6f728b6846c9bf87a4cc875b7d1210f6d590",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_05_round_robin_F1.json": "dc26c22cf31ac6d61a1d29082f4608ad1d91dc34dbe602b371cc12655c9838da",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_05_round_robin_F2.json": "8ff3d9b8ae3cbd27b79e4d78ee6a69a0e054c5a76d821401c58bb1cf63de99e2",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_05_round_robin_F3.json": "3be4da4f8c6c88eefce6673accf15d7fb8d43b2a767cced948123bb8740292af",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_05_seeded_uniform_F1.json": "ebd0d877e033919053a7aec4dfb4c7ef1be9a42dcefab732cfe648c70ac1ba78",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_05_seeded_uniform_F2.json": "8237907d742e2e63257d5a7b97da88451247c372b2da9158183fc526bc14013f",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_05_seeded_uniform_F3.json": "8df4080217a56f6d2a91a4a5927db72365d9bb9ebf8b9e202e6efbb99058f42f",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_06_round_robin_F1.json": "bb6eecb6357e36de76eabdb586ec5c5e01e704f34e261a9043498126fe091a5a",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_06_round_robin_F2.json": "cfc9f766c9018aada01603eb291f0f83d1914895e02042d5f7c134e293cd606c",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_06_seeded_uniform_F1.json": "c3327217cb42b3f99ba2d1a8dd270c70a2ee370d15599e548faa679a5b265ad3",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_06_seeded_uniform_F2.json": "8ea661fbb365f75c9a997145179042267af079f638e4ed316086b019d457c99b",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_07_round_robin_F1.json": "1ba817e2543568c62bdd8f72b554cf37cd78c8827f313fdd06f878931d5a9bc5",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_07_round_robin_F2.json": "029c2053dcc6da9f2687ea638ad5e69a09e3d46b388fecb00a47a386451569b9",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_07_round_robin_F3.json": "6757e68bcb81ca7f44d69b36bb48ff584768b019b2bde7e2fbb581496efc206d",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_07_seeded_uniform_F1.json": "fad19d13665cef4ff7f298dedda2c84eae17a44e311079f527842cae073d6881",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_07_seeded_uniform_F3.json": "4ad6cee47f5d1290d5f657b64bf34758ff533568dbb1474723ebfbb954502bb7",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_08_round_robin_F1.json": "6b5adcb3af1e2af14f89ca6dff6e0e2c5e9a6e2bb912db44eeca31f85c0a08cc",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_08_round_robin_F2.json": "2908e86f585bbb377c2e97a8b6dd95bb3e566ca27e8193f506873641116700d0",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_08_seeded_uniform_F1.json": "3ba93e96c6072702e22a26774eae211b0193b3be54169600d1a566f985442586",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_08_seeded_uniform_F2.json": "1e07c8a2b38105e4c74d2a52bd35252bb5f3b9a5270b0d1aad2b23f5219ee1d9",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_09_round_robin_F1.json": "47fd937f3e29f10a90962c2d0b863be1364f1ce4fece6143c749d1f5e245ad8f",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_09_round_robin_F2.json": "d01d2e34476b791a056cfc02a14e908f1a30497ab2515f4b3c1ae16629bdc8e0",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_09_round_robin_F3.json": "b53a1ac5009c7f980d12908921b06f434e683ffdd75e4c8392fb90ad3c3b0a14",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_09_seeded_uniform_F1.json": "485a6d0bc804b55a9c3135294d66e08b7dedc0af1aa8c50abe957755daa5ab4c",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_09_seeded_uniform_F2.json": "d9196dc4ca91b15d5de6fade5f49e37fbf2865150365517993c37f4c1209f754",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_09_seeded_uniform_F3.json": "bb20863e0a652eef9dd71b4e87104b677fa77e9dbbbd579ca055c08bd8fe302e",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_10_round_robin_F1.json": "78941dcc927a1c65fab8bf58e8589b736b634e7c37b8658ae2ac2c98fc7206ab",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_10_round_robin_F2.json": "7a96d33d63cda9ba3262f1d6d333422f02e01f980d2425329f158c3289e7352e",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_10_seeded_uniform_F1.json": "8a532d592de68067d606ae37239326d325239eef099b5080341d5c170bc15526",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_10_seeded_uniform_F2.json": "a8b653ea37a49e07b80ce180a9dbb97e3bdc6c0a6130817b3861aea35ad910a6",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_11_round_robin_F1.json": "8b3663f5c57e4303e1ea49478ca6ffd8b17fcb8b38bf257cfa67db86fadf8b2a",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_11_round_robin_F2.json": "7d6ac47dd8619ddf317b41a3b397c441f9c1b78b8a67c44edd786503b178946f",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_11_round_robin_F3.json": "39dae839232b3aa0729aa10a15128cf157a611f2d7463c5cebcf97032aec5d82",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_11_seeded_uniform_F1.json": "c315be46b2eb8410893f6d06187087b39275a277620387181b89fda49b2561fd",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_11_seeded_uniform_F2.json": "77827cb78238589844fbb24e828ac0de26e789645eb734f3bcc6e4309e45a8fd",
+    "reports/P4_C04_F0_RP3/local_train/aligned_train_11_seeded_uniform_F3.json": "8eee13c99aa68a1c0c57477d0ab6a4d292be381b33cfb49ed022957974cb1747",
+    "reports/P4_C04_F0_RP3/orchestration/d3qn_queue.log": "217fa8820456c53518b68c6ad6a522d53e23cf0b92b8b148b052c497a9b6455a",
+    "reports/P4_C04_F0_RP3/orchestration/proposed_queue.log": "e41340ab0d382b3ab768f45e99390525df11eae81245997b4d936312b36edf14",
+    "reports/P4_C04_F0_RP3/orchestration/rp3_d3qn_13.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "reports/P4_C04_F0_RP3/orchestration/rp3_d3qn_13.log": "fbb765c133f6ca4b0aa42231dd19f80321fa537269cd7e666e54ddc4adee4931",
+    "reports/P4_C04_F0_RP3/orchestration/rp3_evaluate.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "reports/P4_C04_F0_RP3/orchestration/rp3_evaluate.log": "09164dc939a31faa79d5c1fdf58a8aadee12535f5c8ac5f16bd1a256e6d84a2c",
+    "reports/P4_C04_F0_RP3/orchestration/rp3_pilot.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "reports/P4_C04_F0_RP3/orchestration/rp3_pilot.log": "0aaf97bc440c03de89eb65446dfaae7d5dad9d7165a1abb38b85d6fa3d84e46a",
+    "reports/P4_C04_F0_RP3/orchestration/rp3_proposed_12.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "reports/P4_C04_F0_RP3/orchestration/rp3_proposed_12.log": "c75fd9ddc21adf1c14a8eef3311ef70d9d4ca83b86b5a4ccdbd9114abc972977",
+    "reports/P4_C04_F0_RP3/orchestration/rp3_proposed_13.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "reports/P4_C04_F0_RP3/orchestration/rp3_proposed_13.log": "3a2edf4c8af1661fcbdf73a8444ebf54b625f5c8d83e9bd287eec01ff31612ab",
+    "reports/P4_C04_F0_RP3/orchestration/rp3_report.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "reports/P4_C04_F0_RP3/orchestration/rp3_report.log": "2fd7911fc8572a82d014ef58625e139ef7e4179a25d7a919e9df01a99db739fd",
+    "reports/P4_C04_F0_RP3/orchestration/rp3_static_tests.txt": "eba525c56a1ae901d99d14cac437ac6aa13ab62b02f2ff97cb68448b1c3db726",
+    "reports/P4_C04_F0_RP3/pilot_d3qn/complete.json": "8614dc0b214057cc80d2b7c1fc0d521985d95f25028c4b4960838b4af4f5e04f",
+    "reports/P4_C04_F0_RP3/pilot_d3qn/progress.json": "ab85e5a710ee254aac568deeecb65bbeabf52f7326187221c31af0ab45595fe4",
+    "reports/P4_C04_F0_RP3/pilot_proposed/complete.json": "5f4940a8419b6470002b848d4479e4d278ef042fe9c761a365532928491497ae",
+    "reports/P4_C04_F0_RP3/pilot_proposed/progress.json": "ab85e5a710ee254aac568deeecb65bbeabf52f7326187221c31af0ab45595fe4",
+    "reports/P4_C04_F0_RP3/proposed_seed_20262111/complete.json": "46e9a0a6acf27ac02ba5633efc1385537d7c79ef12b417df3d033d8714f177ef",
+    "reports/P4_C04_F0_RP3/proposed_seed_20262111/progress.json": "6eee8df777512283201de80217e7d0249bc8106c88bdc65af234b705e146c85f",
+    "reports/P4_C04_F0_RP3/proposed_seed_20262112/complete.json": "b0c3e1e7f60a8ad3c789e7d0af1df78c891788adca82f557a134e0e9acd41a3d",
+    "reports/P4_C04_F0_RP3/proposed_seed_20262112/progress.json": "6eee8df777512283201de80217e7d0249bc8106c88bdc65af234b705e146c85f",
+    "reports/P4_C04_F0_RP3/proposed_seed_20262113/complete.json": "bccbfca02b98aae1de390601b4e959c4ebe79c0ea5f7ef765095ab468ba74351",
+    "reports/P4_C04_F0_RP3/proposed_seed_20262113/progress.json": "6eee8df777512283201de80217e7d0249bc8106c88bdc65af234b705e146c85f",
+    "reports/P4_C04_F0_RP3/d3qn_seed_20262111/lower/audit.json": "3fbab645d6adbc2ac4fbe21596b5da77a9212bdadee6054ac847b99ced67246f",
+    "reports/P4_C04_F0_RP3/d3qn_seed_20262111/lower/best.pt": "dcdf80410e8f823a59a6ba0e5b3caf3f9c2457e055c95e34002da4e8ec1f1b90",
+    "reports/P4_C04_F0_RP3/d3qn_seed_20262111/lower/episodes.jsonl.gz": "8f971761064db508786ee15a0d960820f9ea8024dfc95ab26c75f025d86cb27f",
+    "reports/P4_C04_F0_RP3/d3qn_seed_20262111/lower/final.pt": "48056de4af9f80018eeab86b4c180b6e8bdf17c4f9076de8e97ec3d8d6566ab7",
+    "reports/P4_C04_F0_RP3/d3qn_seed_20262111/lower/initial.pt": "576b585f736e7376b4358d3bf81e53fdd19ac469a91e4a141b21d9b166d874ce",
+    "reports/P4_C04_F0_RP3/d3qn_seed_20262111/lower/validation.jsonl.gz": "6c7201c40b37bce0395831211c5f9b44f5d170e4bcbe9849b675b7400d76e908",
+    "reports/P4_C04_F0_RP3/d3qn_seed_20262111/upper/audit.json": "cd5fb39c8c911c3946bca80d518092eddeffeea49ebc3f214a95701d8bd0b4e5",
+    "reports/P4_C04_F0_RP3/d3qn_seed_20262111/upper/best.pt": "d59ac079ca5b0d2fe11cccd3c9f3264ea4d378136d8a715a0dd6304830231415",
+    "reports/P4_C04_F0_RP3/d3qn_seed_20262111/upper/episodes.jsonl.gz": "5919f009c5a03ed8407ea9f54046deaa999c992b53c7447ea7c024f357492db3",
+    "reports/P4_C04_F0_RP3/d3qn_seed_20262111/upper/final.pt": "d59ac079ca5b0d2fe11cccd3c9f3264ea4d378136d8a715a0dd6304830231415",
+    "reports/P4_C04_F0_RP3/d3qn_seed_20262111/upper/initial.pt": "ea8f6aceaa8b2971c576b00bba6c0db1d4f6aac896326bfe5e3f9892a38c1211",
+    "reports/P4_C04_F0_RP3/d3qn_seed_20262111/upper/validation.jsonl.gz": "afd638ff91ea16d48928fd9c6d21c94810d0bde24e694f8bc94faa0aef944fc0",
+    "reports/P4_C04_F0_RP3/d3qn_seed_20262112/lower/audit.json": "665256673742afd8222e61af000b6433cc64e408e6a8daa61306788ad969573f",
+    "reports/P4_C04_F0_RP3/d3qn_seed_20262112/lower/best.pt": "a0e6557bbf25a3b75f431d8575327cd412a3255211b39eaceff263ff55d413f6",
+    "reports/P4_C04_F0_RP3/d3qn_seed_20262112/lower/episodes.jsonl.gz": "8954d2dd5ea6abc374298fec9b335e0f1f062d1e63793f437fd64666d1bca853",
+    "reports/P4_C04_F0_RP3/d3qn_seed_20262112/lower/final.pt": "99678d0534a6ac81b55de1a36501b6184be6c7b3260c00654f7bc28c6d4d8201",
+    "reports/P4_C04_F0_RP3/d3qn_seed_20262112/lower/initial.pt": "5972c49ed12bd3ad13566adff387f70b371af27bf7dd19c0f196d664926e1b07",
+    "reports/P4_C04_F0_RP3/d3qn_seed_20262112/lower/validation.jsonl.gz": "28bddf6f855c9835e108ed31eab3354885faf1cf3f93b5f03b19ab4e4db3e4b0",
+    "reports/P4_C04_F0_RP3/d3qn_seed_20262112/upper/audit.json": "ee74674e16aff4d6fd55ec6c7887f40b20227f1c6d05aa46ac0d82ab9feb4f98",
+    "reports/P4_C04_F0_RP3/d3qn_seed_20262112/upper/best.pt": "1231b5e6620c68505c7692b9d0d6b69cdafd49de2b98522aeaff2916e7241ada",
+    "reports/P4_C04_F0_RP3/d3qn_seed_20262112/upper/episodes.jsonl.gz": "0ad4222d1020216cf88267960dc2871e805aa8bdd67ae0058c754e8ca24b274a",
+    "reports/P4_C04_F0_RP3/d3qn_seed_20262112/upper/final.pt": "b278cd297e560793e1ff73e4acdc1866bbeda0822cc4ea8ba071ed5622c20f51",
+    "reports/P4_C04_F0_RP3/d3qn_seed_20262112/upper/initial.pt": "6153358f54180f181197b3af7f9feaae19fb57ac1de8da418329992dc067e3eb",
+    "reports/P4_C04_F0_RP3/d3qn_seed_20262112/upper/validation.jsonl.gz": "48c41174f2198fd264fae19907b396666830e400dbd9ee83a20a801da14a6922",
+    "reports/P4_C04_F0_RP3/d3qn_seed_20262113/lower/audit.json": "0745f6352a5b70a0d0bcb96cb1eab325f4e1905fe207143c30cb299bbe15d822",
+    "reports/P4_C04_F0_RP3/d3qn_seed_20262113/lower/best.pt": "1e288aee63fd7800e9df952047067970e16a08aa4f3aafb8bc73f59b4209f936",
+    "reports/P4_C04_F0_RP3/d3qn_seed_20262113/lower/episodes.jsonl.gz": "2367b6e8f14a69b396de7651077fc0104f36fe84f844518e44833c64fc5fbba8",
+    "reports/P4_C04_F0_RP3/d3qn_seed_20262113/lower/final.pt": "1e288aee63fd7800e9df952047067970e16a08aa4f3aafb8bc73f59b4209f936",
+    "reports/P4_C04_F0_RP3/d3qn_seed_20262113/lower/initial.pt": "34075f529535b6e53ad01080e96073a147d60ff99d2a63d060479a14d3721f48",
+    "reports/P4_C04_F0_RP3/d3qn_seed_20262113/lower/validation.jsonl.gz": "7730afa993e6ab4789b46d3201fc4f998718adea081425348925f23bde9ce547",
+    "reports/P4_C04_F0_RP3/d3qn_seed_20262113/upper/audit.json": "5b85d81d266115c0c40f4ddb239de9f4f0e2763b074707b65604b0925a6a32ba",
+    "reports/P4_C04_F0_RP3/d3qn_seed_20262113/upper/best.pt": "7312b6d7f81c7b0bc304749866a00240d2770337aa96f4e1c402fe1f82cab243",
+    "reports/P4_C04_F0_RP3/d3qn_seed_20262113/upper/episodes.jsonl.gz": "51823922bd7af3b8e92114a61c144ae6cbc430072d9ff1bd873058958494e941",
+    "reports/P4_C04_F0_RP3/d3qn_seed_20262113/upper/final.pt": "7312b6d7f81c7b0bc304749866a00240d2770337aa96f4e1c402fe1f82cab243",
+    "reports/P4_C04_F0_RP3/d3qn_seed_20262113/upper/initial.pt": "e84fc978396b263aa4707e7c623ba49c433763b77ea8d3236698483924404c42",
+    "reports/P4_C04_F0_RP3/d3qn_seed_20262113/upper/validation.jsonl.gz": "478062de74a0e25d7506937de947e25e4467a867446e2aaf461c8ca75fb891ca",
+    "reports/P4_C04_F0_RP3/pilot_d3qn/lower/audit.json": "be5d509e27a5311325c724d1b75bb325017d80e94d1012b8cdc074df61cec0d5",
+    "reports/P4_C04_F0_RP3/pilot_d3qn/lower/best.pt": "f1bd87b36ddc9a7bc0d6d88e2b262abdbadb6c9d6fb8037d902087617d3fe463",
+    "reports/P4_C04_F0_RP3/pilot_d3qn/lower/episodes.jsonl.gz": "9b1695320d0ae8b02e41b372d956664d1b7138fdcea9bd20d1753c6a2ee82ea2",
+    "reports/P4_C04_F0_RP3/pilot_d3qn/lower/final.pt": "f1bd87b36ddc9a7bc0d6d88e2b262abdbadb6c9d6fb8037d902087617d3fe463",
+    "reports/P4_C04_F0_RP3/pilot_d3qn/lower/initial.pt": "9a094bf5fd71b6c59e8938ead92c282d8c6a5f7fdde88ac078d9e937e9f38400",
+    "reports/P4_C04_F0_RP3/pilot_d3qn/lower/validation.jsonl.gz": "54510b257dacb79d157db2378bdf52c57d45b1eae2aec88056bf49f138074cba",
+    "reports/P4_C04_F0_RP3/pilot_d3qn/upper/audit.json": "f373c2726b4a5108a89b1e5c517ea4ff024fe84e99cddd3aa6161c8145b85cbd",
+    "reports/P4_C04_F0_RP3/pilot_d3qn/upper/best.pt": "5e17f4987b6c744740e3968fbc64ec2b566c95d26db4b576652a27708c1e5347",
+    "reports/P4_C04_F0_RP3/pilot_d3qn/upper/episodes.jsonl.gz": "ddec929d8e0bd45702776a81752d8171a6019f3625665010318a895aa2ff6506",
+    "reports/P4_C04_F0_RP3/pilot_d3qn/upper/final.pt": "5e17f4987b6c744740e3968fbc64ec2b566c95d26db4b576652a27708c1e5347",
+    "reports/P4_C04_F0_RP3/pilot_d3qn/upper/initial.pt": "d023d5cda18ea1ffc22f7d1a46372a96800fccd37a3ee2f4313e279af64bf220",
+    "reports/P4_C04_F0_RP3/pilot_d3qn/upper/validation.jsonl.gz": "d3a01978a9769580f76af18379f014025b9e360e5e2404b203ef2a2b5d4392ab",
+    "reports/P4_C04_F0_RP3/pilot_proposed/lower/audit.json": "245fdeb587498730f4d47bd3a88572d3cb4d997b4eb5014f047ce5ffd3276497",
+    "reports/P4_C04_F0_RP3/pilot_proposed/lower/best.json": "1fa3e2bb28b151f508512366e4ce0aec38aa1b23bb388b1648613bb425e6f73b",
+    "reports/P4_C04_F0_RP3/pilot_proposed/lower/episodes.jsonl.gz": "94211ab420a951492a4ef910813efbb94e54d3012a106bf7e5e468c7d39636ac",
+    "reports/P4_C04_F0_RP3/pilot_proposed/lower/final.json": "1fa3e2bb28b151f508512366e4ce0aec38aa1b23bb388b1648613bb425e6f73b",
+    "reports/P4_C04_F0_RP3/pilot_proposed/lower/initial.json": "6177ffede618ac5c90fde975d832ff38e4936aeaa5e828fdfce230a040d7cdba",
+    "reports/P4_C04_F0_RP3/pilot_proposed/lower/updates_full.jsonl.gz": "4270b4b0c6ccee4c8af0658d481cb648b5d2035577fb99ead3a266682ce247ed",
+    "reports/P4_C04_F0_RP3/pilot_proposed/lower/validation.jsonl.gz": "1c31bf082d7841fa717b4ee945e2e3741e344109f675d7364af3aa645dd9ca9a",
+    "reports/P4_C04_F0_RP3/pilot_proposed/upper/audit.json": "cdbd7493cab09309a4a77ceae63b768545bc62e92adb5ca5e051440a9d5c102d",
+    "reports/P4_C04_F0_RP3/pilot_proposed/upper/best.json": "68bfb2026c0bb762a544c84e4cf53c880558046e6363b92af587e408a4b07087",
+    "reports/P4_C04_F0_RP3/pilot_proposed/upper/episodes.jsonl.gz": "4d41800b26802552aef1eb851f8ae5d0cc228f0ab2f14f11e8f23d1758897eac",
+    "reports/P4_C04_F0_RP3/pilot_proposed/upper/final.json": "b4f506a5288b7b5eee2fb56b637aec7e49f1ebea47c166c37c0621322d4ce618",
+    "reports/P4_C04_F0_RP3/pilot_proposed/upper/initial.json": "68bfb2026c0bb762a544c84e4cf53c880558046e6363b92af587e408a4b07087",
+    "reports/P4_C04_F0_RP3/pilot_proposed/upper/updates_full.jsonl.gz": "87af8986a01138b7ec36fdf3c5b3af5f21bae38cea5873e500047a9efcc66b0a",
+    "reports/P4_C04_F0_RP3/pilot_proposed/upper/validation.jsonl.gz": "8234359e592fbf0f30f21baff83bb9949ea025bec3c1a428d9b23cd38b442513",
+    "reports/P4_C04_F0_RP3/proposed_seed_20262111/lower/audit.json": "bf94dab91fb58b9fc9726fe554e22cf20435972164ed71fffacac43197431274",
+    "reports/P4_C04_F0_RP3/proposed_seed_20262111/lower/best.json": "2b09bff0f0cc8b5ce00c779256619ddea7c7ff68023fa167cb96ef95628307a6",
+    "reports/P4_C04_F0_RP3/proposed_seed_20262111/lower/episodes.jsonl.gz": "c4030b730a75f71265d19727b5f7b803511186dbac60b08c7717e4f5cc243f63",
+    "reports/P4_C04_F0_RP3/proposed_seed_20262111/lower/final.json": "2b09bff0f0cc8b5ce00c779256619ddea7c7ff68023fa167cb96ef95628307a6",
+    "reports/P4_C04_F0_RP3/proposed_seed_20262111/lower/initial.json": "780ad768416d758a1aadccd645179a9082010605747d3a7f64155792dfca8bca",
+    "reports/P4_C04_F0_RP3/proposed_seed_20262111/lower/updates_full.jsonl.gz": "d3ef309485a5471ab063f9da2a578703d05ff3525d148fbd17158cff35e41e9b",
+    "reports/P4_C04_F0_RP3/proposed_seed_20262111/lower/validation.jsonl.gz": "49c188d2ffe6487b14a009db27ffe19b729be00b19f0aa1b4b4436be60a3dd0b",
+    "reports/P4_C04_F0_RP3/proposed_seed_20262111/upper/audit.json": "0a951018da54bb7fc19c34bd47b0697d91c997afeeeff3199df82ff544f5b465",
+    "reports/P4_C04_F0_RP3/proposed_seed_20262111/upper/best.json": "87eb3598b97c276a0c9ba2a4f74cf809282442c702cfaf29d5f8a1cb470bb680",
+    "reports/P4_C04_F0_RP3/proposed_seed_20262111/upper/episodes.jsonl.gz": "83ed4f5f13300b85dcfc08f21f5f493fc45f1e010121e439f06a9a9b8530a1d9",
+    "reports/P4_C04_F0_RP3/proposed_seed_20262111/upper/final.json": "87eb3598b97c276a0c9ba2a4f74cf809282442c702cfaf29d5f8a1cb470bb680",
+    "reports/P4_C04_F0_RP3/proposed_seed_20262111/upper/initial.json": "a1a0321acacbbbff0dfefdd818e43b926a35369ede52ec11033cbd8f20cc9462",
+    "reports/P4_C04_F0_RP3/proposed_seed_20262111/upper/updates_full.jsonl.gz": "06443d3074abe3b85a1b9d4da1ad94d8ad9a908673c57f1492a85616bbecbfa5",
+    "reports/P4_C04_F0_RP3/proposed_seed_20262111/upper/validation.jsonl.gz": "353e2d7e3973b155c355a5c61f916057cd76030ae70365a1b23a42667032edfb",
+    "reports/P4_C04_F0_RP3/proposed_seed_20262112/lower/audit.json": "14abcac7735543ea1f0da929139d7204a915f63dfc07529ed98cae53482fcb31",
+    "reports/P4_C04_F0_RP3/proposed_seed_20262112/lower/best.json": "fc989bfe026e05322897ad0ba10d0bc678ba7a7150abe0ffb567ce24707e9c88",
+    "reports/P4_C04_F0_RP3/proposed_seed_20262112/lower/episodes.jsonl.gz": "c7caa7455fa7693b1674703b0c8a06c60bf0b38d4a0cae00f8f1ec7ca24d23f1",
+    "reports/P4_C04_F0_RP3/proposed_seed_20262112/lower/final.json": "5317e504b371c1b95425b8811009881aa147c1ed85dcf6fa09f29fdccad260d0",
+    "reports/P4_C04_F0_RP3/proposed_seed_20262112/lower/initial.json": "95879fce7f6d45680c20a8da8fdee2a55e2db0664fa980bde5eaa5b693400e92",
+    "reports/P4_C04_F0_RP3/proposed_seed_20262112/lower/updates_full.jsonl.gz": "799edceb52b655bec95ef6b243815b5836002e44aac3fc8516e3ff9b7e45c863",
+    "reports/P4_C04_F0_RP3/proposed_seed_20262112/lower/validation.jsonl.gz": "379e97fff292896ef90b4e74bf77a30c02b1d0d1a78f405fa81b7499e380e299",
+    "reports/P4_C04_F0_RP3/proposed_seed_20262112/upper/audit.json": "33adf9d3dba4ddadcd383d7f69192b3839328916c9048266f3781e47278e71b8",
+    "reports/P4_C04_F0_RP3/proposed_seed_20262112/upper/best.json": "6b097fa02e471d22348c9aecea01f3b8779685716f32aa8e6632fea61d772648",
+    "reports/P4_C04_F0_RP3/proposed_seed_20262112/upper/episodes.jsonl.gz": "8d96daec14bcc8372aa116b70842d79f383af14c0be9ce7a2ebddf83f1151c58",
+    "reports/P4_C04_F0_RP3/proposed_seed_20262112/upper/final.json": "6b097fa02e471d22348c9aecea01f3b8779685716f32aa8e6632fea61d772648",
+    "reports/P4_C04_F0_RP3/proposed_seed_20262112/upper/initial.json": "8f955066c63c3b4f295e88a97d688868d2bdf53641c8b0fa2ba63fbd0a97ef7e",
+    "reports/P4_C04_F0_RP3/proposed_seed_20262112/upper/updates_full.jsonl.gz": "96a0351c651b5fd6b287a27abf5b8f0df18aa264afdbf47c8e1668928e8d8d67",
+    "reports/P4_C04_F0_RP3/proposed_seed_20262112/upper/validation.jsonl.gz": "42800292075335a9c44ba9449ff9bad0d6077fd617a660b0963d4491b866c5d0",
+    "reports/P4_C04_F0_RP3/proposed_seed_20262113/lower/audit.json": "4a0de6a9844787a0099e96d097af6553291159abaf8be27006b9772acb497c84",
+    "reports/P4_C04_F0_RP3/proposed_seed_20262113/lower/best.json": "2846fab3db658cfb7d54da030a3aaf9843dae30d76a3f32ae9366d6b7c552840",
+    "reports/P4_C04_F0_RP3/proposed_seed_20262113/lower/episodes.jsonl.gz": "4b3597dbe3d434011613b175b9b93a5454532fcf08d09e928a034dfbe4e26489",
+    "reports/P4_C04_F0_RP3/proposed_seed_20262113/lower/final.json": "9086bb12b26c88113c33884bc9dc505b6f65400c06b167d21e64b5f6f8f4fc63",
+    "reports/P4_C04_F0_RP3/proposed_seed_20262113/lower/initial.json": "d715384b2f339ded0b3c1b5dd9e738536688466731e234c18e14c7ce60b717f1",
+    "reports/P4_C04_F0_RP3/proposed_seed_20262113/lower/updates_full.jsonl.gz": "a1b90e151025d2cab54eb0a8357f2fe6b9fccc27efa00bf58b66b34b2a67fbb8",
+    "reports/P4_C04_F0_RP3/proposed_seed_20262113/lower/validation.jsonl.gz": "19516dd653b89e4b61c0d2bc22ce77b2b028b1f89e20b9557390df63b8de12ac",
+    "reports/P4_C04_F0_RP3/proposed_seed_20262113/upper/audit.json": "d2e236de9d112bbcd0b8574c1b412af8344c9ade31cb994226f91449e73fb053",
+    "reports/P4_C04_F0_RP3/proposed_seed_20262113/upper/best.json": "928eb5ea31458209304ab535a3a3ece65f57034019aa3ee603b3f41b114ae85a",
+    "reports/P4_C04_F0_RP3/proposed_seed_20262113/upper/episodes.jsonl.gz": "8fa2b375dc117f9794ee6c7331001b7e26a99fdd6da8cf7ed9bac886faa57c35",
+    "reports/P4_C04_F0_RP3/proposed_seed_20262113/upper/final.json": "928eb5ea31458209304ab535a3a3ece65f57034019aa3ee603b3f41b114ae85a",
+    "reports/P4_C04_F0_RP3/proposed_seed_20262113/upper/initial.json": "ffee0d5cf682381c8c293bbfb0bc5d64ea92b44e48d498423648b80e2d7ae985",
+    "reports/P4_C04_F0_RP3/proposed_seed_20262113/upper/updates_full.jsonl.gz": "dc0e8700c8795c799a83682ea260fae20ddd17c4f8442ae317965f82d460c0f9",
+    "reports/P4_C04_F0_RP3/proposed_seed_20262113/upper/validation.jsonl.gz": "f504f187fefec999d47f2b321ea3ac6eb87f01f8cec488e1fcc6775e73f3da6c",
+    "allocation/coordinator.py": "15c094e3bc6b66b03cbcfc6e5e06a0fac7ade404776baa29a58770402c81c54d",
+    "engine/calendars.py": "7330760d1678ad9cd1f47acb4a7a5c67c92c3285413f54d9d5bf0b3df21c8b98",
+    "engine/event_env.py": "326c0afeb14cdd19bb675f5aa075277549927b2616fc799018d5f097024d9d4d",
+    "formal_benchmark/algorithms/d3qn.py": "5f54d83be72fa35ce36bdd5826c99bbfb15c67e7a3ee9d3e0900db718f5c7e4d",
+    "formal_benchmark/algorithms/de.py": "ba2119c291046ccaa6f7e23f2d5d55ffd50196368b67cd669f5b2ee7a1f5ada0",
+    "formal_benchmark/decoders/d3qn_env.py": "5e9e12c9e9900d634bc149742ca113bd1941ac92668707890fb5ef52b9f136e6",
+    "formal_benchmark/decoders/random_key_decoder.py": "2bc7fdbe1844cf752da7da247988d49bdae748e7be89da53ae775b4456385e7d",
+    "lower/quality.py": "6eaa5e5c1aeb731dd19c0002b7cd41d6eb4db3e510bc8859d2057d157f074bb2",
+    "lower/quality_io.py": "547c96a3b0a30fcb086f317ba6ba53467c69ffbb52a003161016f6a5c3b4ec51",
+    "lower/train.py": "e587cfe22bc50c8192dbd7c381e1cba6a22a0c2a97f0f80f072abcd4718ddcd3",
+    "model/alternatives.py": "43c6b794dac50b3f268e02c1b223fa53954f1d060fac9bf8605384dbb9e84cf6",
+    "model/instance.py": "22f828b5a3eb2c8be62c39526321cfebc6e35a50f905ce720655ae7052ca27ff",
+    "model/records.py": "bc9b09e542650533a6bf6eccf683ca01744881c0ce1c3c6a46ae0a1d8cae0021",
+    "upper/h2.py": "42a03d4bf52131ccaff94c32d007b3bb9e5916635833ad2c8328d05fdfc7ef4c",
+    "upper/ppo.py": "53fec683e6a27d683014b331a1863a1c76753dbc0f8e4af0038130b49eeae635",
+    "validation/consistency.py": "3b0416f640446ed48f77b4cfd5622c921c62d341973d4edff47659709bcbc11c",
+    "reports/P4_C04_F0_RP4/aggregates.json": "9f7e22cbb34e8e6441ab8b0a33c4fd9758a88bdec181ac20943b34e222363a70",
+    "reports/P4_C04_F0_RP4/all_degradations.json": "9e329d5449cf490b17f46c373dbe3ceba4c5de0243adcd64e564060700c24e6e",
+    "reports/P4_C04_F0_RP4/budget.csv": "e311a2dccaee9c7f9392ec048f0da58aefb0ada01deee4b9bd5aac7863623d08",
+    "reports/P4_C04_F0_RP4/budget.json": "021fc96de6704e0266022fe5e524e899a10da0b3b43964509b681540459ec4d6",
+    "reports/P4_C04_F0_RP4/case_studies.json": "6bf8f20b295c002c9ad8ca4d3cf8cfc5b33de90f576a69927cb44fba48d456ee",
+    "reports/P4_C04_F0_RP4/Cmax_comparison.png": "74d4672edde110dbbcd4d643e218381ca19635387a1ade5c2887fb24e55f09a0",
+    "reports/P4_C04_F0_RP4/Cmax_comparison.svg": "21cd3d9605eb84e6acd863e50da1ba5eaeafad5a79bd3c010988a3700b473cdf",
+    "reports/P4_C04_F0_RP4/conclusion.json": "81766d376138e833521a5e391ed9dad4a006b8119d75671ebcf7aafb2524bb18",
+    "reports/P4_C04_F0_RP4/contention_strata.json": "745a05e8aafd03567b485f0203ae3af2642b1b90886bfca6708b3e4e934ae089",
+    "reports/P4_C04_F0_RP4/data_manifest.json": "770ef57edd1a03d81d3b393ad4c72822bae2f5f8f880471b4f22620208f0b90d",
+    "reports/P4_C04_F0_RP4/environment.json": "ce4406fd2b03e4235fd6dda40cf2b4def0ca8bcaef6e92782d0ad1e0b0a283a1",
+    "reports/P4_C04_F0_RP4/evaluation_audit.json": "13c13f05e3c125deddf4521ffbef9346b9cd2356965a487f6a088774b7b9b321",
+    "reports/P4_C04_F0_RP4/factories.csv": "fce207be700113ed430c9bcbd1f8c6a687b44711fd9bab7ad1f55ba99ad91ff6",
+    "reports/P4_C04_F0_RP4/feature_probes.jsonl.gz": "4c8fbae4ae2c71499d66defcf71e7a4be789ac77ceef27dec5743e57d4edbb40",
+    "reports/P4_C04_F0_RP4/feature_use.json": "ee785396b6a2e70ae07c4de63bae8df41310d906fed93a34f60dccc086dcb10e",
+    "reports/P4_C04_F0_RP4/manifest.json": "26875eabb603e7d3b55e25e600b84887e9d2f7b60d91bf8312946809f282d184",
+    "reports/P4_C04_F0_RP4/mechanism.csv": "d637dd285e0711453949d5a7a0fef128ae486f8f1dd71e1dd4d6db2db31348c0",
+    "reports/P4_C04_F0_RP4/paired.csv": "5c7f7035646aac31d23ca8c8c30350124b61c4ce8b681f6c752ad7a10c82e580",
+    "reports/P4_C04_F0_RP4/paired.json": "3278fc4497365c69c6cc31a4f02b4b4af2e8331d346bcdf4fb23678cb7ebcab6",
+    "reports/P4_C04_F0_RP4/paired_stage_changes.json": "2ae19631c8c5fbb892ff9b2b2ec303d44d23ed23b89a03fa86029b873c943af4",
+    "reports/P4_C04_F0_RP4/per_case.csv": "36b8bc7d181e667c91c294746ffa6f4942b9a2b8f214d42b187a363652a96687",
+    "reports/P4_C04_F0_RP4/per_case.json": "59184423c7ccad9f1bfa22b59742268576e4dff495a23ce3bc23f0176b5f485c",
+    "reports/P4_C04_F0_RP4/per_seed.csv": "c9d8f8ad23a8c29180b7a7ce66e668367e5f2a2ecc3e7542f71b81bf34c32388",
+    "reports/P4_C04_F0_RP4/per_seed.json": "df583fb6ecad7bb1625b7188fed4cc566b54a6cd44c8e932922c317df3c0c085",
+    "reports/P4_C04_F0_RP4/protocol.json": "e1eed26952845b75d48cde791d2f08aad901dd6f1f9ff600b3d2423c04b1acef",
+    "reports/P4_C04_F0_RP4/pytest.txt": "10d1b75e21a82642e670d6a5f1e23b0a522ea8aa695028003aac75206715400c",
+    "reports/P4_C04_F0_RP4/results.csv": "81d5450f27c56d51dab6800ee65b96e78b289ff50785774234c5e95b8f0d57bf",
+    "reports/P4_C04_F0_RP4/schedule_audit.json": "9941b5f2c3c2cd935ba90394baa856112ee54a31d3eb095e72eb3e64537b8d27",
+    "reports/P4_C04_F0_RP4/selection_complete.json": "6c14faa6c019be23558d533008c1c61400c665f7bbcc8de10511cdc75ce184e4",
+    "reports/P4_C04_F0_RP4/source_versions.json": "225457d509fd607bb17e3436491e361f4c6e2a7733c8cfc07bf3f26e21373282",
+    "reports/P4_C04_F0_RP4/stages.csv": "acb08420e6c732fce0890d26981f0fe94994ab8bc23faa4e798264946dc03de3",
+    "reports/P4_C04_F0_RP4/test_profiles.json": "11ca9f068299e384f300e17b4aca3092bb07a2b2da82d2ec097e6bcc88b95a70",
+    "reports/P4_C04_F0_RP4/test_runs.jsonl.gz": "ff24936d7e750d7784a4baf2b417cd2792fe90a654b4c3c4921e2839d28e562a",
+    "reports/P4_C04_F0_RP4/test_summary_rows.json": "114ddfce5fd944ccad645c60b4a37d7afe4ebee78c7173cb883b146c0b877a1f",
+    "reports/P4_C04_F0_RP4/training_curves.json": "7ef9d9345bb2208e7fef9e719c57101be286ecd5105f5b4c22902b21eaf8e8b5",
+    "reports/P4_C04_F0_RP4/training_validation.png": "69cac8a2354e04fff2e55e1cf16a7588dac78d1a2b9d6bf23e291b4485605e30",
+    "reports/P4_C04_F0_RP4/training_validation.svg": "3f8dc6f4688e546fdcacb8ec064046e8529a280be26b7a079c667e6e702a1867",
+    "reports/P4_C04_F0_RP4/validation_curves.json": "269707afd6a89399d3384ec819e64010e13a86fd3504953aecf391fd0e43ce2d",
+    "reports/P4_C04_F0_RP4/wait_fixed_prefix_runs.jsonl.gz": "18c0afe18499d22a1e4819b2e55069ea3a480e8b481d491921f0dfdbf0dd4288",
+    "reports/P4_C04_F0_RP4/wait_prefix_audit.json": "22eb0dd4db64ea776061675569d43b6b850079c467d5a60fdafdf1b964bf650b",
+    "reports/P4_C04_F0_RP4/wait_runs.jsonl.gz": "4d235e3b1a88e0276292067fec4264a9f7802c1e916aec677b64135480dd8fd6",
+    "reports/P4_C04_F0_RP4/跨工作站MAPPO对照实验报告.md": "b67270372b1ebe05d23f8348dd31a2e692dc3c42a33f7e9cd53996fa32a245e5",
+    "reports/P4_C04_F0_RP4/跨站特征与源码复用说明.md": "3dbacccc00a7d03420065a74b8f13311cf8fa14e56e6073e87022a09fa9ccd1f",
+    "reports/P4_C04_F0_RP4/instances/cross_test_00.json": "f57c13970a91db3f70e74778b921d3fbea05822662b9ceed46cc4875c6c454be",
+    "reports/P4_C04_F0_RP4/instances/cross_test_01.json": "ead671353c2832869c55709825859595f4725987fb34302d2e1335e1286c1a13",
+    "reports/P4_C04_F0_RP4/instances/cross_test_02.json": "6a341e1b05f16239f05d6481b24b5c261a6779c6b15022b3012652444ee1cdb1",
+    "reports/P4_C04_F0_RP4/instances/cross_test_03.json": "9fe1ca7a105f225b7df2b1565d756eaaee56265538a31ca36c217095ead427a6",
+    "reports/P4_C04_F0_RP4/instances/cross_test_04.json": "9be8328786a99694d73357adc16d4a54a1630b62857de75b3ad37fcda7834def",
+    "reports/P4_C04_F0_RP4/instances/cross_test_05.json": "e1d54a6db9bd3aae40ba632d2b8a1670c337c18e100eebebca4997d9c659c423",
+    "reports/P4_C04_F0_RP4/instances/cross_test_06.json": "51534c1df5a6c13d0bc5504e81030893983413f70cdbc021735adddf7bb63107",
+    "reports/P4_C04_F0_RP4/instances/cross_test_07.json": "0adab6ff5c0fbc56b3496fb4621dcbbf0c5b0275aba51253e4dbd7d417ab9584",
+    "reports/P4_C04_F0_RP4/instances/cross_test_08.json": "52c4a777629ed3401aed654ca5c2d89a4d54a8e2883ad8ac4db14c67dadfc0b4",
+    "reports/P4_C04_F0_RP4/orchestration/evaluate.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "reports/P4_C04_F0_RP4/orchestration/evaluate.log": "ad7755dd8e1c17b902bb62243537feb59740c0065ea74f5722c64873cd58ea1b",
+    "reports/P4_C04_F0_RP4/orchestration/mechanism_tests.txt": "f615110ea2eb2245aae9d374fc78a93919d77fea181d77868099151fd95a8907",
+    "reports/P4_C04_F0_RP4/orchestration/regression_before_resource_tests.txt": "ae3c853a807dfd9d85895cb881205b9cafafa895f9259052503a4b7dedd79dfc",
+    "reports/P4_C04_F0_RP4/orchestration/report.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "reports/P4_C04_F0_RP4/orchestration/report.log": "a5d1a0e793440af30270e0cd298ae0027aa063ccf2dffbd46950f0e2c3e68302",
+    "reports/P4_C04_F0_RP4/orchestration/train_20262111.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "reports/P4_C04_F0_RP4/orchestration/train_20262111.log": "9282103ec0055e04872099281868fb2c827b903885c7bc6c918b243682407b21",
+    "reports/P4_C04_F0_RP4/orchestration/train_20262112.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "reports/P4_C04_F0_RP4/orchestration/train_20262112.log": "fae6d66488baf8037163bf7b95b01a5f353f36cf10af3f73276a12308f3d07e5",
+    "reports/P4_C04_F0_RP4/orchestration/train_20262113.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "reports/P4_C04_F0_RP4/orchestration/train_20262113.log": "637a5ca0a7adb48ed2c009c4321e0c61c02a71014971063e950e9b30ea920860",
+    "reports/P4_C04_F0_RP4/pilot/audit.json": "c32ebbe4bd2b60ddd5940ae6874a389122b4ab939ad88732dee8a89e15948a23",
+    "reports/P4_C04_F0_RP4/pilot/best.json": "162ebb9d69d6298f167263476b1709a1aa42382916319587922c81f2c6108ac2",
+    "reports/P4_C04_F0_RP4/pilot/complete.json": "e04c5bc86125589b31f6b6e2e502da7dc85e8b97289b46eb710262c517359d32",
+    "reports/P4_C04_F0_RP4/pilot/episodes.jsonl.gz": "c01fbb21e95dcf2c4ef8127618042e740299abd7b2a45856f5812686f3c2d1d2",
+    "reports/P4_C04_F0_RP4/pilot/final.json": "162ebb9d69d6298f167263476b1709a1aa42382916319587922c81f2c6108ac2",
+    "reports/P4_C04_F0_RP4/pilot/initial.json": "b4fa56fa74fd2ffec0fa22157375d8bdda2d3ab578ba82d93ae7fa78d54b931c",
+    "reports/P4_C04_F0_RP4/pilot/updates_full.jsonl.gz": "9fad74ff21f7846d5363748dd6d4312c85f58daefd4cd71676ca444fc18965ca",
+    "reports/P4_C04_F0_RP4/pilot/validation.jsonl.gz": "d1cc9f88ee8bf68855789c71c4e0120b5ac8a230e96b3d17128c7746a0b69cab",
+    "reports/P4_C04_F0_RP4/seed_20262111/audit.json": "34480f297a1fa364ef11d09436c642e0b5ed7a8f15d1e5856f3462d61d8d0aff",
+    "reports/P4_C04_F0_RP4/seed_20262111/best.json": "bb3ec09f96050bbe8679228095ef079d5d1804d9e923af931ffa744c2ed0db10",
+    "reports/P4_C04_F0_RP4/seed_20262111/complete.json": "8e22d551189b23af06ad488d7c18c6287ef2ba916910eeba074afadf5bff961e",
+    "reports/P4_C04_F0_RP4/seed_20262111/episodes.jsonl.gz": "0644029180e78a4fb500cc1e1a2c1a31da20c7bfcf537abbdb2c78f43bc03b73",
+    "reports/P4_C04_F0_RP4/seed_20262111/final.json": "244f685f08fc1c4b00a29bf378a45a0d80cd32c99d952d7e07562f0541abb699",
+    "reports/P4_C04_F0_RP4/seed_20262111/initial.json": "e14828c8b2d8c7e47dd59869c229cf3729f8460bffaa5a7cdfe9a34a6a2339f0",
+    "reports/P4_C04_F0_RP4/seed_20262111/updates_full.jsonl.gz": "4b033a99e3190d5d8979bd36a8b9928b39d46895f60cce67b9113d5b76924e2f",
+    "reports/P4_C04_F0_RP4/seed_20262111/validation.jsonl.gz": "b6e8c3b06f84845179cbd563cf7fe7c6ba51db2ae6db17822814c4acf06986ec",
+    "reports/P4_C04_F0_RP4/seed_20262112/audit.json": "275987c024eb10030a6bbcfa340c9ce66d9ba89cac42d8408cc0ff46115e6a40",
+    "reports/P4_C04_F0_RP4/seed_20262112/best.json": "e03c2b4c2b7183a966fcf847a0e37c166d41a7889b4106fb19cb708e009dd35d",
+    "reports/P4_C04_F0_RP4/seed_20262112/complete.json": "a3395b525c06f7e1970cc903df9972f8339aa237828531f213c1002b9fb5ab94",
+    "reports/P4_C04_F0_RP4/seed_20262112/episodes.jsonl.gz": "1b84f371f4b16affc5ec770ae4e68e67f8e78e0d6b187f847b5f7f024613f986",
+    "reports/P4_C04_F0_RP4/seed_20262112/final.json": "167e2049a36331193c7cacb7707dac06e03ef7ebf5a4be629c5df73a1c9f433f",
+    "reports/P4_C04_F0_RP4/seed_20262112/initial.json": "e03c2b4c2b7183a966fcf847a0e37c166d41a7889b4106fb19cb708e009dd35d",
+    "reports/P4_C04_F0_RP4/seed_20262112/updates_full.jsonl.gz": "e0d023c70d22610f1f11579c6572c7589777a0aff79d98ac64b4888a432f656a",
+    "reports/P4_C04_F0_RP4/seed_20262112/validation.jsonl.gz": "75df5b6c83e71c8b52db46a1faba37c7df3d46de0bbb2eb6eb6a8f71b488b822",
+    "reports/P4_C04_F0_RP4/seed_20262113/audit.json": "ba6dd0aa3e74c27ff636e05026d7747e3612b29cf82cbbb8e7b0f373ee84173a",
+    "reports/P4_C04_F0_RP4/seed_20262113/best.json": "ae1045e7cff315bf2329fe1b88dfe6404500833168ee1b4bc16799d79c8f11f2",
+    "reports/P4_C04_F0_RP4/seed_20262113/complete.json": "bc41e61c902dde3b3c0be83fb0c98c2b4b81a5bbde2c97059cac23e0d6ec0519",
+    "reports/P4_C04_F0_RP4/seed_20262113/episodes.jsonl.gz": "9a9cddbcd8815f481651f85e991c852ddadc9e0319f89eb4ec72c0757e0f99e2",
+    "reports/P4_C04_F0_RP4/seed_20262113/final.json": "801e874233decf54fed2dd0fd95b155cc77b08b5deed92f81e5e4ce369c419db",
+    "reports/P4_C04_F0_RP4/seed_20262113/initial.json": "ae1045e7cff315bf2329fe1b88dfe6404500833168ee1b4bc16799d79c8f11f2",
+    "reports/P4_C04_F0_RP4/seed_20262113/updates_full.jsonl.gz": "9b77765a822468217c82cde87b753ddf858726ad84f047ec1f3de9cf019cd97f",
+    "reports/P4_C04_F0_RP4/seed_20262113/validation.jsonl.gz": "26e8d5c009ae8c655c730764a776d3f6221bc70a4451483b8ca83a7792d8ddd0",
+    "lower/cross_station.py": "9169194f84f8b28e258b1f29c444077e42a95b3f7042641a2e4d28ef1dfd26ef",
+    "lower/cross_station_io.py": "21ab9986fc08fed43d366cb6e2dc3afab0c217b867d708e76a8d70309b0fdacf",
+    "formal_benchmark/cross_data.py": "24db5788c0dc7645b050fb6ab81ab6f40b0f4d8dd7628f525f940cf13ad4deef",
+    "formal_benchmark/run_cross_station.py": "b6a33cbde7dbeb73ffa74ae8d812739d96c375f66917b7ee0befe0b2ce66505b",
+    "formal_benchmark/cross_evaluate.py": "39dc2732a9b56bcf84a78af981ac8802742fcb63c02b32bc360cc33ef49b6a51",
+    "formal_benchmark/cross_report.py": "1a24895ee5a1ca1efe6e77afcfdddeaa679693065451e3b0aab621be071009a5",
+    "tests/test_cross_station.py": "76e70a5c07a1378f0239ea1f3d4997de97cff30f54c524430750f73ffe01107a"
+  },
+  "test_rule": "only static JSON/hash/assignments before three validation selections; no test scores",
+  "normalization": "fixed lower comparisons use original raw JSON, identical projection for all algorithms"
+}

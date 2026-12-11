@@ -1,0 +1,43 @@
+{
+  "base_commit": "728d79a0614541e767bb3125413fbe052f3a69b5",
+  "seeds": [
+    20262111,
+    20262112,
+    20262113
+  ],
+  "arms": [
+    "quality_continue",
+    "cross_warmstart"
+  ],
+  "lower_ppo": {
+    "lr": 0.0008,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "gamma": 1.0,
+    "eps_clip": 0.2,
+    "K_epochs": 4,
+    "A_coeff": 1.0,
+    "vf_coeff": 0.5,
+    "entropy_coeff": 0.005,
+    "minibatch_size": 128,
+    "advantage_mode": "fixed_active_normalized"
+  },
+  "budget": 6000,
+  "update_every": 200,
+  "validate_every": 1000,
+  "selection": "strict lower raw mean Cmax on same6 validation, fixed round_robin, earliest tie including initial",
+  "test": "new12 x same3 assignments, best primary, final diagnostic; only after6 jobs",
+  "sources": {
+    "lower/cross_stage_features.py": "23dd693d70084a654497bb8163a4a92f7ee0e0e79f1dfd9ff7c617f1cd2be367",
+    "lower/cross_warmstart.py": "564d0158914aa0d801ef48b4f0b88368d75ab7e8374eddb49a29f802c3bc67c3",
+    "lower/cross_warmstart_io.py": "27eb6f0ebae5889ff8b91ee7db9946f65dc2f0a3d5e1079b98c6bf7df266291a",
+    "formal_benchmark/cross_stage_data.py": "275eef30f83bc93731b8d5765979d036a0bf1f7892aa8a4dacee50d1237f9f80",
+    "formal_benchmark/run_cross_stage_warmstart.py": "a7f23474cc9e843590e98595d38145eb684730d4f6cecc06b9a1cd3bd564b3d5"
+  },
+  "data_sha": "fe52b921021f2b6850635941367368fb20d76183adc9012c150d9fb2d0e39215",
+  "optimizer": "new Adam empty state in both arms",
+  "rng": "reset all sampling RNG after model construction/copy; same seed in A/B",
+  "no_upper": true
+}
