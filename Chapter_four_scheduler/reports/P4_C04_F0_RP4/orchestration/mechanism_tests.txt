@@ -1,0 +1,109 @@
+...................FFF                                                   [100%]
+================================== FAILURES ===================================
+________ test_each_shared_resource_kind_and_typed_ID_identity[WORKER] _________
+
+kind = 'WORKER'
+
+    @pytest.mark.parametrize('kind',['WORKER','ROBOT','OBJECT'])
+    def test_each_shared_resource_kind_and_typed_ID_identity(kind):
+        from engine.examples import shared_fixture
+        env=CrossStationEnv(shared_fixture(kind));risk,_=env.coordination()
+        assert risk[1,0]==1
+        # Worker H and robot H are different typed resources despite same string.
+        independent=fixture_instance([
+            dict(id='A',qs=[dict(mode='H',h='shared_name',k='K1',p=2)]),
+            dict(id='B',qs=[dict(mode='R',r='shared_name',k='K2',p=2)])])
+>       risk,_=CrossStationEnv(independent).coordination();assert risk[1,0]==0
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_cross_station.py:201: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+lower\env.py:33: in __init__
+    compiled = compile_alternatives(instance)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+model\alternatives.py:110: in compile_alternatives
+    result = validate_instance(instance).raise_if_invalid()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = ValidationResult(issues=(Issue(code='DUPLICATE_ID', model_ids=('M02', 'M15'), location='shared_name', message='IDs must be globally unique'),), topological_order=())
+
+    def raise_if_invalid(self):
+        if self.issues:
+>           raise ValidationError(self.issues)
+E           model.instance.ValidationError: DUPLICATE_ID@shared_name: IDs must be globally unique
+
+model\instance.py:107: ValidationError
+_________ test_each_shared_resource_kind_and_typed_ID_identity[ROBOT] _________
+
+kind = 'ROBOT'
+
+    @pytest.mark.parametrize('kind',['WORKER','ROBOT','OBJECT'])
+    def test_each_shared_resource_kind_and_typed_ID_identity(kind):
+        from engine.examples import shared_fixture
+        env=CrossStationEnv(shared_fixture(kind));risk,_=env.coordination()
+        assert risk[1,0]==1
+        # Worker H and robot H are different typed resources despite same string.
+        independent=fixture_instance([
+            dict(id='A',qs=[dict(mode='H',h='shared_name',k='K1',p=2)]),
+            dict(id='B',qs=[dict(mode='R',r='shared_name',k='K2',p=2)])])
+>       risk,_=CrossStationEnv(independent).coordination();assert risk[1,0]==0
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_cross_station.py:201: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+lower\env.py:33: in __init__
+    compiled = compile_alternatives(instance)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+model\alternatives.py:110: in compile_alternatives
+    result = validate_instance(instance).raise_if_invalid()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = ValidationResult(issues=(Issue(code='DUPLICATE_ID', model_ids=('M02', 'M15'), location='shared_name', message='IDs must be globally unique'),), topological_order=())
+
+    def raise_if_invalid(self):
+        if self.issues:
+>           raise ValidationError(self.issues)
+E           model.instance.ValidationError: DUPLICATE_ID@shared_name: IDs must be globally unique
+
+model\instance.py:107: ValidationError
+________ test_each_shared_resource_kind_and_typed_ID_identity[OBJECT] _________
+
+kind = 'OBJECT'
+
+    @pytest.mark.parametrize('kind',['WORKER','ROBOT','OBJECT'])
+    def test_each_shared_resource_kind_and_typed_ID_identity(kind):
+        from engine.examples import shared_fixture
+        env=CrossStationEnv(shared_fixture(kind));risk,_=env.coordination()
+        assert risk[1,0]==1
+        # Worker H and robot H are different typed resources despite same string.
+        independent=fixture_instance([
+            dict(id='A',qs=[dict(mode='H',h='shared_name',k='K1',p=2)]),
+            dict(id='B',qs=[dict(mode='R',r='shared_name',k='K2',p=2)])])
+>       risk,_=CrossStationEnv(independent).coordination();assert risk[1,0]==0
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_cross_station.py:201: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+lower\env.py:33: in __init__
+    compiled = compile_alternatives(instance)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+model\alternatives.py:110: in compile_alternatives
+    result = validate_instance(instance).raise_if_invalid()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = ValidationResult(issues=(Issue(code='DUPLICATE_ID', model_ids=('M02', 'M15'), location='shared_name', message='IDs must be globally unique'),), topological_order=())
+
+    def raise_if_invalid(self):
+        if self.issues:
+>           raise ValidationError(self.issues)
+E           model.instance.ValidationError: DUPLICATE_ID@shared_name: IDs must be globally unique
+
+model\instance.py:107: ValidationError
+=========================== short test summary info ===========================
+FAILED tests/test_cross_station.py::test_each_shared_resource_kind_and_typed_ID_identity[WORKER]
+FAILED tests/test_cross_station.py::test_each_shared_resource_kind_and_typed_ID_identity[ROBOT]
+FAILED tests/test_cross_station.py::test_each_shared_resource_kind_and_typed_ID_identity[OBJECT]
+3 failed, 19 passed in 6.99s

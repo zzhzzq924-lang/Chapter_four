@@ -1,0 +1,15 @@
+{
+  "base_commit": "040354d5ea1e1484444337289cf55e2586b7af9e",
+  "new_source_sha256": {
+    "lower/cross_station.py": "9169194f84f8b28e258b1f29c444077e42a95b3f7042641a2e4d28ef1dfd26ef",
+    "lower/cross_station_io.py": "21ab9986fc08fed43d366cb6e2dc3afab0c217b867d708e76a8d70309b0fdacf",
+    "formal_benchmark/cross_data.py": "24db5788c0dc7645b050fb6ab81ab6f40b0f4d8dd7628f525f940cf13ad4deef",
+    "formal_benchmark/run_cross_station.py": "b6a33cbde7dbeb73ffa74ae8d812739d96c375f66917b7ee0befe0b2ce66505b",
+    "formal_benchmark/cross_evaluate.py": "39dc2732a9b56bcf84a78af981ac8802742fcb63c02b32bc360cc33ef49b6a51",
+    "formal_benchmark/cross_report.py": "1a24895ee5a1ca1efe6e77afcfdddeaa679693065451e3b0aab621be071009a5",
+    "tests/test_cross_station.py": "76e70a5c07a1378f0239ea1f3d4997de97cff30f54c524430750f73ffe01107a"
+  },
+  "historical_protected_count": 284,
+  "all_historical_bytes_unchanged": true,
+  "notes": "No edits to QualityMAPPO, D3QN, original reference projects, EventEnv or PPO core; existing tests unchanged"
+}

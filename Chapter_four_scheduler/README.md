@@ -1,5 +1,22 @@
 # Chapter Four Scheduler — B / C / U1 / RP1
 
+## P4-C04-F0-RP4：独立跨工作站Actor与固定分配对照
+
+新增`lower/cross_station.py`及独立Checkpoint版本`rp4-cross-station-v1`。保留原31维及原集中Critic，增加4个候选阻塞风险和5个实时其他站合法START上下文，通过原FJSP MLP融合。原排序/PASS/WAIT协议、EventEnv、PPO.update、Adam、奖励和旧模型加载路径不变。
+
+```powershell
+python -m formal_benchmark.run_cross_station --prepare
+python -m formal_benchmark.run_cross_station --pilot
+python -m formal_benchmark.run_cross_station --seed 20262111
+python -m formal_benchmark.run_cross_station --seed 20262112
+python -m formal_benchmark.run_cross_station --seed 20262113
+# 三份正式完成凭据核对后才开放新测试调度
+python -m formal_benchmark.run_cross_station --evaluate
+python -m pytest -q
+```
+
+结果目录`reports/P4_C04_F0_RP4/`。训练直接复用PR14的12/6/58冻结JSON及6000物理步预算，不训练上层；原MAPPO与D3QN仅使用原三个验证最佳下层。新9测试和3类固定分配预先冻结。保留初始/最佳/末，不根据测试改选，已有目录拒绝混写。源码/特征定义、原始排程、概率探针、全部退化、成本及结论见目录内报告。
+
 ## P4-C04-F0-RP3：同域、随机初始化训练与公平性验证
 
 ```powershell

@@ -1,0 +1,41 @@
+{
+  "base_commit": "040354d5ea1e1484444337289cf55e2586b7af9e",
+  "feature_version": "rp4-cross-station-v1",
+  "seeds": [
+    20262111,
+    20262112,
+    20262113
+  ],
+  "lower_event_budget": 6000,
+  "lower_validate_every": 1000,
+  "lower_update_event_interval": 200,
+  "lower_ppo": {
+    "lr": 0.0008,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "gamma": 1.0,
+    "eps_clip": 0.2,
+    "K_epochs": 4,
+    "A_coeff": 1.0,
+    "vf_coeff": 0.5,
+    "entropy_coeff": 0.005,
+    "minibatch_size": 128,
+    "advantage_mode": "fixed_active_normalized"
+  },
+  "initialization": "fresh random, identical seed values; no old weights or pilot initialization",
+  "selection": "raw mean global Cmax on exact6 RP3 validation originals, round_robin; strict improvement, earliest ties inclinitial",
+  "diagnostics": "same3 frozen allocations, all9 new tests x3seeds; best main, initial/final diagnostic only",
+  "old_models": "RP3 proposed lower/best.json and d3qn lower/best.pt, all3seeds; never retrain or select on RP4",
+  "source_sha": {
+    "lower/cross_station.py": "9169194f84f8b28e258b1f29c444077e42a95b3f7042641a2e4d28ef1dfd26ef",
+    "lower/cross_station_io.py": "21ab9986fc08fed43d366cb6e2dc3afab0c217b867d708e76a8d70309b0fdacf",
+    "formal_benchmark/cross_data.py": "24db5788c0dc7645b050fb6ab81ab6f40b0f4d8dd7628f525f940cf13ad4deef",
+    "formal_benchmark/run_cross_station.py": "b6a33cbde7dbeb73ffa74ae8d812739d96c375f66917b7ee0befe0b2ce66505b"
+  },
+  "data_manifest_sha": "770ef57edd1a03d81d3b393ad4c72822bae2f5f8f880471b4f22620208f0b90d",
+  "budget": "6000 physical START/WAIT, complete episode overshoot, cyclic identical58 bank, update200, validate1000",
+  "no_upper_training": true,
+  "no_test_tuning": true
+}

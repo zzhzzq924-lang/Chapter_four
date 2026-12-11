@@ -1,0 +1,1181 @@
+[
+  {
+    "seed": 20262113,
+    "instance": "cross_test_06",
+    "allocation": "seeded_uniform",
+    "old": 220,
+    "cross": 134,
+    "d3qn": 135,
+    "delta_cross_minus_old": -86,
+    "improvement_percent": 39.09090909090909,
+    "old_gap_to_d3qn": 85,
+    "cross_gap_to_d3qn": -1,
+    "changed_stages": [
+      {
+        "stage": "O1.V1",
+        "old_alternative": "Q1",
+        "new_alternative": "Q1",
+        "old_start": 0,
+        "new_start": 49,
+        "old_duration": 10,
+        "new_duration": 10
+      },
+      {
+        "stage": "O1.V2",
+        "old_alternative": "Q8",
+        "new_alternative": "Q8",
+        "old_start": 60,
+        "new_start": 105,
+        "old_duration": 7,
+        "new_duration": 7
+      },
+      {
+        "stage": "O1.V3",
+        "old_alternative": "Q12",
+        "new_alternative": "Q12",
+        "old_start": 67,
+        "new_start": 112,
+        "old_duration": 5,
+        "new_duration": 5
+      },
+      {
+        "stage": "O1.V4",
+        "old_alternative": "Q23",
+        "new_alternative": "Q23",
+        "old_start": 72,
+        "new_start": 117,
+        "old_duration": 7,
+        "new_duration": 7
+      },
+      {
+        "stage": "O1.V5",
+        "old_alternative": "Q30",
+        "new_alternative": "Q30",
+        "old_start": 89,
+        "new_start": 124,
+        "old_duration": 2,
+        "new_duration": 2
+      },
+      {
+        "stage": "O10.V1",
+        "old_alternative": "Q267",
+        "new_alternative": "Q268",
+        "old_start": 21,
+        "new_start": 72,
+        "old_duration": 4,
+        "new_duration": 5
+      },
+      {
+        "stage": "O10.V2",
+        "old_alternative": "Q272",
+        "new_alternative": "Q272",
+        "old_start": 32,
+        "new_start": 77,
+        "old_duration": 7,
+        "new_duration": 7
+      },
+      {
+        "stage": "O10.V3",
+        "old_alternative": "Q278",
+        "new_alternative": "Q278",
+        "old_start": 39,
+        "new_start": 84,
+        "old_duration": 10,
+        "new_duration": 10
+      },
+      {
+        "stage": "O10.V4",
+        "old_alternative": "Q280",
+        "new_alternative": "Q280",
+        "old_start": 49,
+        "new_start": 94,
+        "old_duration": 6,
+        "new_duration": 6
+      },
+      {
+        "stage": "O10.V5",
+        "old_alternative": "Q291",
+        "new_alternative": "Q291",
+        "old_start": 55,
+        "new_start": 100,
+        "old_duration": 5,
+        "new_duration": 5
+      },
+      {
+        "stage": "O2.V1",
+        "old_alternative": "Q36",
+        "new_alternative": "Q36",
+        "old_start": 25,
+        "new_start": 0,
+        "old_duration": 7,
+        "new_duration": 7
+      },
+      {
+        "stage": "O2.V2",
+        "old_alternative": "Q38",
+        "new_alternative": "Q38",
+        "old_start": 91,
+        "new_start": 7,
+        "old_duration": 4,
+        "new_duration": 4
+      },
+      {
+        "stage": "O2.V3",
+        "old_alternative": "Q41",
+        "new_alternative": "Q41",
+        "old_start": 95,
+        "new_start": 68,
+        "old_duration": 4,
+        "new_duration": 4
+      },
+      {
+        "stage": "O2.V4",
+        "old_alternative": "Q45",
+        "new_alternative": "Q45",
+        "old_start": 99,
+        "new_start": 129,
+        "old_duration": 2,
+        "new_duration": 2
+      },
+      {
+        "stage": "O2.V5",
+        "old_alternative": "Q50",
+        "new_alternative": "Q50",
+        "old_start": 111,
+        "new_start": 131,
+        "old_duration": 3,
+        "new_duration": 3
+      },
+      {
+        "stage": "O6.V1",
+        "old_alternative": "Q156",
+        "new_alternative": "Q156",
+        "old_start": 10,
+        "new_start": 30,
+        "old_duration": 2,
+        "new_duration": 2
+      },
+      {
+        "stage": "O6.V2",
+        "old_alternative": "Q167",
+        "new_alternative": "Q167",
+        "old_start": 114,
+        "new_start": 32,
+        "old_duration": 9,
+        "new_duration": 9
+      },
+      {
+        "stage": "O6.V3",
+        "old_alternative": "Q169",
+        "new_alternative": "Q169",
+        "old_start": 123,
+        "new_start": 41,
+        "old_duration": 2,
+        "new_duration": 2
+      },
+      {
+        "stage": "O6.V4",
+        "old_alternative": "Q176",
+        "new_alternative": "Q176",
+        "old_start": 125,
+        "new_start": 43,
+        "old_duration": 3,
+        "new_duration": 3
+      },
+      {
+        "stage": "O6.V5",
+        "old_alternative": "Q178",
+        "new_alternative": "Q178",
+        "old_start": 128,
+        "new_start": 126,
+        "old_duration": 3,
+        "new_duration": 3
+      },
+      {
+        "stage": "O9.V1",
+        "old_alternative": "Q234",
+        "new_alternative": "Q234",
+        "old_start": 12,
+        "new_start": 11,
+        "old_duration": 9,
+        "new_duration": 9
+      },
+      {
+        "stage": "O9.V2",
+        "old_alternative": "Q240",
+        "new_alternative": "Q240",
+        "old_start": 79,
+        "new_start": 20,
+        "old_duration": 10,
+        "new_duration": 10
+      },
+      {
+        "stage": "O9.V3",
+        "old_alternative": "Q244",
+        "new_alternative": "Q244",
+        "old_start": 101,
+        "new_start": 46,
+        "old_duration": 3,
+        "new_duration": 3
+      },
+      {
+        "stage": "O9.V4",
+        "old_alternative": "Q256",
+        "new_alternative": "Q256",
+        "old_start": 104,
+        "new_start": 59,
+        "old_duration": 7,
+        "new_duration": 7
+      },
+      {
+        "stage": "O9.V5",
+        "old_alternative": "Q260",
+        "new_alternative": "Q260",
+        "old_start": 131,
+        "new_start": 66,
+        "old_duration": 2,
+        "new_duration": 2
+      },
+      {
+        "stage": "O3.V1",
+        "old_alternative": "Q58",
+        "new_alternative": "Q60",
+        "old_start": 0,
+        "new_start": 12,
+        "old_duration": 20,
+        "new_duration": 16
+      },
+      {
+        "stage": "O3.V2",
+        "old_alternative": "Q67",
+        "new_alternative": "Q68",
+        "old_start": 36,
+        "new_start": 28,
+        "old_duration": 6,
+        "new_duration": 8
+      },
+      {
+        "stage": "O3.V3",
+        "old_alternative": "Q75",
+        "new_alternative": "Q73",
+        "old_start": 60,
+        "new_start": 52,
+        "old_duration": 16,
+        "new_duration": 18
+      },
+      {
+        "stage": "O3.V4",
+        "old_alternative": "Q80",
+        "new_alternative": "Q80",
+        "old_start": 76,
+        "new_start": 74,
+        "old_duration": 10,
+        "new_duration": 10
+      },
+      {
+        "stage": "O3.V5",
+        "old_alternative": "Q86",
+        "new_alternative": "Q86",
+        "old_start": 86,
+        "new_start": 84,
+        "old_duration": 4,
+        "new_duration": 4
+      },
+      {
+        "stage": "O4.V1",
+        "old_alternative": "Q92",
+        "new_alternative": "Q91",
+        "old_start": 32,
+        "new_start": 0,
+        "old_duration": 4,
+        "new_duration": 8
+      },
+      {
+        "stage": "O4.V2",
+        "old_alternative": "Q100",
+        "new_alternative": "Q100",
+        "old_start": 36,
+        "new_start": 8,
+        "old_duration": 4,
+        "new_duration": 4
+      },
+      {
+        "stage": "O4.V3",
+        "old_alternative": "Q107",
+        "new_alternative": "Q107",
+        "old_start": 42,
+        "new_start": 28,
+        "old_duration": 12,
+        "new_duration": 12
+      },
+      {
+        "stage": "O4.V4",
+        "old_alternative": "Q118",
+        "new_alternative": "Q118",
+        "old_start": 54,
+        "new_start": 40,
+        "old_duration": 6,
+        "new_duration": 6
+      },
+      {
+        "stage": "O4.V5",
+        "old_alternative": "Q124",
+        "new_alternative": "Q123",
+        "old_start": 90,
+        "new_start": 84,
+        "old_duration": 18,
+        "new_duration": 10
+      },
+      {
+        "stage": "O5.V1",
+        "old_alternative": "Q128",
+        "new_alternative": "Q128",
+        "old_start": 4,
+        "new_start": 44,
+        "old_duration": 8,
+        "new_duration": 8
+      },
+      {
+        "stage": "O5.V2",
+        "old_alternative": "Q132",
+        "new_alternative": "Q132",
+        "old_start": 142,
+        "new_start": 62,
+        "old_duration": 4,
+        "new_duration": 4
+      },
+      {
+        "stage": "O5.V3",
+        "old_alternative": "Q144",
+        "new_alternative": "Q139",
+        "old_start": 146,
+        "new_start": 70,
+        "old_duration": 6,
+        "new_duration": 4
+      },
+      {
+        "stage": "O5.V4",
+        "old_alternative": "Q149",
+        "new_alternative": "Q146",
+        "old_start": 152,
+        "new_start": 74,
+        "old_duration": 6,
+        "new_duration": 12
+      },
+      {
+        "stage": "O5.V5",
+        "old_alternative": "Q155",
+        "new_alternative": "Q155",
+        "old_start": 158,
+        "new_start": 94,
+        "old_duration": 12,
+        "new_duration": 12
+      },
+      {
+        "stage": "O7.V1",
+        "old_alternative": "Q183",
+        "new_alternative": "Q183",
+        "old_start": 0,
+        "new_start": 28,
+        "old_duration": 4,
+        "new_duration": 4
+      },
+      {
+        "stage": "O7.V2",
+        "old_alternative": "Q186",
+        "new_alternative": "Q186",
+        "old_start": 170,
+        "new_start": 40,
+        "old_duration": 18,
+        "new_duration": 18
+      },
+      {
+        "stage": "O7.V3",
+        "old_alternative": "Q191",
+        "new_alternative": "Q189",
+        "old_start": 188,
+        "new_start": 70,
+        "old_duration": 14,
+        "new_duration": 4
+      },
+      {
+        "stage": "O7.V4",
+        "old_alternative": "Q202",
+        "new_alternative": "Q198",
+        "old_start": 202,
+        "new_start": 74,
+        "old_duration": 8,
+        "new_duration": 4
+      },
+      {
+        "stage": "O7.V5",
+        "old_alternative": "Q207",
+        "new_alternative": "Q206",
+        "old_start": 210,
+        "new_start": 78,
+        "old_duration": 6,
+        "new_duration": 6
+      },
+      {
+        "stage": "O8.V1",
+        "old_alternative": "Q210",
+        "new_alternative": "Q210",
+        "old_start": 20,
+        "new_start": 0,
+        "old_duration": 12,
+        "new_duration": 12
+      },
+      {
+        "stage": "O8.V2",
+        "old_alternative": "Q216",
+        "new_alternative": "Q213",
+        "old_start": 108,
+        "new_start": 12,
+        "old_duration": 14,
+        "new_duration": 12
+      },
+      {
+        "stage": "O8.V3",
+        "old_alternative": "Q223",
+        "new_alternative": "Q220",
+        "old_start": 122,
+        "new_start": 24,
+        "old_duration": 4,
+        "new_duration": 4
+      },
+      {
+        "stage": "O8.V4",
+        "old_alternative": "Q229",
+        "new_alternative": "Q228",
+        "old_start": 126,
+        "new_start": 32,
+        "old_duration": 16,
+        "new_duration": 12
+      },
+      {
+        "stage": "O8.V5",
+        "old_alternative": "Q232",
+        "new_alternative": "Q232",
+        "old_start": 216,
+        "new_start": 58,
+        "old_duration": 4,
+        "new_duration": 4
+      }
+    ],
+    "factory_changes": [
+      {
+        "factory": "F1",
+        "old_Cmax": 133,
+        "cross_Cmax": 134,
+        "duration_delta": 1,
+        "ready_wait_delta": 32,
+        "active_WAIT_delta": 0,
+        "old_order": [
+          "O1.V1",
+          "O6.V1",
+          "O9.V1",
+          "O10.V1",
+          "O2.V1",
+          "O10.V2",
+          "O10.V3",
+          "O10.V4",
+          "O10.V5",
+          "O1.V2",
+          "O1.V3",
+          "O1.V4",
+          "O9.V2",
+          "O1.V5",
+          "O2.V2",
+          "O2.V3",
+          "O2.V4",
+          "O9.V3",
+          "O9.V4",
+          "O2.V5",
+          "O6.V2",
+          "O6.V3",
+          "O6.V4",
+          "O6.V5",
+          "O9.V5"
+        ],
+        "cross_order": [
+          "O2.V1",
+          "O2.V2",
+          "O9.V1",
+          "O9.V2",
+          "O6.V1",
+          "O6.V2",
+          "O6.V3",
+          "O6.V4",
+          "O9.V3",
+          "O1.V1",
+          "O9.V4",
+          "O9.V5",
+          "O2.V3",
+          "O10.V1",
+          "O10.V2",
+          "O10.V3",
+          "O10.V4",
+          "O10.V5",
+          "O1.V2",
+          "O1.V3",
+          "O1.V4",
+          "O1.V5",
+          "O6.V5",
+          "O2.V4",
+          "O2.V5"
+        ]
+      },
+      {
+        "factory": "F2",
+        "old_Cmax": 220,
+        "cross_Cmax": 106,
+        "duration_delta": -20,
+        "ready_wait_delta": -350,
+        "active_WAIT_delta": -156,
+        "old_order": [
+          "O7.V1",
+          "O3.V1",
+          "O5.V1",
+          "O8.V1",
+          "O4.V1",
+          "O4.V2",
+          "O3.V2",
+          "O4.V3",
+          "O4.V4",
+          "O3.V3",
+          "O3.V4",
+          "O3.V5",
+          "O4.V5",
+          "O8.V2",
+          "O8.V3",
+          "O8.V4",
+          "O5.V2",
+          "O5.V3",
+          "O5.V4",
+          "O5.V5",
+          "O7.V2",
+          "O7.V3",
+          "O7.V4",
+          "O7.V5",
+          "O8.V5"
+        ],
+        "cross_order": [
+          "O4.V1",
+          "O8.V1",
+          "O4.V2",
+          "O8.V2",
+          "O3.V1",
+          "O8.V3",
+          "O7.V1",
+          "O3.V2",
+          "O4.V3",
+          "O8.V4",
+          "O4.V4",
+          "O7.V2",
+          "O5.V1",
+          "O3.V3",
+          "O8.V5",
+          "O5.V2",
+          "O5.V3",
+          "O7.V3",
+          "O7.V4",
+          "O3.V4",
+          "O5.V4",
+          "O7.V5",
+          "O3.V5",
+          "O4.V5",
+          "O5.V5"
+        ]
+      }
+    ],
+    "selected_duration_delta": -19,
+    "active_WAIT_delta": -156,
+    "PASS_delta": -33,
+    "interpretation": "Selected candidates/order/WAIT changed as listed; intertwined descriptive evidence, no isolated causal attribution"
+  },
+  {
+    "seed": 20262112,
+    "instance": "cross_test_06",
+    "allocation": "seeded_uniform",
+    "old": 150,
+    "cross": 226,
+    "d3qn": 142,
+    "delta_cross_minus_old": 76,
+    "improvement_percent": -50.666666666666664,
+    "old_gap_to_d3qn": 8,
+    "cross_gap_to_d3qn": 84,
+    "changed_stages": [
+      {
+        "stage": "O1.V1",
+        "old_alternative": "Q1",
+        "new_alternative": "Q1",
+        "old_start": 15,
+        "new_start": 75,
+        "old_duration": 10,
+        "new_duration": 10
+      },
+      {
+        "stage": "O1.V2",
+        "old_alternative": "Q8",
+        "new_alternative": "Q8",
+        "old_start": 32,
+        "new_start": 85,
+        "old_duration": 7,
+        "new_duration": 7
+      },
+      {
+        "stage": "O1.V3",
+        "old_alternative": "Q12",
+        "new_alternative": "Q13",
+        "old_start": 88,
+        "new_start": 92,
+        "old_duration": 5,
+        "new_duration": 6
+      },
+      {
+        "stage": "O1.V4",
+        "old_alternative": "Q23",
+        "new_alternative": "Q23",
+        "old_start": 93,
+        "new_start": 128,
+        "old_duration": 7,
+        "new_duration": 7
+      },
+      {
+        "stage": "O1.V5",
+        "old_alternative": "Q30",
+        "new_alternative": "Q30",
+        "old_start": 100,
+        "new_start": 135,
+        "old_duration": 2,
+        "new_duration": 2
+      },
+      {
+        "stage": "O10.V1",
+        "old_alternative": "Q267",
+        "new_alternative": "Q267",
+        "old_start": 11,
+        "new_start": 0,
+        "old_duration": 4,
+        "new_duration": 4
+      },
+      {
+        "stage": "O10.V2",
+        "old_alternative": "Q272",
+        "new_alternative": "Q272",
+        "old_start": 60,
+        "new_start": 98,
+        "old_duration": 7,
+        "new_duration": 7
+      },
+      {
+        "stage": "O10.V3",
+        "old_alternative": "Q278",
+        "new_alternative": "Q278",
+        "old_start": 67,
+        "new_start": 105,
+        "old_duration": 10,
+        "new_duration": 10
+      },
+      {
+        "stage": "O10.V4",
+        "old_alternative": "Q280",
+        "new_alternative": "Q282",
+        "old_start": 77,
+        "new_start": 115,
+        "old_duration": 6,
+        "new_duration": 8
+      },
+      {
+        "stage": "O10.V5",
+        "old_alternative": "Q291",
+        "new_alternative": "Q291",
+        "old_start": 83,
+        "new_start": 123,
+        "old_duration": 5,
+        "new_duration": 5
+      },
+      {
+        "stage": "O2.V1",
+        "old_alternative": "Q36",
+        "new_alternative": "Q36",
+        "old_start": 25,
+        "new_start": 8,
+        "old_duration": 7,
+        "new_duration": 7
+      },
+      {
+        "stage": "O2.V2",
+        "old_alternative": "Q38",
+        "new_alternative": "Q38",
+        "old_start": 119,
+        "new_start": 62,
+        "old_duration": 4,
+        "new_duration": 4
+      },
+      {
+        "stage": "O2.V3",
+        "old_alternative": "Q41",
+        "new_alternative": "Q41",
+        "old_start": 123,
+        "new_start": 66,
+        "old_duration": 4,
+        "new_duration": 4
+      },
+      {
+        "stage": "O2.V4",
+        "old_alternative": "Q45",
+        "new_alternative": "Q45",
+        "old_start": 127,
+        "new_start": 70,
+        "old_duration": 2,
+        "new_duration": 2
+      },
+      {
+        "stage": "O2.V5",
+        "old_alternative": "Q50",
+        "new_alternative": "Q50",
+        "old_start": 129,
+        "new_start": 72,
+        "old_duration": 3,
+        "new_duration": 3
+      },
+      {
+        "stage": "O6.V1",
+        "old_alternative": "Q156",
+        "new_alternative": "Q158",
+        "old_start": 9,
+        "new_start": 4,
+        "old_duration": 2,
+        "new_duration": 4
+      },
+      {
+        "stage": "O6.V2",
+        "old_alternative": "Q167",
+        "new_alternative": "Q167",
+        "old_start": 102,
+        "new_start": 15,
+        "old_duration": 9,
+        "new_duration": 9
+      },
+      {
+        "stage": "O6.V3",
+        "old_alternative": "Q169",
+        "new_alternative": "Q169",
+        "old_start": 111,
+        "new_start": 24,
+        "old_duration": 2,
+        "new_duration": 2
+      },
+      {
+        "stage": "O6.V4",
+        "old_alternative": "Q176",
+        "new_alternative": "Q176",
+        "old_start": 113,
+        "new_start": 26,
+        "old_duration": 3,
+        "new_duration": 3
+      },
+      {
+        "stage": "O6.V5",
+        "old_alternative": "Q178",
+        "new_alternative": "Q178",
+        "old_start": 116,
+        "new_start": 29,
+        "old_duration": 3,
+        "new_duration": 3
+      },
+      {
+        "stage": "O9.V1",
+        "old_alternative": "Q234",
+        "new_alternative": "Q234",
+        "old_start": 0,
+        "new_start": 32,
+        "old_duration": 9,
+        "new_duration": 9
+      },
+      {
+        "stage": "O9.V2",
+        "old_alternative": "Q241",
+        "new_alternative": "Q241",
+        "old_start": 39,
+        "new_start": 41,
+        "old_duration": 10,
+        "new_duration": 10
+      },
+      {
+        "stage": "O9.V3",
+        "old_alternative": "Q246",
+        "new_alternative": "Q246",
+        "old_start": 49,
+        "new_start": 51,
+        "old_duration": 2,
+        "new_duration": 2
+      },
+      {
+        "stage": "O9.V4",
+        "old_alternative": "Q256",
+        "new_alternative": "Q256",
+        "old_start": 51,
+        "new_start": 53,
+        "old_duration": 7,
+        "new_duration": 7
+      },
+      {
+        "stage": "O9.V5",
+        "old_alternative": "Q260",
+        "new_alternative": "Q260",
+        "old_start": 58,
+        "new_start": 60,
+        "old_duration": 2,
+        "new_duration": 2
+      },
+      {
+        "stage": "O3.V1",
+        "old_alternative": "Q59",
+        "new_alternative": "Q59",
+        "old_start": 0,
+        "new_start": 72,
+        "old_duration": 14,
+        "new_duration": 14
+      },
+      {
+        "stage": "O3.V2",
+        "old_alternative": "Q67",
+        "new_alternative": "Q64",
+        "old_start": 52,
+        "new_start": 178,
+        "old_duration": 6,
+        "new_duration": 8
+      },
+      {
+        "stage": "O3.V3",
+        "old_alternative": "Q75",
+        "new_alternative": "Q71",
+        "old_start": 120,
+        "new_start": 186,
+        "old_duration": 16,
+        "new_duration": 20
+      },
+      {
+        "stage": "O3.V4",
+        "old_alternative": "Q80",
+        "new_alternative": "Q78",
+        "old_start": 136,
+        "new_start": 206,
+        "old_duration": 10,
+        "new_duration": 16
+      },
+      {
+        "stage": "O3.V5",
+        "old_alternative": "Q86",
+        "new_alternative": "Q82",
+        "old_start": 146,
+        "new_start": 222,
+        "old_duration": 4,
+        "new_duration": 4
+      },
+      {
+        "stage": "O4.V1",
+        "old_alternative": "Q91",
+        "new_alternative": "Q92",
+        "old_start": 18,
+        "new_start": 86,
+        "old_duration": 8,
+        "new_duration": 4
+      },
+      {
+        "stage": "O4.V2",
+        "old_alternative": "Q100",
+        "new_alternative": "Q104",
+        "old_start": 26,
+        "new_start": 90,
+        "old_duration": 4,
+        "new_duration": 6
+      },
+      {
+        "stage": "O4.V3",
+        "old_alternative": "Q107",
+        "new_alternative": "Q108",
+        "old_start": 62,
+        "new_start": 96,
+        "old_duration": 12,
+        "new_duration": 18
+      },
+      {
+        "stage": "O4.V4",
+        "old_alternative": "Q118",
+        "new_alternative": "Q116",
+        "old_start": 74,
+        "new_start": 114,
+        "old_duration": 6,
+        "new_duration": 10
+      },
+      {
+        "stage": "O4.V5",
+        "old_alternative": "Q123",
+        "new_alternative": "Q122",
+        "old_start": 102,
+        "new_start": 124,
+        "old_duration": 10,
+        "new_duration": 16
+      },
+      {
+        "stage": "O5.V2",
+        "old_alternative": "Q132",
+        "new_alternative": "Q132",
+        "old_start": 48,
+        "new_start": 140,
+        "old_duration": 4,
+        "new_duration": 4
+      },
+      {
+        "stage": "O5.V3",
+        "old_alternative": "Q144",
+        "new_alternative": "Q138",
+        "old_start": 58,
+        "new_start": 144,
+        "old_duration": 6,
+        "new_duration": 8
+      },
+      {
+        "stage": "O5.V4",
+        "old_alternative": "Q149",
+        "new_alternative": "Q149",
+        "old_start": 102,
+        "new_start": 164,
+        "old_duration": 6,
+        "new_duration": 6
+      },
+      {
+        "stage": "O5.V5",
+        "old_alternative": "Q153",
+        "new_alternative": "Q153",
+        "old_start": 112,
+        "new_start": 170,
+        "old_duration": 8,
+        "new_duration": 8
+      },
+      {
+        "stage": "O7.V1",
+        "old_alternative": "Q183",
+        "new_alternative": "Q183",
+        "old_start": 14,
+        "new_start": 6,
+        "old_duration": 4,
+        "new_duration": 4
+      },
+      {
+        "stage": "O7.V2",
+        "old_alternative": "Q186",
+        "new_alternative": "Q186",
+        "old_start": 26,
+        "new_start": 50,
+        "old_duration": 18,
+        "new_duration": 18
+      },
+      {
+        "stage": "O7.V3",
+        "old_alternative": "Q189",
+        "new_alternative": "Q189",
+        "old_start": 44,
+        "new_start": 68,
+        "old_duration": 4,
+        "new_duration": 4
+      },
+      {
+        "stage": "O7.V4",
+        "old_alternative": "Q198",
+        "new_alternative": "Q202",
+        "old_start": 48,
+        "new_start": 152,
+        "old_duration": 4,
+        "new_duration": 8
+      },
+      {
+        "stage": "O7.V5",
+        "old_alternative": "Q204",
+        "new_alternative": "Q204",
+        "old_start": 58,
+        "new_start": 160,
+        "old_duration": 4,
+        "new_duration": 4
+      },
+      {
+        "stage": "O8.V1",
+        "old_alternative": "Q210",
+        "new_alternative": "Q210",
+        "old_start": 14,
+        "new_start": 6,
+        "old_duration": 12,
+        "new_duration": 12
+      },
+      {
+        "stage": "O8.V2",
+        "old_alternative": "Q214",
+        "new_alternative": "Q214",
+        "old_start": 74,
+        "new_start": 18,
+        "old_duration": 8,
+        "new_duration": 8
+      },
+      {
+        "stage": "O8.V3",
+        "old_alternative": "Q220",
+        "new_alternative": "Q220",
+        "old_start": 82,
+        "new_start": 26,
+        "old_duration": 4,
+        "new_duration": 4
+      },
+      {
+        "stage": "O8.V4",
+        "old_alternative": "Q227",
+        "new_alternative": "Q227",
+        "old_start": 86,
+        "new_start": 30,
+        "old_duration": 16,
+        "new_duration": 16
+      },
+      {
+        "stage": "O8.V5",
+        "old_alternative": "Q232",
+        "new_alternative": "Q232",
+        "old_start": 108,
+        "new_start": 46,
+        "old_duration": 4,
+        "new_duration": 4
+      }
+    ],
+    "factory_changes": [
+      {
+        "factory": "F1",
+        "old_Cmax": 132,
+        "cross_Cmax": 137,
+        "duration_delta": 5,
+        "ready_wait_delta": -72,
+        "active_WAIT_delta": 0,
+        "old_order": [
+          "O9.V1",
+          "O6.V1",
+          "O10.V1",
+          "O1.V1",
+          "O2.V1",
+          "O1.V2",
+          "O9.V2",
+          "O9.V3",
+          "O9.V4",
+          "O9.V5",
+          "O10.V2",
+          "O10.V3",
+          "O10.V4",
+          "O10.V5",
+          "O1.V3",
+          "O1.V4",
+          "O1.V5",
+          "O6.V2",
+          "O6.V3",
+          "O6.V4",
+          "O6.V5",
+          "O2.V2",
+          "O2.V3",
+          "O2.V4",
+          "O2.V5"
+        ],
+        "cross_order": [
+          "O10.V1",
+          "O6.V1",
+          "O2.V1",
+          "O6.V2",
+          "O6.V3",
+          "O6.V4",
+          "O6.V5",
+          "O9.V1",
+          "O9.V2",
+          "O9.V3",
+          "O9.V4",
+          "O9.V5",
+          "O2.V2",
+          "O2.V3",
+          "O2.V4",
+          "O2.V5",
+          "O1.V1",
+          "O1.V2",
+          "O1.V3",
+          "O10.V2",
+          "O10.V3",
+          "O10.V4",
+          "O10.V5",
+          "O1.V4",
+          "O1.V5"
+        ]
+      },
+      {
+        "factory": "F2",
+        "old_Cmax": 150,
+        "cross_Cmax": 226,
+        "duration_delta": 32,
+        "ready_wait_delta": 170,
+        "active_WAIT_delta": 110,
+        "old_order": [
+          "O5.V1",
+          "O3.V1",
+          "O7.V1",
+          "O8.V1",
+          "O4.V1",
+          "O4.V2",
+          "O7.V2",
+          "O7.V3",
+          "O5.V2",
+          "O7.V4",
+          "O3.V2",
+          "O7.V5",
+          "O5.V3",
+          "O4.V3",
+          "O4.V4",
+          "O8.V2",
+          "O8.V3",
+          "O8.V4",
+          "O5.V4",
+          "O4.V5",
+          "O8.V5",
+          "O5.V5",
+          "O3.V3",
+          "O3.V4",
+          "O3.V5"
+        ],
+        "cross_order": [
+          "O5.V1",
+          "O7.V1",
+          "O8.V1",
+          "O8.V2",
+          "O8.V3",
+          "O8.V4",
+          "O8.V5",
+          "O7.V2",
+          "O7.V3",
+          "O3.V1",
+          "O4.V1",
+          "O4.V2",
+          "O4.V3",
+          "O4.V4",
+          "O4.V5",
+          "O5.V2",
+          "O5.V3",
+          "O7.V4",
+          "O7.V5",
+          "O5.V4",
+          "O5.V5",
+          "O3.V2",
+          "O3.V3",
+          "O3.V4",
+          "O3.V5"
+        ]
+      }
+    ],
+    "selected_duration_delta": 37,
+    "active_WAIT_delta": 110,
+    "PASS_delta": 18,
+    "interpretation": "Selected candidates/order/WAIT changed as listed; intertwined descriptive evidence, no isolated causal attribution"
+  }
+]
