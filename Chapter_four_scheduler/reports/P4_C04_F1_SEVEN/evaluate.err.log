@@ -1,0 +1,23 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "D:\河海研究生\大论文\第四章\代码\Chapter_four_scheduler\formal_benchmark\run_f1_seven_algorithms.py", line 227, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "D:\河海研究生\大论文\第四章\代码\Chapter_four_scheduler\formal_benchmark\run_f1_seven_algorithms.py", line 225, in main
+    if a.evaluate_all:print(json.dumps({'rows':len(evaluate_all())},ensure_ascii=False))
+                                                   ^^^^^^^^^^^^^^
+  File "D:\河海研究生\大论文\第四章\代码\Chapter_four_scheduler\formal_benchmark\run_f1_seven_algorithms.py", line 198, in evaluate_all
+    t=time.perf_counter(); r=_evaluate_rl(alg,seed,inst); rows.append(dict(algorithm=alg,seed=seed,instance=iid,Cmax=r['Cmax'],valid=r.get('valid',True),inference_seconds=time.perf_counter()-t,schedule=r['schedule'],factory_runs=r['factory_runs']))
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\河海研究生\大论文\第四章\代码\Chapter_four_scheduler\formal_benchmark\run_f1_seven_algorithms.py", line 175, in _evaluate_rl
+    raw=torch.load(OUT/'training'/'Discrete SAC'/str(seed)/'lower.pt',map_location='cpu',weights_only=False); model=DiscreteSAC(raw['obs_dim']//256,256); model.load_state_dict(raw['state_dict']); model.eval()
+                                                                                                                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\site-packages\torch\nn\modules\module.py", line 2638, in load_state_dict
+    raise RuntimeError(
+RuntimeError: Error(s) in loading state_dict for DiscreteSAC:
+	size mismatch for actor.0.weight: copying a param with shape torch.Size([64, 8448]) from checkpoint, the shape in current model is torch.Size([64, 33]).
+	size mismatch for q1.0.weight: copying a param with shape torch.Size([64, 8448]) from checkpoint, the shape in current model is torch.Size([64, 33]).
+	size mismatch for q2.0.weight: copying a param with shape torch.Size([64, 8448]) from checkpoint, the shape in current model is torch.Size([64, 33]).
+	size mismatch for tq1.0.weight: copying a param with shape torch.Size([64, 8448]) from checkpoint, the shape in current model is torch.Size([64, 33]).
+	size mismatch for tq2.0.weight: copying a param with shape torch.Size([64, 8448]) from checkpoint, the shape in current model is torch.Size([64, 33]).

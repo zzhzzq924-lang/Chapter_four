@@ -1,0 +1,74 @@
+{
+  "rows": [
+    {
+      "algorithm": "GA",
+      "count": 54,
+      "mean": 74.0,
+      "std": 24.51454594649803,
+      "median": 71.0,
+      "best": 36,
+      "worst": 129,
+      "valid_rate": 1.0
+    },
+    {
+      "algorithm": "DE",
+      "count": 54,
+      "mean": 76.51851851851852,
+      "std": 24.99165841631574,
+      "median": 73.0,
+      "best": 36,
+      "worst": 129,
+      "valid_rate": 1.0
+    },
+    {
+      "algorithm": "DQN",
+      "count": 54,
+      "mean": 101.75925925925925,
+      "std": 31.80201204046174,
+      "median": 99.5,
+      "best": 48,
+      "worst": 190,
+      "valid_rate": 1.0
+    },
+    {
+      "algorithm": "D3QN",
+      "count": 54,
+      "mean": 90.68518518518519,
+      "std": 28.502647098688456,
+      "median": 88.5,
+      "best": 45,
+      "worst": 171,
+      "valid_rate": 1.0
+    },
+    {
+      "algorithm": "PPO-IPPO",
+      "count": 54,
+      "mean": 120.72222222222223,
+      "std": 42.444917100335125,
+      "median": 120.0,
+      "best": 46,
+      "worst": 230,
+      "valid_rate": 1.0
+    },
+    {
+      "algorithm": "Discrete SAC",
+      "count": 54,
+      "mean": 164.44444444444446,
+      "std": 60.05666048937289,
+      "median": 158.0,
+      "best": 69,
+      "worst": 318,
+      "valid_rate": 1.0
+    },
+    {
+      "algorithm": "PPO-MAPPO",
+      "count": 54,
+      "mean": 117.12962962962963,
+      "std": 38.65567195039946,
+      "median": 112.0,
+      "best": 48,
+      "worst": 194,
+      "valid_rate": 1.0
+    }
+  ]
+}
