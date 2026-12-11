@@ -1,0 +1,80 @@
+{
+  "action": [
+    {
+      "state_id": "rp6_0003",
+      "kind": "conflict",
+      "split": "train",
+      "instance": "aligned_train_00",
+      "assignment": "round_robin",
+      "factory": "F2",
+      "seed": 20262111,
+      "full_enumeration": true,
+      "a_regret": 0,
+      "b_regret": 4,
+      "a_Cmax": 32,
+      "b_Cmax": 36,
+      "legal_count": 4,
+      "enumerated": 4,
+      "a_top3": true,
+      "b_top3": true,
+      "a_prob_score_corr": 0.9682796257267127,
+      "b_prob_score_corr": 0.9323732248374866
+    }
+  ],
+  "order": [
+    {
+      "split": "train",
+      "instance": "aligned_train_00",
+      "assignment": "round_robin",
+      "factory": "F2",
+      "seed": 20262111,
+      "arm": "quality_continue",
+      "order": "B1",
+      "baseline_Cmax": 32,
+      "changed_Cmax": 36
+    },
+    {
+      "split": "train",
+      "instance": "aligned_train_00",
+      "assignment": "round_robin",
+      "factory": "F2",
+      "seed": 20262111,
+      "arm": "quality_continue",
+      "order": "B3",
+      "baseline_Cmax": 32,
+      "changed_Cmax": 36
+    },
+    {
+      "split": "train",
+      "instance": "aligned_train_00",
+      "assignment": "round_robin",
+      "factory": "F2",
+      "seed": 20262111,
+      "arm": "cross_warmstart",
+      "order": "B1",
+      "baseline_Cmax": 36,
+      "changed_Cmax": 44
+    },
+    {
+      "split": "train",
+      "instance": "aligned_train_00",
+      "assignment": "round_robin",
+      "factory": "F2",
+      "seed": 20262111,
+      "arm": "cross_warmstart",
+      "order": "B3",
+      "baseline_Cmax": 36,
+      "changed_Cmax": 44
+    }
+  ],
+  "global_system": [
+    {
+      "split": "train",
+      "instance": "aligned_train_00",
+      "assignment": "round_robin",
+      "seed": 20262111,
+      "A": 32,
+      "B": 36
+    }
+  ]
+}
