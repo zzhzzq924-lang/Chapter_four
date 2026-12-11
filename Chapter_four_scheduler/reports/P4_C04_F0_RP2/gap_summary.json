@@ -1,0 +1,18 @@
+[
+  {
+    "baseline": "D3QN",
+    "pair_comparisons": 18,
+    "mean_total_gap": 4.166666666666667,
+    "mean_allocation_component_under_MAPPO": 2.6666666666666665,
+    "mean_lower_component_at_baseline_assignment": 1.5,
+    "reverse_mean_allocation_under_D3QN": 5.777777777777778,
+    "reverse_mean_lower_at_proposed_assignment": -1.6111111111111112
+  },
+  {
+    "baseline": "DE",
+    "pair_comparisons": 18,
+    "mean_total_gap": 9.666666666666666,
+    "mean_allocation_component_under_MAPPO": 11.166666666666666,
+    "mean_lower_component_at_baseline_assignment": -1.5
+  }
+]

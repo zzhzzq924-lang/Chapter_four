@@ -1,5 +1,21 @@
 # Chapter Four Scheduler — B / C / U1 / RP1
 
+## P4-C04-F0-RP2：冻结算法统一评测预检
+
+```powershell
+python -m formal_benchmark.run_unified_evaluation --prepare-only
+python -m formal_benchmark.run_unified_evaluation
+python -m pytest -q
+# 回归进程结束后再运行独立计时，原始计时和分数保留。
+python -m formal_benchmark.run_unified_evaluation --timing-only
+```
+
+输出在`reports/P4_C04_F0_RP2/`。复用F0原三个测试JSON；H3-RP1 upper_only历史验证选优的三个PPO模型配套冻结MAPPO seed51，D3QN复用两个best检查点，DE仅审核原六次搜索归档及重解码最佳向量，不运行新搜索。不训练、不按本轮成绩换权重或调参，已有输出时拒绝覆盖。
+
+结果是预检而非独立论文测试：PPO–MAPPO/D3QN/DE平均真实Cmax为76.00/71.83/66.33，主结果21例全部可行。PPO三个上层种子共享同一下层；D3QN/DE各两个真实种子，不重复凑数。固定分配诊断支持优先检查上层分配迁移，不能将全部差距归因于MAPPO候选选择。完整阶段/工厂CSV、原始JSONL、耗时、源模型SHA、相对差距、全部退化及对比图见[统一评测报告](reports/P4_C04_F0_RP2/统一评测报告.md)。历史预训练总时间缺失处明确记录未知。
+
+复现正式执行请使用新checkout并保留原结果后再移出已有RP2运行文件，不能将新旧回合追加为同一次。归档JSON容器比较只规范化tuple/list，不改变调度动作或数值；首次比较异常记录保留于attempt_01。
+
 ## P4-C04-F0-RP1：源码驱动的 D3QN 与 DE 完整调度
 
 新增`formal_benchmark`，没有改写B/C数据和事件内核、PPO/MAPPO或原参考工程。D3QN直接运行保留的Tianshou 2.1.0快照的Double DQN/回放/目标网络/Adam；新增候选Dueling网络与上下层调度适配。DE直接运行保留的SciPy下载源码中的differential_evolution；独立随机键解码，不调用MAPPO。完整来源、许可证、论文相关页与改造边界见[源码对应说明](reports/P4_C04_F0_RP1/SOURCE_REUSE.md)。
