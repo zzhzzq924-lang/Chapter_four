@@ -9,7 +9,9 @@ from formal_benchmark.unified import read, sha256, write
 
 OUT = ROOT / 'reports/P4_C04_F0_RP9'
 RP3 = ROOT / 'reports/P4_C04_F0_RP3'
-RP7 = ROOT / 'reports/P4_C04_F0_RP7'
+_RP7_CANONICAL = ROOT / 'reports/P4_C04_F0_RP7'
+_RP7_LEGACY = ROOT.parent / 'reports/P4_C04_F0_RP7'
+RP7 = _RP7_CANONICAL if _RP7_CANONICAL.exists() else _RP7_LEGACY
 RP8 = ROOT / 'reports/P4_C04_F0_RP8'
 BASE = '639f7589db684408e56792d158441140581136fe'
 SEEDS = (20262111, 20262112, 20262113)
