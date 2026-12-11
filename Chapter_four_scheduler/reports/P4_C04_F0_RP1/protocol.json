@@ -1,0 +1,404 @@
+{
+  "version": "p4-c04-f0-rp1-1",
+  "base_commit": "e1f7b75fda1e72b6e77190476f07a5be64589542",
+  "seeds": [
+    20261811,
+    20261812
+  ],
+  "instances": [
+    {
+      "split": "train",
+      "group": 1,
+      "path": "instances/train_1.json",
+      "digest": "7477ca22f444ff3b39c96848137ad13b420aabf0824cf265fca9db32374a1167",
+      "seed": 20261801,
+      "config": {
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ],
+        "orders": 4,
+        "stages_per_order": 3,
+        "topology": "chain",
+        "mode_weights": {
+          "H": 1,
+          "R": 1,
+          "H/R": 1,
+          "H&R": 1
+        },
+        "duration_range": [
+          2,
+          12
+        ],
+        "release_time": 3,
+        "conflict_probability": 0.5,
+        "qualification_probability": 0.8
+      },
+      "order_release_recipe": "order index modulo 3 after B generator; all original alternative times unchanged"
+    },
+    {
+      "split": "train",
+      "group": 2,
+      "path": "instances/train_2.json",
+      "digest": "9bf3bddad25aeb511b796f804e2ddc9e090c2881505a217abf8f15bbf04c91f2",
+      "seed": 20261802,
+      "config": {
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ],
+        "orders": 5,
+        "stages_per_order": 4,
+        "topology": "fork_join",
+        "mode_weights": {
+          "H": 1,
+          "R": 1,
+          "H/R": 1,
+          "H&R": 1
+        },
+        "duration_range": [
+          2,
+          12
+        ],
+        "release_time": 3,
+        "conflict_probability": 0.5,
+        "qualification_probability": 0.8
+      },
+      "order_release_recipe": "order index modulo 3 after B generator; all original alternative times unchanged"
+    },
+    {
+      "split": "train",
+      "group": 3,
+      "path": "instances/train_3.json",
+      "digest": "34a4ab050c6a3d2c1af839172289b1d097cb6b70613607a61eaca30d72933de5",
+      "seed": 20261803,
+      "config": {
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ],
+        "orders": 6,
+        "stages_per_order": 5,
+        "topology": "fork_join",
+        "mode_weights": {
+          "H": 1,
+          "R": 1,
+          "H/R": 1,
+          "H&R": 2
+        },
+        "duration_range": [
+          2,
+          12
+        ],
+        "release_time": 3,
+        "conflict_probability": 0.5,
+        "qualification_probability": 0.8
+      },
+      "order_release_recipe": "order index modulo 3 after B generator; all original alternative times unchanged"
+    },
+    {
+      "split": "validation",
+      "group": 1,
+      "path": "instances/validation_1.json",
+      "digest": "49c14c8501ce3eb897a4af3224cb9491e48dba003dcc986b358f2be4d9b65dc8",
+      "seed": 20261901,
+      "config": {
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ],
+        "orders": 4,
+        "stages_per_order": 3,
+        "topology": "chain",
+        "mode_weights": {
+          "H": 1,
+          "R": 1,
+          "H/R": 1,
+          "H&R": 1
+        },
+        "duration_range": [
+          2,
+          12
+        ],
+        "release_time": 3,
+        "conflict_probability": 0.5,
+        "qualification_probability": 0.8
+      },
+      "order_release_recipe": "order index modulo 3 after B generator; all original alternative times unchanged"
+    },
+    {
+      "split": "validation",
+      "group": 2,
+      "path": "instances/validation_2.json",
+      "digest": "3502220cd2a8888542898967ac801cb8740c0f402cdaeccf92f6a0d95a7d17f5",
+      "seed": 20261902,
+      "config": {
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ],
+        "orders": 5,
+        "stages_per_order": 4,
+        "topology": "fork_join",
+        "mode_weights": {
+          "H": 1,
+          "R": 1,
+          "H/R": 1,
+          "H&R": 1
+        },
+        "duration_range": [
+          2,
+          12
+        ],
+        "release_time": 3,
+        "conflict_probability": 0.5,
+        "qualification_probability": 0.8
+      },
+      "order_release_recipe": "order index modulo 3 after B generator; all original alternative times unchanged"
+    },
+    {
+      "split": "validation",
+      "group": 3,
+      "path": "instances/validation_3.json",
+      "digest": "a855483a694332fd53d90dccc5006c5d047dbd0c834692e71bc428d44f6a5b91",
+      "seed": 20261903,
+      "config": {
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ],
+        "orders": 6,
+        "stages_per_order": 5,
+        "topology": "fork_join",
+        "mode_weights": {
+          "H": 1,
+          "R": 1,
+          "H/R": 1,
+          "H&R": 2
+        },
+        "duration_range": [
+          2,
+          12
+        ],
+        "release_time": 3,
+        "conflict_probability": 0.5,
+        "qualification_probability": 0.8
+      },
+      "order_release_recipe": "order index modulo 3 after B generator; all original alternative times unchanged"
+    },
+    {
+      "split": "test",
+      "group": 1,
+      "path": "instances/test_1.json",
+      "digest": "1ebce821ea959095b0196ceeceed81b5d68e22adf9481c663fd6c822894074fb",
+      "seed": 20262001,
+      "config": {
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ],
+        "orders": 4,
+        "stages_per_order": 3,
+        "topology": "chain",
+        "mode_weights": {
+          "H": 1,
+          "R": 1,
+          "H/R": 1,
+          "H&R": 1
+        },
+        "duration_range": [
+          2,
+          12
+        ],
+        "release_time": 3,
+        "conflict_probability": 0.5,
+        "qualification_probability": 0.8
+      },
+      "order_release_recipe": "order index modulo 3 after B generator; all original alternative times unchanged"
+    },
+    {
+      "split": "test",
+      "group": 2,
+      "path": "instances/test_2.json",
+      "digest": "5ad89d52b57ef27e5f7bb532f616c26f269ea8bea7bbd11b59a7c63a165d9ca9",
+      "seed": 20262002,
+      "config": {
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ],
+        "orders": 5,
+        "stages_per_order": 4,
+        "topology": "fork_join",
+        "mode_weights": {
+          "H": 1,
+          "R": 1,
+          "H/R": 1,
+          "H&R": 1
+        },
+        "duration_range": [
+          2,
+          12
+        ],
+        "release_time": 3,
+        "conflict_probability": 0.5,
+        "qualification_probability": 0.8
+      },
+      "order_release_recipe": "order index modulo 3 after B generator; all original alternative times unchanged"
+    },
+    {
+      "split": "test",
+      "group": 3,
+      "path": "instances/test_3.json",
+      "digest": "3d6cefd48f6a8189f4828556cf9cb7cb0ee7d8cc3cb738becd4a041fcd6b7555",
+      "seed": 20262003,
+      "config": {
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ],
+        "orders": 6,
+        "stages_per_order": 5,
+        "topology": "fork_join",
+        "mode_weights": {
+          "H": 1,
+          "R": 1,
+          "H/R": 1,
+          "H&R": 2
+        },
+        "duration_range": [
+          2,
+          12
+        ],
+        "release_time": 3,
+        "conflict_probability": 0.5,
+        "qualification_probability": 0.8
+      },
+      "order_release_recipe": "order index modulo 3 after B generator; all original alternative times unchanged"
+    }
+  ],
+  "lower_episodes": 300,
+  "upper_episodes": 240,
+  "lower_capacity": 256,
+  "upper_capacity": 3,
+  "validation_every": 30,
+  "selection": "strict validation mean Cmax decrease; earliest tie including initial; no test selection",
+  "lower_validation": "round-robin legal allocations on validation instances; mean active factory Cmax",
+  "upper_validation": "complete real global Cmax under frozen selected lower",
+  "epsilon": "linear 1.0 to 0.08 over first 80% episodes, then 0.08",
+  "q_config": {
+    "lr": 0.0003,
+    "hidden": 64,
+    "buffer_size": 2048,
+    "batch_size": 32,
+    "target_update": 100,
+    "n_step": 3,
+    "gamma": 1
+  },
+  "lower_reward": "-(event next_time - event time)/Tref; exact undiscounted return=-real Cmax/Tref",
+  "upper_reward": "terminal -real global Cmax/Tref; zero otherwise",
+  "de": {
+    "population": 24,
+    "generations": 20,
+    "strategy": "best1bin",
+    "mutation": [
+      0.5,
+      1.0
+    ],
+    "recombination": 0.7,
+    "initialization": "seeded uniform",
+    "polish": false,
+    "evaluation_budget": 504
+  },
+  "scope": "adaptation and small-scale optimization check, not matched-compute formal superiority experiment"
+}

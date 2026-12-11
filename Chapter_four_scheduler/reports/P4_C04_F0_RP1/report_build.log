@@ -1,0 +1,102 @@
+{
+  "audit": {
+    "schedules": 7332,
+    "stages": 122240,
+    "lower_training_episodes": 600,
+    "factory_schedules": 12203,
+    "lower_validation": 66,
+    "prefixes_no_future_leak": 3030,
+    "upper_training": 480,
+    "upper_validation": 54,
+    "evaluation": 72,
+    "de_fitness_evaluations": 3024,
+    "de_final_rechecks": 6
+  },
+  "models": [
+    {
+      "seed": 20261811,
+      "layer": "lower",
+      "updated": true,
+      "selected_episode": 270,
+      "initial_validation": 98.0,
+      "best_validation": 75.0,
+      "final_validation": 78.66666666666667,
+      "gradient_updates": 1677,
+      "nonzero_gradient_updates": 1677,
+      "target_syncs": 17
+    },
+    {
+      "seed": 20261811,
+      "layer": "upper",
+      "updated": true,
+      "selected_episode": 240,
+      "initial_validation": 91.33333333333333,
+      "best_validation": 72.66666666666667,
+      "final_validation": 72.66666666666667,
+      "gradient_updates": 1169,
+      "nonzero_gradient_updates": 1169,
+      "target_syncs": 12
+    },
+    {
+      "seed": 20261812,
+      "layer": "lower",
+      "updated": true,
+      "selected_episode": 270,
+      "initial_validation": 96.66666666666667,
+      "best_validation": 75.5,
+      "final_validation": 80.5,
+      "gradient_updates": 1629,
+      "nonzero_gradient_updates": 1629,
+      "target_syncs": 17
+    },
+    {
+      "seed": 20261812,
+      "layer": "upper",
+      "updated": true,
+      "selected_episode": 180,
+      "initial_validation": 164.0,
+      "best_validation": 67.33333333333333,
+      "final_validation": 68.66666666666667,
+      "gradient_updates": 1169,
+      "nonzero_gradient_updates": 1169,
+      "target_syncs": 12
+    }
+  ],
+  "test_summary": [
+    [
+      "D3QN",
+      "initial",
+      145.833,
+      76.802,
+      6
+    ],
+    [
+      "D3QN",
+      "lower_trained",
+      112.833,
+      63.557,
+      6
+    ],
+    [
+      "D3QN",
+      "best",
+      71.833,
+      31.281,
+      6
+    ],
+    [
+      "D3QN",
+      "final",
+      70.167,
+      29.413,
+      6
+    ],
+    [
+      "DE",
+      "best",
+      66.333,
+      27.348,
+      6
+    ]
+  ]
+}

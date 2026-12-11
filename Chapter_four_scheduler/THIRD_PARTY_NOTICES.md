@@ -1,5 +1,9 @@
 # 第三方来源及本阶段实际复用说明
 
+## P4-C04-F0-RP1
+
+新增Tianshou本地2.1.0 Python源码快照和SciPy本地2.0.0.dev0的`_differentialevolution.py`原文快照，原文件字节与版权头保持不变，来源/SHA256在`third_party/f0_sources/manifest.json`。MIT和BSD-3-Clause全文分别为同目录`TIANSHOU_LICENSE`、`SCIPY_LICENSE.txt`；未重标许可。D3QN实际调用原生DQN Double目标、ReplayBuffer、目标同步、Huber更新及AdamOptimizerFactory；Dueling候选聚合网络和调度接口是新增适配。DE实际执行下载的SciPy纯Python差分变异/交叉/选择/种群更新，使用安装的SciPy支持库；随机键解码为新增。未提取或声称运行参考论文作者未公开的程序。原三个项目及新增两份下载参考源目录保持只读；本轮没有新增FlexHRCA GPL源代码移植，既有复用和许可边界保持。详见`reports/P4_C04_F0_RP1/SOURCE_REUSE.md`。
+
 ## H3-RP1
 
 继承H3的原PPO、QualityMAPPO、FJSP MLPActor/MLPCritic和Adam更新路径；新增瓶颈子实例抽样、冻结数据集、控制组和原始事件归档。`evaluation/h2_train.py:episode`仅增加默认关闭的include_events记录选项，原调用返回行为保持兼容。没有修改网络、事件环境及原始参考项目，没有复制新增GPL代码或更改数学约束。
