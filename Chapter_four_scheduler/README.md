@@ -1,5 +1,26 @@
 # Chapter Four Scheduler — B / C / U1 / RP1
 
+## P4-C04-F0-RP5：阶段风险修正与同起点继续训练
+
+本轮是下层特征和权重继承的受控实验，不是已证明的新正式MAPPO，也没有完成上层重新训练。新阶段级any/full/criticality/mean-loss风险及双方合法stage上下文共9维；原MLPActor仅首层31→40，新增列0，旧其余Actor和Critic权重严格复制。A/B均同seed RP3旧best、空Adam、相同采样RNG重置、同58bank/6验证与6000物理步预算。保持所有旧入口及模型/结果不变。
+
+```powershell
+python -m formal_benchmark.run_cross_stage_warmstart --prepare
+python -m formal_benchmark.run_cross_stage_warmstart --smoke
+# 依次对20262111、20262112、20262113运行两组，每个命令只执行一次
+python -m formal_benchmark.run_cross_stage_warmstart --arm quality_continue --seed 20262111
+python -m formal_benchmark.run_cross_stage_warmstart --arm cross_warmstart --seed 20262111
+python -m formal_benchmark.run_cross_stage_warmstart --arm quality_continue --seed 20262112
+python -m formal_benchmark.run_cross_stage_warmstart --arm cross_warmstart --seed 20262112
+python -m formal_benchmark.run_cross_stage_warmstart --arm quality_continue --seed 20262113
+python -m formal_benchmark.run_cross_stage_warmstart --arm cross_warmstart --seed 20262113
+python -m formal_benchmark.run_cross_stage_warmstart --evaluate
+python -m pytest -q
+python -m formal_benchmark.cross_stage_report
+```
+
+新12测试配置/seed/3固定分配预冻结，六任务选优完成才解锁。原始数据引用及SHA、零步等价、全部模型/Adam/原始训练与验证/测试、诊断和结论见`reports/P4_C04_F0_RP5/`。已有结果拒绝混写，不根据测试追加训练；完整复现使用另一个干净checkout并先归档已有RP5输出。
+
 ## P4-C04-F0-RP4：独立跨工作站Actor与固定分配对照
 
 新增`lower/cross_station.py`及独立Checkpoint版本`rp4-cross-station-v1`。保留原31维及原集中Critic，增加4个候选阻塞风险和5个实时其他站合法START上下文，通过原FJSP MLP融合。原排序/PASS/WAIT协议、EventEnv、PPO.update、Adam、奖励和旧模型加载路径不变。

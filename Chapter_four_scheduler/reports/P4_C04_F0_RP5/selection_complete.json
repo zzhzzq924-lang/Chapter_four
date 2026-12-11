@@ -1,0 +1,42 @@
+{
+  "models": [
+    {
+      "arm": "quality_continue",
+      "seed": 20262111,
+      "point": 4000,
+      "sha": "0a1254df799cc2604472bdad8615480b8bee9297c97ac7a798160eb247be169b"
+    },
+    {
+      "arm": "quality_continue",
+      "seed": 20262112,
+      "point": 4004,
+      "sha": "774b9ce5d489bcdb8e2677efc4dea3957cec17c9ac26f7c9968a86583997919e"
+    },
+    {
+      "arm": "quality_continue",
+      "seed": 20262113,
+      "point": 1000,
+      "sha": "7b91529d7b6cc8a2d7303fbcc5ace644668333aca9f4df16ab68d532476862b2"
+    },
+    {
+      "arm": "cross_warmstart",
+      "seed": 20262111,
+      "point": 1001,
+      "sha": "0e7bf2432de4a5718c30ed6a97d0602447200735a5738a469177eb33512e516d"
+    },
+    {
+      "arm": "cross_warmstart",
+      "seed": 20262112,
+      "point": 6006,
+      "sha": "747f4c91217c5e34f766bcac25b8f20d43f28c7ee81490660b0e2b2234b7a3ec"
+    },
+    {
+      "arm": "cross_warmstart",
+      "seed": 20262113,
+      "point": 4002,
+      "sha": "79c3d79ed0a70a3858ab82218cbc7e2aa23c61bb2ecf8909f916103c4cfe350d"
+    }
+  ],
+  "all6_complete": true,
+  "no_test_selection": true
+}
