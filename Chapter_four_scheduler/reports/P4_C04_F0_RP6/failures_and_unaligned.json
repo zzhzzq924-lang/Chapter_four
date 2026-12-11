@@ -1,0 +1,231 @@
+{
+  "action": [],
+  "conflict": [],
+  "d3qn": [],
+  "d3qn_action": [
+    {
+      "state_id": "rp6_0015",
+      "reason": "D3QN chose global WAIT; MAPPO PASS is not equivalent"
+    },
+    {
+      "state_id": "rp6_0021",
+      "reason": "D3QN chose global WAIT; MAPPO PASS is not equivalent"
+    },
+    {
+      "state_id": "rp6_0032",
+      "reason": "D3QN chose global WAIT; MAPPO PASS is not equivalent"
+    },
+    {
+      "state_id": "rp6_0035",
+      "reason": "D3QN chose global WAIT; MAPPO PASS is not equivalent"
+    },
+    {
+      "state_id": "rp6_0038",
+      "reason": "D3QN chose global WAIT; MAPPO PASS is not equivalent"
+    },
+    {
+      "state_id": "rp6_0058",
+      "reason": "D3QN chose global WAIT; MAPPO PASS is not equivalent"
+    },
+    {
+      "state_id": "rp6_0097",
+      "reason": "D3QN chose global WAIT; MAPPO PASS is not equivalent"
+    },
+    {
+      "state_id": "rp6_0109",
+      "reason": "D3QN chose global WAIT; MAPPO PASS is not equivalent"
+    },
+    {
+      "state_id": "rp6_0110",
+      "reason": "D3QN chose global WAIT; MAPPO PASS is not equivalent"
+    },
+    {
+      "state_id": "rp6_0142",
+      "reason": "D3QN chose global WAIT; MAPPO PASS is not equivalent"
+    }
+  ],
+  "no_first_divergence": [
+    {
+      "split": "train",
+      "instance": "aligned_train_00",
+      "assignment": "round_robin",
+      "factory": "F1",
+      "seed": 20262111
+    },
+    {
+      "split": "train",
+      "instance": "aligned_train_00",
+      "assignment": "round_robin",
+      "factory": "F1",
+      "seed": 20262112
+    },
+    {
+      "split": "train",
+      "instance": "aligned_train_00",
+      "assignment": "reverse_round_robin",
+      "factory": "F1",
+      "seed": 20262111
+    },
+    {
+      "split": "train",
+      "instance": "aligned_train_01",
+      "assignment": "seeded_uniform",
+      "factory": "F3",
+      "seed": 20262111
+    },
+    {
+      "split": "train",
+      "instance": "aligned_train_01",
+      "assignment": "seeded_uniform",
+      "factory": "F1",
+      "seed": 20262113
+    },
+    {
+      "split": "train",
+      "instance": "aligned_train_01",
+      "assignment": "reverse_round_robin",
+      "factory": "F3",
+      "seed": 20262111
+    },
+    {
+      "split": "train",
+      "instance": "aligned_train_01",
+      "assignment": "reverse_round_robin",
+      "factory": "F1",
+      "seed": 20262113
+    },
+    {
+      "split": "train",
+      "instance": "aligned_train_02",
+      "assignment": "reverse_round_robin",
+      "factory": "F2",
+      "seed": 20262111
+    },
+    {
+      "split": "train",
+      "instance": "aligned_train_03",
+      "assignment": "seeded_uniform",
+      "factory": "F2",
+      "seed": 20262111
+    },
+    {
+      "split": "train",
+      "instance": "aligned_train_03",
+      "assignment": "seeded_uniform",
+      "factory": "F2",
+      "seed": 20262112
+    },
+    {
+      "split": "train",
+      "instance": "aligned_train_03",
+      "assignment": "seeded_uniform",
+      "factory": "F2",
+      "seed": 20262113
+    },
+    {
+      "split": "train",
+      "instance": "aligned_train_05",
+      "assignment": "seeded_uniform",
+      "factory": "F1",
+      "seed": 20262111
+    },
+    {
+      "split": "validation",
+      "instance": "aligned_validation_00",
+      "assignment": "round_robin",
+      "factory": "F1",
+      "seed": 20262112
+    },
+    {
+      "split": "validation",
+      "instance": "aligned_validation_00",
+      "assignment": "round_robin",
+      "factory": "F1",
+      "seed": 20262113
+    },
+    {
+      "split": "validation",
+      "instance": "aligned_validation_00",
+      "assignment": "reverse_round_robin",
+      "factory": "F1",
+      "seed": 20262111
+    },
+    {
+      "split": "validation",
+      "instance": "aligned_validation_01",
+      "assignment": "round_robin",
+      "factory": "F3",
+      "seed": 20262111
+    },
+    {
+      "split": "validation",
+      "instance": "aligned_validation_01",
+      "assignment": "seeded_uniform",
+      "factory": "F1",
+      "seed": 20262111
+    },
+    {
+      "split": "validation",
+      "instance": "aligned_validation_01",
+      "assignment": "seeded_uniform",
+      "factory": "F3",
+      "seed": 20262111
+    },
+    {
+      "split": "validation",
+      "instance": "aligned_validation_01",
+      "assignment": "seeded_uniform",
+      "factory": "F1",
+      "seed": 20262112
+    },
+    {
+      "split": "validation",
+      "instance": "aligned_validation_01",
+      "assignment": "seeded_uniform",
+      "factory": "F1",
+      "seed": 20262113
+    },
+    {
+      "split": "validation",
+      "instance": "aligned_validation_01",
+      "assignment": "reverse_round_robin",
+      "factory": "F1",
+      "seed": 20262111
+    },
+    {
+      "split": "validation",
+      "instance": "aligned_validation_01",
+      "assignment": "reverse_round_robin",
+      "factory": "F3",
+      "seed": 20262111
+    },
+    {
+      "split": "validation",
+      "instance": "aligned_validation_01",
+      "assignment": "reverse_round_robin",
+      "factory": "F1",
+      "seed": 20262112
+    },
+    {
+      "split": "validation",
+      "instance": "aligned_validation_01",
+      "assignment": "reverse_round_robin",
+      "factory": "F1",
+      "seed": 20262113
+    },
+    {
+      "split": "validation",
+      "instance": "aligned_validation_05",
+      "assignment": "round_robin",
+      "factory": "F1",
+      "seed": 20262111
+    },
+    {
+      "split": "validation",
+      "instance": "aligned_validation_05",
+      "assignment": "seeded_uniform",
+      "factory": "F1",
+      "seed": 20262111
+    }
+  ]
+}

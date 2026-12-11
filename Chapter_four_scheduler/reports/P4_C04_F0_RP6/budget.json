@@ -1,0 +1,15 @@
+{
+  "first_divergence_A_B": 528,
+  "state_scans": 264,
+  "action_common": 735,
+  "action_own": 300,
+  "station_orders": 2112,
+  "priority_branches": 200,
+  "critic_MC": 400,
+  "diagnostic_sampled_episodes": 180,
+  "credit_counterfactual": 96,
+  "d3qn_action_common": 140,
+  "total": 4955,
+  "cap": 5000,
+  "timing_scope": "per-complete suffix wall_seconds retained for first divergence, action, own suffix, station order, priority and Critic MC; scan/sample/C3 timing not individually recorded, disclosed"
+}

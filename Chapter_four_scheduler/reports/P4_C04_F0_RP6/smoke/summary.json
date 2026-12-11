@@ -1,0 +1,336 @@
+{
+  "base_commit": "ddd47e9c51bcd851bd7f2daec144ecc11929ccb6",
+  "cases": 36,
+  "local_pairs": 2,
+  "first_divergences": 1,
+  "selected_conflict": 2,
+  "selected_control": 2,
+  "counterfactual_rollouts": 16,
+  "counterfactual_states": 4,
+  "action_regret": [
+    {
+      "state_id": "rp6_0000",
+      "kind": "control",
+      "split": "train",
+      "instance": "aligned_train_00",
+      "assignment": "round_robin",
+      "factory": "F1",
+      "seed": 20262111,
+      "full_enumeration": true,
+      "a_regret": 0,
+      "b_regret": 0,
+      "a_Cmax": 28,
+      "b_Cmax": 28,
+      "legal_count": 5,
+      "enumerated": 5,
+      "a_top3": true,
+      "b_top3": true,
+      "a_prob_score_corr": 0.7347809955759506,
+      "b_prob_score_corr": 0.8549522713466791
+    },
+    {
+      "state_id": "rp6_0001",
+      "kind": "conflict",
+      "split": "train",
+      "instance": "aligned_train_00",
+      "assignment": "round_robin",
+      "factory": "F2",
+      "seed": 20262111,
+      "full_enumeration": true,
+      "a_regret": 0,
+      "b_regret": 0,
+      "a_Cmax": 32,
+      "b_Cmax": 32,
+      "legal_count": 5,
+      "enumerated": 5,
+      "a_top3": true,
+      "b_top3": true,
+      "a_prob_score_corr": 0.3832008707663988,
+      "b_prob_score_corr": 0.36061245919595913
+    },
+    {
+      "state_id": "rp6_0002",
+      "kind": "control",
+      "split": "train",
+      "instance": "aligned_train_00",
+      "assignment": "round_robin",
+      "factory": "F2",
+      "seed": 20262111,
+      "full_enumeration": true,
+      "a_regret": 0,
+      "b_regret": 0,
+      "a_Cmax": 32,
+      "b_Cmax": 32,
+      "legal_count": 2,
+      "enumerated": 2,
+      "a_top3": null,
+      "b_top3": null,
+      "a_prob_score_corr": null,
+      "b_prob_score_corr": null
+    },
+    {
+      "state_id": "rp6_0003",
+      "kind": "conflict",
+      "split": "train",
+      "instance": "aligned_train_00",
+      "assignment": "round_robin",
+      "factory": "F2",
+      "seed": 20262111,
+      "full_enumeration": true,
+      "a_regret": 0,
+      "b_regret": 4,
+      "a_Cmax": 32,
+      "b_Cmax": 36,
+      "legal_count": 4,
+      "enumerated": 4,
+      "a_top3": true,
+      "b_top3": true,
+      "a_prob_score_corr": 0.9682796257267127,
+      "b_prob_score_corr": 0.9323732248374866
+    }
+  ],
+  "examples": {
+    "beneficial_PASS": null,
+    "harmful_PASS": "rp6_0003",
+    "slower_combination": null,
+    "long_path_order": null,
+    "largest_B_improvement": "rp6_0000",
+    "largest_B_degradation": "rp6_0003"
+  },
+  "mean_a_regret": 0.0,
+  "mean_b_regret": 1.0,
+  "a_optimal_hits": 4,
+  "b_optimal_hits": 3,
+  "full_enum_states": 4,
+  "a_top3_hits": 3,
+  "b_top3_hits": 3,
+  "mean_a_prob_score_corr": 0.6954204973563539,
+  "mean_b_prob_score_corr": 0.7159793184600417,
+  "order": {
+    "quality_continue_B0": {
+      "count": 2,
+      "mean_Cmax": 30.0,
+      "mean_delta": 0.0,
+      "better": 0,
+      "worse": 0,
+      "same": 2,
+      "mean_active_wait": 0.0,
+      "mean_PASS": 13.5
+    },
+    "quality_continue_B1": {
+      "count": 2,
+      "mean_Cmax": 32.0,
+      "mean_delta": 2.0,
+      "better": 0,
+      "worse": 1,
+      "same": 1,
+      "mean_active_wait": 0.0,
+      "mean_PASS": 16.5
+    },
+    "quality_continue_B2": {
+      "count": 2,
+      "mean_Cmax": 30.0,
+      "mean_delta": 0.0,
+      "better": 0,
+      "worse": 0,
+      "same": 2,
+      "mean_active_wait": 0.0,
+      "mean_PASS": 13.5
+    },
+    "quality_continue_B3": {
+      "count": 2,
+      "mean_Cmax": 32.0,
+      "mean_delta": 2.0,
+      "better": 0,
+      "worse": 1,
+      "same": 1,
+      "mean_active_wait": 0.0,
+      "mean_PASS": 16.5
+    },
+    "cross_warmstart_B0": {
+      "count": 2,
+      "mean_Cmax": 32.0,
+      "mean_delta": 0.0,
+      "better": 0,
+      "worse": 0,
+      "same": 2,
+      "mean_active_wait": 0.0,
+      "mean_PASS": 15.0
+    },
+    "cross_warmstart_B1": {
+      "count": 2,
+      "mean_Cmax": 36.0,
+      "mean_delta": 4.0,
+      "better": 0,
+      "worse": 1,
+      "same": 1,
+      "mean_active_wait": 0.0,
+      "mean_PASS": 16.5
+    },
+    "cross_warmstart_B2": {
+      "count": 2,
+      "mean_Cmax": 32.0,
+      "mean_delta": 0.0,
+      "better": 0,
+      "worse": 0,
+      "same": 2,
+      "mean_active_wait": 0.0,
+      "mean_PASS": 15.0
+    },
+    "cross_warmstart_B3": {
+      "count": 2,
+      "mean_Cmax": 36.0,
+      "mean_delta": 4.0,
+      "better": 0,
+      "worse": 1,
+      "same": 1,
+      "mean_active_wait": 0.0,
+      "mean_PASS": 16.5
+    }
+  },
+  "order_global": {
+    "quality_continue_B0": {
+      "count": 1,
+      "mean_global_Cmax": 32.0,
+      "mean_delta": 0.0,
+      "improved": 0,
+      "degraded": 0,
+      "same": 1
+    },
+    "quality_continue_B1": {
+      "count": 1,
+      "mean_global_Cmax": 36.0,
+      "mean_delta": 4.0,
+      "improved": 0,
+      "degraded": 1,
+      "same": 0
+    },
+    "quality_continue_B2": {
+      "count": 1,
+      "mean_global_Cmax": 32.0,
+      "mean_delta": 0.0,
+      "improved": 0,
+      "degraded": 0,
+      "same": 1
+    },
+    "quality_continue_B3": {
+      "count": 1,
+      "mean_global_Cmax": 36.0,
+      "mean_delta": 4.0,
+      "improved": 0,
+      "degraded": 1,
+      "same": 0
+    },
+    "cross_warmstart_B0": {
+      "count": 1,
+      "mean_global_Cmax": 36.0,
+      "mean_delta": 0.0,
+      "improved": 0,
+      "degraded": 0,
+      "same": 1
+    },
+    "cross_warmstart_B1": {
+      "count": 1,
+      "mean_global_Cmax": 44.0,
+      "mean_delta": 8.0,
+      "improved": 0,
+      "degraded": 1,
+      "same": 0
+    },
+    "cross_warmstart_B2": {
+      "count": 1,
+      "mean_global_Cmax": 36.0,
+      "mean_delta": 0.0,
+      "improved": 0,
+      "degraded": 0,
+      "same": 1
+    },
+    "cross_warmstart_B3": {
+      "count": 1,
+      "mean_global_Cmax": 44.0,
+      "mean_delta": 8.0,
+      "improved": 0,
+      "degraded": 1,
+      "same": 0
+    }
+  },
+  "conflict_pairs": 2,
+  "conflict_positive_loss": 0,
+  "mean_coord_loss": 0.0,
+  "d3qn": {
+    "states": 2,
+    "compatible": 2,
+    "blocked": [],
+    "statement": "Action coverage only; Q-values and PPO probabilities are not commensurate"
+  },
+  "reward": {
+    "trajectories": 4,
+    "C0_nonzero_ratio": 0.04938271604938271,
+    "C1_nonzero_ratio": 0.2716049382716049,
+    "mean_micro_steps": 20.25,
+    "critic_states": [
+      {
+        "state_id": "rp6_0001",
+        "arm": "quality_continue",
+        "kind": "conflict",
+        "mc_mean": -0.36,
+        "mc_sd": 0.0,
+        "old_V": -0.4280475378036499,
+        "error": -0.06804753780364992,
+        "n": 2
+      },
+      {
+        "state_id": "rp6_0001",
+        "arm": "cross_warmstart",
+        "kind": "conflict",
+        "mc_mean": -0.32,
+        "mc_sd": 0.03999999999999998,
+        "old_V": -0.46083351969718933,
+        "error": -0.14083351969718932,
+        "n": 2
+      },
+      {
+        "state_id": "rp6_0000",
+        "arm": "quality_continue",
+        "kind": "control",
+        "mc_mean": -0.6904761904761905,
+        "mc_sd": 0.023809523809523836,
+        "old_V": -0.6943876147270203,
+        "error": -0.003911424250829798,
+        "n": 2
+      },
+      {
+        "state_id": "rp6_0000",
+        "arm": "cross_warmstart",
+        "kind": "control",
+        "mc_mean": -0.6904761904761905,
+        "mc_sd": 0.0,
+        "old_V": -0.7292102575302124,
+        "error": -0.03873406705402194,
+        "n": 2
+      }
+    ],
+    "critic_MAE": 0.06288163720142274,
+    "critic_RMSE": 0.08059183404919698,
+    "cf_rows": 2,
+    "matched_full_mass": 2,
+    "direction_agreement": 0.5,
+    "false_positive": 1,
+    "false_negative_beneficial_PASS": 0,
+    "C2_potential": "not executed: no predeclared Phi with verified endpoint semantics",
+    "warning": "single diagnostic sampled episodes, not original RP5 PPO training buffers"
+  },
+  "primary_global": [
+    {
+      "split": "train",
+      "instance": "aligned_train_00",
+      "assignment": "round_robin",
+      "seed": 20262111,
+      "A": 32,
+      "B": 36
+    }
+  ],
+  "primary_global_mean_A": 32.0,
+  "primary_global_mean_B": 36.0,
+  "all_complete_valid": true
+}

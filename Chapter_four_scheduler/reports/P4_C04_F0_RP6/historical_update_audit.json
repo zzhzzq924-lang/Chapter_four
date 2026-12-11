@@ -1,0 +1,80 @@
+[
+  {
+    "arm": "quality_continue",
+    "seed": 20262111,
+    "updates": 30,
+    "active_samples": 3644,
+    "all_samples": 11326,
+    "fixed_advantage_mean": -4.521444261945033e-09,
+    "fixed_advantage_sd": 0.5672191823995654,
+    "return_mean_first": -0.5334374308586121,
+    "return_mean_last": -0.6250746846199036,
+    "original_source_sha": "2e052b896fb3614f72cb145278058d8f6907f8468fb844d2b6ff4bf4d0f6a80a",
+    "state_matching": "not possible from saved updates alone: observation and old V per action absent"
+  },
+  {
+    "arm": "quality_continue",
+    "seed": 20262112,
+    "updates": 30,
+    "active_samples": 3843,
+    "all_samples": 11451,
+    "fixed_advantage_mean": -5.36461037786733e-09,
+    "fixed_advantage_sd": 0.5793132811637905,
+    "return_mean_first": -0.6125407814979553,
+    "return_mean_last": -0.6689947843551636,
+    "original_source_sha": "ed95460d80f8490fb765ef467a54008f789b4df76a26fdce1fd87c23eec29e9b",
+    "state_matching": "not possible from saved updates alone: observation and old V per action absent"
+  },
+  {
+    "arm": "quality_continue",
+    "seed": 20262113,
+    "updates": 30,
+    "active_samples": 3391,
+    "all_samples": 11309,
+    "fixed_advantage_mean": 1.2660384997073256e-09,
+    "fixed_advantage_sd": 0.5475853139380643,
+    "return_mean_first": -0.6023853421211243,
+    "return_mean_last": -0.6387282609939575,
+    "original_source_sha": "e2c32c76822a48917ee4de42b7deba7eb615e19e1b39e9b026188b91952d3f48",
+    "state_matching": "not possible from saved updates alone: observation and old V per action absent"
+  },
+  {
+    "arm": "cross_warmstart",
+    "seed": 20262111,
+    "updates": 30,
+    "active_samples": 3544,
+    "all_samples": 11272,
+    "fixed_advantage_mean": -1.360433664624999e-10,
+    "fixed_advantage_sd": 0.5607204148450111,
+    "return_mean_first": -0.5334374308586121,
+    "return_mean_last": -0.5765857696533203,
+    "original_source_sha": "9c37947948e09086850a5d54800ce1817581c28b6f030738bba96038f1ccbf28",
+    "state_matching": "not possible from saved updates alone: observation and old V per action absent"
+  },
+  {
+    "arm": "cross_warmstart",
+    "seed": 20262112,
+    "updates": 30,
+    "active_samples": 3284,
+    "all_samples": 11274,
+    "fixed_advantage_mean": 1.3406142289754409e-09,
+    "fixed_advantage_sd": 0.5397126007390018,
+    "return_mean_first": -0.6125407814979553,
+    "return_mean_last": -0.6444704532623291,
+    "original_source_sha": "c8ad64de1a00c54e1234a419094fd42fd0b85cf65f3a25ff09bd73d2064d5dfe",
+    "state_matching": "not possible from saved updates alone: observation and old V per action absent"
+  },
+  {
+    "arm": "cross_warmstart",
+    "seed": 20262113,
+    "updates": 30,
+    "active_samples": 3633,
+    "all_samples": 11355,
+    "fixed_advantage_mean": 2.2754966326874816e-09,
+    "fixed_advantage_sd": 0.5656387184490428,
+    "return_mean_first": -0.6023853421211243,
+    "return_mean_last": -0.6737328171730042,
+    "original_source_sha": "038f9323b72006296763dcc1cc83000df80eee7af59ff5b8f54df4fe2bb6d851",
+    "state_matching": "not possible from saved updates alone: observation and old V per action absent"
+  }
+]
