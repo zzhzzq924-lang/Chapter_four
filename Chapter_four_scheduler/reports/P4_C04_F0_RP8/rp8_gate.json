@@ -1,0 +1,33 @@
+{
+  "mean_B0": 112.42592592592592,
+  "mean_RP8": 110.74074074074075,
+  "relative_reduction": 0.01498929336188426,
+  "per_seed": {
+    "20262111": {
+      "B0": 110.31481481481481,
+      "RP8": 109.57407407407408,
+      "improved": true
+    },
+    "20262112": {
+      "B0": 111.77777777777777,
+      "RP8": 112.35185185185185,
+      "improved": false
+    },
+    "20262113": {
+      "B0": 115.18518518518519,
+      "RP8": 110.29629629629629,
+      "improved": true
+    }
+  },
+  "seed_wins": 2,
+  "valid_rate": 1.0,
+  "serious_regression_fraction": 0.006172839506172839,
+  "rows": 162,
+  "conditions": {
+    "mean_reduction": false,
+    "seed_wins": true,
+    "valid_rate": true,
+    "risk": true
+  },
+  "passed": false
+}
