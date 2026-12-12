@@ -1,0 +1,93 @@
+[
+  {
+    "method": "B-RP2-initial",
+    "n": 24,
+    "mean_Cmax": 123.66666666666667,
+    "std_Cmax": 40.446123286279104,
+    "min_Cmax": 44,
+    "max_Cmax": 210,
+    "legal_rate": 1.0,
+    "HR_wait": 189.25,
+    "worker_utilization": 0.3450873171310202,
+    "robot_utilization": 0.3423922651594737,
+    "mean_online_seconds": 4.701743091666837
+  },
+  {
+    "method": "C-RP2-best",
+    "n": 24,
+    "mean_Cmax": 122.79166666666667,
+    "std_Cmax": 41.24214992644728,
+    "min_Cmax": 44,
+    "max_Cmax": 212,
+    "legal_rate": 1.0,
+    "HR_wait": 85.41666666666667,
+    "worker_utilization": 0.3610551003819393,
+    "robot_utilization": 0.3501507752567606,
+    "mean_online_seconds": 4.678905595833082
+  },
+  {
+    "method": "E-RP3-best",
+    "n": 24,
+    "mean_Cmax": 123.41666666666667,
+    "std_Cmax": 42.24720569326318,
+    "min_Cmax": 42,
+    "max_Cmax": 210,
+    "legal_rate": 1.0,
+    "HR_wait": 147.91666666666666,
+    "worker_utilization": 0.3338460182777405,
+    "robot_utilization": 0.35436629711127293,
+    "mean_online_seconds": 4.77586251250068
+  },
+  {
+    "method": "F-RP3-final",
+    "n": 24,
+    "mean_Cmax": 123.41666666666667,
+    "std_Cmax": 42.24720569326318,
+    "min_Cmax": 42,
+    "max_Cmax": 210,
+    "legal_rate": 1.0,
+    "HR_wait": 147.91666666666666,
+    "worker_utilization": 0.3338460182777405,
+    "robot_utilization": 0.35436629711127293,
+    "mean_online_seconds": 4.758127145833896
+  },
+  {
+    "method": "RP4-best",
+    "n": 24,
+    "mean_Cmax": 120.08333333333333,
+    "std_Cmax": 42.20477526957768,
+    "min_Cmax": 44,
+    "max_Cmax": 210,
+    "legal_rate": 1.0,
+    "HR_wait": 82.16666666666667,
+    "worker_utilization": 0.3417291578801504,
+    "robot_utilization": 0.3571694634433307,
+    "mean_online_seconds": 4.784963741667222
+  },
+  {
+    "method": "RP4-final",
+    "n": 24,
+    "mean_Cmax": 120.75,
+    "std_Cmax": 41.716553469016745,
+    "min_Cmax": 44,
+    "max_Cmax": 210,
+    "legal_rate": 1.0,
+    "HR_wait": 166.0,
+    "worker_utilization": 0.3391078112670587,
+    "robot_utilization": 0.3562091864797628,
+    "mean_online_seconds": 4.830204566666907
+  },
+  {
+    "method": "D-GA",
+    "n": 24,
+    "mean_Cmax": 117.25,
+    "std_Cmax": 43.63604206005245,
+    "min_Cmax": 42,
+    "max_Cmax": 210,
+    "legal_rate": 1.0,
+    "HR_wait": 120.625,
+    "worker_utilization": 0.3709887511552736,
+    "robot_utilization": 0.3732292825481882,
+    "mean_online_seconds": 0.0
+  }
+]
