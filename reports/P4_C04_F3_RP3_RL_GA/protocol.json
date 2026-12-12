@@ -1,0 +1,32 @@
+{
+  "version": "P4-C04-F3-RP3",
+  "seeds": [
+    20268411,
+    20268412,
+    20268413
+  ],
+  "physical_budget": 6000,
+  "update_every": 200,
+  "validate_every": 1500,
+  "feature_version": "f3-dag-descendant-release-lookahead-v2",
+  "reward": "terminal -Cmax/reward_scale; inherited intermediate rewards",
+  "training_instances": 58,
+  "validation_instances": 6,
+  "test_instances": 12,
+  "initial_checkpoints": {
+    "20268411": "fe42eaaeea794cd21a9ab45adc063fb4103de0ca437a725bb8bc2bbce4c166ca",
+    "20268412": "27c5b69b405af218b08002f91e1b6be53ebbbad79bb16c4b85a78252382cc254",
+    "20268413": "f94d4eb4849ddcbe4edcff879b15fe01f1dd075ded253504bb85a8da034e9f76"
+  },
+  "best_epochs": {
+    "20268411": 5,
+    "20268412": 5,
+    "20268413": 10
+  },
+  "historical_rp2": "c70c5cf2614fa6048f451f22b58a7070f01e755876de5ba23f7d02d2cadbb1e3",
+  "diagnostics": {
+    "source_rows": 144,
+    "counterfactuals": 10
+  },
+  "test_selection": "strict minimum mean validation Cmax; earliest tie; RP2 test held out"
+}

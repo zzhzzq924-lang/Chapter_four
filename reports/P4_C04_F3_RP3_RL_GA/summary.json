@@ -1,0 +1,80 @@
+[
+  {
+    "method": "A-B0",
+    "n": 36,
+    "mean_Cmax": 123.13888888888889,
+    "std_Cmax": 41.27694593150151,
+    "min_Cmax": 44,
+    "max_Cmax": 210,
+    "legal_rate": 1.0,
+    "HR_wait": 152.25,
+    "worker_utilization": 0.33778388004122184,
+    "robot_utilization": 0.3551132394892882,
+    "mean_online_seconds": 0.39556206666697513
+  },
+  {
+    "method": "B-RP2-initial",
+    "n": 36,
+    "mean_Cmax": 123.44444444444444,
+    "std_Cmax": 41.232029381459995,
+    "min_Cmax": 44,
+    "max_Cmax": 210,
+    "legal_rate": 1.0,
+    "HR_wait": 149.11111111111111,
+    "worker_utilization": 0.3368030530543338,
+    "robot_utilization": 0.3541345987227262,
+    "mean_online_seconds": 4.724905741666589
+  },
+  {
+    "method": "C-RP2-best",
+    "n": 36,
+    "mean_Cmax": 122.55555555555556,
+    "std_Cmax": 41.134903025454925,
+    "min_Cmax": 44,
+    "max_Cmax": 212,
+    "legal_rate": 1.0,
+    "HR_wait": 80.83333333333333,
+    "worker_utilization": 0.35893201006698794,
+    "robot_utilization": 0.3523599157272335,
+    "mean_online_seconds": 4.653514533333186
+  },
+  {
+    "method": "E-RP3-best",
+    "n": 36,
+    "mean_Cmax": 122.30555555555556,
+    "std_Cmax": 42.06134372321537,
+    "min_Cmax": 42,
+    "max_Cmax": 212,
+    "legal_rate": 1.0,
+    "HR_wait": 114.5,
+    "worker_utilization": 0.3468328933580408,
+    "robot_utilization": 0.3522507501877353,
+    "mean_online_seconds": 4.776275052778753
+  },
+  {
+    "method": "F-RP3-final",
+    "n": 36,
+    "mean_Cmax": 122.69444444444444,
+    "std_Cmax": 42.0025260116344,
+    "min_Cmax": 42,
+    "max_Cmax": 210,
+    "legal_rate": 1.0,
+    "HR_wait": 126.33333333333333,
+    "worker_utilization": 0.33305134378706724,
+    "robot_utilization": 0.3579419331768743,
+    "mean_online_seconds": 4.8063429111114395
+  },
+  {
+    "method": "D-GA",
+    "n": 36,
+    "mean_Cmax": 117.11111111111111,
+    "std_Cmax": 43.683697555252415,
+    "min_Cmax": 42,
+    "max_Cmax": 210,
+    "legal_rate": 1.0,
+    "HR_wait": 115.38888888888889,
+    "worker_utilization": 0.37174632539002217,
+    "robot_utilization": 0.37330414115820587,
+    "mean_online_seconds": 0.0
+  }
+]
