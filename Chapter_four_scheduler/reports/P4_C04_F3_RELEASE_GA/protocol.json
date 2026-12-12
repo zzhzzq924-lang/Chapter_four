@@ -1,0 +1,588 @@
+{
+  "base": "6120ebe112d400b67d02fa3cde141f199cb85fc0",
+  "seeds": [
+    20268411,
+    20268412,
+    20268413
+  ],
+  "algorithms": [
+    "F3-PPO-MAPPO",
+    "GA"
+  ],
+  "budget": {
+    "lower_physical": 6000,
+    "upper_episodes": 240,
+    "lower_validate": 1500,
+    "upper_validate": 60,
+    "ga_teacher_population": 24,
+    "ga_teacher_generations": 5,
+    "ga_population": 24,
+    "ga_generations": 20
+  },
+  "train": [
+    "aligned_train_00",
+    "aligned_train_01",
+    "aligned_train_02",
+    "aligned_train_03",
+    "aligned_train_04",
+    "aligned_train_05",
+    "aligned_train_06",
+    "aligned_train_07",
+    "aligned_train_08",
+    "aligned_train_09",
+    "aligned_train_10",
+    "aligned_train_11"
+  ],
+  "validation": [
+    "aligned_validation_00",
+    "aligned_validation_01",
+    "aligned_validation_02",
+    "aligned_validation_03",
+    "aligned_validation_04",
+    "aligned_validation_05"
+  ],
+  "local_train": [
+    "aligned_train_00_round_robin_F1",
+    "aligned_train_00_round_robin_F2",
+    "aligned_train_00_seeded_uniform_F1",
+    "aligned_train_00_seeded_uniform_F2",
+    "aligned_train_01_round_robin_F1",
+    "aligned_train_01_round_robin_F2",
+    "aligned_train_01_round_robin_F3",
+    "aligned_train_01_seeded_uniform_F2",
+    "aligned_train_01_seeded_uniform_F3",
+    "aligned_train_02_round_robin_F1",
+    "aligned_train_02_round_robin_F2",
+    "aligned_train_02_seeded_uniform_F1",
+    "aligned_train_02_seeded_uniform_F2",
+    "aligned_train_03_round_robin_F1",
+    "aligned_train_03_round_robin_F2",
+    "aligned_train_03_round_robin_F3",
+    "aligned_train_03_seeded_uniform_F1",
+    "aligned_train_03_seeded_uniform_F2",
+    "aligned_train_03_seeded_uniform_F3",
+    "aligned_train_04_round_robin_F1",
+    "aligned_train_04_round_robin_F2",
+    "aligned_train_04_seeded_uniform_F1",
+    "aligned_train_04_seeded_uniform_F2",
+    "aligned_train_05_round_robin_F1",
+    "aligned_train_05_round_robin_F2",
+    "aligned_train_05_round_robin_F3",
+    "aligned_train_05_seeded_uniform_F1",
+    "aligned_train_05_seeded_uniform_F2",
+    "aligned_train_05_seeded_uniform_F3",
+    "aligned_train_06_round_robin_F1",
+    "aligned_train_06_round_robin_F2",
+    "aligned_train_06_seeded_uniform_F1",
+    "aligned_train_06_seeded_uniform_F2",
+    "aligned_train_07_round_robin_F1",
+    "aligned_train_07_round_robin_F2",
+    "aligned_train_07_round_robin_F3",
+    "aligned_train_07_seeded_uniform_F1",
+    "aligned_train_07_seeded_uniform_F3",
+    "aligned_train_08_round_robin_F1",
+    "aligned_train_08_round_robin_F2",
+    "aligned_train_08_seeded_uniform_F1",
+    "aligned_train_08_seeded_uniform_F2",
+    "aligned_train_09_round_robin_F1",
+    "aligned_train_09_round_robin_F2",
+    "aligned_train_09_round_robin_F3",
+    "aligned_train_09_seeded_uniform_F1",
+    "aligned_train_09_seeded_uniform_F2",
+    "aligned_train_09_seeded_uniform_F3",
+    "aligned_train_10_round_robin_F1",
+    "aligned_train_10_round_robin_F2",
+    "aligned_train_10_seeded_uniform_F1",
+    "aligned_train_10_seeded_uniform_F2",
+    "aligned_train_11_round_robin_F1",
+    "aligned_train_11_round_robin_F2",
+    "aligned_train_11_round_robin_F3",
+    "aligned_train_11_seeded_uniform_F1",
+    "aligned_train_11_seeded_uniform_F2",
+    "aligned_train_11_seeded_uniform_F3"
+  ],
+  "tests": [
+    {
+      "id": "f3_holdout_00",
+      "seed": 20268600,
+      "config": {
+        "orders": 4,
+        "stages_per_order": 5,
+        "topology": "chain",
+        "qualification_probability": 0.7999999999999999,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.26,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ]
+      },
+      "content": "0a569e1bcea7276246e0a3ddea5b53ea124cff212f2f9f561a68453428a78976",
+      "path": "instances/f3_holdout_00.json",
+      "sha256": "09e600057c8f764d4052c18dd0500ac2924ef9a5e97ed02dbdd067d58e09c051",
+      "orders": 4,
+      "factories": 2,
+      "stages": 20,
+      "size": "small"
+    },
+    {
+      "id": "f3_holdout_01",
+      "seed": 20268601,
+      "config": {
+        "orders": 4,
+        "stages_per_order": 6,
+        "topology": "fork_join",
+        "qualification_probability": 0.84,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.3,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          }
+        ]
+      },
+      "content": "8e5ef2ec4f00cc16b537b101f791e9b5a0f3c8ce5e3f6c2e030c35ee0300a7f6",
+      "path": "instances/f3_holdout_01.json",
+      "sha256": "eb62c9b8b4982443cbd7199fc9c87a0e8020208c8e3e052f68be46e35a6e6267",
+      "orders": 4,
+      "factories": 3,
+      "stages": 24,
+      "size": "small"
+    },
+    {
+      "id": "f3_holdout_02",
+      "seed": 20268602,
+      "config": {
+        "orders": 5,
+        "stages_per_order": 3,
+        "topology": "random",
+        "qualification_probability": 0.72,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.18,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ]
+      },
+      "content": "915253423f1be4156540551607f8ac17f1d77d48ed0d882f15e1b153b949f244",
+      "path": "instances/f3_holdout_02.json",
+      "sha256": "d4f049f76a78ba18afc62e2e35fa6143fedae5f1cc5e22bfd4db35e8c480eb44",
+      "orders": 5,
+      "factories": 2,
+      "stages": 15,
+      "size": "small"
+    },
+    {
+      "id": "f3_holdout_03",
+      "seed": 20268603,
+      "config": {
+        "orders": 5,
+        "stages_per_order": 4,
+        "topology": "fork_join",
+        "qualification_probability": 0.76,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.22,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          }
+        ]
+      },
+      "content": "3335db36a49868a171f0061e4b3932fd94e84023667a19787835198214f47129",
+      "path": "instances/f3_holdout_03.json",
+      "sha256": "c94695f64be4283a1c3e573fd68d796d8876cc13a5e8516e278b81d82ea7785e",
+      "orders": 5,
+      "factories": 3,
+      "stages": 20,
+      "size": "small"
+    },
+    {
+      "id": "f3_holdout_04",
+      "seed": 20268604,
+      "config": {
+        "orders": 6,
+        "stages_per_order": 5,
+        "topology": "chain",
+        "qualification_probability": 0.7999999999999999,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.26,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ]
+      },
+      "content": "9808e8a84dd5d3f322342cf342a081e9e26cb3aaf3289f748bb922b82a661b28",
+      "path": "instances/f3_holdout_04.json",
+      "sha256": "28e0ce17f0fa07b050e7fa602a41b5dbf2c8e87bb17314671682c6e4c4e33db9",
+      "orders": 6,
+      "factories": 2,
+      "stages": 30,
+      "size": "medium"
+    },
+    {
+      "id": "f3_holdout_05",
+      "seed": 20268605,
+      "config": {
+        "orders": 6,
+        "stages_per_order": 6,
+        "topology": "fork_join",
+        "qualification_probability": 0.84,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.3,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          }
+        ]
+      },
+      "content": "ec023a61bd6b04312e7cfec9a1e31c5fce8b6fc14e36be310fc418008870ac5b",
+      "path": "instances/f3_holdout_05.json",
+      "sha256": "89f13101d5bc60d24db3213cb5637b6ffbe0a7b97c90524c4d3f23161f9ea002",
+      "orders": 6,
+      "factories": 3,
+      "stages": 36,
+      "size": "medium"
+    },
+    {
+      "id": "f3_holdout_06",
+      "seed": 20268606,
+      "config": {
+        "orders": 6,
+        "stages_per_order": 3,
+        "topology": "random",
+        "qualification_probability": 0.72,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.18,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ]
+      },
+      "content": "af805b1c0bc83cf268d06f5cf6ba62bf29c88a91cf898ddb22a27f1f5ccc94b2",
+      "path": "instances/f3_holdout_06.json",
+      "sha256": "9a96f0ad96b3619d3eeeef10506c88776930102411c7e26f2f36ac5597db33a3",
+      "orders": 6,
+      "factories": 2,
+      "stages": 18,
+      "size": "medium"
+    },
+    {
+      "id": "f3_holdout_07",
+      "seed": 20268607,
+      "config": {
+        "orders": 6,
+        "stages_per_order": 4,
+        "topology": "chain",
+        "qualification_probability": 0.76,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.22,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          }
+        ]
+      },
+      "content": "dddd1630e998cc021b82492c6f55bc6c5690cb08bec41c90b13cc47a914a2503",
+      "path": "instances/f3_holdout_07.json",
+      "sha256": "2a42716e8202354b6e539f89f5ffe06a71207781fa986da631b9e36bb6b82f96",
+      "orders": 6,
+      "factories": 3,
+      "stages": 24,
+      "size": "medium"
+    },
+    {
+      "id": "f3_holdout_08",
+      "seed": 20268608,
+      "config": {
+        "orders": 7,
+        "stages_per_order": 5,
+        "topology": "fork_join",
+        "qualification_probability": 0.7999999999999999,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.26,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ]
+      },
+      "content": "c381df7cffc280a4cbd977d0214ab87b3c4ac6016bf14f19decf5df6096f3814",
+      "path": "instances/f3_holdout_08.json",
+      "sha256": "4eefc6b94e0cc95fea0cf4bd03606675e9150a8ca711fbba1ac313ed362b62a9",
+      "orders": 7,
+      "factories": 2,
+      "stages": 35,
+      "size": "large"
+    },
+    {
+      "id": "f3_holdout_09",
+      "seed": 20268609,
+      "config": {
+        "orders": 7,
+        "stages_per_order": 6,
+        "topology": "random",
+        "qualification_probability": 0.84,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.3,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          }
+        ]
+      },
+      "content": "5b615b74ae187108ac1f4fef7275997fcc40d3d5decb2bf795c96b7d1fb48f29",
+      "path": "instances/f3_holdout_09.json",
+      "sha256": "4d677d5d9837d65413f9dae9bd3e46b58b4303924ed76c143e462d94cbd4475f",
+      "orders": 7,
+      "factories": 3,
+      "stages": 42,
+      "size": "large"
+    },
+    {
+      "id": "f3_holdout_10",
+      "seed": 20268610,
+      "config": {
+        "orders": 8,
+        "stages_per_order": 3,
+        "topology": "chain",
+        "qualification_probability": 0.72,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.18,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ]
+      },
+      "content": "075ca40d30ca73dd829bb5348eb3fd8e18089bfb4288a57ae66a358e09c24dba",
+      "path": "instances/f3_holdout_10.json",
+      "sha256": "658e3b57cf2ea44f7a73068625801fde1ca88820ae6dd324a8f1f58d0f234cf2",
+      "orders": 8,
+      "factories": 2,
+      "stages": 24,
+      "size": "large"
+    },
+    {
+      "id": "f3_holdout_11",
+      "seed": 20268611,
+      "config": {
+        "orders": 8,
+        "stages_per_order": 4,
+        "topology": "fork_join",
+        "qualification_probability": 0.76,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.22,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          }
+        ]
+      },
+      "content": "87722c96d6bd3f891010434e90f0a0004dae7645de14d9985a8786f797eb4fbf",
+      "path": "instances/f3_holdout_11.json",
+      "sha256": "076cc199bead12af5b43f42d311eb7f20b9c268ab7cf8b1e3dfe0aa828049223",
+      "orders": 8,
+      "factories": 3,
+      "stages": 32,
+      "size": "large"
+    }
+  ],
+  "source_protocol": "0158f3769971494941758f42a63ab497154d09e20ff6ef257d50d3e0c4740789",
+  "isolation": "12 new instances, content digest disjoint from F2 history and inputs"
+}
