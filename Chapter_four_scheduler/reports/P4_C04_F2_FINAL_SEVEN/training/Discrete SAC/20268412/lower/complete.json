@@ -1,0 +1,134 @@
+{
+  "method": "Discrete SAC",
+  "seed": 20268412,
+  "layer": "lower",
+  "initial": {
+    "path": "training/Discrete SAC/20268412/lower/initial.pt",
+    "sha256": "1fc5b10b684f2308bb34970b826e6a09ed347ee5c14724ed7e54e91a946b1b2c"
+  },
+  "final": {
+    "path": "training/Discrete SAC/20268412/lower/final.pt",
+    "sha256": "5a1b84e45afc540693c4df0c77dd936cce8345cce9da2d8e596949339edeef64"
+  },
+  "best": {
+    "path": "training/Discrete SAC/20268412/lower/best.pt",
+    "sha256": "5a1b84e45afc540693c4df0c77dd936cce8345cce9da2d8e596949339edeef64"
+  },
+  "best_point": 6015,
+  "best_score": 124.66666666666667,
+  "validation": [
+    {
+      "point": 0,
+      "mean": 128.66666666666666,
+      "scores": [
+        78,
+        102,
+        177,
+        132,
+        153,
+        130
+      ],
+      "records": {
+        "path": "validation/Discrete SAC/20268412/lower_0.jsonl.gz",
+        "sha256": "bd39589af45fcc1c2554102857cac142e29d84add07cb88e313cdf77ed68f1fe"
+      },
+      "accepted": true,
+      "seconds": 3.3551738999994996
+    },
+    {
+      "point": 1503,
+      "mean": 130.0,
+      "scores": [
+        70,
+        88,
+        193,
+        148,
+        149,
+        132
+      ],
+      "records": {
+        "path": "validation/Discrete SAC/20268412/lower_1503.jsonl.gz",
+        "sha256": "101a5dd360a4dfe9e83be370d20ed9e363bf654db13adf3d322c13fda4bda734"
+      },
+      "accepted": false,
+      "seconds": 3.5792490000003454
+    },
+    {
+      "point": 3008,
+      "mean": 134.0,
+      "scores": [
+        64,
+        78,
+        209,
+        156,
+        145,
+        152
+      ],
+      "records": {
+        "path": "validation/Discrete SAC/20268412/lower_3008.jsonl.gz",
+        "sha256": "4573a42dc4026e491d203c93bf68f403d975cbb7094819a743dae652d95f41ad"
+      },
+      "accepted": false,
+      "seconds": 4.367428499999733
+    },
+    {
+      "point": 4502,
+      "mean": 135.0,
+      "scores": [
+        60,
+        82,
+        207,
+        162,
+        151,
+        148
+      ],
+      "records": {
+        "path": "validation/Discrete SAC/20268412/lower_4502.jsonl.gz",
+        "sha256": "097f9f8caae8279f7a4b4441d782c444a81283e74be899eed8eadc110c133e30"
+      },
+      "accepted": false,
+      "seconds": 4.240309599999819
+    },
+    {
+      "point": 6015,
+      "mean": 124.66666666666667,
+      "scores": [
+        58,
+        82,
+        185,
+        150,
+        149,
+        124
+      ],
+      "records": {
+        "path": "validation/Discrete SAC/20268412/lower_6015.jsonl.gz",
+        "sha256": "d0f751983e56d10e88765fc15f3a97c28068d92256d49973f9ced6a2998c70bc"
+      },
+      "accepted": true,
+      "seconds": 4.178834499998629
+    }
+  ],
+  "counts": {
+    "START": 2901,
+    "WAIT": 3114,
+    "physical": 6015,
+    "micro": 6015,
+    "PASS": 0
+  },
+  "n_episodes": 235,
+  "coverage": 58,
+  "updates": 5984,
+  "lower": null,
+  "optimizer_steps": 5984,
+  "protocol": "0158f3769971494941758f42a63ab497154d09e20ff6ef257d50d3e0c4740789",
+  "train_seconds": 495.51889469999514,
+  "validation_seconds": 19.720995499998025,
+  "episodes": {
+    "path": "training/Discrete SAC/20268412/lower/episodes.jsonl.gz",
+    "sha256": "18ca1c7330b7c81334671c088d9b17f699ca4cef6a73c38d011859ca4a45c9ac"
+  },
+  "gradients": {
+    "path": "training/Discrete SAC/20268412/lower/updates.jsonl.gz",
+    "sha256": "1c33c40d6a58632f4851464bb1e897b72c80a86f929d80f703541fa746cd92a5"
+  }
+}

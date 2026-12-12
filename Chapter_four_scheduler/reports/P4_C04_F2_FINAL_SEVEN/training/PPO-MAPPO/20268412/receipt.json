@@ -1,0 +1,159 @@
+{
+  "algorithm": "PPO-MAPPO",
+  "seed": 20268412,
+  "lower": {
+    "best": {
+      "path": "b0/20262112.json",
+      "sha256": "fcdcf29fbfe6893c2d759a60743e3bbc4ac88e797cdf9232bc1019c0686cb026",
+      "seed": 20268412,
+      "rp7_seed": 20262112,
+      "history_seconds": 112.82566849999967
+    },
+    "train_seconds": 0,
+    "validation_seconds": 0,
+    "frozen": true
+  },
+  "upper": {
+    "method": "PPO-MAPPO",
+    "seed": 20268412,
+    "layer": "upper",
+    "initial": {
+      "path": "training/PPO-MAPPO/20268412/upper/initial.pt",
+      "sha256": "b0106968fc06e37db275a9be152f49aa4d8c1aeeeb66684e696dbbc42d5c685e"
+    },
+    "final": {
+      "path": "training/PPO-MAPPO/20268412/upper/final.pt",
+      "sha256": "599cc2fdb7976771f9fec79204fa3a43be41e2417365db75c5b5309f213488bc"
+    },
+    "best": {
+      "path": "training/PPO-MAPPO/20268412/upper/best.pt",
+      "sha256": "599cc2fdb7976771f9fec79204fa3a43be41e2417365db75c5b5309f213488bc"
+    },
+    "best_point": 240,
+    "best_score": 58.166666666666664,
+    "validation": [
+      {
+        "point": 0,
+        "mean": 146.83333333333334,
+        "scores": [
+          68,
+          216,
+          59,
+          232,
+          88,
+          218
+        ],
+        "records": {
+          "path": "validation/PPO-MAPPO/20268412/upper_0.jsonl.gz",
+          "sha256": "407bbc7f77043db34c74f7971b4c70eebc7b1b319b4fd74fb252da6ad3e89d59"
+        },
+        "accepted": true,
+        "seconds": 63.04531589999897
+      },
+      {
+        "point": 60,
+        "mean": 68.5,
+        "scores": [
+          49,
+          52,
+          62,
+          96,
+          74,
+          78
+        ],
+        "records": {
+          "path": "validation/PPO-MAPPO/20268412/upper_60.jsonl.gz",
+          "sha256": "c4eeb0758dd6a06e0a468fa1ce120e8ea292eb2ef07e1b5678c22b5309623008"
+        },
+        "accepted": true,
+        "seconds": 22.84587030000148
+      },
+      {
+        "point": 120,
+        "mean": 62.666666666666664,
+        "scores": [
+          34,
+          36,
+          62,
+          96,
+          68,
+          80
+        ],
+        "records": {
+          "path": "validation/PPO-MAPPO/20268412/upper_120.jsonl.gz",
+          "sha256": "768dd2933f149322bbb6e707bcce7f698413a4a001f61bf1ad5407963d1db559"
+        },
+        "accepted": true,
+        "seconds": 17.936527799998657
+      },
+      {
+        "point": 180,
+        "mean": 62.166666666666664,
+        "scores": [
+          34,
+          36,
+          57,
+          96,
+          74,
+          76
+        ],
+        "records": {
+          "path": "validation/PPO-MAPPO/20268412/upper_180.jsonl.gz",
+          "sha256": "d3060e9d98ca0097429995a6b53fb131f7cc198f30ec165cb465d5fabca5d383"
+        },
+        "accepted": true,
+        "seconds": 14.907063200000266
+      },
+      {
+        "point": 240,
+        "mean": 58.166666666666664,
+        "scores": [
+          34,
+          36,
+          57,
+          96,
+          74,
+          52
+        ],
+        "records": {
+          "path": "validation/PPO-MAPPO/20268412/upper_240.jsonl.gz",
+          "sha256": "736ec2e254bb0ad0e99045e41b13be6084de55bb12073c346843da407bb0de01"
+        },
+        "accepted": true,
+        "seconds": 15.129031099999338
+      }
+    ],
+    "counts": {
+      "START": 29420,
+      "WAIT": 30841,
+      "physical": 60261,
+      "micro": 110145,
+      "PASS": 80725,
+      "factory_executions": 3110,
+      "upper": 1580
+    },
+    "n_episodes": 240,
+    "coverage": 12,
+    "updates": 20,
+    "lower": {
+      "path": "b0/20262112.json",
+      "sha256": "fcdcf29fbfe6893c2d759a60743e3bbc4ac88e797cdf9232bc1019c0686cb026",
+      "seed": 20268412,
+      "rp7_seed": 20262112,
+      "history_seconds": 112.82566849999967
+    },
+    "optimizer_steps": 160,
+    "protocol": "0158f3769971494941758f42a63ab497154d09e20ff6ef257d50d3e0c4740789",
+    "train_seconds": 882.0080053000001,
+    "validation_seconds": 133.8638082999987,
+    "episodes": {
+      "path": "training/PPO-MAPPO/20268412/upper/episodes.jsonl.gz",
+      "sha256": "a99c011df4862248f23796af0c9e212909b588c14233c46290b56b9cb10f69f3"
+    },
+    "gradients": {
+      "path": "training/PPO-MAPPO/20268412/upper/updates.jsonl.gz",
+      "sha256": "c1cde9d3855d26291579fdb80e90afb02ae57250c0202f371707218cd36a38d4"
+    }
+  },
+  "wall_seconds": 1016.2930596999995
+}
