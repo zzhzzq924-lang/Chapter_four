@@ -1,0 +1,35 @@
+20 378
+40 378
+60 378
+80 378
+100 378
+120 378
+140 378
+160 378
+180 378
+200 378
+220 378
+240 378
+260 378
+280 378
+300 378
+320 378
+340 378
+360 378
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "formal_benchmark/run_f2_correct_seven.py", line 82, in <module>
+    main()
+  File "formal_benchmark/run_f2_correct_seven.py", line 78, in main
+    print(key,fn(),flush=True)
+              ^^^^
+  File "formal_benchmark/run_f2_correct_seven.py", line 72, in <lambda>
+    ('evaluate-all',lambda:evaluate_all(args.workers)),('report',report)]
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "formal_benchmark/f2_evaluate.py", line 201, in evaluate_all
+    rows = list(verified())
+           ^^^^^^^^^^^^^^^^
+  File "formal_benchmark/f2_evaluate.py", line 187, in verified
+    check_case(r,holdout[key[2]],*key,pairs,seal)
+TypeError: check_case() takes 6 positional arguments but 7 were given

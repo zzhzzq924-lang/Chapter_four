@@ -91,7 +91,33 @@ def write_report(main,scale,times,boot,rows,failures):
               f"{sum(x['low']>0 for x in boot)} 项完全高于 0。"
               '主要结论限定于当前生成机制、训练预算及已冻结的下层。候选选择、动作空间、分厂与训练起点共同影响结果，'
               '这组完整系统比较无法分离每个部件的因果贡献。结果也不能证明全局最优性。','',
-              f"正式批次保留的异常尝试数为 {len(failures)}，详见 attempt_failures.json。"
+              f"正式训练或单条调度的失败尝试共 {len(failures)} 次，详见 attempt_failures.json。"
               '此前的短程联调与提前启动的搜索不参与主表。完整排程、工位与人机占用、事件和动作保存在 test/cases。'
               '校验摘要见 sha_manifest.json，命令见 README.md。']
+    large = {x['algorithm']:x for x in scale if x['size']=='large'}
+    lines += ['', '### 分组差异和个案', '',
+              f"在 7–8 单的 {large[M]['n']//3} 个实例上，PPO–MAPPO 的均值为 {large[M]['mean']:.2f}，"
+              f"PPO–IPPO 为 {large[I]['mean']:.2f}，D3QN 为 {large['D3QN']['mean']:.2f}。"
+              "在 4–5 单和 6 单两组中，PPO–MAPPO 的均值均高于这两种方法。"
+              "全样本中与两者的配对区间均跨零，不能据此认定 PPO–MAPPO 稳定领先，也不能认定三者等效。", '']
+    keyed = {(r['algorithm'],r['seed'],r['instance']):r for r in rows}
+    first = [keyed[M,s,'f2_holdout_05'] for s in SEEDS]
+    second = [keyed['D3QN',s,'f2_holdout_05'] for s in SEEDS]
+    extreme = max((r for r in rows if r['algorithm']==S), key=lambda x:x['Cmax'])
+    def scores(group):
+        return '、'.join(str(x['Cmax']) for x in group)
+    lines += [f"在 f2_holdout_05 上，PPO–MAPPO 三个种子的完工时间依次为 {scores(first)}，"
+              f"D3QN 为 {scores(second)}。PPO–MAPPO 的瓶颈均在 F3，D3QN 三次均未向 F3 分配订单。"
+              "该例提示分厂决策值得关注。两组的厂内策略也不同，不能把全部差距归给分厂。", '',
+              f"Discrete SAC 最大值 {extreme['Cmax']} 出现在 {extreme['instance']} 的种子 {extreme['seed']}。"
+              f"实际分配为 `{extreme['assignment']}`，各厂完工时间为 `{extreme['factory_Cmax']}`。"
+              "本批次 SAC 有两个种子的下层选回初始权重，结果说明当前训练预算内存在验证表现不稳定的情况。"
+              "这些记录保留在均值和区间内。", '']
+    if (OUT/'postrun_error.log').exists():
+        lines += ['### 归档复核记录', '',
+                  '378 个工作进程输出文件均已逐条通过校验。首次汇总复读时，verified 多传了实例编号，'
+                  '导致 check_case 的实参数量错误。修正仅涉及该复读调用。原始异常见 [复读日志](postrun_error.log)，'
+                  '训练时与修正后的源码摘要分别见 source_audit_at_training.json 和 source_audit.json。'
+                  '恢复执行没有产生新排程，test/COMPLETED.json 的 new_records 为 0，seconds 只计恢复复核时间。'
+                  '正式计时取自 378 份原始记录及各层训练日志。未追加训练、重选权重或重做搜索。']
     (OUT/'F2_第四章七算法完整链路正式对比报告.md').write_text('\n'.join(lines)+'\n',encoding='utf8')

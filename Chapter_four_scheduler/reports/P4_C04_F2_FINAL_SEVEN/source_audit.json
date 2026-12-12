@@ -29,8 +29,16 @@
     "formal_benchmark/f2_train.py": "5058378fa852f81e0cff1662b252f7a88baaa37367f8ef41d28ef7c1345245f8",
     "formal_benchmark/f2_adapters.py": "b2249f229cceecf2f2e60ad3f099071dea1a2b6da9a625203f558c77d09ffea0",
     "formal_benchmark/f2_sac.py": "5c5ac90d9be3ff297b7adcd1b7ee89b58b933860731b4233986d9eb3854e7f83",
-    "formal_benchmark/f2_evaluate.py": "80a557c77688003a934c7fb12ca90bb2b9e7666b7eddc908145fb9708a926ac7"
+    "formal_benchmark/f2_evaluate.py": "eabfc0a819c51cbe86f98b2f2c83e1a0d0cf073fb656a556d8d2cd4e4aa3a080"
   },
   "history_files": 224,
-  "history_unique": 223
+  "history_unique": 223,
+  "post_run_changes": [
+    {
+      "path": "formal_benchmark/f2_evaluate.py",
+      "original_sha256": "80a557c77688003a934c7fb12ca90bb2b9e7666b7eddc908145fb9708a926ac7",
+      "reason": "Only corrected the argument count of the read-back check_case call in verified() after all 378 outputs were saved. Training and scoring unchanged.",
+      "initial_source_commit": "41131056cb13aa6c30b93f1129567b46bb63ea27"
+    }
+  ]
 }

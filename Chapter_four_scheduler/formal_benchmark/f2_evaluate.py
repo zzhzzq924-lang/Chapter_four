@@ -184,7 +184,7 @@ def verified():
         if len(records)!=1:
             raise ValueError('Case duplicated')
         r = records[0]
-        check_case(r,holdout[key[2]],*key,pairs,seal)
+        check_case(r,holdout[key[2]],key[0],key[1],pairs,seal)
         yield r
 
 
