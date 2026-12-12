@@ -18,7 +18,19 @@ class F3TrialEnv(UpperEnv):
         other=[v.get('Cmax',0) for k,v in self.partial.items() if k!=fid]
         glob=max([cf,*other],default=cf)
         oldglob=max([v.get('Cmax',0) for v in self.partial.values()],default=0)
-        wait=sum(max(0,getattr(r,'start',0)-getattr(r,'end',0)) for r in getattr(fb.schedule,'records',()))
+        # Waiting is measured against the actual release/predecessor-ready time
+        # in the projected schedule, not against the record's own end time.
+        recs={r.stage_id:r for r in getattr(fb.schedule,'records',())}
+        alts={q.id:q for q in self.instance.alternatives}
+        stages={s.id:s for s in self.instance.stages}
+        orders={o.id:o for o in self.instance.orders}
+        wait=0
+        for sid,r in recs.items():
+            q=alts.get(r.alternative_id); s=stages.get(sid)
+            if q is None or s is None or q.mode!='HR': continue
+            ready=max([getattr(orders.get(s.order_id),'release_time',0)] +
+                      [recs[p].end for p in s.predecessors if p in recs])
+            wait += max(0,int(r.start)-int(ready))
         s=max(1,self.reward_scale)
         return np.asarray((cf/s,(cf-before)/s,glob/s,(glob-oldglob)/s,wait/s),dtype=np.float32)
     def observation(self):
