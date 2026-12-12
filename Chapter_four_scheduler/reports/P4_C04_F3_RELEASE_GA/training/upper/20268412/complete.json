@@ -1,0 +1,150 @@
+{
+  "seed": 20268412,
+  "lower_path": "training\\lower\\20268412\\best.pt",
+  "pretrain": {
+    "seed": 20268412,
+    "epochs": 8,
+    "samples": 8,
+    "history": [
+      {
+        "epoch": 1,
+        "loss": 0.9006784483790398,
+        "samples": 8
+      },
+      {
+        "epoch": 2,
+        "loss": 0.8984420448541641,
+        "samples": 8
+      },
+      {
+        "epoch": 3,
+        "loss": 0.8965646550059319,
+        "samples": 8
+      },
+      {
+        "epoch": 4,
+        "loss": 0.8947071880102158,
+        "samples": 8
+      },
+      {
+        "epoch": 5,
+        "loss": 0.8928433284163475,
+        "samples": 8
+      },
+      {
+        "epoch": 6,
+        "loss": 0.8909562453627586,
+        "samples": 8
+      },
+      {
+        "epoch": 7,
+        "loss": 0.8890306577086449,
+        "samples": 8
+      },
+      {
+        "epoch": 8,
+        "loss": 0.8870513141155243,
+        "samples": 8
+      }
+    ]
+  },
+  "episodes": 12,
+  "updates": [
+    {
+      "episode": 12,
+      "loss": -0.17910461127758026,
+      "optimizer_steps": 8,
+      "max_grad_norm": 0.31544506549835205,
+      "actor_delta": 0.0971791073679924,
+      "critic_delta": 0.06912827491760254,
+      "actor_grad_norm_mean": 0.10412543918937445,
+      "critic_grad_norm_mean": 0.12647000420838594,
+      "return_mean": -0.2822180390357971,
+      "return_std": 0.15039734542369843,
+      "advantage_mode": "fixed_active_normalized",
+      "active_samples": 79,
+      "maximum_value_drift_during_update": 0.14985039830207825,
+      "value_mse_before": 0.023738833144307137,
+      "value_mse_after": 0.022363601252436638
+    }
+  ],
+  "validation": [
+    {
+      "point": 12,
+      "scores": [
+        70,
+        94,
+        98,
+        124,
+        41,
+        51
+      ],
+      "mean": 79.66666666666667
+    }
+  ],
+  "best_point": 12,
+  "best_score": 79.66666666666667,
+  "train_seconds": 326.54844279999816,
+  "logs": [
+    {
+      "episode": 1,
+      "instance": "aligned_train_00",
+      "Cmax": 42
+    },
+    {
+      "episode": 2,
+      "instance": "aligned_train_07",
+      "Cmax": 142
+    },
+    {
+      "episode": 3,
+      "instance": "aligned_train_04",
+      "Cmax": 154
+    },
+    {
+      "episode": 4,
+      "instance": "aligned_train_08",
+      "Cmax": 72
+    },
+    {
+      "episode": 5,
+      "instance": "aligned_train_10",
+      "Cmax": 326
+    },
+    {
+      "episode": 6,
+      "instance": "aligned_train_05",
+      "Cmax": 92
+    },
+    {
+      "episode": 7,
+      "instance": "aligned_train_01",
+      "Cmax": 116
+    },
+    {
+      "episode": 8,
+      "instance": "aligned_train_09",
+      "Cmax": 46
+    },
+    {
+      "episode": 9,
+      "instance": "aligned_train_06",
+      "Cmax": 184
+    },
+    {
+      "episode": 10,
+      "instance": "aligned_train_03",
+      "Cmax": 76
+    },
+    {
+      "episode": 11,
+      "instance": "aligned_train_02",
+      "Cmax": 144
+    },
+    {
+      "episode": 12,
+      "instance": "aligned_train_11",
+      "Cmax": 140
+    }
+  ]
+}

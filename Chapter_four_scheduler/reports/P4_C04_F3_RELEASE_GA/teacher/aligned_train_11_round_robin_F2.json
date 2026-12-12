@@ -1,0 +1,2623 @@
+{
+  "instance": "aligned_train_11_round_robin_F2",
+  "Cmax": 120,
+  "schedule": {
+    "instance_digest": "7d6ac47dd8619ddf317b41a3b397c441f9c1b78b8a67c44edd786503b178946f",
+    "assignments": {
+      "order_to_factory": [
+        [
+          "O2",
+          "F2"
+        ],
+        [
+          "O5",
+          "F2"
+        ],
+        [
+          "O8",
+          "F2"
+        ]
+      ]
+    },
+    "records": [
+      {
+        "stage_id": "O2.V1",
+        "chosen_alternative_id": "Q73",
+        "start": 24,
+        "end": 28
+      },
+      {
+        "stage_id": "O2.V2",
+        "chosen_alternative_id": "Q76",
+        "start": 26,
+        "end": 36
+      },
+      {
+        "stage_id": "O2.V3",
+        "chosen_alternative_id": "Q81",
+        "start": 2,
+        "end": 14
+      },
+      {
+        "stage_id": "O2.V4",
+        "chosen_alternative_id": "Q85",
+        "start": 36,
+        "end": 48
+      },
+      {
+        "stage_id": "O2.V5",
+        "chosen_alternative_id": "Q88",
+        "start": 48,
+        "end": 58
+      },
+      {
+        "stage_id": "O2.V6",
+        "chosen_alternative_id": "Q91",
+        "start": 90,
+        "end": 108
+      },
+      {
+        "stage_id": "O5.V1",
+        "chosen_alternative_id": "Q210",
+        "start": 48,
+        "end": 58
+      },
+      {
+        "stage_id": "O5.V2",
+        "chosen_alternative_id": "Q219",
+        "start": 58,
+        "end": 68
+      },
+      {
+        "stage_id": "O5.V3",
+        "chosen_alternative_id": "Q230",
+        "start": 68,
+        "end": 80
+      },
+      {
+        "stage_id": "O5.V4",
+        "chosen_alternative_id": "Q238",
+        "start": 112,
+        "end": 120
+      },
+      {
+        "stage_id": "O5.V5",
+        "chosen_alternative_id": "Q252",
+        "start": 0,
+        "end": 6
+      },
+      {
+        "stage_id": "O5.V6",
+        "chosen_alternative_id": "Q267",
+        "start": 86,
+        "end": 90
+      },
+      {
+        "stage_id": "O8.V1",
+        "chosen_alternative_id": "Q382",
+        "start": 58,
+        "end": 72
+      },
+      {
+        "stage_id": "O8.V2",
+        "chosen_alternative_id": "Q385",
+        "start": 72,
+        "end": 86
+      },
+      {
+        "stage_id": "O8.V3",
+        "chosen_alternative_id": "Q398",
+        "start": 6,
+        "end": 12
+      },
+      {
+        "stage_id": "O8.V4",
+        "chosen_alternative_id": "Q405",
+        "start": 108,
+        "end": 112
+      },
+      {
+        "stage_id": "O8.V5",
+        "chosen_alternative_id": "Q410",
+        "start": 14,
+        "end": 26
+      },
+      {
+        "stage_id": "O8.V6",
+        "chosen_alternative_id": "Q421",
+        "start": 12,
+        "end": 24
+      }
+    ],
+    "complete": true,
+    "observed_time": 120
+  },
+  "factory_runs": {
+    "F2": {
+      "idle": false,
+      "Cmax": 120,
+      "records": [
+        {
+          "stage_id": "O2.V1",
+          "chosen_alternative_id": "Q73",
+          "start": 24,
+          "end": 28
+        },
+        {
+          "stage_id": "O2.V2",
+          "chosen_alternative_id": "Q76",
+          "start": 26,
+          "end": 36
+        },
+        {
+          "stage_id": "O2.V3",
+          "chosen_alternative_id": "Q81",
+          "start": 2,
+          "end": 14
+        },
+        {
+          "stage_id": "O2.V4",
+          "chosen_alternative_id": "Q85",
+          "start": 36,
+          "end": 48
+        },
+        {
+          "stage_id": "O2.V5",
+          "chosen_alternative_id": "Q88",
+          "start": 48,
+          "end": 58
+        },
+        {
+          "stage_id": "O2.V6",
+          "chosen_alternative_id": "Q91",
+          "start": 90,
+          "end": 108
+        },
+        {
+          "stage_id": "O5.V1",
+          "chosen_alternative_id": "Q210",
+          "start": 48,
+          "end": 58
+        },
+        {
+          "stage_id": "O5.V2",
+          "chosen_alternative_id": "Q219",
+          "start": 58,
+          "end": 68
+        },
+        {
+          "stage_id": "O5.V3",
+          "chosen_alternative_id": "Q230",
+          "start": 68,
+          "end": 80
+        },
+        {
+          "stage_id": "O5.V4",
+          "chosen_alternative_id": "Q238",
+          "start": 112,
+          "end": 120
+        },
+        {
+          "stage_id": "O5.V5",
+          "chosen_alternative_id": "Q252",
+          "start": 0,
+          "end": 6
+        },
+        {
+          "stage_id": "O5.V6",
+          "chosen_alternative_id": "Q267",
+          "start": 86,
+          "end": 90
+        },
+        {
+          "stage_id": "O8.V1",
+          "chosen_alternative_id": "Q382",
+          "start": 58,
+          "end": 72
+        },
+        {
+          "stage_id": "O8.V2",
+          "chosen_alternative_id": "Q385",
+          "start": 72,
+          "end": 86
+        },
+        {
+          "stage_id": "O8.V3",
+          "chosen_alternative_id": "Q398",
+          "start": 6,
+          "end": 12
+        },
+        {
+          "stage_id": "O8.V4",
+          "chosen_alternative_id": "Q405",
+          "start": 108,
+          "end": 112
+        },
+        {
+          "stage_id": "O8.V5",
+          "chosen_alternative_id": "Q410",
+          "start": 14,
+          "end": 26
+        },
+        {
+          "stage_id": "O8.V6",
+          "chosen_alternative_id": "Q421",
+          "start": 12,
+          "end": 24
+        }
+      ],
+      "events": [
+        {
+          "event_id": 1,
+          "time": 0,
+          "state_version": 1,
+          "kind": "RESET",
+          "stage_id": null,
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 2,
+          "time": 0,
+          "state_version": 1,
+          "kind": "ORDER_RELEASE",
+          "stage_id": null,
+          "alternative_id": null,
+          "order_id": "O5",
+          "resource_keys": []
+        },
+        {
+          "event_id": 3,
+          "time": 0,
+          "state_version": 1,
+          "kind": "READY",
+          "stage_id": "O5.V1",
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 4,
+          "time": 0,
+          "state_version": 1,
+          "kind": "READY",
+          "stage_id": "O5.V2",
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 5,
+          "time": 0,
+          "state_version": 1,
+          "kind": "READY",
+          "stage_id": "O5.V5",
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 6,
+          "time": 0,
+          "state_version": 2,
+          "kind": "START",
+          "stage_id": "O5.V5",
+          "alternative_id": "Q252",
+          "order_id": null,
+          "resource_keys": [
+            {
+              "kind": "OBJECT",
+              "id": "G5"
+            },
+            {
+              "kind": "ROBOT",
+              "id": "F2.R2"
+            },
+            {
+              "kind": "STATION",
+              "id": "F2.K2"
+            },
+            {
+              "kind": "WORKER",
+              "id": "F2.H1"
+            }
+          ]
+        },
+        {
+          "event_id": 7,
+          "time": 2,
+          "state_version": 3,
+          "kind": "TIME_ADVANCE",
+          "stage_id": null,
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 8,
+          "time": 2,
+          "state_version": 3,
+          "kind": "ORDER_RELEASE",
+          "stage_id": null,
+          "alternative_id": null,
+          "order_id": "O2",
+          "resource_keys": []
+        },
+        {
+          "event_id": 9,
+          "time": 2,
+          "state_version": 3,
+          "kind": "READY",
+          "stage_id": "O2.V1",
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 10,
+          "time": 2,
+          "state_version": 3,
+          "kind": "READY",
+          "stage_id": "O2.V2",
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 11,
+          "time": 2,
+          "state_version": 3,
+          "kind": "READY",
+          "stage_id": "O2.V3",
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 12,
+          "time": 2,
+          "state_version": 3,
+          "kind": "READY",
+          "stage_id": "O2.V4",
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 13,
+          "time": 2,
+          "state_version": 4,
+          "kind": "START",
+          "stage_id": "O2.V3",
+          "alternative_id": "Q81",
+          "order_id": null,
+          "resource_keys": [
+            {
+              "kind": "OBJECT",
+              "id": "G2"
+            },
+            {
+              "kind": "ROBOT",
+              "id": "F2.R1"
+            },
+            {
+              "kind": "STATION",
+              "id": "F2.K1"
+            }
+          ]
+        },
+        {
+          "event_id": 14,
+          "time": 6,
+          "state_version": 5,
+          "kind": "TIME_ADVANCE",
+          "stage_id": null,
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 15,
+          "time": 6,
+          "state_version": 5,
+          "kind": "COMPLETE",
+          "stage_id": "O5.V5",
+          "alternative_id": "Q252",
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 16,
+          "time": 6,
+          "state_version": 5,
+          "kind": "RELEASE",
+          "stage_id": "O5.V5",
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": [
+            {
+              "kind": "OBJECT",
+              "id": "G5"
+            },
+            {
+              "kind": "ROBOT",
+              "id": "F2.R2"
+            },
+            {
+              "kind": "STATION",
+              "id": "F2.K2"
+            },
+            {
+              "kind": "WORKER",
+              "id": "F2.H1"
+            }
+          ]
+        },
+        {
+          "event_id": 17,
+          "time": 6,
+          "state_version": 5,
+          "kind": "ORDER_RELEASE",
+          "stage_id": null,
+          "alternative_id": null,
+          "order_id": "O8",
+          "resource_keys": []
+        },
+        {
+          "event_id": 18,
+          "time": 6,
+          "state_version": 5,
+          "kind": "READY",
+          "stage_id": "O8.V1",
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 19,
+          "time": 6,
+          "state_version": 5,
+          "kind": "READY",
+          "stage_id": "O8.V2",
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 20,
+          "time": 6,
+          "state_version": 5,
+          "kind": "READY",
+          "stage_id": "O8.V3",
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 21,
+          "time": 6,
+          "state_version": 5,
+          "kind": "READY",
+          "stage_id": "O8.V4",
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 22,
+          "time": 6,
+          "state_version": 5,
+          "kind": "READY",
+          "stage_id": "O8.V5",
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 23,
+          "time": 6,
+          "state_version": 6,
+          "kind": "START",
+          "stage_id": "O8.V3",
+          "alternative_id": "Q398",
+          "order_id": null,
+          "resource_keys": [
+            {
+              "kind": "OBJECT",
+              "id": "G8"
+            },
+            {
+              "kind": "STATION",
+              "id": "F2.K2"
+            },
+            {
+              "kind": "WORKER",
+              "id": "F2.H1"
+            }
+          ]
+        },
+        {
+          "event_id": 24,
+          "time": 12,
+          "state_version": 7,
+          "kind": "TIME_ADVANCE",
+          "stage_id": null,
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 25,
+          "time": 12,
+          "state_version": 7,
+          "kind": "COMPLETE",
+          "stage_id": "O8.V3",
+          "alternative_id": "Q398",
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 26,
+          "time": 12,
+          "state_version": 7,
+          "kind": "RELEASE",
+          "stage_id": "O8.V3",
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": [
+            {
+              "kind": "OBJECT",
+              "id": "G8"
+            },
+            {
+              "kind": "STATION",
+              "id": "F2.K2"
+            },
+            {
+              "kind": "WORKER",
+              "id": "F2.H1"
+            }
+          ]
+        },
+        {
+          "event_id": 27,
+          "time": 12,
+          "state_version": 7,
+          "kind": "READY",
+          "stage_id": "O8.V6",
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 28,
+          "time": 12,
+          "state_version": 8,
+          "kind": "START",
+          "stage_id": "O8.V6",
+          "alternative_id": "Q421",
+          "order_id": null,
+          "resource_keys": [
+            {
+              "kind": "ROBOT",
+              "id": "F2.R2"
+            },
+            {
+              "kind": "STATION",
+              "id": "F2.K2"
+            },
+            {
+              "kind": "WORKER",
+              "id": "F2.H1"
+            }
+          ]
+        },
+        {
+          "event_id": 29,
+          "time": 14,
+          "state_version": 9,
+          "kind": "TIME_ADVANCE",
+          "stage_id": null,
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 30,
+          "time": 14,
+          "state_version": 9,
+          "kind": "COMPLETE",
+          "stage_id": "O2.V3",
+          "alternative_id": "Q81",
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 31,
+          "time": 14,
+          "state_version": 9,
+          "kind": "RELEASE",
+          "stage_id": "O2.V3",
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": [
+            {
+              "kind": "OBJECT",
+              "id": "G2"
+            },
+            {
+              "kind": "ROBOT",
+              "id": "F2.R1"
+            },
+            {
+              "kind": "STATION",
+              "id": "F2.K1"
+            }
+          ]
+        },
+        {
+          "event_id": 32,
+          "time": 14,
+          "state_version": 10,
+          "kind": "START",
+          "stage_id": "O8.V5",
+          "alternative_id": "Q410",
+          "order_id": null,
+          "resource_keys": [
+            {
+              "kind": "OBJECT",
+              "id": "G8"
+            },
+            {
+              "kind": "ROBOT",
+              "id": "F2.R1"
+            },
+            {
+              "kind": "STATION",
+              "id": "F2.K1"
+            }
+          ]
+        },
+        {
+          "event_id": 33,
+          "time": 24,
+          "state_version": 11,
+          "kind": "TIME_ADVANCE",
+          "stage_id": null,
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 34,
+          "time": 24,
+          "state_version": 11,
+          "kind": "COMPLETE",
+          "stage_id": "O8.V6",
+          "alternative_id": "Q421",
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 35,
+          "time": 24,
+          "state_version": 11,
+          "kind": "RELEASE",
+          "stage_id": "O8.V6",
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": [
+            {
+              "kind": "ROBOT",
+              "id": "F2.R2"
+            },
+            {
+              "kind": "STATION",
+              "id": "F2.K2"
+            },
+            {
+              "kind": "WORKER",
+              "id": "F2.H1"
+            }
+          ]
+        },
+        {
+          "event_id": 36,
+          "time": 24,
+          "state_version": 12,
+          "kind": "START",
+          "stage_id": "O2.V1",
+          "alternative_id": "Q73",
+          "order_id": null,
+          "resource_keys": [
+            {
+              "kind": "OBJECT",
+              "id": "G2"
+            },
+            {
+              "kind": "ROBOT",
+              "id": "F2.R2"
+            },
+            {
+              "kind": "STATION",
+              "id": "F2.K2"
+            }
+          ]
+        },
+        {
+          "event_id": 37,
+          "time": 26,
+          "state_version": 13,
+          "kind": "TIME_ADVANCE",
+          "stage_id": null,
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 38,
+          "time": 26,
+          "state_version": 13,
+          "kind": "COMPLETE",
+          "stage_id": "O8.V5",
+          "alternative_id": "Q410",
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 39,
+          "time": 26,
+          "state_version": 13,
+          "kind": "RELEASE",
+          "stage_id": "O8.V5",
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": [
+            {
+              "kind": "OBJECT",
+              "id": "G8"
+            },
+            {
+              "kind": "ROBOT",
+              "id": "F2.R1"
+            },
+            {
+              "kind": "STATION",
+              "id": "F2.K1"
+            }
+          ]
+        },
+        {
+          "event_id": 40,
+          "time": 26,
+          "state_version": 14,
+          "kind": "START",
+          "stage_id": "O2.V2",
+          "alternative_id": "Q76",
+          "order_id": null,
+          "resource_keys": [
+            {
+              "kind": "ROBOT",
+              "id": "F2.R1"
+            },
+            {
+              "kind": "STATION",
+              "id": "F2.K1"
+            },
+            {
+              "kind": "WORKER",
+              "id": "F2.H1"
+            }
+          ]
+        },
+        {
+          "event_id": 41,
+          "time": 28,
+          "state_version": 15,
+          "kind": "TIME_ADVANCE",
+          "stage_id": null,
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 42,
+          "time": 28,
+          "state_version": 15,
+          "kind": "COMPLETE",
+          "stage_id": "O2.V1",
+          "alternative_id": "Q73",
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 43,
+          "time": 28,
+          "state_version": 15,
+          "kind": "RELEASE",
+          "stage_id": "O2.V1",
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": [
+            {
+              "kind": "OBJECT",
+              "id": "G2"
+            },
+            {
+              "kind": "ROBOT",
+              "id": "F2.R2"
+            },
+            {
+              "kind": "STATION",
+              "id": "F2.K2"
+            }
+          ]
+        },
+        {
+          "event_id": 44,
+          "time": 28,
+          "state_version": 15,
+          "kind": "READY",
+          "stage_id": "O2.V5",
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 45,
+          "time": 36,
+          "state_version": 16,
+          "kind": "TIME_ADVANCE",
+          "stage_id": null,
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 46,
+          "time": 36,
+          "state_version": 16,
+          "kind": "COMPLETE",
+          "stage_id": "O2.V2",
+          "alternative_id": "Q76",
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 47,
+          "time": 36,
+          "state_version": 16,
+          "kind": "RELEASE",
+          "stage_id": "O2.V2",
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": [
+            {
+              "kind": "ROBOT",
+              "id": "F2.R1"
+            },
+            {
+              "kind": "STATION",
+              "id": "F2.K1"
+            },
+            {
+              "kind": "WORKER",
+              "id": "F2.H1"
+            }
+          ]
+        },
+        {
+          "event_id": 48,
+          "time": 36,
+          "state_version": 17,
+          "kind": "START",
+          "stage_id": "O2.V4",
+          "alternative_id": "Q85",
+          "order_id": null,
+          "resource_keys": [
+            {
+              "kind": "ROBOT",
+              "id": "F2.R1"
+            },
+            {
+              "kind": "STATION",
+              "id": "F2.K1"
+            },
+            {
+              "kind": "WORKER",
+              "id": "F2.H1"
+            }
+          ]
+        },
+        {
+          "event_id": 49,
+          "time": 48,
+          "state_version": 18,
+          "kind": "TIME_ADVANCE",
+          "stage_id": null,
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 50,
+          "time": 48,
+          "state_version": 18,
+          "kind": "COMPLETE",
+          "stage_id": "O2.V4",
+          "alternative_id": "Q85",
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 51,
+          "time": 48,
+          "state_version": 18,
+          "kind": "RELEASE",
+          "stage_id": "O2.V4",
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": [
+            {
+              "kind": "ROBOT",
+              "id": "F2.R1"
+            },
+            {
+              "kind": "STATION",
+              "id": "F2.K1"
+            },
+            {
+              "kind": "WORKER",
+              "id": "F2.H1"
+            }
+          ]
+        },
+        {
+          "event_id": 52,
+          "time": 48,
+          "state_version": 18,
+          "kind": "READY",
+          "stage_id": "O2.V6",
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 53,
+          "time": 48,
+          "state_version": 19,
+          "kind": "START",
+          "stage_id": "O2.V5",
+          "alternative_id": "Q88",
+          "order_id": null,
+          "resource_keys": [
+            {
+              "kind": "ROBOT",
+              "id": "F2.R1"
+            },
+            {
+              "kind": "STATION",
+              "id": "F2.K1"
+            }
+          ]
+        },
+        {
+          "event_id": 54,
+          "time": 48,
+          "state_version": 20,
+          "kind": "START",
+          "stage_id": "O5.V1",
+          "alternative_id": "Q210",
+          "order_id": null,
+          "resource_keys": [
+            {
+              "kind": "OBJECT",
+              "id": "G5"
+            },
+            {
+              "kind": "ROBOT",
+              "id": "F2.R2"
+            },
+            {
+              "kind": "STATION",
+              "id": "F2.K2"
+            },
+            {
+              "kind": "WORKER",
+              "id": "F2.H1"
+            }
+          ]
+        },
+        {
+          "event_id": 55,
+          "time": 58,
+          "state_version": 21,
+          "kind": "TIME_ADVANCE",
+          "stage_id": null,
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 56,
+          "time": 58,
+          "state_version": 21,
+          "kind": "COMPLETE",
+          "stage_id": "O2.V5",
+          "alternative_id": "Q88",
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 57,
+          "time": 58,
+          "state_version": 21,
+          "kind": "RELEASE",
+          "stage_id": "O2.V5",
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": [
+            {
+              "kind": "ROBOT",
+              "id": "F2.R1"
+            },
+            {
+              "kind": "STATION",
+              "id": "F2.K1"
+            }
+          ]
+        },
+        {
+          "event_id": 58,
+          "time": 58,
+          "state_version": 21,
+          "kind": "COMPLETE",
+          "stage_id": "O5.V1",
+          "alternative_id": "Q210",
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 59,
+          "time": 58,
+          "state_version": 21,
+          "kind": "RELEASE",
+          "stage_id": "O5.V1",
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": [
+            {
+              "kind": "OBJECT",
+              "id": "G5"
+            },
+            {
+              "kind": "ROBOT",
+              "id": "F2.R2"
+            },
+            {
+              "kind": "STATION",
+              "id": "F2.K2"
+            },
+            {
+              "kind": "WORKER",
+              "id": "F2.H1"
+            }
+          ]
+        },
+        {
+          "event_id": 60,
+          "time": 58,
+          "state_version": 22,
+          "kind": "START",
+          "stage_id": "O8.V1",
+          "alternative_id": "Q382",
+          "order_id": null,
+          "resource_keys": [
+            {
+              "kind": "OBJECT",
+              "id": "G8"
+            },
+            {
+              "kind": "ROBOT",
+              "id": "F2.R1"
+            },
+            {
+              "kind": "STATION",
+              "id": "F2.K1"
+            }
+          ]
+        },
+        {
+          "event_id": 61,
+          "time": 58,
+          "state_version": 23,
+          "kind": "START",
+          "stage_id": "O5.V2",
+          "alternative_id": "Q219",
+          "order_id": null,
+          "resource_keys": [
+            {
+              "kind": "STATION",
+              "id": "F2.K2"
+            },
+            {
+              "kind": "WORKER",
+              "id": "F2.H1"
+            }
+          ]
+        },
+        {
+          "event_id": 62,
+          "time": 68,
+          "state_version": 24,
+          "kind": "TIME_ADVANCE",
+          "stage_id": null,
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 63,
+          "time": 68,
+          "state_version": 24,
+          "kind": "COMPLETE",
+          "stage_id": "O5.V2",
+          "alternative_id": "Q219",
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 64,
+          "time": 68,
+          "state_version": 24,
+          "kind": "RELEASE",
+          "stage_id": "O5.V2",
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": [
+            {
+              "kind": "STATION",
+              "id": "F2.K2"
+            },
+            {
+              "kind": "WORKER",
+              "id": "F2.H1"
+            }
+          ]
+        },
+        {
+          "event_id": 65,
+          "time": 68,
+          "state_version": 24,
+          "kind": "READY",
+          "stage_id": "O5.V3",
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 66,
+          "time": 68,
+          "state_version": 24,
+          "kind": "READY",
+          "stage_id": "O5.V4",
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 67,
+          "time": 68,
+          "state_version": 25,
+          "kind": "START",
+          "stage_id": "O5.V3",
+          "alternative_id": "Q230",
+          "order_id": null,
+          "resource_keys": [
+            {
+              "kind": "ROBOT",
+              "id": "F2.R2"
+            },
+            {
+              "kind": "STATION",
+              "id": "F2.K2"
+            },
+            {
+              "kind": "WORKER",
+              "id": "F2.H1"
+            }
+          ]
+        },
+        {
+          "event_id": 68,
+          "time": 72,
+          "state_version": 26,
+          "kind": "TIME_ADVANCE",
+          "stage_id": null,
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 69,
+          "time": 72,
+          "state_version": 26,
+          "kind": "COMPLETE",
+          "stage_id": "O8.V1",
+          "alternative_id": "Q382",
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 70,
+          "time": 72,
+          "state_version": 26,
+          "kind": "RELEASE",
+          "stage_id": "O8.V1",
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": [
+            {
+              "kind": "OBJECT",
+              "id": "G8"
+            },
+            {
+              "kind": "ROBOT",
+              "id": "F2.R1"
+            },
+            {
+              "kind": "STATION",
+              "id": "F2.K1"
+            }
+          ]
+        },
+        {
+          "event_id": 71,
+          "time": 72,
+          "state_version": 27,
+          "kind": "START",
+          "stage_id": "O8.V2",
+          "alternative_id": "Q385",
+          "order_id": null,
+          "resource_keys": [
+            {
+              "kind": "OBJECT",
+              "id": "G8"
+            },
+            {
+              "kind": "ROBOT",
+              "id": "F2.R1"
+            },
+            {
+              "kind": "STATION",
+              "id": "F2.K1"
+            }
+          ]
+        },
+        {
+          "event_id": 72,
+          "time": 80,
+          "state_version": 28,
+          "kind": "TIME_ADVANCE",
+          "stage_id": null,
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 73,
+          "time": 80,
+          "state_version": 28,
+          "kind": "COMPLETE",
+          "stage_id": "O5.V3",
+          "alternative_id": "Q230",
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 74,
+          "time": 80,
+          "state_version": 28,
+          "kind": "RELEASE",
+          "stage_id": "O5.V3",
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": [
+            {
+              "kind": "ROBOT",
+              "id": "F2.R2"
+            },
+            {
+              "kind": "STATION",
+              "id": "F2.K2"
+            },
+            {
+              "kind": "WORKER",
+              "id": "F2.H1"
+            }
+          ]
+        },
+        {
+          "event_id": 75,
+          "time": 80,
+          "state_version": 28,
+          "kind": "READY",
+          "stage_id": "O5.V6",
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 76,
+          "time": 86,
+          "state_version": 29,
+          "kind": "TIME_ADVANCE",
+          "stage_id": null,
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 77,
+          "time": 86,
+          "state_version": 29,
+          "kind": "COMPLETE",
+          "stage_id": "O8.V2",
+          "alternative_id": "Q385",
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 78,
+          "time": 86,
+          "state_version": 29,
+          "kind": "RELEASE",
+          "stage_id": "O8.V2",
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": [
+            {
+              "kind": "OBJECT",
+              "id": "G8"
+            },
+            {
+              "kind": "ROBOT",
+              "id": "F2.R1"
+            },
+            {
+              "kind": "STATION",
+              "id": "F2.K1"
+            }
+          ]
+        },
+        {
+          "event_id": 79,
+          "time": 86,
+          "state_version": 30,
+          "kind": "START",
+          "stage_id": "O5.V6",
+          "alternative_id": "Q267",
+          "order_id": null,
+          "resource_keys": [
+            {
+              "kind": "OBJECT",
+              "id": "G5"
+            },
+            {
+              "kind": "ROBOT",
+              "id": "F2.R1"
+            },
+            {
+              "kind": "STATION",
+              "id": "F2.K2"
+            }
+          ]
+        },
+        {
+          "event_id": 80,
+          "time": 90,
+          "state_version": 31,
+          "kind": "TIME_ADVANCE",
+          "stage_id": null,
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 81,
+          "time": 90,
+          "state_version": 31,
+          "kind": "COMPLETE",
+          "stage_id": "O5.V6",
+          "alternative_id": "Q267",
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 82,
+          "time": 90,
+          "state_version": 31,
+          "kind": "RELEASE",
+          "stage_id": "O5.V6",
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": [
+            {
+              "kind": "OBJECT",
+              "id": "G5"
+            },
+            {
+              "kind": "ROBOT",
+              "id": "F2.R1"
+            },
+            {
+              "kind": "STATION",
+              "id": "F2.K2"
+            }
+          ]
+        },
+        {
+          "event_id": 83,
+          "time": 90,
+          "state_version": 32,
+          "kind": "START",
+          "stage_id": "O2.V6",
+          "alternative_id": "Q91",
+          "order_id": null,
+          "resource_keys": [
+            {
+              "kind": "ROBOT",
+              "id": "F2.R1"
+            },
+            {
+              "kind": "STATION",
+              "id": "F2.K1"
+            },
+            {
+              "kind": "WORKER",
+              "id": "F2.H1"
+            }
+          ]
+        },
+        {
+          "event_id": 84,
+          "time": 108,
+          "state_version": 33,
+          "kind": "TIME_ADVANCE",
+          "stage_id": null,
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 85,
+          "time": 108,
+          "state_version": 33,
+          "kind": "COMPLETE",
+          "stage_id": "O2.V6",
+          "alternative_id": "Q91",
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 86,
+          "time": 108,
+          "state_version": 33,
+          "kind": "RELEASE",
+          "stage_id": "O2.V6",
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": [
+            {
+              "kind": "ROBOT",
+              "id": "F2.R1"
+            },
+            {
+              "kind": "STATION",
+              "id": "F2.K1"
+            },
+            {
+              "kind": "WORKER",
+              "id": "F2.H1"
+            }
+          ]
+        },
+        {
+          "event_id": 87,
+          "time": 108,
+          "state_version": 34,
+          "kind": "START",
+          "stage_id": "O8.V4",
+          "alternative_id": "Q405",
+          "order_id": null,
+          "resource_keys": [
+            {
+              "kind": "OBJECT",
+              "id": "G8"
+            },
+            {
+              "kind": "ROBOT",
+              "id": "F2.R1"
+            },
+            {
+              "kind": "STATION",
+              "id": "F2.K1"
+            },
+            {
+              "kind": "WORKER",
+              "id": "F2.H1"
+            }
+          ]
+        },
+        {
+          "event_id": 88,
+          "time": 112,
+          "state_version": 35,
+          "kind": "TIME_ADVANCE",
+          "stage_id": null,
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 89,
+          "time": 112,
+          "state_version": 35,
+          "kind": "COMPLETE",
+          "stage_id": "O8.V4",
+          "alternative_id": "Q405",
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 90,
+          "time": 112,
+          "state_version": 35,
+          "kind": "RELEASE",
+          "stage_id": "O8.V4",
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": [
+            {
+              "kind": "OBJECT",
+              "id": "G8"
+            },
+            {
+              "kind": "ROBOT",
+              "id": "F2.R1"
+            },
+            {
+              "kind": "STATION",
+              "id": "F2.K1"
+            },
+            {
+              "kind": "WORKER",
+              "id": "F2.H1"
+            }
+          ]
+        },
+        {
+          "event_id": 91,
+          "time": 112,
+          "state_version": 36,
+          "kind": "START",
+          "stage_id": "O5.V4",
+          "alternative_id": "Q238",
+          "order_id": null,
+          "resource_keys": [
+            {
+              "kind": "OBJECT",
+              "id": "G5"
+            },
+            {
+              "kind": "ROBOT",
+              "id": "F2.R1"
+            },
+            {
+              "kind": "STATION",
+              "id": "F2.K1"
+            },
+            {
+              "kind": "WORKER",
+              "id": "F2.H1"
+            }
+          ]
+        },
+        {
+          "event_id": 92,
+          "time": 120,
+          "state_version": 37,
+          "kind": "TIME_ADVANCE",
+          "stage_id": null,
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 93,
+          "time": 120,
+          "state_version": 37,
+          "kind": "COMPLETE",
+          "stage_id": "O5.V4",
+          "alternative_id": "Q238",
+          "order_id": null,
+          "resource_keys": []
+        },
+        {
+          "event_id": 94,
+          "time": 120,
+          "state_version": 37,
+          "kind": "RELEASE",
+          "stage_id": "O5.V4",
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": [
+            {
+              "kind": "OBJECT",
+              "id": "G5"
+            },
+            {
+              "kind": "ROBOT",
+              "id": "F2.R1"
+            },
+            {
+              "kind": "STATION",
+              "id": "F2.K1"
+            },
+            {
+              "kind": "WORKER",
+              "id": "F2.H1"
+            }
+          ]
+        },
+        {
+          "event_id": 95,
+          "time": 120,
+          "state_version": 37,
+          "kind": "TERMINATED",
+          "stage_id": null,
+          "alternative_id": null,
+          "order_id": null,
+          "resource_keys": []
+        }
+      ],
+      "occupations": [
+        {
+          "resource": {
+            "kind": "OBJECT",
+            "id": "G2"
+          },
+          "stage_id": "O2.V3",
+          "start": 2,
+          "end": 14
+        },
+        {
+          "resource": {
+            "kind": "OBJECT",
+            "id": "G2"
+          },
+          "stage_id": "O2.V1",
+          "start": 24,
+          "end": 28
+        },
+        {
+          "resource": {
+            "kind": "OBJECT",
+            "id": "G5"
+          },
+          "stage_id": "O5.V5",
+          "start": 0,
+          "end": 6
+        },
+        {
+          "resource": {
+            "kind": "OBJECT",
+            "id": "G5"
+          },
+          "stage_id": "O5.V1",
+          "start": 48,
+          "end": 58
+        },
+        {
+          "resource": {
+            "kind": "OBJECT",
+            "id": "G5"
+          },
+          "stage_id": "O5.V6",
+          "start": 86,
+          "end": 90
+        },
+        {
+          "resource": {
+            "kind": "OBJECT",
+            "id": "G5"
+          },
+          "stage_id": "O5.V4",
+          "start": 112,
+          "end": 120
+        },
+        {
+          "resource": {
+            "kind": "OBJECT",
+            "id": "G8"
+          },
+          "stage_id": "O8.V3",
+          "start": 6,
+          "end": 12
+        },
+        {
+          "resource": {
+            "kind": "OBJECT",
+            "id": "G8"
+          },
+          "stage_id": "O8.V5",
+          "start": 14,
+          "end": 26
+        },
+        {
+          "resource": {
+            "kind": "OBJECT",
+            "id": "G8"
+          },
+          "stage_id": "O8.V1",
+          "start": 58,
+          "end": 72
+        },
+        {
+          "resource": {
+            "kind": "OBJECT",
+            "id": "G8"
+          },
+          "stage_id": "O8.V2",
+          "start": 72,
+          "end": 86
+        },
+        {
+          "resource": {
+            "kind": "OBJECT",
+            "id": "G8"
+          },
+          "stage_id": "O8.V4",
+          "start": 108,
+          "end": 112
+        },
+        {
+          "resource": {
+            "kind": "ROBOT",
+            "id": "F2.R1"
+          },
+          "stage_id": "O2.V3",
+          "start": 2,
+          "end": 14
+        },
+        {
+          "resource": {
+            "kind": "ROBOT",
+            "id": "F2.R1"
+          },
+          "stage_id": "O8.V5",
+          "start": 14,
+          "end": 26
+        },
+        {
+          "resource": {
+            "kind": "ROBOT",
+            "id": "F2.R1"
+          },
+          "stage_id": "O2.V2",
+          "start": 26,
+          "end": 36
+        },
+        {
+          "resource": {
+            "kind": "ROBOT",
+            "id": "F2.R1"
+          },
+          "stage_id": "O2.V4",
+          "start": 36,
+          "end": 48
+        },
+        {
+          "resource": {
+            "kind": "ROBOT",
+            "id": "F2.R1"
+          },
+          "stage_id": "O2.V5",
+          "start": 48,
+          "end": 58
+        },
+        {
+          "resource": {
+            "kind": "ROBOT",
+            "id": "F2.R1"
+          },
+          "stage_id": "O8.V1",
+          "start": 58,
+          "end": 72
+        },
+        {
+          "resource": {
+            "kind": "ROBOT",
+            "id": "F2.R1"
+          },
+          "stage_id": "O8.V2",
+          "start": 72,
+          "end": 86
+        },
+        {
+          "resource": {
+            "kind": "ROBOT",
+            "id": "F2.R1"
+          },
+          "stage_id": "O5.V6",
+          "start": 86,
+          "end": 90
+        },
+        {
+          "resource": {
+            "kind": "ROBOT",
+            "id": "F2.R1"
+          },
+          "stage_id": "O2.V6",
+          "start": 90,
+          "end": 108
+        },
+        {
+          "resource": {
+            "kind": "ROBOT",
+            "id": "F2.R1"
+          },
+          "stage_id": "O8.V4",
+          "start": 108,
+          "end": 112
+        },
+        {
+          "resource": {
+            "kind": "ROBOT",
+            "id": "F2.R1"
+          },
+          "stage_id": "O5.V4",
+          "start": 112,
+          "end": 120
+        },
+        {
+          "resource": {
+            "kind": "ROBOT",
+            "id": "F2.R2"
+          },
+          "stage_id": "O5.V5",
+          "start": 0,
+          "end": 6
+        },
+        {
+          "resource": {
+            "kind": "ROBOT",
+            "id": "F2.R2"
+          },
+          "stage_id": "O8.V6",
+          "start": 12,
+          "end": 24
+        },
+        {
+          "resource": {
+            "kind": "ROBOT",
+            "id": "F2.R2"
+          },
+          "stage_id": "O2.V1",
+          "start": 24,
+          "end": 28
+        },
+        {
+          "resource": {
+            "kind": "ROBOT",
+            "id": "F2.R2"
+          },
+          "stage_id": "O5.V1",
+          "start": 48,
+          "end": 58
+        },
+        {
+          "resource": {
+            "kind": "ROBOT",
+            "id": "F2.R2"
+          },
+          "stage_id": "O5.V3",
+          "start": 68,
+          "end": 80
+        },
+        {
+          "resource": {
+            "kind": "STATION",
+            "id": "F2.K1"
+          },
+          "stage_id": "O2.V3",
+          "start": 2,
+          "end": 14
+        },
+        {
+          "resource": {
+            "kind": "STATION",
+            "id": "F2.K1"
+          },
+          "stage_id": "O8.V5",
+          "start": 14,
+          "end": 26
+        },
+        {
+          "resource": {
+            "kind": "STATION",
+            "id": "F2.K1"
+          },
+          "stage_id": "O2.V2",
+          "start": 26,
+          "end": 36
+        },
+        {
+          "resource": {
+            "kind": "STATION",
+            "id": "F2.K1"
+          },
+          "stage_id": "O2.V4",
+          "start": 36,
+          "end": 48
+        },
+        {
+          "resource": {
+            "kind": "STATION",
+            "id": "F2.K1"
+          },
+          "stage_id": "O2.V5",
+          "start": 48,
+          "end": 58
+        },
+        {
+          "resource": {
+            "kind": "STATION",
+            "id": "F2.K1"
+          },
+          "stage_id": "O8.V1",
+          "start": 58,
+          "end": 72
+        },
+        {
+          "resource": {
+            "kind": "STATION",
+            "id": "F2.K1"
+          },
+          "stage_id": "O8.V2",
+          "start": 72,
+          "end": 86
+        },
+        {
+          "resource": {
+            "kind": "STATION",
+            "id": "F2.K1"
+          },
+          "stage_id": "O2.V6",
+          "start": 90,
+          "end": 108
+        },
+        {
+          "resource": {
+            "kind": "STATION",
+            "id": "F2.K1"
+          },
+          "stage_id": "O8.V4",
+          "start": 108,
+          "end": 112
+        },
+        {
+          "resource": {
+            "kind": "STATION",
+            "id": "F2.K1"
+          },
+          "stage_id": "O5.V4",
+          "start": 112,
+          "end": 120
+        },
+        {
+          "resource": {
+            "kind": "STATION",
+            "id": "F2.K2"
+          },
+          "stage_id": "O5.V5",
+          "start": 0,
+          "end": 6
+        },
+        {
+          "resource": {
+            "kind": "STATION",
+            "id": "F2.K2"
+          },
+          "stage_id": "O8.V3",
+          "start": 6,
+          "end": 12
+        },
+        {
+          "resource": {
+            "kind": "STATION",
+            "id": "F2.K2"
+          },
+          "stage_id": "O8.V6",
+          "start": 12,
+          "end": 24
+        },
+        {
+          "resource": {
+            "kind": "STATION",
+            "id": "F2.K2"
+          },
+          "stage_id": "O2.V1",
+          "start": 24,
+          "end": 28
+        },
+        {
+          "resource": {
+            "kind": "STATION",
+            "id": "F2.K2"
+          },
+          "stage_id": "O5.V1",
+          "start": 48,
+          "end": 58
+        },
+        {
+          "resource": {
+            "kind": "STATION",
+            "id": "F2.K2"
+          },
+          "stage_id": "O5.V2",
+          "start": 58,
+          "end": 68
+        },
+        {
+          "resource": {
+            "kind": "STATION",
+            "id": "F2.K2"
+          },
+          "stage_id": "O5.V3",
+          "start": 68,
+          "end": 80
+        },
+        {
+          "resource": {
+            "kind": "STATION",
+            "id": "F2.K2"
+          },
+          "stage_id": "O5.V6",
+          "start": 86,
+          "end": 90
+        },
+        {
+          "resource": {
+            "kind": "WORKER",
+            "id": "F2.H1"
+          },
+          "stage_id": "O5.V5",
+          "start": 0,
+          "end": 6
+        },
+        {
+          "resource": {
+            "kind": "WORKER",
+            "id": "F2.H1"
+          },
+          "stage_id": "O8.V3",
+          "start": 6,
+          "end": 12
+        },
+        {
+          "resource": {
+            "kind": "WORKER",
+            "id": "F2.H1"
+          },
+          "stage_id": "O8.V6",
+          "start": 12,
+          "end": 24
+        },
+        {
+          "resource": {
+            "kind": "WORKER",
+            "id": "F2.H1"
+          },
+          "stage_id": "O2.V2",
+          "start": 26,
+          "end": 36
+        },
+        {
+          "resource": {
+            "kind": "WORKER",
+            "id": "F2.H1"
+          },
+          "stage_id": "O2.V4",
+          "start": 36,
+          "end": 48
+        },
+        {
+          "resource": {
+            "kind": "WORKER",
+            "id": "F2.H1"
+          },
+          "stage_id": "O5.V1",
+          "start": 48,
+          "end": 58
+        },
+        {
+          "resource": {
+            "kind": "WORKER",
+            "id": "F2.H1"
+          },
+          "stage_id": "O5.V2",
+          "start": 58,
+          "end": 68
+        },
+        {
+          "resource": {
+            "kind": "WORKER",
+            "id": "F2.H1"
+          },
+          "stage_id": "O5.V3",
+          "start": 68,
+          "end": 80
+        },
+        {
+          "resource": {
+            "kind": "WORKER",
+            "id": "F2.H1"
+          },
+          "stage_id": "O2.V6",
+          "start": 90,
+          "end": 108
+        },
+        {
+          "resource": {
+            "kind": "WORKER",
+            "id": "F2.H1"
+          },
+          "stage_id": "O8.V4",
+          "start": 108,
+          "end": 112
+        },
+        {
+          "resource": {
+            "kind": "WORKER",
+            "id": "F2.H1"
+          },
+          "stage_id": "O5.V4",
+          "start": 112,
+          "end": 120
+        }
+      ],
+      "decisions": [
+        {
+          "kind": "START",
+          "time": 0,
+          "next_time": 0,
+          "stage_id": "O5.V5",
+          "alternative_id": "Q252",
+          "active_wait": false,
+          "wait_key": 0.2242510652484453
+        },
+        {
+          "kind": "WAIT",
+          "time": 0,
+          "next_time": 2,
+          "stage_id": null,
+          "alternative_id": null,
+          "active_wait": false,
+          "wait_key": 0.7582326267638183
+        },
+        {
+          "kind": "START",
+          "time": 2,
+          "next_time": 2,
+          "stage_id": "O2.V3",
+          "alternative_id": "Q81",
+          "active_wait": false,
+          "wait_key": 0.3455449140830015
+        },
+        {
+          "kind": "WAIT",
+          "time": 2,
+          "next_time": 6,
+          "stage_id": null,
+          "alternative_id": null,
+          "active_wait": false,
+          "wait_key": 0.9152177939926691
+        },
+        {
+          "kind": "START",
+          "time": 6,
+          "next_time": 6,
+          "stage_id": "O8.V3",
+          "alternative_id": "Q398",
+          "active_wait": false,
+          "wait_key": 0.16544456553858666
+        },
+        {
+          "kind": "WAIT",
+          "time": 6,
+          "next_time": 12,
+          "stage_id": null,
+          "alternative_id": null,
+          "active_wait": false,
+          "wait_key": 0.530677936742692
+        },
+        {
+          "kind": "START",
+          "time": 12,
+          "next_time": 12,
+          "stage_id": "O8.V6",
+          "alternative_id": "Q421",
+          "active_wait": false,
+          "wait_key": 0.4042500266219391
+        },
+        {
+          "kind": "WAIT",
+          "time": 12,
+          "next_time": 14,
+          "stage_id": null,
+          "alternative_id": null,
+          "active_wait": false,
+          "wait_key": 0.3760182172905989
+        },
+        {
+          "kind": "START",
+          "time": 14,
+          "next_time": 14,
+          "stage_id": "O8.V5",
+          "alternative_id": "Q410",
+          "active_wait": false,
+          "wait_key": 0.0013982012985018777
+        },
+        {
+          "kind": "WAIT",
+          "time": 14,
+          "next_time": 24,
+          "stage_id": null,
+          "alternative_id": null,
+          "active_wait": false,
+          "wait_key": 0.21332839983485385
+        },
+        {
+          "kind": "START",
+          "time": 24,
+          "next_time": 24,
+          "stage_id": "O2.V1",
+          "alternative_id": "Q73",
+          "active_wait": false,
+          "wait_key": 0.27569136938693006
+        },
+        {
+          "kind": "WAIT",
+          "time": 24,
+          "next_time": 26,
+          "stage_id": null,
+          "alternative_id": null,
+          "active_wait": false,
+          "wait_key": 0.5704951355931203
+        },
+        {
+          "kind": "START",
+          "time": 26,
+          "next_time": 26,
+          "stage_id": "O2.V2",
+          "alternative_id": "Q76",
+          "active_wait": false,
+          "wait_key": 0.7949819013029543
+        },
+        {
+          "kind": "WAIT",
+          "time": 26,
+          "next_time": 28,
+          "stage_id": null,
+          "alternative_id": null,
+          "active_wait": false,
+          "wait_key": 0.8524506168883025
+        },
+        {
+          "kind": "WAIT",
+          "time": 28,
+          "next_time": 36,
+          "stage_id": null,
+          "alternative_id": null,
+          "active_wait": false,
+          "wait_key": 0.09542957389568163
+        },
+        {
+          "kind": "START",
+          "time": 36,
+          "next_time": 36,
+          "stage_id": "O2.V4",
+          "alternative_id": "Q85",
+          "active_wait": false,
+          "wait_key": 0.8396296551037584
+        },
+        {
+          "kind": "WAIT",
+          "time": 36,
+          "next_time": 48,
+          "stage_id": null,
+          "alternative_id": null,
+          "active_wait": false,
+          "wait_key": 0.2128790715266614
+        },
+        {
+          "kind": "START",
+          "time": 48,
+          "next_time": 48,
+          "stage_id": "O2.V5",
+          "alternative_id": "Q88",
+          "active_wait": false,
+          "wait_key": 0.7275113284498054
+        },
+        {
+          "kind": "START",
+          "time": 48,
+          "next_time": 48,
+          "stage_id": "O5.V1",
+          "alternative_id": "Q210",
+          "active_wait": false,
+          "wait_key": 0.6137337483568406
+        },
+        {
+          "kind": "WAIT",
+          "time": 48,
+          "next_time": 58,
+          "stage_id": null,
+          "alternative_id": null,
+          "active_wait": false,
+          "wait_key": 0.8202786249867028
+        },
+        {
+          "kind": "START",
+          "time": 58,
+          "next_time": 58,
+          "stage_id": "O8.V1",
+          "alternative_id": "Q382",
+          "active_wait": false,
+          "wait_key": 0.07039898263246969
+        },
+        {
+          "kind": "START",
+          "time": 58,
+          "next_time": 58,
+          "stage_id": "O5.V2",
+          "alternative_id": "Q219",
+          "active_wait": false,
+          "wait_key": 0.6737550931024975
+        },
+        {
+          "kind": "WAIT",
+          "time": 58,
+          "next_time": 68,
+          "stage_id": null,
+          "alternative_id": null,
+          "active_wait": false,
+          "wait_key": 0.4526502528578499
+        },
+        {
+          "kind": "START",
+          "time": 68,
+          "next_time": 68,
+          "stage_id": "O5.V3",
+          "alternative_id": "Q230",
+          "active_wait": false,
+          "wait_key": 0.6978088889618355
+        },
+        {
+          "kind": "WAIT",
+          "time": 68,
+          "next_time": 72,
+          "stage_id": null,
+          "alternative_id": null,
+          "active_wait": false,
+          "wait_key": 0.3303996469232757
+        },
+        {
+          "kind": "START",
+          "time": 72,
+          "next_time": 72,
+          "stage_id": "O8.V2",
+          "alternative_id": "Q385",
+          "active_wait": false,
+          "wait_key": 0.3891866077773327
+        },
+        {
+          "kind": "WAIT",
+          "time": 72,
+          "next_time": 80,
+          "stage_id": null,
+          "alternative_id": null,
+          "active_wait": false,
+          "wait_key": 0.701839692512253
+        },
+        {
+          "kind": "WAIT",
+          "time": 80,
+          "next_time": 86,
+          "stage_id": null,
+          "alternative_id": null,
+          "active_wait": false,
+          "wait_key": 0.14983646189733268
+        },
+        {
+          "kind": "START",
+          "time": 86,
+          "next_time": 86,
+          "stage_id": "O5.V6",
+          "alternative_id": "Q267",
+          "active_wait": false,
+          "wait_key": 0.037169951946440016
+        },
+        {
+          "kind": "WAIT",
+          "time": 86,
+          "next_time": 90,
+          "stage_id": null,
+          "alternative_id": null,
+          "active_wait": false,
+          "wait_key": 0.8898612394177567
+        },
+        {
+          "kind": "START",
+          "time": 90,
+          "next_time": 90,
+          "stage_id": "O2.V6",
+          "alternative_id": "Q91",
+          "active_wait": false,
+          "wait_key": 0.7921646211718754
+        },
+        {
+          "kind": "WAIT",
+          "time": 90,
+          "next_time": 108,
+          "stage_id": null,
+          "alternative_id": null,
+          "active_wait": false,
+          "wait_key": 0.1928313051499656
+        },
+        {
+          "kind": "START",
+          "time": 108,
+          "next_time": 108,
+          "stage_id": "O8.V4",
+          "alternative_id": "Q405",
+          "active_wait": false,
+          "wait_key": 0.5597049616372162
+        },
+        {
+          "kind": "WAIT",
+          "time": 108,
+          "next_time": 112,
+          "stage_id": null,
+          "alternative_id": null,
+          "active_wait": false,
+          "wait_key": 0.4488574330436188
+        },
+        {
+          "kind": "START",
+          "time": 112,
+          "next_time": 112,
+          "stage_id": "O5.V4",
+          "alternative_id": "Q238",
+          "active_wait": false,
+          "wait_key": 0.8045683036357532
+        },
+        {
+          "kind": "WAIT",
+          "time": 112,
+          "next_time": 120,
+          "stage_id": null,
+          "alternative_id": null,
+          "active_wait": false,
+          "wait_key": 0.500089886368593
+        }
+      ],
+      "selected_alternatives": {
+        "O2.V1": "Q73",
+        "O2.V2": "Q76",
+        "O2.V3": "Q81",
+        "O2.V4": "Q85",
+        "O2.V5": "Q88",
+        "O2.V6": "Q91",
+        "O5.V1": "Q210",
+        "O5.V2": "Q219",
+        "O5.V3": "Q230",
+        "O5.V4": "Q238",
+        "O5.V5": "Q252",
+        "O5.V6": "Q267",
+        "O8.V1": "Q382",
+        "O8.V2": "Q385",
+        "O8.V3": "Q398",
+        "O8.V4": "Q405",
+        "O8.V5": "Q410",
+        "O8.V6": "Q421"
+      }
+    }
+  },
+  "keys": [
+    0.6442759628611098,
+    0.350849637788784,
+    0.7931817110935883,
+    0.03361070741542849,
+    0.09096598979735049,
+    0.9276755997076567,
+    0.19385445646149924,
+    0.42057349775479436,
+    0.4837994269198099,
+    0.535108399883277,
+    0.5691038186282268,
+    0.38305077062633097,
+    0.9926273847594073,
+    0.39027550983104076,
+    0.28700145275056277,
+    0.47732836352138863,
+    0.9482231631736253,
+    0.42900523049946415,
+    0.958503591353069,
+    0.009625606876286885,
+    0.4741110364542538,
+    0.9890370611147398,
+    0.4415329591032181,
+    0.7685171461663682,
+    0.09901532454038442,
+    0.13480739818480802,
+    0.9600499554030749,
+    0.895740109137591,
+    0.7666879436300024,
+    0.8854101400709843,
+    0.21279107576707734,
+    0.8452452389320004,
+    0.6960949228219266,
+    0.1828869611775259,
+    0.5775046552476482,
+    0.5693771682808301,
+    0.8064103105378276,
+    0.9233660653597867,
+    0.9323253007737997,
+    0.2242510652484453,
+    0.7582326267638183,
+    0.3455449140830015,
+    0.9152177939926691,
+    0.16544456553858666,
+    0.530677936742692,
+    0.4042500266219391,
+    0.3760182172905989,
+    0.0013982012985018777,
+    0.21332839983485385,
+    0.27569136938693006,
+    0.5704951355931203,
+    0.7949819013029543,
+    0.8524506168883025,
+    0.09542957389568163,
+    0.8396296551037584,
+    0.2128790715266614,
+    0.7275113284498054,
+    0.6137337483568406,
+    0.8202786249867028,
+    0.07039898263246969,
+    0.6737550931024975,
+    0.4526502528578499,
+    0.6978088889618355,
+    0.3303996469232757,
+    0.3891866077773327,
+    0.701839692512253,
+    0.14983646189733268,
+    0.037169951946440016,
+    0.8898612394177567,
+    0.7921646211718754,
+    0.1928313051499656,
+    0.5597049616372162,
+    0.4488574330436188,
+    0.8045683036357532,
+    0.500089886368593,
+    0.04677332419683056,
+    0.3513286603475356,
+    0.8094134406998309,
+    0.7933838916449812,
+    0.019612343745215033
+  ],
+  "evaluations": 145,
+  "seconds": 4.887736099999529
+}
