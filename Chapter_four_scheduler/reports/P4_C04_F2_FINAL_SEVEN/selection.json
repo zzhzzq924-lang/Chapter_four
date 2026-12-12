@@ -1,0 +1,473 @@
+{
+  "protocol": "0158f3769971494941758f42a63ab497154d09e20ff6ef257d50d3e0c4740789",
+  "rows": [
+    {
+      "algorithm": "DQN",
+      "seed": 20268411,
+      "lower": {
+        "path": "training/DQN/20268411/lower/best.pt",
+        "sha256": "00dfab3d82bcbe88036d88f1019cbabc1be1314b5a8aeb2afefb4934cd849bb6"
+      },
+      "upper": {
+        "path": "training/DQN/20268411/upper/best.pt",
+        "sha256": "09796710ee44830af65643f38446b141ae33382b6b871a3614d4f8a581a2a888"
+      },
+      "receipt": {
+        "path": "training/DQN/20268411/receipt.json",
+        "sha256": "e87651baef8d922c502ab2ec8e9438fa50249b2ce8572789397b729e7c80a129"
+      },
+      "selected_episode": 60,
+      "validation": [
+        37,
+        48,
+        71,
+        98,
+        76,
+        103
+      ],
+      "replay_seconds": 10.579432299999098
+    },
+    {
+      "algorithm": "DQN",
+      "seed": 20268412,
+      "lower": {
+        "path": "training/DQN/20268412/lower/best.pt",
+        "sha256": "7474849935c51d8fb9364218edbaf55bfef594c53efd79419c22b7629cc3c788"
+      },
+      "upper": {
+        "path": "training/DQN/20268412/upper/best.pt",
+        "sha256": "a633c93d735958f88c385ee42206a2767d9a5d2b0f776cb778fc3e4592abe146"
+      },
+      "receipt": {
+        "path": "training/DQN/20268412/receipt.json",
+        "sha256": "13cf6941e368d9a30b6a8dea8f054c835e25c53cbfad4604951110c15b1211c0"
+      },
+      "selected_episode": 240,
+      "validation": [
+        37,
+        67,
+        87,
+        108,
+        71,
+        98
+      ],
+      "replay_seconds": 11.890874200000326
+    },
+    {
+      "algorithm": "DQN",
+      "seed": 20268413,
+      "lower": {
+        "path": "training/DQN/20268413/lower/best.pt",
+        "sha256": "01ec015ad47a2d995c6a9476c61854ffeecc81f418c6d9f981b735843f5d6206"
+      },
+      "upper": {
+        "path": "training/DQN/20268413/upper/best.pt",
+        "sha256": "0a890821ab2e9a64d7326e31faccbe08cd0c471d13c45415b95d43855db96d10"
+      },
+      "receipt": {
+        "path": "training/DQN/20268413/receipt.json",
+        "sha256": "0a0ec5557c522f7059da1413190aa02722ef8aa0c65c17d1a071e646db1eec92"
+      },
+      "selected_episode": 120,
+      "validation": [
+        49,
+        56,
+        84,
+        124,
+        95,
+        82
+      ],
+      "replay_seconds": 10.370166200000313
+    },
+    {
+      "algorithm": "D3QN",
+      "seed": 20268411,
+      "lower": {
+        "path": "training/D3QN/20268411/lower/best.pt",
+        "sha256": "b64f7e25f18212bdf72339bde65e758ebdb55ff3c9cf788654fd305545bf4c4c"
+      },
+      "upper": {
+        "path": "training/D3QN/20268411/upper/best.pt",
+        "sha256": "5135cb0bc214304f781a759c86be22ac70e40b378272591d5e5544e1c3e8669e"
+      },
+      "receipt": {
+        "path": "training/D3QN/20268411/receipt.json",
+        "sha256": "0673c1b09c12dce1527ec65ff39dc98c038db034f917a55bf75b0cd826a290a2"
+      },
+      "selected_episode": 240,
+      "validation": [
+        34,
+        50,
+        56,
+        80,
+        57,
+        75
+      ],
+      "replay_seconds": 14.7552926999997
+    },
+    {
+      "algorithm": "D3QN",
+      "seed": 20268412,
+      "lower": {
+        "path": "training/D3QN/20268412/lower/best.pt",
+        "sha256": "dc3d9d3e78b3d3040799b7e73cf2382d845d827f35bbb94b56969155da41226a"
+      },
+      "upper": {
+        "path": "training/D3QN/20268412/upper/best.pt",
+        "sha256": "133db7ff713e42429fd8cf740c63094fc3b1821810ddfd556cccae5975a459a5"
+      },
+      "receipt": {
+        "path": "training/D3QN/20268412/receipt.json",
+        "sha256": "12ce53edff2b32681ec248aa3781f05ded418161d026c9e6b617a75bd100e4dc"
+      },
+      "selected_episode": 180,
+      "validation": [
+        35,
+        54,
+        56,
+        92,
+        64,
+        64
+      ],
+      "replay_seconds": 13.537982199999533
+    },
+    {
+      "algorithm": "D3QN",
+      "seed": 20268413,
+      "lower": {
+        "path": "training/D3QN/20268413/lower/best.pt",
+        "sha256": "f16648633a47e188e715f3c58d43287f5a9229833f1018e6887cf71e247fb700"
+      },
+      "upper": {
+        "path": "training/D3QN/20268413/upper/best.pt",
+        "sha256": "356b6202aafcd5553971d920a5ece0548a92a638e433909acb66e6d8588f718f"
+      },
+      "receipt": {
+        "path": "training/D3QN/20268413/receipt.json",
+        "sha256": "6e48069e0256e9262c75343cd4997f6421f09715f8a2a43d02842396691019fd"
+      },
+      "selected_episode": 240,
+      "validation": [
+        37,
+        49,
+        71,
+        92,
+        84,
+        65
+      ],
+      "replay_seconds": 12.145344300000943
+    },
+    {
+      "algorithm": "PPO-IPPO",
+      "seed": 20268411,
+      "lower": {
+        "path": "training/PPO-IPPO/20268411/lower/best.pt",
+        "sha256": "0b097e9bc0588d1087eb23483668f0674d250ffe24292c20ab7b1c940d5cc34e"
+      },
+      "upper": {
+        "path": "training/PPO-IPPO/20268411/upper/best.pt",
+        "sha256": "dee7a42a4750fb9502889e8e23e20a056fa36c0cf2f46ec31477ac4ae8165b68"
+      },
+      "receipt": {
+        "path": "training/PPO-IPPO/20268411/receipt.json",
+        "sha256": "d1851825fd02b43b06be0deb24ea3070bf03834d1f4e4f11a1b4670e930266be"
+      },
+      "selected_episode": 240,
+      "validation": [
+        40,
+        44,
+        63,
+        104,
+        94,
+        88
+      ],
+      "replay_seconds": 19.98290249999991
+    },
+    {
+      "algorithm": "PPO-IPPO",
+      "seed": 20268412,
+      "lower": {
+        "path": "training/PPO-IPPO/20268412/lower/best.pt",
+        "sha256": "548d18f912bf22fe48fb738a836136578bad2b6663dcf0cd224e33aa63e81e5e"
+      },
+      "upper": {
+        "path": "training/PPO-IPPO/20268412/upper/best.pt",
+        "sha256": "26e4f1c1eccdb009ec60a2fc6a2f9b871c5c90c5abef24ad24c3b152041bd206"
+      },
+      "receipt": {
+        "path": "training/PPO-IPPO/20268412/receipt.json",
+        "sha256": "3cff736ff13753cf4b02f4c99f19223ee78edb5672fe2f75863eaa419405b965"
+      },
+      "selected_episode": 240,
+      "validation": [
+        38,
+        35,
+        50,
+        110,
+        72,
+        76
+      ],
+      "replay_seconds": 23.096570299998348
+    },
+    {
+      "algorithm": "PPO-IPPO",
+      "seed": 20268413,
+      "lower": {
+        "path": "training/PPO-IPPO/20268413/lower/best.pt",
+        "sha256": "17fd9f57942ff5cafe4c1a12ab91dc5396bef64b138bc6e45e9ce803e089d8bc"
+      },
+      "upper": {
+        "path": "training/PPO-IPPO/20268413/upper/best.pt",
+        "sha256": "976788bbf578f8994a122e4059d72f2a1b97d273b16c628c7cf71ab3bb561862"
+      },
+      "receipt": {
+        "path": "training/PPO-IPPO/20268413/receipt.json",
+        "sha256": "d807c72ebedc302f1a97bd646cc5cb799fcfd603033fbde1b6e651bcd5f24132"
+      },
+      "selected_episode": 120,
+      "validation": [
+        48,
+        34,
+        60,
+        98,
+        70,
+        76
+      ],
+      "replay_seconds": 21.28669169999921
+    },
+    {
+      "algorithm": "Discrete SAC",
+      "seed": 20268411,
+      "lower": {
+        "path": "training/Discrete SAC/20268411/lower/best.pt",
+        "sha256": "957efc34de3dce3938ced84d76e140c0ec8f5de86a8ed986636363897d4339d5"
+      },
+      "upper": {
+        "path": "training/Discrete SAC/20268411/upper/best.pt",
+        "sha256": "f158fd3a613008c65ce7c1398efd992d50fc7198f28a16f2102d5cd5ae0f059c"
+      },
+      "receipt": {
+        "path": "training/Discrete SAC/20268411/receipt.json",
+        "sha256": "685e5463865811568f4e81bdc5db4188c9293d3b0abc835ad947b088637447b5"
+      },
+      "selected_episode": 120,
+      "validation": [
+        77,
+        60,
+        135,
+        119,
+        116,
+        100
+      ],
+      "replay_seconds": 14.20391329999984
+    },
+    {
+      "algorithm": "Discrete SAC",
+      "seed": 20268412,
+      "lower": {
+        "path": "training/Discrete SAC/20268412/lower/best.pt",
+        "sha256": "5a1b84e45afc540693c4df0c77dd936cce8345cce9da2d8e596949339edeef64"
+      },
+      "upper": {
+        "path": "training/Discrete SAC/20268412/upper/best.pt",
+        "sha256": "8a4523201927e02814bff0ec2091855bdd31be43373dbea25aed732bd7e76834"
+      },
+      "receipt": {
+        "path": "training/Discrete SAC/20268412/receipt.json",
+        "sha256": "6dd5a23c028464d1c6c532dd5f5fc4830dcc2cc4cb8291bb45a75754fab11ad2"
+      },
+      "selected_episode": 120,
+      "validation": [
+        56,
+        69,
+        112,
+        157,
+        93,
+        137
+      ],
+      "replay_seconds": 12.930643300000156
+    },
+    {
+      "algorithm": "Discrete SAC",
+      "seed": 20268413,
+      "lower": {
+        "path": "training/Discrete SAC/20268413/lower/best.pt",
+        "sha256": "f0321fbdff7ecb4d104e398e1d9da0c5529817d4fd0a42145608558f5b7feee9"
+      },
+      "upper": {
+        "path": "training/Discrete SAC/20268413/upper/best.pt",
+        "sha256": "b0d27ccc3152703efb0c3f8363292e199daa6b42eb8d0500ad2e4d5afbef3138"
+      },
+      "receipt": {
+        "path": "training/Discrete SAC/20268413/receipt.json",
+        "sha256": "e70d40f1f6925aaf3461cc509cd0e2aec1451dfd37eda9324abff87ce5e4e53b"
+      },
+      "selected_episode": 120,
+      "validation": [
+        82,
+        76,
+        99,
+        243,
+        94,
+        140
+      ],
+      "replay_seconds": 17.63424909999958
+    },
+    {
+      "algorithm": "PPO-MAPPO",
+      "seed": 20268411,
+      "lower": {
+        "path": "b0/20262111.json",
+        "sha256": "ceefd971f13c3aa68b3f461075b375a92538f8729352c145392d6ce906e0df58",
+        "seed": 20268411,
+        "rp7_seed": 20262111,
+        "history_seconds": 108.47236739999971
+      },
+      "upper": {
+        "path": "training/PPO-MAPPO/20268411/upper/best.pt",
+        "sha256": "b7497c61318e07d73a371f63c635cc67d33463a9ab5d2986def75f819d41e55a"
+      },
+      "receipt": {
+        "path": "training/PPO-MAPPO/20268411/receipt.json",
+        "sha256": "0a8024ffdc052388a023553c94af2bd7ff9f034938db28a75485a3ac89603626"
+      },
+      "selected_episode": 240,
+      "validation": [
+        40,
+        44,
+        69,
+        77,
+        92,
+        70
+      ],
+      "replay_seconds": 19.680975999999646
+    },
+    {
+      "algorithm": "PPO-MAPPO",
+      "seed": 20268412,
+      "lower": {
+        "path": "b0/20262112.json",
+        "sha256": "fcdcf29fbfe6893c2d759a60743e3bbc4ac88e797cdf9232bc1019c0686cb026",
+        "seed": 20268412,
+        "rp7_seed": 20262112,
+        "history_seconds": 112.82566849999967
+      },
+      "upper": {
+        "path": "training/PPO-MAPPO/20268412/upper/best.pt",
+        "sha256": "599cc2fdb7976771f9fec79204fa3a43be41e2417365db75c5b5309f213488bc"
+      },
+      "receipt": {
+        "path": "training/PPO-MAPPO/20268412/receipt.json",
+        "sha256": "b2d65278ff235d95b5eae765363012cd1f831e47ad0408b0e411ea5604633655"
+      },
+      "selected_episode": 240,
+      "validation": [
+        34,
+        36,
+        57,
+        96,
+        74,
+        52
+      ],
+      "replay_seconds": 19.397223699999813
+    },
+    {
+      "algorithm": "PPO-MAPPO",
+      "seed": 20268413,
+      "lower": {
+        "path": "b0/20262113.json",
+        "sha256": "37fa46dac545813bcfa7e7d60731215bf0205c489724ad50592d3c783fa4e80a",
+        "seed": 20268413,
+        "rp7_seed": 20262113,
+        "history_seconds": 112.3816554999994
+      },
+      "upper": {
+        "path": "training/PPO-MAPPO/20268413/upper/best.pt",
+        "sha256": "b3b62b965da0986516f9ff1f55140d828a4e8e763d82a15ca04f25d68d0d2653"
+      },
+      "receipt": {
+        "path": "training/PPO-MAPPO/20268413/receipt.json",
+        "sha256": "f9c31e330b7fc217e50240955ae86d59a607dc9a461df2336c53d629af561e81"
+      },
+      "selected_episode": 240,
+      "validation": [
+        34,
+        34,
+        67,
+        91,
+        77,
+        78
+      ],
+      "replay_seconds": 19.37513299999955
+    }
+  ],
+  "budget": {
+    "physical": 6000,
+    "validate_local": 1500,
+    "update_local_ppo": 200,
+    "episodes": 240,
+    "validate_upper": 60,
+    "update_upper_ppo": 12,
+    "capacity": 256,
+    "factories": 3,
+    "population": 24,
+    "generations": 20,
+    "ga_mutation": 0.15,
+    "de": "best1bin F=(.5,1) CR=.7",
+    "confirm": 1,
+    "q": {
+      "lr": 0.0003,
+      "hidden": 64,
+      "buffer_size": 4096,
+      "batch_size": 32,
+      "target_update": 100,
+      "n_step": 3
+    },
+    "lower_ppo": {
+      "lr": 0.0008,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "gamma": 1.0,
+      "eps_clip": 0.2,
+      "K_epochs": 4,
+      "A_coeff": 1.0,
+      "vf_coeff": 0.5,
+      "entropy_coeff": 0.005,
+      "minibatch_size": 128,
+      "advantage_mode": "fixed_active_normalized"
+    },
+    "upper_ppo": {
+      "lr": 0.0003,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "gamma": 1.0,
+      "eps_clip": 0.2,
+      "K_epochs": 4,
+      "A_coeff": 1.0,
+      "vf_coeff": 0.5,
+      "entropy_coeff": 0.01,
+      "minibatch_size": 64,
+      "advantage_mode": "fixed_active_normalized"
+    },
+    "q_epsilon": "1 to .08 linear until 80%, then .08",
+    "q_interval": [
+      4,
+      1
+    ],
+    "sac": {
+      "hidden": 64,
+      "lr": 0.0003,
+      "alpha": 0.2,
+      "tau": 0.01,
+      "batch": 32,
+      "entropy_ratio": 0.8,
+      "gamma": 1,
+      "interval": 1,
+      "replay": 4096
+    }
+  }
+}

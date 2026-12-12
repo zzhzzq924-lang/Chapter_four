@@ -1,0 +1,139 @@
+{
+  "method": "PPO-IPPO",
+  "seed": 20268412,
+  "layer": "upper",
+  "initial": {
+    "path": "training/PPO-IPPO/20268412/upper/initial.pt",
+    "sha256": "960bf49e4d189c29c01e1112e8b4aa5678f0bada6c06a505da6ad65db35bc281"
+  },
+  "final": {
+    "path": "training/PPO-IPPO/20268412/upper/final.pt",
+    "sha256": "26e4f1c1eccdb009ec60a2fc6a2f9b871c5c90c5abef24ad24c3b152041bd206"
+  },
+  "best": {
+    "path": "training/PPO-IPPO/20268412/upper/best.pt",
+    "sha256": "26e4f1c1eccdb009ec60a2fc6a2f9b871c5c90c5abef24ad24c3b152041bd206"
+  },
+  "best_point": 240,
+  "best_score": 63.5,
+  "validation": [
+    {
+      "point": 0,
+      "mean": 158.0,
+      "scores": [
+        67,
+        216,
+        69,
+        272,
+        80,
+        244
+      ],
+      "records": {
+        "path": "validation/PPO-IPPO/20268412/upper_0.jsonl.gz",
+        "sha256": "2a8262c3f22fc3035345e3448932de08bc2de50c214ef9cd28e150c620d0e6f9"
+      },
+      "accepted": true,
+      "seconds": 81.70848010000009
+    },
+    {
+      "point": 60,
+      "mean": 69.16666666666667,
+      "scores": [
+        48,
+        52,
+        69,
+        110,
+        72,
+        64
+      ],
+      "records": {
+        "path": "validation/PPO-IPPO/20268412/upper_60.jsonl.gz",
+        "sha256": "318b503e09f60cde465dd3077fd68f206ca126f6439ee82ea6f9f9a043b6478d"
+      },
+      "accepted": true,
+      "seconds": 31.30004640000152
+    },
+    {
+      "point": 120,
+      "mean": 65.33333333333333,
+      "scores": [
+        38,
+        35,
+        65,
+        110,
+        68,
+        76
+      ],
+      "records": {
+        "path": "validation/PPO-IPPO/20268412/upper_120.jsonl.gz",
+        "sha256": "9e1301250ec6962d06b1b7c121eed471302de4e2445c9cfa8292868b6ec013e5"
+      },
+      "accepted": true,
+      "seconds": 29.83174340000005
+    },
+    {
+      "point": 180,
+      "mean": 66.66666666666667,
+      "scores": [
+        38,
+        35,
+        69,
+        110,
+        72,
+        76
+      ],
+      "records": {
+        "path": "validation/PPO-IPPO/20268412/upper_180.jsonl.gz",
+        "sha256": "b2abddde42288a9b5c5dad05f98ac16201922e502cc902568ea9fc079268fdbc"
+      },
+      "accepted": false,
+      "seconds": 24.722670900000594
+    },
+    {
+      "point": 240,
+      "mean": 63.5,
+      "scores": [
+        38,
+        35,
+        50,
+        110,
+        72,
+        76
+      ],
+      "records": {
+        "path": "validation/PPO-IPPO/20268412/upper_240.jsonl.gz",
+        "sha256": "2f3ef5c1c5c3e74e106f14a04cef115bfd727eafa313fdf3bbf561eed9b631ac"
+      },
+      "accepted": true,
+      "seconds": 25.688626999999542
+    }
+  ],
+  "counts": {
+    "START": 29420,
+    "WAIT": 31140,
+    "physical": 60560,
+    "micro": 110846,
+    "PASS": 81426,
+    "factory_executions": 3114,
+    "upper": 1580
+  },
+  "n_episodes": 240,
+  "coverage": 12,
+  "updates": 20,
+  "lower": {
+    "path": "training/PPO-IPPO/20268412/lower/best.pt",
+    "sha256": "548d18f912bf22fe48fb738a836136578bad2b6663dcf0cd224e33aa63e81e5e"
+  },
+  "optimizer_steps": 160,
+  "protocol": "0158f3769971494941758f42a63ab497154d09e20ff6ef257d50d3e0c4740789",
+  "train_seconds": 1353.0020330999869,
+  "validation_seconds": 193.2515678000018,
+  "episodes": {
+    "path": "training/PPO-IPPO/20268412/upper/episodes.jsonl.gz",
+    "sha256": "6b44299b4cac540718c57baff9a15117dd1342f980936a1100d48c01484caa36"
+  },
+  "gradients": {
+    "path": "training/PPO-IPPO/20268412/upper/updates.jsonl.gz",
+    "sha256": "f8a4d7060906b98b808c65b53bf9090cd5cf5346ae51c7853698b3f2653cbd18"
+  }
+}

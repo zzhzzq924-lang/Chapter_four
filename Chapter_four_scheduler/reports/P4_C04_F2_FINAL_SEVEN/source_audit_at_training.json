@@ -1,0 +1,36 @@
+{
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "system": "Windows-10-10.0.19045-SP0",
+  "cpu": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+  "packages": {
+    "numpy": "2.5.1",
+    "torch": "2.13.0+cpu",
+    "scipy": "1.18.0",
+    "gymnasium": "1.4.0",
+    "matplotlib": "3.11.1"
+  },
+  "files": {
+    "formal_benchmark/algorithms/ga.py": "8fac2cc1fda1c22a2a61320880d7225bfea450643fb561cd0e1a2c8ffced9422",
+    "formal_benchmark/algorithms/de.py": "ba2119c291046ccaa6f7e23f2d5d55ffd50196368b67cd669f5b2ee7a1f5ada0",
+    "formal_benchmark/algorithms/ippo.py": "3aff51be7fafb01d2ea2de968ed553397deea802e91d0ba052dcff867a744419",
+    "formal_benchmark/algorithms/dqn.py": "f234f1d7038e75565f033808601b57b3d45d85a528ac793988de096742e13149",
+    "formal_benchmark/algorithms/d3qn.py": "5f54d83be72fa35ce36bdd5826c99bbfb15c67e7a3ee9d3e0900db718f5c7e4d",
+    "formal_benchmark/decoders/random_key_decoder.py": "2bc7fdbe1844cf752da7da247988d49bdae748e7be89da53ae775b4456385e7d",
+    "formal_benchmark/decoders/d3qn_env.py": "5e9e12c9e9900d634bc149742ca113bd1941ac92668707890fb5ef52b9f136e6",
+    "upper/h2.py": "42a03d4bf52131ccaff94c32d007b3bb9e5916635833ad2c8328d05fdfc7ef4c",
+    "upper/ppo.py": "53fec683e6a27d683014b331a1863a1c76753dbc0f8e4af0038130b49eeae635",
+    "lower/quality.py": "6eaa5e5c1aeb731dd19c0002b7cd41d6eb4db3e510bc8859d2057d157f074bb2",
+    "lower/env.py": "0799e9aed8b579fc6fa972fd39d476b3d86b8912b51df85d9b97cc7c41d0645b",
+    "engine/event_env.py": "326c0afeb14cdd19bb675f5aa075277549927b2616fc799018d5f097024d9d4d",
+    "formal_benchmark/common.py": "5e9baf3321d23287d044b77658d23764a811a3d200cfc6536c35ff63ea8cd281",
+    "formal_benchmark/unified.py": "01f905d95faa0088f5000737bfc617fe46ce162d36e8c58a158a30764348fe7a",
+    "validation/consistency.py": "3b0416f640446ed48f77b4cfd5622c921c62d341973d4edff47659709bcbc11c",
+    "formal_benchmark/f2_data.py": "d499ce44e534af085dd0b13da2137167d34fe6793cbc6f19aa55f3f244e0e126",
+    "formal_benchmark/f2_train.py": "5058378fa852f81e0cff1662b252f7a88baaa37367f8ef41d28ef7c1345245f8",
+    "formal_benchmark/f2_adapters.py": "b2249f229cceecf2f2e60ad3f099071dea1a2b6da9a625203f558c77d09ffea0",
+    "formal_benchmark/f2_sac.py": "5c5ac90d9be3ff297b7adcd1b7ee89b58b933860731b4233986d9eb3854e7f83",
+    "formal_benchmark/f2_evaluate.py": "80a557c77688003a934c7fb12ca90bb2b9e7666b7eddc908145fb9708a926ac7"
+  },
+  "history_files": 224,
+  "history_unique": 223
+}
