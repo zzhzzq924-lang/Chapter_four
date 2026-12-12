@@ -1,0 +1,30 @@
+{
+  "version": "P4-C04-F3-RP4",
+  "seeds": [
+    20268411,
+    20268413
+  ],
+  "physical_budget": 12000,
+  "update_every": 200,
+  "validate_every": 1500,
+  "checkpoints": [
+    0,
+    1500,
+    3000,
+    4500,
+    6000,
+    7500,
+    9000,
+    10500,
+    12000
+  ],
+  "feature_version": "f3-dag-descendant-release-lookahead-v2",
+  "reward": "unchanged RP3 terminal -Cmax/reward_scale",
+  "training_instances": 58,
+  "validation_instances": 6,
+  "test_instances": 12,
+  "source_rp2_protocol": "c70c5cf2614fa6048f451f22b58a7070f01e755876de5ba23f7d02d2cadbb1e3",
+  "historical_rp3": "157d525d10acd435f945e9bdf1f4afbe3d7ede0dfff9c9795ee649b479792a7d",
+  "selection": "validation mean Cmax; strict lower then earliest tie; initial included",
+  "test_status": "stage diagnostic only; inherited RP2 holdout, not new generalization evidence"
+}
