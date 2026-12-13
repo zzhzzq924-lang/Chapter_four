@@ -127,7 +127,8 @@ def new_results():
                      size='small' if len(inst.orders)<=5 else 'medium' if len(inst.orders)==6 else 'large',
                      orders=len(inst.orders),Cmax=float(r['Cmax']),valid=bool(r['valid']),seconds=elapsed,
                      factory_Cmax=' '.join(f'{k}={v["Cmax"]}' for k,v in sorted(r['factory_runs'].items())),
-                     hr_wait=r['metrics'].get('W_HR'),lower_sha=sha256(lp),
+                     hr_wait=r['metrics'].get('W_HR'),worker_utilization=r['metrics'].get('U_H'),
+                     robot_utilization=r['metrics'].get('U_R'),lower_sha=sha256(lp),
                      trial_cache_hits=r['trial_cache_hits'],trial_executions=r['trial_executions'],
                      trial_cache_hit_rate=r['trial_cache_hit_rate'],online_seconds=r['online_seconds'],source='F4')
             dump(OUT/'test/cases'/str(seed)/(key+'.json'),r); out.append(rec)
@@ -177,7 +178,8 @@ def write_tables(rows):
         w=csv.DictWriter(f,fieldnames=list(pairs[0]));w.writeheader();w.writerows(pairs)
     fresh=[r for r in rows if r['algorithm']=='F4-PPO-MAPPO']
     dump(OUT/'diagnostics.json',dict(f4_hr_wait_mean=float(np.mean([r['hr_wait'] for r in fresh if r.get('hr_wait') is not None])),
-        f4_worker_utilization_mean=None, f4_robot_utilization_mean=None,
+        f4_worker_utilization_mean=float(np.mean([r['worker_utilization'] for r in fresh if r.get('worker_utilization') is not None])),
+        f4_robot_utilization_mean=float(np.mean([r['robot_utilization'] for r in fresh if r.get('robot_utilization') is not None])),
         f4_online_seconds_mean=float(np.mean([r['online_seconds'] for r in fresh])),
         f4_trial_cache_hit_rate=float(np.mean([r['trial_cache_hit_rate'] for r in fresh])),
         f4_trial_executions=int(sum(r['trial_executions'] for r in fresh)),
