@@ -42,7 +42,7 @@ def test_real_small_quota_and_forbidden_subsets(tmp_path):
         assert row["competition"]["feasible_replay"]
         assert satisfies_multi_station_requirements(instance,require_hr_cross=False)["valid"]
 
-def test_real_calibration_lower_experts_bc_rl_and_resume(tmp_path):
+def test_real_calibration_lower_experts_bc_rl_and_resume(tmp_path,monkeypatch):
     torch.manual_seed(92)
     training=[generate_training_fixture(99121,orders=2,stations=1),
               generate_training_fixture(99122,orders=3,stations=2)]
@@ -62,7 +62,8 @@ def test_real_calibration_lower_experts_bc_rl_and_resume(tmp_path):
     cal_again=pretrain_critic(agent,traj,vt,epochs=2,batch_size=16,fixture=True,
         checkpoint_dir=cal_dir,protocol_sha=protocol,trajectory_sha="fixture-data")
     assert cal_again["best_epoch"]==cal["best_epoch"]
-    # Check tensor identity rather than torch.save serialization identity.
+    assert sha256(cal_dir/'critic_best.pt')==best_before
+    # Check tensor identity as well as file identity.
     raw=torch.load(cal_dir/"critic_best.pt",weights_only=True)
     assert all(torch.equal(v,agent.policy.state_dict()[k]) for k,v in raw["weights"].items())
     cal["best_sha"]=sha256(cal_dir/"critic_best.pt")
@@ -89,9 +90,23 @@ def test_real_calibration_lower_experts_bc_rl_and_resume(tmp_path):
     before=tensor_hash(lower.policy)
     def upper_val(a,lo,sha):return upper_rollout(a,lo,vparent,sha)["Cmax"]
     bc_dir=tmp_path/"upper"/"bc"
-    bc=pretrain_upper_f8(20268411,[parent],lower,lower_sha,output_dir=bc_dir,
-        validation_fn=upper_val,examples=examples,expert_sha=manifest["expert_rows_digest"],
-        protocol_sha=protocol,epochs=2,fixture=True,agent=make_agent("upper"))
+    from formal_benchmark import f8_train
+    original_save=f8_train._save_resume
+    def interrupt_after_one(a,path,state,protocol_sha,stage):
+        original_save(a,path,state,protocol_sha,stage)
+        if stage=='bc' and state['epoch']==1:raise RuntimeError('fixture interruption')
+    monkeypatch.setattr(f8_train,'_save_resume',interrupt_after_one)
+    upper_fixture=make_agent('upper')
+    kwargs=dict(output_dir=bc_dir,validation_fn=upper_val,examples=examples,
+                expert_sha=manifest['expert_rows_digest'],protocol_sha=protocol,epochs=2,
+                fixture=True,agent=upper_fixture)
+    with pytest.raises(RuntimeError,match='fixture interruption'):
+        pretrain_upper_f8(20268411,[parent],lower,lower_sha,**kwargs)
+    initial_sha=sha256(bc_dir/'initial.pt');selected0=sha256(bc_dir/'selected_000000.pt')
+    monkeypatch.setattr(f8_train,'_save_resume',original_save)
+    bc=pretrain_upper_f8(20268411,[parent],lower,lower_sha,**kwargs)
+    assert sha256(bc_dir/'initial.pt')==initial_sha and sha256(bc_dir/'selected_000000.pt')==selected0
+    assert [r['epoch'] for r in bc['logs']]==[1,2]
     assert bc["best_score"]==min(x["mean"] for x in bc["validation"])
     rl_dir=tmp_path/"upper"/"rl"
     rl=train_upper_f8(20268411,[parent],lower,lower_sha,output_dir=rl_dir,
