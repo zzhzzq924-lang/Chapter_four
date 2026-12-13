@@ -115,6 +115,10 @@ def report_f8(root):
         pairs.append(dict(reference=ref,improvement_pct=(old-main[-1]["mean_Cmax"])/old*100,
                           wins=sum(x<0 for x in diffs),ties=sum(x==0 for x in diffs),losses=sum(x>0 for x in diffs)))
     csvwrite(root/"pairwise_comparison.csv",pairs)
+    csvwrite(root/'F4_vs_F8.csv',[dict(instance=k,F4=lookup['F4 PPO-MAPPO',k],F8=lookup[METHODS[-1],k],
+        improvement_pct=(lookup['F4 PPO-MAPPO',k]-lookup[METHODS[-1],k])/lookup['F4 PPO-MAPPO',k]*100) for k in bank])
+    csvwrite(root/'timing.csv',[dict(algorithm=a,mean_seconds=float(np.mean([r['seconds'] for r in rows if r['algorithm']==a])),
+        source=next(r['timing_source'] for r in rows if r['algorithm']==a)) for a in METHODS])
     lower={s:json.loads((root/"lower"/str(s)/"complete.json").read_text(encoding="utf8")) for s in SEEDS}
     upper={s:json.loads((root/"upper"/str(s)/"rl/complete.json").read_text(encoding="utf8")) for s in SEEDS}
     bc={s:json.loads((root/"upper"/str(s)/"bc/pretrain_complete.json").read_text(encoding="utf8")) for s in SEEDS}
