@@ -1,0 +1,661 @@
+{
+  "alternatives": [
+    {
+      "duration": 14,
+      "factory_id": "F2",
+      "id": "Q16",
+      "mode": "HR",
+      "robot_id": "F2.R1",
+      "stage_id": "O2.V1",
+      "station_id": "F2.K1",
+      "worker_id": "F2.H1"
+    },
+    {
+      "duration": 14,
+      "factory_id": "F2",
+      "id": "Q17",
+      "mode": "HR",
+      "robot_id": "F2.R1",
+      "stage_id": "O2.V1",
+      "station_id": "F2.K2",
+      "worker_id": "F2.H1"
+    },
+    {
+      "duration": 20,
+      "factory_id": "F2",
+      "id": "Q18",
+      "mode": "HR",
+      "robot_id": "F2.R1",
+      "stage_id": "O2.V1",
+      "station_id": "F2.K2",
+      "worker_id": "F2.H2"
+    },
+    {
+      "duration": 16,
+      "factory_id": "F2",
+      "id": "Q19",
+      "mode": "HR",
+      "robot_id": "F2.R1",
+      "stage_id": "O2.V1",
+      "station_id": "F2.K3",
+      "worker_id": "F2.H1"
+    },
+    {
+      "duration": 12,
+      "factory_id": "F2",
+      "id": "Q20",
+      "mode": "HR",
+      "robot_id": "F2.R1",
+      "stage_id": "O2.V1",
+      "station_id": "F2.K3",
+      "worker_id": "F2.H2"
+    },
+    {
+      "duration": 16,
+      "factory_id": "F2",
+      "id": "Q23",
+      "mode": "R",
+      "robot_id": "F2.R1",
+      "stage_id": "O2.V2",
+      "station_id": "F2.K1",
+      "worker_id": null
+    },
+    {
+      "duration": 8,
+      "factory_id": "F2",
+      "id": "Q24",
+      "mode": "R",
+      "robot_id": "F2.R1",
+      "stage_id": "O2.V2",
+      "station_id": "F2.K2",
+      "worker_id": null
+    },
+    {
+      "duration": 4,
+      "factory_id": "F2",
+      "id": "Q25",
+      "mode": "R",
+      "robot_id": "F2.R1",
+      "stage_id": "O2.V2",
+      "station_id": "F2.K3",
+      "worker_id": null
+    },
+    {
+      "duration": 18,
+      "factory_id": "F2",
+      "id": "Q27",
+      "mode": "H",
+      "robot_id": null,
+      "stage_id": "O2.V3",
+      "station_id": "F2.K1",
+      "worker_id": "F2.H1"
+    },
+    {
+      "duration": 18,
+      "factory_id": "F2",
+      "id": "Q28",
+      "mode": "H",
+      "robot_id": null,
+      "stage_id": "O2.V3",
+      "station_id": "F2.K2",
+      "worker_id": "F2.H1"
+    },
+    {
+      "duration": 10,
+      "factory_id": "F2",
+      "id": "Q29",
+      "mode": "H",
+      "robot_id": null,
+      "stage_id": "O2.V3",
+      "station_id": "F2.K2",
+      "worker_id": "F2.H2"
+    },
+    {
+      "duration": 10,
+      "factory_id": "F2",
+      "id": "Q30",
+      "mode": "H",
+      "robot_id": null,
+      "stage_id": "O2.V3",
+      "station_id": "F2.K3",
+      "worker_id": "F2.H1"
+    },
+    {
+      "duration": 6,
+      "factory_id": "F2",
+      "id": "Q31",
+      "mode": "H",
+      "robot_id": null,
+      "stage_id": "O2.V3",
+      "station_id": "F2.K3",
+      "worker_id": "F2.H2"
+    },
+    {
+      "duration": 16,
+      "factory_id": "F2",
+      "id": "Q55",
+      "mode": "H",
+      "robot_id": null,
+      "stage_id": "O4.V1",
+      "station_id": "F2.K1",
+      "worker_id": "F2.H1"
+    },
+    {
+      "duration": 6,
+      "factory_id": "F2",
+      "id": "Q56",
+      "mode": "R",
+      "robot_id": "F2.R1",
+      "stage_id": "O4.V1",
+      "station_id": "F2.K1",
+      "worker_id": null
+    },
+    {
+      "duration": 12,
+      "factory_id": "F2",
+      "id": "Q57",
+      "mode": "H",
+      "robot_id": null,
+      "stage_id": "O4.V1",
+      "station_id": "F2.K2",
+      "worker_id": "F2.H1"
+    },
+    {
+      "duration": 4,
+      "factory_id": "F2",
+      "id": "Q58",
+      "mode": "H",
+      "robot_id": null,
+      "stage_id": "O4.V1",
+      "station_id": "F2.K2",
+      "worker_id": "F2.H2"
+    },
+    {
+      "duration": 12,
+      "factory_id": "F2",
+      "id": "Q59",
+      "mode": "R",
+      "robot_id": "F2.R1",
+      "stage_id": "O4.V1",
+      "station_id": "F2.K2",
+      "worker_id": null
+    },
+    {
+      "duration": 6,
+      "factory_id": "F2",
+      "id": "Q60",
+      "mode": "H",
+      "robot_id": null,
+      "stage_id": "O4.V1",
+      "station_id": "F2.K3",
+      "worker_id": "F2.H1"
+    },
+    {
+      "duration": 10,
+      "factory_id": "F2",
+      "id": "Q61",
+      "mode": "H",
+      "robot_id": null,
+      "stage_id": "O4.V1",
+      "station_id": "F2.K3",
+      "worker_id": "F2.H2"
+    },
+    {
+      "duration": 8,
+      "factory_id": "F2",
+      "id": "Q62",
+      "mode": "R",
+      "robot_id": "F2.R1",
+      "stage_id": "O4.V1",
+      "station_id": "F2.K3",
+      "worker_id": null
+    },
+    {
+      "duration": 6,
+      "factory_id": "F2",
+      "id": "Q65",
+      "mode": "HR",
+      "robot_id": "F2.R1",
+      "stage_id": "O4.V2",
+      "station_id": "F2.K1",
+      "worker_id": "F2.H1"
+    },
+    {
+      "duration": 12,
+      "factory_id": "F2",
+      "id": "Q66",
+      "mode": "HR",
+      "robot_id": "F2.R1",
+      "stage_id": "O4.V2",
+      "station_id": "F2.K2",
+      "worker_id": "F2.H1"
+    },
+    {
+      "duration": 6,
+      "factory_id": "F2",
+      "id": "Q67",
+      "mode": "HR",
+      "robot_id": "F2.R1",
+      "stage_id": "O4.V2",
+      "station_id": "F2.K2",
+      "worker_id": "F2.H2"
+    },
+    {
+      "duration": 8,
+      "factory_id": "F2",
+      "id": "Q68",
+      "mode": "HR",
+      "robot_id": "F2.R1",
+      "stage_id": "O4.V2",
+      "station_id": "F2.K3",
+      "worker_id": "F2.H1"
+    },
+    {
+      "duration": 18,
+      "factory_id": "F2",
+      "id": "Q69",
+      "mode": "HR",
+      "robot_id": "F2.R1",
+      "stage_id": "O4.V2",
+      "station_id": "F2.K3",
+      "worker_id": "F2.H2"
+    },
+    {
+      "duration": 6,
+      "factory_id": "F2",
+      "id": "Q73",
+      "mode": "H",
+      "robot_id": null,
+      "stage_id": "O4.V3",
+      "station_id": "F2.K1",
+      "worker_id": "F2.H1"
+    },
+    {
+      "duration": 4,
+      "factory_id": "F2",
+      "id": "Q74",
+      "mode": "R",
+      "robot_id": "F2.R1",
+      "stage_id": "O4.V3",
+      "station_id": "F2.K1",
+      "worker_id": null
+    },
+    {
+      "duration": 8,
+      "factory_id": "F2",
+      "id": "Q75",
+      "mode": "H",
+      "robot_id": null,
+      "stage_id": "O4.V3",
+      "station_id": "F2.K2",
+      "worker_id": "F2.H1"
+    },
+    {
+      "duration": 20,
+      "factory_id": "F2",
+      "id": "Q76",
+      "mode": "H",
+      "robot_id": null,
+      "stage_id": "O4.V3",
+      "station_id": "F2.K2",
+      "worker_id": "F2.H2"
+    },
+    {
+      "duration": 8,
+      "factory_id": "F2",
+      "id": "Q77",
+      "mode": "R",
+      "robot_id": "F2.R1",
+      "stage_id": "O4.V3",
+      "station_id": "F2.K2",
+      "worker_id": null
+    },
+    {
+      "duration": 8,
+      "factory_id": "F2",
+      "id": "Q78",
+      "mode": "H",
+      "robot_id": null,
+      "stage_id": "O4.V3",
+      "station_id": "F2.K3",
+      "worker_id": "F2.H1"
+    },
+    {
+      "duration": 18,
+      "factory_id": "F2",
+      "id": "Q79",
+      "mode": "H",
+      "robot_id": null,
+      "stage_id": "O4.V3",
+      "station_id": "F2.K3",
+      "worker_id": "F2.H2"
+    },
+    {
+      "duration": 20,
+      "factory_id": "F2",
+      "id": "Q80",
+      "mode": "R",
+      "robot_id": "F2.R1",
+      "stage_id": "O4.V3",
+      "station_id": "F2.K3",
+      "worker_id": null
+    }
+  ],
+  "collaboration_pairs": [
+    [
+      "F2.H1",
+      "F2.R1"
+    ],
+    [
+      "F2.H2",
+      "F2.R1"
+    ]
+  ],
+  "factories": [
+    {
+      "id": "F2",
+      "robot_ids": [
+        "F2.R1"
+      ],
+      "station_ids": [
+        "F2.K1",
+        "F2.K2",
+        "F2.K3"
+      ],
+      "worker_ids": [
+        "F2.H1",
+        "F2.H2"
+      ]
+    }
+  ],
+  "generation_config": {
+    "aligned_postprocessing": "release=(order_index mod4)*(1+k mod2), or all0; recompute safe serial upper bound",
+    "config": {
+      "conflict_probability": 0.3,
+      "duration_range": [
+        2,
+        10
+      ],
+      "edge_probability": 0.2,
+      "factories": [
+        {
+          "duration_multiplier": 1,
+          "robots": 2,
+          "stations": 1,
+          "workers": 1
+        },
+        {
+          "duration_multiplier": 2,
+          "robots": 1,
+          "stations": 3,
+          "workers": 2
+        }
+      ],
+      "mode_weights": {
+        "H": 1,
+        "H&R": 1,
+        "H/R": 1,
+        "R": 1
+      },
+      "orders": 4,
+      "qualification_probability": 0.75,
+      "release_time": 0,
+      "stages_per_order": 3,
+      "time_unit": "tick",
+      "topology": "chain"
+    },
+    "generator_version": "p4-c02-b-1.0",
+    "mode_counts": {
+      "H": 3,
+      "H&R": 3,
+      "H/R": 3,
+      "R": 3
+    },
+    "random_algorithm": "python.random.Random/MT19937",
+    "recipe_index": 0,
+    "rules": "forward edges; fork_join n>=5: roots 1/2, fork 1->3/4, join 2/3/4->5; n=4: roots 1/2 join at 3; anchor H1/R1 reach all stations; precision requirement probability 0.3; no input repair",
+    "seed": 20263100
+  },
+  "id": "aligned_validation_00@F2",
+  "object_ids": [
+    "G2",
+    "G4"
+  ],
+  "orders": [
+    {
+      "id": "O2",
+      "release_time": 0,
+      "task_ids": [
+        "O2.T1"
+      ]
+    },
+    {
+      "id": "O4",
+      "release_time": 0,
+      "task_ids": [
+        "O4.T1"
+      ]
+    }
+  ],
+  "robots": [
+    {
+      "capability_tags": [
+        "assembly",
+        "precision"
+      ],
+      "eligible_station_ids": [
+        "F2.K1",
+        "F2.K2",
+        "F2.K3"
+      ],
+      "factory_id": "F2",
+      "id": "F2.R1"
+    }
+  ],
+  "schema_version": "1.0",
+  "stages": [
+    {
+      "allowed_modes": [
+        "HR"
+      ],
+      "id": "O2.V1",
+      "object_ids": [],
+      "order_id": "O2",
+      "predecessors": [],
+      "required_robot_tags": [
+        "assembly"
+      ],
+      "required_station_tags": [
+        "assembly"
+      ],
+      "required_worker_tags": [
+        "assembly"
+      ],
+      "task_id": "O2.T1"
+    },
+    {
+      "allowed_modes": [
+        "R"
+      ],
+      "id": "O2.V2",
+      "object_ids": [
+        "G2"
+      ],
+      "order_id": "O2",
+      "predecessors": [
+        "O2.V1"
+      ],
+      "required_robot_tags": [
+        "assembly"
+      ],
+      "required_station_tags": [
+        "assembly"
+      ],
+      "required_worker_tags": [
+        "assembly"
+      ],
+      "task_id": "O2.T1"
+    },
+    {
+      "allowed_modes": [
+        "H"
+      ],
+      "id": "O2.V3",
+      "object_ids": [],
+      "order_id": "O2",
+      "predecessors": [
+        "O2.V2"
+      ],
+      "required_robot_tags": [
+        "assembly"
+      ],
+      "required_station_tags": [
+        "assembly"
+      ],
+      "required_worker_tags": [
+        "assembly"
+      ],
+      "task_id": "O2.T1"
+    },
+    {
+      "allowed_modes": [
+        "H",
+        "R"
+      ],
+      "id": "O4.V1",
+      "object_ids": [],
+      "order_id": "O4",
+      "predecessors": [],
+      "required_robot_tags": [
+        "assembly"
+      ],
+      "required_station_tags": [
+        "assembly"
+      ],
+      "required_worker_tags": [
+        "assembly"
+      ],
+      "task_id": "O4.T1"
+    },
+    {
+      "allowed_modes": [
+        "HR"
+      ],
+      "id": "O4.V2",
+      "object_ids": [],
+      "order_id": "O4",
+      "predecessors": [
+        "O4.V1"
+      ],
+      "required_robot_tags": [
+        "assembly"
+      ],
+      "required_station_tags": [
+        "assembly"
+      ],
+      "required_worker_tags": [
+        "assembly"
+      ],
+      "task_id": "O4.T1"
+    },
+    {
+      "allowed_modes": [
+        "H",
+        "R"
+      ],
+      "id": "O4.V3",
+      "object_ids": [
+        "G4"
+      ],
+      "order_id": "O4",
+      "predecessors": [
+        "O4.V2"
+      ],
+      "required_robot_tags": [
+        "assembly"
+      ],
+      "required_station_tags": [
+        "assembly"
+      ],
+      "required_worker_tags": [
+        "assembly"
+      ],
+      "task_id": "O4.T1"
+    }
+  ],
+  "stations": [
+    {
+      "capability_tags": [
+        "assembly",
+        "precision"
+      ],
+      "capacity": 1,
+      "factory_id": "F2",
+      "id": "F2.K1"
+    },
+    {
+      "capability_tags": [
+        "assembly"
+      ],
+      "capacity": 1,
+      "factory_id": "F2",
+      "id": "F2.K2"
+    },
+    {
+      "capability_tags": [
+        "assembly"
+      ],
+      "capacity": 1,
+      "factory_id": "F2",
+      "id": "F2.K3"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "O2.T1",
+      "order_id": "O2",
+      "stage_ids": [
+        "O2.V1",
+        "O2.V2",
+        "O2.V3"
+      ]
+    },
+    {
+      "id": "O4.T1",
+      "order_id": "O4",
+      "stage_ids": [
+        "O4.V1",
+        "O4.V2",
+        "O4.V3"
+      ]
+    }
+  ],
+  "time_unit": "tick",
+  "time_upper_bound": 194,
+  "workers": [
+    {
+      "capability_tags": [
+        "assembly",
+        "precision"
+      ],
+      "eligible_station_ids": [
+        "F2.K1",
+        "F2.K2",
+        "F2.K3"
+      ],
+      "factory_id": "F2",
+      "id": "F2.H1"
+    },
+    {
+      "capability_tags": [
+        "assembly"
+      ],
+      "eligible_station_ids": [
+        "F2.K2",
+        "F2.K3"
+      ],
+      "factory_id": "F2",
+      "id": "F2.H2"
+    }
+  ]
+}

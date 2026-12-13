@@ -1,0 +1,12 @@
+{
+  "lower_training_protocol_sha256": "89bf60c7dd2f66d60056646f73b7303bda5ea6619935bcf388d2d7d3b86e5210",
+  "current_upper_protocol_sha256": "0663ee83b93aa99cc36d699e9722a21d7b1a3fb7e0eaf0648665853069851cf6",
+  "only_changed_top_level_field": "sources",
+  "changed_source_files": ["formal_benchmark/f7_train.py", "tests/test_f7_training_smoke.py"],
+  "data_models_hyperparameters_budgets_and_selection_unchanged": true,
+  "change": "Remove duplicate lower_sha keyword in expert archive constructor; add full BC phase integration test. Lower train function, GAE, dense reward, policy and parameters unchanged.",
+  "old_protocol_archive": "failures/protocol_attempt1.json",
+  "old_lower_recovery_protocol_stamp_preserved": true,
+  "lower_formal_training_restarted_or_reduced": false,
+  "upper_bc_updates_before_failure": 0
+}

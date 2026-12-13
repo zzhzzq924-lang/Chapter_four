@@ -1,0 +1,23 @@
+Phase: --pretrain-upper, both seeds 20268411 and 20268413.
+Status: lower training already complete (18007/18034 physical steps).
+Upper BC training had not started.
+
+Observed worker traceback:
+  formal_benchmark/run_f7_gae_training.py, run_phase
+  formal_benchmark/f7_train.py, pretrain_upper, expert generation loop
+    experts.append(dict(instance=key,lower_sha=lower_sha,
+                        **upper_rollout(a,lo,inst,lower_sha,cache=cache,expert=True)))
+TypeError: dict() got multiple values for keyword argument 'lower_sha'
+
+Cause: upper_rollout result already contains lower_sha. The archive constructor
+supplied the same field twice. No policy update, data change or objective issue.
+
+Fix: remove the redundant explicit keyword; retain the lower_sha returned by
+the actual rollout. Added a full ten-epoch tiny-instance BC phase smoke test
+covering expert archive creation, in addition to the previous rollout tests.
+
+Protocol transition: preserve protocol_attempt1.json and initial upper artifacts
+in this failure archive; current protocol records new source hashes for this
+packaging-only correction and the new integration test. Lower algorithm and
+completed training are unchanged. Old update-boundary recovery files retain
+their original protocol SHA and are not silently re-stamped.

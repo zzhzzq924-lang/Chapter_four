@@ -1,0 +1,9 @@
+# Observed runtime, Python 3.12.10, CPU execution.
+# Also retain the repository benchmark dependency group in pyproject.toml.
+torch==2.13.0+cpu
+numpy==2.5.1
+scipy==1.18.0
+pytest==8.4.2
+matplotlib==3.11.1
+deepdiff==9.2.1
+gymnasium==1.4.0
