@@ -1,11 +1,26 @@
 {
-  "version": "p4-c04-f8-code-only-v1",
+  "version": "p4-c04-f8-rp2-v2",
   "formal_execution": false,
-  "seeds": [20268411, 20268413],
+  "seeds": [
+    20268411,
+    20268413
+  ],
   "lower_quota": {
-    "1": [18, 27, 0],
-    "2": [18, 63, 27],
-    "3": [0, 18, 9]
+    "1": [
+      18,
+      27,
+      0
+    ],
+    "2": [
+      18,
+      63,
+      27
+    ],
+    "3": [
+      0,
+      18,
+      9
+    ]
   },
   "lower_total": 180,
   "lower_learning_rate": 0.0002,
@@ -16,11 +31,21 @@
   "lower_physical_budget": 18000,
   "lower_update_interval": 200,
   "lower_validation_interval": 1500,
-  "gae": {"gamma": 1.0, "lambda": 0.95, "zero_time_pass_lambda": 1.0},
+  "gae": {
+    "gamma": 1,
+    "lambda": 0.95,
+    "zero_time_pass_lambda": 1
+  },
   "upper_expert_trajectories_per_parent": 4,
   "upper_expert_parents": 60,
   "upper_expert_trajectories": 240,
   "upper_bc_epochs": 10,
   "upper_rl_episodes": 600,
-  "authorization": "formal stages require --authorize-formal-run and are disabled in F8 delivery"
+  "authorization": "formal stages require --authorize-formal-run; this code-only delivery does not invoke it",
+  "async_release_minimum": 90,
+  "multistation_hr_cross_minimum": 108,
+  "critic_rollouts_per_instance": 2,
+  "upper_update_interval": 12,
+  "upper_validation_interval": 60,
+  "upper_expert_minimum_effective_decisions_exclusive": 364
 }
