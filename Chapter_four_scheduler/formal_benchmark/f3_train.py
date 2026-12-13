@@ -10,16 +10,19 @@ from .f3_data import OUT,SEEDS,bank,write,BUDGET
 from formal_benchmark.f2_data import BUDGET as F2B
 from .f3_pretrain import lower_pretrain,upper_pretrain
 from .f3_adapters import lower,system,make_env
-from lower.f3_release_policy import ReleaseMAPPO,ReleaseMemory,parameters as lp
+from lower.f3_release_policy import ReleaseMAPPO,ReleaseMemory,parameters as lp,FEATURE_VERSION
 from upper.f3_trial_policy import F3UpperPPO,F3UpperMemory,parameters as up
 
 def save_agent(agent,path,kind):
     path.parent.mkdir(parents=True,exist_ok=True)
-    torch.save(dict(kind=kind,weights=agent.policy.state_dict()),path)
+    torch.save(dict(kind=kind,feature_version=getattr(agent.policy,'feature_version',FEATURE_VERSION),weights=agent.policy.state_dict()),path)
     return path
 
 def load_lower(path):
-    x=torch.load(path,map_location='cpu',weights_only=True);a=ReleaseMAPPO(lp(),F2B['lower_ppo']);a.policy.load_state_dict(x['weights']);a.policy_old.load_state_dict(x['weights']);a.policy.eval();a.policy_old.eval();return a
+    x=torch.load(path,map_location='cpu',weights_only=True)
+    if x.get('feature_version') != FEATURE_VERSION:
+        raise ValueError(f'F3 checkpoint feature version mismatch: {x.get("feature_version")} != {FEATURE_VERSION}')
+    a=ReleaseMAPPO(lp(),F2B['lower_ppo']);a.policy.load_state_dict(x['weights']);a.policy_old.load_state_dict(x['weights']);a.policy.eval();a.policy_old.eval();return a
 
 def load_upper(path):
     x=torch.load(path,map_location='cpu',weights_only=True);a=F3UpperPPO(up(),F2B['upper_ppo']);a.policy.load_state_dict(x['weights']);a.policy_old.load_state_dict(x['weights']);a.policy.eval();a.policy_old.eval();return a
