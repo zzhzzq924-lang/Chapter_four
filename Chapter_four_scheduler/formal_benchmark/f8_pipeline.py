@@ -27,16 +27,19 @@ def freeze_protocol(root):
     for directory in ("formal_benchmark","upper","lower","engine","allocation","model","validation","evaluation"):
         for p in sorted((ROOT/directory).rglob("*.py")):
             sources[p.relative_to(ROOT).as_posix()]=sha256(p)
+    frozen7=json.loads((F7_OUT/'protocol.json').read_text(encoding='utf8'))
+    expected={(r['seed'],r['layer']):r['sha256'] for r in frozen7['models']}
     models=[]
     for seed in SEEDS:
         for layer,path in (("lower",source_lower(seed)),("upper",source_upper(seed))):
             digest=sha256(path)
-            if layer=="lower" and digest!=EXPECTED_LOWER[seed]:raise ValueError("Wrong RP4 Actor source")
+            if digest!=expected[(seed,layer)] or (layer=='lower' and digest!=EXPECTED_LOWER[seed]):
+                raise ValueError('Wrong historical Actor source')
             models.append(dict(seed=seed,layer=layer,path=path.relative_to(ROOT).as_posix(),sha256=digest))
     protocol=dict(version="f8-rp2-v2",seeds=list(SEEDS),quota=quota_plan(),
                   data_sha=sha256(root/"data/data_manifest.json"),
                   historical_inventory_sha=sha256(root/"data/isolation_audit.json"),
-                  f7_manifest_sha=sha256(F7_OUT/"data_manifest.json"),
+                  f7_manifest_sha=sha256(F7_OUT/"data_manifest.json"),f7_protocol_sha=sha256(F7_OUT/'protocol.json'),
                   config_sha=sha256(ROOT/"configs/f8_training_refinement.json"),
                   lower=dict(f7_config("lower"),lr=.0002),upper=f7_config("upper"),
                   critic=dict(epochs=10,batch=128,lr=.0003,rollouts_per_instance=2),
@@ -190,6 +193,10 @@ def selected_system(root,seed,protocol_sha):
     lower,lower_sha=selected_lower(root,seed,protocol_sha)
     d=Path(root)/"upper"/str(seed)/"rl"
     audit=_receipt(d/"complete.json",protocol_sha,seed=seed,episodes=600,lower_sha=lower_sha)
+    bc=Path(root)/'upper'/str(seed)/'bc'
+    bc_audit=_receipt(bc/'pretrain_complete.json',protocol_sha,seed=seed,epochs=10,lower_sha=lower_sha)
+    if sha256(bc/'pretrain_best.pt')!=bc_audit['best_sha'] or audit['bc_sha']!=bc_audit['best_sha']:
+        raise ValueError('Upper BC selection changed')
     if len(audit["coverage"])!=60 or set(audit["coverage"].values())!={10} or sha256(d/"rl_best.pt")!=audit["best_sha"]:
         raise ValueError("Upper selection incomplete")
     return lower,load_agent(d/"rl_best.pt","upper"),lower_sha,audit["best_sha"]
