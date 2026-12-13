@@ -86,3 +86,67 @@ def expert_manifest(trajectories, unique_rows, duplicates=0):
 def expert_digest(rows):
     payload = json.dumps(rows, sort_keys=True, ensure_ascii=False, separators=(",", ":"))
     return hashlib.sha256(payload.encode()).hexdigest()
+
+
+def generate_real_expert_trajectory(instance, lower, lower_sha, *, branch=0, seed=0):
+    """Run one real F7 upper environment with a legal diversified prefix.
+
+    The lower policy is frozen by the caller.  Branches 1--3 choose a
+    deterministic legal non-ECF action at the corresponding early ambiguous
+    decision and use ECF afterward; branch zero is all ECF.
+    """
+    from formal_benchmark.f7_runtime import FactoryCache, make_upper_env
+    from formal_benchmark.common import export_feedback
+    from formal_benchmark.unified import check_result
+    cache = FactoryCache(lower, lower_sha)
+    env = make_upper_env(instance, cache)
+    obs = env.observe(); steps = []; ambiguous_seen = 0
+    while not env.terminated:
+        legal_candidates = []
+        for index, factory_id in enumerate(env.factory_ids):
+            if not obs["mask"][index]:
+                continue
+            proposed = dict(env.assignments)
+            proposed[env.orders[env.index].id] = factory_id
+            feedback = env._trial_feedback(factory_id, proposed)
+            legal_candidates.append((feedback.Cmax, feedback.factory_runs[factory_id]["Cmax"], factory_id, index))
+        if not legal_candidates:
+            raise RuntimeError("real expert state has no legal factory")
+        action = teacher_action(legal_candidates)
+        non_ecf = False
+        if branch and ambiguous_seen < branch and len(legal_candidates) > 1:
+            ordered = sorted(legal_candidates, key=lambda row: (row[3], str(row[2])))
+            alternatives = [row for row in ordered if row[3] != action]
+            if alternatives:
+                action = alternatives[(seed + ambiguous_seen) % len(alternatives)][-1]
+                non_ecf = True; ambiguous_seen += 1
+        prefix_before = max((value["Cmax"] for value in env.partial.values()), default=0)
+        steps.append(dict(parent=instance.id, current_order=env.orders[env.index].id,
+                          assigned_orders=tuple(sorted(env.assignments.items())),
+                          obs=obs["obs"].tolist(), mask=obs["mask"].tolist(),
+                          teacher_candidates=legal_candidates, action=action,
+                          random_prefix=non_ecf, after_ecf=(branch == 0 or ambiguous_seen >= branch),
+                          prefix_before=prefix_before, lower_sha=lower_sha,
+                          feature_version="f4-real-trial-feedback-v2"))
+        obs, _, _, _ = env.step(action)
+    result = export_feedback(env.feedback)
+    check_result(instance, result)
+    for row in steps:
+        if row["after_ecf"]:
+            row["teacher_action"] = teacher_action(row["teacher_candidates"])
+            row["target"] = suffix_target(result["Cmax"], row["prefix_before"], env.reward_scale)
+    return dict(parent=instance.id, trajectory=branch, steps=steps,
+                final_cmax=result["Cmax"], scale=env.reward_scale,
+                lower_sha=lower_sha, random_prefix_decisions=ambiguous_seen)
+
+
+def generate_real_experts(parents, lower, lower_sha, seed):
+    """Generate four real trajectories per supplied training parent."""
+    trajectories = [generate_real_expert_trajectory(parent, lower, lower_sha,
+                                                    branch=branch, seed=seed + index)
+                    for index, parent in enumerate(parents)
+                    for branch in range(4)]
+    rows = [step for trajectory in trajectories for step in trajectory["steps"]
+            if step.get("after_ecf")]
+    unique, duplicates = deduplicate_states(rows)
+    return trajectories, unique, expert_manifest(trajectories, unique, duplicates)

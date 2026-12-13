@@ -2,7 +2,7 @@
 
 ## 交付边界
 
-本轮以 F7 PR #29 的完整工程为基础，只加入 F8 独立配置、数据计划、Critic 校准接口、专家轨迹接口、运行入口和专项 fixture 测试。没有调用正式 `prepare()`、没有读取正式训练权重、没有生成 F8 数据银行、没有生成专家轨迹、没有进行 Critic/BC/RL 训练、没有测试集评测，也没有运行五算法或十算法对比。未创建 `reports/P4_C04_F8_*` 训练结果目录。
+本轮以 F7 PR #29 的完整工程为基础，补齐 F8 独立配置、正式数据生成函数、Critic 校准与联合训练函数、真实专家 rollout、上层BC/RL函数、五算法评测/报告函数、运行入口和专项 fixture 测试。没有调用正式 `prepare()`、没有读取正式训练权重、没有生成 F8 数据银行、没有生成专家轨迹、没有进行 Critic/BC/RL 训练、没有测试集评测，也没有运行五算法或十算法对比。未创建 `reports/P4_C04_F8_*` 训练结果目录。
 
 F7 的 `upper/f7_gae.py`、`lower/f7_release_env.py`、`upper/f7_trial_env.py`、`formal_benchmark/f7_data.py`、`formal_benchmark/f7_train.py` 和历史报告未修改。F7 的 GAE（gamma=1、lambda=.95，纯零时间 PASS 为1）和增量奖励继续由未来 F8 训练入口复用。
 
@@ -17,10 +17,15 @@ F7 的 `upper/f7_gae.py`、`lower/f7_release_env.py`、`upper/f7_trial_env.py`�
 |`formal_benchmark/f8_data.py:123-163`|语义隔离账本、重复ID重命名检测、禁止集不完整时 fail-closed、历史输入清单缺项报错。语义摘要复用 F7 已审计函数，未宣称一般图同构穷尽。|
 |`formal_benchmark/f8_critic_pretrain.py:16-135`|Actor tensor hash、`requires_grad_(False)` 冻结、真实回报逆序目标、`-(Cmax-time)/scale` 校验、仅 Critic 参数 Adam(0.0003)、梯度裁剪、原子保存、协议/Actor SHA 恢复和最佳模型保护。|
 |`formal_benchmark/f8_experts.py:7-88`|ECF 三元组确定性教师选择、前缀后缀真实目标、四轨迹接口、随机前缀与 ECF 标签分离、相同父/前缀/订单/mask/特征/下层SHA 去重和矛盾状态拒绝。调用方必须提供真实合法 rollout，模块不查询未来订单结果。|
-|`formal_benchmark/run_f8_training_refinement.py:1-39`|独立入口。`--plan` 只打印配置；所有正式阶段均需显式 `--authorize-formal-run`，未授权时拒绝且不创建文件。本轮未使用授权开关。|
+|`formal_benchmark/f8_data.py:174-287`|正式180样本生成器：有限候选次数、9格配额、135个多站结构检查、至少90个异步释放、每个非空格覆盖、语义禁止投影和JSON冻结清单。生成器只在显式授权阶段被调用。|
+|`formal_benchmark/f8_critic_pretrain.py:137-273`|真实`F7ReleaseStationEnv`轨迹采集、变长padding、360条/种子轨迹接口、RTG与物理Cmax一致性检查、10轮Critic MSE校准、0/5/10验证记录、Actor冻结及解冻后的0.0002联合Adam。|
+|`formal_benchmark/f8_train.py`|正式下层校准后MAPPO、上层240条专家BC和600回合PPO函数；所有实例、验证器、输出目录和协议摘要显式传入，避免误读F7结果。|
+|`formal_benchmark/f8_pipeline.py`|授权阶段的实例读取、Critic、下层、专家、BC、RL编排，阶段之间以receipt和冻结权重路径连接。|
+|`formal_benchmark/f8_evaluate.py`|复用GA/DE/CDR3/F4历史排程并实际执行F8新模型36条排程的五方法评测及汇总接口；不在本轮调用。|
+|`formal_benchmark/run_f8_training_refinement.py`|独立入口。`--plan`只打印配置；正式阶段必须显式`--authorize-formal-run`，授权后按receipt调用数据、Critic、下层、专家、BC、RL、评测和报告接口；本轮未使用授权开关。|
 |`tests/test_f8_data_plan.py`|9格配额、异步释放和安全边界、合法 alternatives 竞争、语义重复及清单 fail-closed。|
-|`tests/test_f8_critic_pretrain.py`|物理剩余回报目标、冻结 Actor、Critic 实际更新和 Actor hash 不变。|
-|`tests/test_f8_experts.py`|ECF 标签、随机前缀不冒充专家、状态去重和矛盾标签拒绝。|
+|`tests/test_f8_critic_pretrain.py`|物理剩余回报目标、真实EventEnv轨迹、冻结 Actor、Critic 实际更新、变长padding和0.0002解冻优化器。|
+|`tests/test_f8_experts.py`|ECF 标签、随机前缀不冒充专家、状态去重、矛盾标签拒绝和真实多工厂EventEnv专家轨迹。|
 |`tests/test_f8_resume.py`|epoch5 原子恢复、最佳文件哈希不被较差 epoch 覆盖、协议/Actor 不匹配拒绝。|
 |`tests/test_f8_phase_gate.py`|`--plan` 纯输出；正式阶段没有授权时退出，不写入临时目录。|
 
@@ -48,7 +53,7 @@ Critic 与 BC 的恢复载荷必须包含阶段、协议SHA、Actor SHA、模型
 .venv-u1\\Scripts\\python.exe -m pytest tests/test_f8_data_plan.py tests/test_f8_critic_pretrain.py tests/test_f8_experts.py tests/test_f8_resume.py tests/test_f8_phase_gate.py -q
 ```
 
-结果：**13 passed in 6.10s**。另外执行：
+结果：**16 passed in 6.40s**。另外执行：
 
 ```text
 .venv-u1\\Scripts\\python.exe -m formal_benchmark.run_f8_training_refinement --plan

@@ -23,6 +23,7 @@ def test_async_release_recomputes_bound_and_keeps_zero():
     assert changed.time_upper_bound >= 6
     assert len(set(release_times(3, 9, True, 6))) >= 2
     assert 0 in release_times(3, 9, True, 6)
+    assert release_times(3, 9, False, 6) == (0, 0, 0)
     async_release_variant(inst, 17)
 
 

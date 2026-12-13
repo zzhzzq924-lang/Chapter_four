@@ -1,7 +1,7 @@
 import pytest
 
 from formal_benchmark.f8_experts import (deduplicate_states, expert_manifest,
-    generate_expert_trajectories, suffix_target, teacher_action)
+    generate_expert_trajectories, generate_real_expert_trajectory, suffix_target, teacher_action)
 
 
 def test_teacher_and_suffix_use_only_real_prefix():
@@ -37,4 +37,19 @@ def test_contradictory_duplicate_state_is_error():
     other = dict(row, teacher_action=1)
     with pytest.raises(ValueError, match="Contradictory"):
         deduplicate_states([row, other])
+
+
+def test_real_upper_expert_uses_event_environment():
+    from model import generate_instance
+    from formal_benchmark.f7_runtime import make_agent
+    config = dict(orders=2, stages_per_order=4, topology="fork_join", release_time=0,
+                  qualification_probability=1.0, conflict_probability=1.0,
+                  mode_weights={"H": 1, "R": 1, "H/R": 1, "H&R": 1},
+                  factories=[dict(workers=2, robots=2, stations=1, duration_multiplier=1),
+                             dict(workers=2, robots=2, stations=1, duration_multiplier=1)])
+    instance = generate_instance(config, 88155)
+    row = generate_real_expert_trajectory(instance, make_agent("lower"), "fixture-lower", branch=1, seed=3)
+    assert row["final_cmax"] > 0
+    assert any(step["random_prefix"] for step in row["steps"])
+    assert all(step["lower_sha"] == "fixture-lower" for step in row["steps"])
 
