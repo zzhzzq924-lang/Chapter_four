@@ -360,19 +360,40 @@ def _fresh_candidate(stations, orders, seed, ordinal, asynchronous):
     candidate = generate_instance(config, seed)
     return with_release_times(candidate, release_times(orders, seed+17, asynchronous, 12)), config
 
-def prepare_formal_training_data(output_dir, *, seed=20268900):
-    """Freeze 180 real feasible instances. Only called by authorized CLI."""
-    from model import load_instance, save_instance
-    output_dir = Path(output_dir)
-    if (output_dir / "data_manifest.json").exists():
-        return verify_bank(output_dir)
-    manifest7 = frozen_f7_manifest()
-    forbidden, inventory = historical_inventory(manifest7)
-    ledger, isolation = build_isolation_ledger(forbidden)
-    expected = _expected_cells()
+def feasibility_audit(instance):
+    """One deterministic feasible replay; count exposed competing legal choices,
+    not simultaneous illegal resource occupation or proven performance benefit.
+    """
+    from engine import EventEnv,StartAction
+    from validation.consistency import check_schedule
+    env=EventEnv(instance)
+    alternatives={q.id:q for q in instance.alternatives}
+    orders={s.id:s.order_id for s in instance.stages}
+    opportunities=0;hr_opportunities=0
+    for _ in range(3*len(instance.stages)+len(instance.orders)+5):
+        if env.terminated:break
+        legal=env.get_legal_actions()
+        starts=[a for a in legal if isinstance(a,StartAction)]
+        qs=[alternatives[a.alternative_id] for a in starts]
+        competing=False;hr=False
+        for i,a in enumerate(qs):
+            for b in qs[i+1:]:
+                if a.station_id==b.station_id or orders[a.stage_id]==orders[b.stage_id]:continue
+                shared=(a.worker_id is not None and a.worker_id==b.worker_id) or (a.robot_id is not None and a.robot_id==b.robot_id)
+                if shared:
+                    competing=True;hr=hr or a.mode=="HR" or b.mode=="HR"
+        opportunities+=int(competing);hr_opportunities+=int(hr)
+        env.step(starts[0] if starts else legal[-1])
+    if not env.terminated:raise RuntimeError("Feasibility replay incomplete")
+    check_schedule(instance,env.get_schedule()).require_valid()
+    return dict(feasible_replay=True,competing_decision_states=opportunities,
+                hr_competing_decision_states=hr_opportunities)
+
+def _build_bank_records(output_dir,pool,ledger,expected,seed,*,min_async,min_hr):
+    """Shared finite generator. Tests supply a small explicit quota in tmp_path."""
+    output_dir=Path(output_dir)
     counts = {k: 0 for k in expected}; records=[]; rejections=[]
-    # Prefer existing eligible training projections. Never alter a frozen parent.
-    pool = [(load_instance(F7_OUT/r["path"]), r) for r in manifest7["local_train"]]
+    used_sources=set()
     async_total=0; hr_total=0; async_cells=set(); ordinal=0
     for (stations, band), target in expected.items():
         for cell_index in range(target):
@@ -387,7 +408,7 @@ def prepare_formal_training_data(output_dir, *, seed=20268900):
             require_hr=stations>1 and cell_index < (4*target+4)//5
             accepted=None
             # Try frozen training projections of this exact shape first.
-            candidates=[(p,r) for p,r in pool if len(p.stations)==stations and len(p.orders)==orders]
+            candidates=[(p,r) for p,r in pool if len(p.stations)==stations and len(p.orders)==orders and r['sha256'] not in used_sources]
             for attempt in range(len(candidates)+500):
                 current_seed=seed+ordinal*1000+attempt
                 try:
@@ -404,7 +425,8 @@ def prepare_formal_training_data(output_dir, *, seed=20268900):
                     if not audit["valid"]:
                         raise ValueError("Structural requirements unmet")
                     # Validate a real feasible schedule; never filter by objective.
-                    feasible_schedule(candidate)
+                    dynamic=feasibility_audit(candidate)
+                    audit.update(dynamic)
                     digest=ledger.admit(candidate,source=candidate.id)
                     accepted=(candidate,audit,digest,current_seed,source,config)
                     break
@@ -413,6 +435,7 @@ def prepare_formal_training_data(output_dir, *, seed=20268900):
             if accepted is None:
                 raise RuntimeError(f"F8 candidate budget exhausted: {(stations,band)}")
             candidate,audit,digest,current_seed,source,config=accepted
+            if 'source_sha' in source:used_sources.add(source['source_sha'])
             file=output_dir/"local_train"/(candidate.id+".json")
             save_instance(candidate,file)
             releases=tuple(o.release_time for o in candidate.orders)
@@ -425,10 +448,25 @@ def prepare_formal_training_data(output_dir, *, seed=20268900):
                                 orders=orders,band=band,seed=current_seed,source=source,config=config,
                                 sha256=sha256(file),semantic=digest,release_times=releases,
                                 asynchronous=asynchronous,competition=audit))
-    validate_quota_counts(counts)
-    if async_total<ASYNC_RELEASE_MINIMUM or async_cells!={k for k,v in expected.items() if v}:
+    if counts!=expected:raise ValueError("Quota mismatch")
+    if async_total<min_async or async_cells!={k for k,v in expected.items() if v}:
         raise ValueError("Asynchronous release quota unmet")
-    if hr_total<108:raise ValueError("HR cross-station quota unmet")
+    if hr_total<min_hr:raise ValueError("HR cross-station quota unmet")
+    return records,counts,rejections,hr_total
+
+def prepare_formal_training_data(output_dir, *, seed=20268900):
+    """Freeze 180 real feasible instances. Only called by authorized CLI."""
+    from model import load_instance
+    output_dir=Path(output_dir)
+    if (output_dir/"data_manifest.json").exists():return verify_bank(output_dir)
+    manifest7=frozen_f7_manifest()
+    forbidden,inventory=historical_inventory(manifest7)
+    ledger,isolation=build_isolation_ledger(forbidden)
+    expected=_expected_cells()
+    pool=[(load_instance(F7_OUT/r["path"]),r) for r in manifest7["local_train"]]
+    records,counts,rejections,hr_total=_build_bank_records(output_dir,pool,ledger,expected,seed,
+                                                         min_async=ASYNC_RELEASE_MINIMUM,min_hr=108)
+    validate_quota_counts(counts)
     result=dict(version="f8-lower-180-v2",total=len(records),records=records,
                 quota={f"{k[0]}:{k[1]}":v for k,v in counts.items()},
                 asynchronous=release_statistics(records),hr_cross_count=hr_total,rejections=rejections,
