@@ -25,6 +25,7 @@ def actor_hash(policy):
 def frozen_actor(policy):
     params = list(policy.actor.parameters())
     old = [p.requires_grad for p in params]
+    was_training = policy.training
     try:
         for p in params:
             p.requires_grad_(False)
@@ -33,11 +34,12 @@ def frozen_actor(policy):
     finally:
         for p, flag in zip(params, old):
             p.requires_grad_(flag)
+        policy.train(was_training)
 
 
 def remaining_return_target(rewards, terminal, *, time=None, final_cmax=None, scale=None):
     """Compute reward-to-go and optionally check the physical Cmax identity."""
-    if len(rewards) != len(terminal) or not rewards or not terminal[-1]:
+    if len(rewards) != len(terminal) or not rewards or not terminal[-1] or any(terminal[:-1]):
         raise ValueError("complete trajectory required")
     result = [0.0] * len(rewards); running = 0.0
     for i in range(len(rewards) - 1, -1, -1):
@@ -121,8 +123,8 @@ def resume_or_none(path, *, protocol_sha, actor_sha):
 
 
 def preserve_best(path, payload, *, score, old_score=float("inf")):
-    """Save only an improved (or equal-earlier) best checkpoint."""
-    if score <= old_score:
+    """Save only a strictly improved checkpoint; ties retain the earlier model."""
+    if score < old_score:
         atomic_save(payload, path)
         return True
     return False
@@ -132,6 +134,8 @@ def pad_trajectory_rows(trajectories):
     """Pad variable candidate sets while keeping padding illegal."""
     if not trajectories:
         raise ValueError("at least one trajectory is required")
+    trajectories = [t['rows'] if isinstance(t, dict) else t for t in trajectories]
+    if any(not t for t in trajectories):raise ValueError('Empty Critic trajectory')
     width = max(len(row["obs"]) for trajectory in trajectories for row in trajectory)
     output = []
     for trajectory in trajectories:
@@ -180,7 +184,9 @@ def collect_critic_trajectory(agent, instance, rollout_id, *, sample=False, seed
                                          final_cmax=env.event_env.now, scale=env.reward_scale)
         for row, value in zip(rows, target):
             row["target"] = float(value)
-        return dict(rollout_id=rollout_id, rows=rows, Cmax=env.event_env.now,
+        from validation.consistency import check_schedule
+        check_schedule(instance, env.event_env.get_schedule()).require_valid()
+        return dict(rollout_id=rollout_id, instance_id=instance.id, instance_digest=instance.digest, rows=rows, Cmax=env.event_env.now,
                     scale=env.reward_scale, schedule=env.event_env.get_schedule().to_dict())
     finally:
         if seed is not None:
@@ -201,45 +207,94 @@ def collect_critic_trajectories(agent, instances, seed):
 
 def pretrain_critic(agent, train_trajectories, validation_trajectories, *, epochs=10,
                     batch_size=128, lr=.0003, checkpoint_dir=None,
-                    protocol_sha="", actor_sha_value=None):
-    """Run the independent ten-epoch Critic calibration on supplied data."""
-    if epochs != 10 or batch_size != 128:
+                    protocol_sha="", actor_sha_value=None, trajectory_sha="",
+                    fixture=False):
+    """Fit Critic only; persist a recoverable state and restore the earliest best.
+
+    Production budgets cannot be overridden. Fixture budgets are explicit and
+    never share the formal output directory.
+    """
+    from .f7_runtime import rng_state, restore_rng
+    if not fixture and (epochs != 10 or batch_size != 128 or lr != .0003):
         raise ValueError("F8 Critic calibration is fixed at 10 epochs and batch128")
-    rows = pad_trajectory_rows(train_trajectories)
-    val_rows = pad_trajectory_rows(validation_trajectories)
-    policy = agent.policy
-    actor_sha_value = actor_sha_value or actor_hash(policy)
-    before = actor_hash(policy)
+    # Keep variable-length rows until each minibatch; avoid global dense padding.
+    rows=[r for t in train_trajectories for r in (t['rows'] if isinstance(t,dict) else t)]
+    val_rows=[r for t in validation_trajectories for r in (t['rows'] if isinstance(t,dict) else t)]
+    if not rows or not val_rows:raise ValueError('Empty calibration bank')
+    policy=agent.policy
+    actor_sha_value=actor_sha_value or actor_hash(policy)
+    before=actor_hash(policy)
+    if before!=actor_sha_value:raise ValueError("Unexpected calibration Actor")
+    directory=Path(checkpoint_dir) if checkpoint_dir is not None else None
+    if directory:directory.mkdir(parents=True,exist_ok=True)
+    resume_path=directory/"critic_resume.pt" if directory else None
     with frozen_actor(policy):
-        optimizer = critic_optimizer(agent, lr=lr)
-        logs, validation = [], []
+        optimizer=critic_optimizer(agent,lr)
         def score(items):
+            total=0.
             with torch.no_grad():
-                values = _values(agent, torch.stack([r["obs"] for r in items]),
-                                 torch.stack([r["mask"] for r in items]))
-                target = torch.tensor([r["target"] for r in items], dtype=torch.float32)
-                return float(torch.nn.functional.mse_loss(values, target))
-        validation.append(dict(epoch=0, mse=score(val_rows)))
-        best = validation[0]["mse"]; best_epoch = 0
-        for epoch in range(1, epochs + 1):
-            epoch_rows = rows
-            for offset in range(0, len(epoch_rows), batch_size):
-                critic_pretrain_step(agent, epoch_rows[offset:offset + batch_size], optimizer)
-            loss = score(epoch_rows); row = dict(epoch=epoch, mse=loss)
-            logs.append(row)
-            if epoch in (5, 10):
-                val = dict(epoch=epoch, mse=score(val_rows)); validation.append(val)
-                if val["mse"] < best:
-                    best, best_epoch = val["mse"], epoch
-                    if checkpoint_dir:
-                        payload = checkpoint_payload(agent, optimizer, epoch=epoch, best_mse=best,
-                                                     protocol_sha=protocol_sha, actor_sha=actor_sha_value)
-                        atomic_save(payload, Path(checkpoint_dir) / "critic_best.pt")
-        if actor_hash(policy) != before or actor_hash(policy) != actor_sha_value:
-            raise AssertionError("Critic calibration changed the frozen Actor")
-    return dict(epochs=epochs, train_rows=len(rows), validation=validation, logs=logs,
-                best_mse=best, best_epoch=best_epoch, actor_sha_before=before,
-                actor_sha_after=actor_hash(policy))
+                for offset in range(0,len(items),batch_size):
+                    chunk=pad_trajectory_rows([items[offset:offset+batch_size]])
+                    values=_values(agent,torch.stack([r["obs"] for r in chunk]),
+                                   torch.stack([r["mask"] for r in chunk]))
+                    target=torch.tensor([r["target"] for r in chunk],dtype=torch.float32)
+                    total+=float(torch.nn.functional.mse_loss(values,target,reduction="sum"))
+            return total/len(items)
+        def snapshot():
+            return {k:v.detach().cpu().clone() for k,v in policy.state_dict().items()}
+        if resume_path and resume_path.exists():
+            raw=resume_or_none(resume_path,protocol_sha=protocol_sha,actor_sha=actor_sha_value)
+            if raw.get("trajectory_sha")!=trajectory_sha or raw.get("budget")!=[epochs,batch_size,lr]:
+                raise ValueError("Critic resume data/budget mismatch")
+            policy.load_state_dict(raw["policy"]);optimizer.load_state_dict(raw["optimizer"])
+            restore_rng(raw["rng"])
+            logs=raw["logs"];validation=raw["validation"];best=raw["best_mse"]
+            best_epoch=raw["best_epoch"];best_weights=raw["best_weights"];first=raw["epoch"]+1
+            if actor_hash(policy)!=before:raise ValueError("Critic resume Actor changed")
+        else:
+            validation=[dict(epoch=0,mse=score(val_rows))]
+            logs=[];best=validation[0]["mse"];best_epoch=0;best_weights=snapshot();first=1
+            if directory:
+                if any((directory/name).exists() for name in ("critic_initial.pt","critic_best.pt","critic_final.pt")):
+                    raise ValueError("Calibration files exist without a resume receipt")
+                atomic_save(dict(weights=best_weights,epoch=0,mse=best),directory/"critic_initial.pt")
+        def persist(epoch):
+            if resume_path:
+                payload=checkpoint_payload(agent,optimizer,epoch=epoch,best_mse=best,
+                                           protocol_sha=protocol_sha,actor_sha=actor_sha_value)
+                payload.update(trajectory_sha=trajectory_sha,budget=[epochs,batch_size,lr],
+                               logs=logs,validation=validation,best_epoch=best_epoch,
+                               best_weights=best_weights,rng=rng_state())
+                atomic_save(payload,resume_path)
+        if first==1:persist(0)
+        for epoch in range(first,epochs+1):
+            indices=torch.randperm(len(rows)).tolist()
+            for offset in range(0,len(indices),batch_size):
+                critic_pretrain_step(agent,pad_trajectory_rows([[rows[i] for i in indices[offset:offset+batch_size]]]),optimizer)
+            logs.append(dict(epoch=epoch,mse=score(rows)))
+            if epoch in (5,10,epochs):
+                val=dict(epoch=epoch,mse=score(val_rows));validation.append(val)
+                if val["mse"]<best:
+                    best=val["mse"];best_epoch=epoch;best_weights=snapshot()
+            if actor_hash(policy)!=before:raise AssertionError("Calibration changed Actor")
+            persist(epoch)
+        if directory:
+            atomic_save(dict(weights=snapshot(),epoch=epochs),directory/"critic_final.pt")
+            selected=dict(weights=best_weights,epoch=best_epoch,mse=best,actor_sha=before,
+                          protocol_sha=protocol_sha,trajectory_sha=trajectory_sha)
+            path=directory/'critic_best.pt'
+            if path.exists():
+                old=torch.load(path,map_location='cpu',weights_only=True)
+                if any(old[k]!=selected[k] for k in ('epoch','mse','actor_sha','protocol_sha','trajectory_sha')) or any(not torch.equal(old['weights'][k],v) for k,v in best_weights.items()):
+                    raise ValueError('Existing selected Critic does not match recovery state')
+            else:atomic_save(selected,path)
+        policy.load_state_dict(best_weights)
+        if actor_hash(policy)!=before:raise AssertionError("Selected Critic changed Actor")
+    agent.policy_old.load_state_dict(policy.state_dict())
+    return dict(epochs=epochs,train_rows=len(rows),validation_rows=len(val_rows),
+                validation=validation,logs=logs,best_mse=best,best_epoch=best_epoch,
+                actor_sha_before=before,actor_sha_after=actor_hash(policy),
+                selected_best_loaded=True,trajectory_sha=trajectory_sha)
 
 
 def rebuild_joint_optimizer(agent, *, lr=.0002, betas=(.9, .999)):

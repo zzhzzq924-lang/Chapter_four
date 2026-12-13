@@ -1,105 +1,54 @@
-"""F8 guarded entry point.
-
-F8 code-only delivery permits ``--plan`` and fixture tests only.  Every formal
-phase is rejected unless the caller explicitly supplies ``--authorize-formal-run``;
-the delivery itself never invokes that flag.
-"""
-import argparse
-import json
-import sys
+"""Explicitly gated F8 entry. No formal work occurs during import or --plan."""
+import argparse,json
 from pathlib import Path
-from .f8_config import formal_authorized, quota_plan
-
-PHASES = ("prepare-data", "pretrain-critic", "train-lower", "generate-experts",
-          "pretrain-upper", "train-upper", "evaluate", "report")
-
+from .f8_config import SEEDS,quota_plan
+PHASES=("prepare-data","pretrain-critic","train-lower","generate-experts",
+        "pretrain-upper","train-upper","evaluate","report")
 
 def plan():
-    return {"phase": "code-only", "formal_execution": False, **quota_plan(),
-            "phases": list(PHASES),
-            "authorization": "--authorize-formal-run is required for every formal phase"}
+    return dict(phase="code-only",formal_execution=False,**quota_plan(),phases=list(PHASES),
+                authorization="--authorize-formal-run is required",
+                lower_physical_budget=18000,critic_epochs=10,upper_bc_epochs=10,upper_episodes=600,
+                lower_update=200,lower_validation=1500,upper_update=12,upper_validation=60)
 
-
-def execute_formal_phase(phase, output_dir, seed=20268411):
-    """Dispatch a future authorized phase to its implementation boundary.
-
-    Preparation is fully wired here.  The remaining phases deliberately
-    require their preceding receipts and are loaded lazily, so an authorized
-    invocation cannot accidentally fall back to F7 data or models.  Their
-    callable APIs live in ``f8_train``/``f8_experts`` and are used by the
-    project-level orchestration once the required receipts are present.
-    """
-    output_dir = Path(output_dir)
-    if phase == "prepare-data":
-        from .f8_data import prepare_formal_training_data
-        from .f7_data import bank
-        manifest = prepare_formal_training_data(output_dir / "data", historical_parents=bank("train").values())
-        return {"phase": phase, "records": manifest["total"], "path": str(output_dir / "data_manifest.json")}
-    if phase == "pretrain-critic":
-        from .f8_pipeline import run_critic_phase
-        return run_critic_phase(output_dir / "critic", seed, output_dir / "data")
-    if phase == "train-lower":
-        from .f8_pipeline import run_lower_phase
-        return run_lower_phase(output_dir / "lower" / str(seed), seed, output_dir / "data")
-    if phase == "generate-experts":
-        from .f8_pipeline import run_expert_phase
-        return run_expert_phase(output_dir / "experts" / str(seed), seed,
-                                output_dir / "lower" / str(seed) / "best.pt")
-    if phase == "pretrain-upper":
-        from .f8_pipeline import run_upper_bc_phase
-        agent, trajectories, rows = run_upper_bc_phase(
-            output_dir / "upper" / str(seed), seed,
-            output_dir / "lower" / str(seed) / "best.pt")
-        return {"phase": phase, "seed": seed, "trajectories": len(trajectories), "examples": len(rows)}
-    if phase == "train-upper":
-        from .f8_pipeline import run_upper_rl_phase
-        run_upper_rl_phase(output_dir / "upper" / str(seed), seed,
-                           output_dir / "lower" / str(seed) / "best.pt")
-        return {"phase": phase, "seed": seed,
-                "checkpoint": str(output_dir / "upper" / str(seed) / "complete.json")}
-    if phase == "evaluate":
-        from .f8_evaluate import evaluate_f8
-        return evaluate_f8(output_dir, seed)
-    if phase == "report":
-        from .f8_evaluate import report_f8
-        return {"phase": phase, "summary": report_f8(output_dir)}
-    required = {
-        "pretrain-critic": output_dir / "data" / "data_manifest.json",
-        "train-lower": output_dir / "critic" / "complete.json",
-        "generate-experts": output_dir / "lower" / "complete.json",
-        "pretrain-upper": output_dir / "experts" / "expert_manifest.json",
-        "train-upper": output_dir / "upper" / "pretrain_complete.json",
-        "evaluate": output_dir / "upper" / "complete.json",
-        "report": output_dir / "evaluation_complete.json",
-    }
-    dependency = required[phase]
-    if not dependency.exists():
-        raise ValueError(f"F8 phase {phase} requires completed predecessor receipt: {dependency}")
-    raise ValueError(f"F8 phase {phase} requires a completed predecessor receipt: {dependency}")
-
+def execute_formal_phase(phase,output_dir,seed=None):
+    from . import f8_pipeline as pipeline
+    root=Path(output_dir)
+    if phase=="prepare-data":return pipeline.prepare_phase(root)
+    if phase in ("evaluate","report"):
+        if seed is not None:raise ValueError("Evaluation and reporting require both seeds")
+        from .f8_evaluate import evaluate_f8,report_f8
+        return (evaluate_f8 if phase=="evaluate" else report_f8)(root)
+    dispatch={"pretrain-critic":pipeline.run_critic_phase,"train-lower":pipeline.run_lower_phase,
+              "generate-experts":pipeline.run_expert_phase,"pretrain-upper":pipeline.run_upper_bc_phase,
+              "train-upper":pipeline.run_upper_rl_phase}
+    if phase not in dispatch:raise ValueError("Unknown F8 phase")
+    if seed is not None and seed not in SEEDS:raise ValueError("Unknown F8 seed")
+    return {str(s):dispatch[phase](root,s) for s in (SEEDS if seed is None else (seed,))}
 
 def main(argv=None):
-    parser = argparse.ArgumentParser(description="F8 guarded training-refinement entry")
-    parser.add_argument("--plan", action="store_true", help="print configuration only; no files are created")
-    for phase in PHASES:
-        parser.add_argument("--" + phase, action="store_true")
-    parser.add_argument("--output-dir", default="reports/P4_C04_F8_GAE_DENSE_REWARD",
-                        help="formal result root; only used after explicit authorization")
-    parser.add_argument("--seed", type=int, default=20268411,
-                        help="formal seed; never used by --plan")
-    parser.add_argument("--authorize-formal-run", action="store_true", help=argparse.SUPPRESS)
-    args = parser.parse_args(argv)
-    selected = [phase for phase in PHASES if getattr(args, phase.replace("-", "_"))]
+    parser=argparse.ArgumentParser(description="F8 guarded training-refinement entry")
+    parser.add_argument("--plan",action="store_true")
+    for phase in PHASES:parser.add_argument("--"+phase,action="store_true")
+    parser.add_argument("--output-dir",default="reports/P4_C04_F8_GAE_DENSE_REWARD")
+    parser.add_argument("--seed",type=int,choices=SEEDS,default=None)
+    parser.add_argument("--authorize-formal-run",action="store_true")
+    args=parser.parse_args(argv)
+    selected=[p for p in PHASES if getattr(args,p.replace("-","_"))]
     if args.plan or not selected:
-        print(json.dumps(plan(), ensure_ascii=False, indent=2))
-        return 0
-    if not formal_authorized(sys.argv[1:] if argv is None else argv):
-        parser.error("formal F8 phases are disabled in this code-only delivery; use --plan")
-    output_dir = getattr(args, "output_dir", "reports/P4_C04_F8_GAE_DENSE_REWARD")
+        print(json.dumps(plan(),ensure_ascii=False,indent=2));return 0
+    if not args.authorize_formal_run:
+        parser.error("formal F8 phases are disabled in this code-only delivery; explicit authorization required")
+    # A separate F8 result root is mandatory. Never write into F2-F7 reports.
+    root=Path(args.output_dir).resolve()
+    if not root.name.startswith("P4_C04_F8_"):
+        parser.error("Output directory must be an independent P4_C04_F8_* directory")
+    if args.seed is not None and any(p in ("evaluate","report") for p in selected):
+        parser.error("Evaluation/report requires both seeds; omit --seed")
     for phase in selected:
-        print(json.dumps(execute_formal_phase(phase, output_dir, args.seed), ensure_ascii=False))
+        result=execute_formal_phase(phase,root,args.seed)
+        # Large training receipts are already archived; don't flood stdout.
+        print(json.dumps(dict(phase=phase,completed=True,output=str(root)),ensure_ascii=False))
     return 0
 
-
-if __name__ == "__main__":
-    raise SystemExit(main())
+if __name__=="__main__":raise SystemExit(main())
