@@ -1,0 +1,26 @@
+{
+  "version": "p4-c04-f8-code-only-v1",
+  "formal_execution": false,
+  "seeds": [20268411, 20268413],
+  "lower_quota": {
+    "1": [18, 27, 0],
+    "2": [18, 63, 27],
+    "3": [0, 18, 9]
+  },
+  "lower_total": 180,
+  "lower_learning_rate": 0.0002,
+  "upper_learning_rate": 0.0003,
+  "critic_pretrain_learning_rate": 0.0003,
+  "critic_pretrain_epochs": 10,
+  "critic_pretrain_batch": 128,
+  "lower_physical_budget": 18000,
+  "lower_update_interval": 200,
+  "lower_validation_interval": 1500,
+  "gae": {"gamma": 1.0, "lambda": 0.95, "zero_time_pass_lambda": 1.0},
+  "upper_expert_trajectories_per_parent": 4,
+  "upper_expert_parents": 60,
+  "upper_expert_trajectories": 240,
+  "upper_bc_epochs": 10,
+  "upper_rl_episodes": 600,
+  "authorization": "formal stages require --authorize-formal-run and are disabled in F8 delivery"
+}
