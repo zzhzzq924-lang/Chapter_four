@@ -1,0 +1,32 @@
+{
+  "seeds": [
+    20268411,
+    20268413
+  ],
+  "feature_version": "f4-real-trial-feedback-v2",
+  "lower": {
+    "20268411": {
+      "path": "reports\\P4_C04_F3_RP4_EXTENDED_TRAINING\\training\\20268411\\best.pt",
+      "sha256": "cd613788b159a8d88db1bcf32680451f00e6b8270d7629b98147c71b17f517de",
+      "sha256_after": "cd613788b159a8d88db1bcf32680451f00e6b8270d7629b98147c71b17f517de",
+      "frozen": true
+    },
+    "20268413": {
+      "path": "reports\\P4_C04_F3_RP4_EXTENDED_TRAINING\\training\\20268413\\best.pt",
+      "sha256": "0948e33b59a60219bc3e723eb08b9a0484e5b622ce8f95d77e482d426cdf3f38",
+      "sha256_after": "0948e33b59a60219bc3e723eb08b9a0484e5b622ce8f95d77e482d426cdf3f38",
+      "frozen": true
+    }
+  },
+  "episodes": 240,
+  "updates": 20,
+  "validation_points": [
+    0,
+    60,
+    120,
+    180,
+    240
+  ],
+  "historical_source": "D:\\河海研究生\\大论文\\第四章\\代码\\Chapter_four_scheduler\\reports\\P4_C04_F2_FINAL_SEVEN\\per_instance_seed_results.csv",
+  "rows": 144
+}

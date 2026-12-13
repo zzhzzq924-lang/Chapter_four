@@ -9,7 +9,7 @@ from .f3_release_features import descendant_min_load, release_lookahead
 from .f3_release_policy import FEATURES
 
 class ReleaseStationEnv(QualityStationEnv):
-    feature_version='f3-dag-descendant-release-lookahead-v1'
+    feature_version='f3-dag-descendant-release-lookahead-v2'
     def local_observation(self):
         base=super().local_observation()
         rows=np.zeros((base.shape[0],len(FEATURES)),dtype=np.float32)
@@ -20,10 +20,9 @@ class ReleaseStationEnv(QualityStationEnv):
         for i,q in enumerate(self.candidates[self.agent_id],1):
             stage=self.stages[q.stage_id]
             rows[i,QUALITY_SUCCESSOR_INDEX]=descendant_min_load(stage.id,self.instance,statuses,records,self.event_env.now)/scale
-            if q.mode=='HR':
-                feat,detail=release_lookahead(self,q,scale)
-            else:
-                feat,detail=np.zeros(5,dtype=np.float32),dict(resource_only=[],hr_targets=0,future_event=False,live_start_count=0)
+            # H, R and HR STARTs all receive the virtual post-action resource
+            # projection; only PASS has zero incremental risk.
+            feat,detail=release_lookahead(self,q,scale)
             rows[i,base.shape[1]:]=feat
             self.last_release_detail[q.id]=detail
         feat,detail=release_lookahead(self,None,scale)

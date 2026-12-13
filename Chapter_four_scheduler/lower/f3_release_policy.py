@@ -7,7 +7,7 @@ from upper.policy import AllocationPolicy
 from upper.ppo import PPO
 BASE_FEATURES=QUALITY_LOCAL_FEATURES
 FEATURES=BASE_FEATURES+('hr_max_start_delay','hr_mean_start_delay','hr_delayed_target_fraction','earliest_hr_start_remaining','next_event_remaining')
-FEATURE_VERSION='f3-dag-descendant-release-lookahead-v1'
+FEATURE_VERSION='f3-dag-descendant-release-lookahead-v2'
 F3_PACKED_DIM=len(FEATURES)+E+1+C
 class ReleasePolicy(AllocationPolicy):
     def __init__(self,model_paras):

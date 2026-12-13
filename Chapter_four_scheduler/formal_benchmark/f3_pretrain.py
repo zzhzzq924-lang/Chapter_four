@@ -62,8 +62,8 @@ def expert_samples(inst,teacher):
 def load_old_b0(seed):
     from .f2_data import prepare,resolve
     row=next(x for x in prepare()['b0'] if x['seed']==seed)
-    env=ReleaseStationEnv(next(iter(bank('local_train').values())))
-    old=load_policy(resolve(row),__import__('lower.quality',fromlist=['QualityStationEnv']).QualityStationEnv(next(iter(bank('local_train').values()))))
+    from lower.quality import QualityStationEnv
+    old=load_policy(resolve(row),QualityStationEnv(next(iter(bank('local_train').values()))))
     return old
 
 def lower_pretrain(seed,epochs=8):

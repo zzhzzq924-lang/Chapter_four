@@ -8,7 +8,7 @@ BASE_FEATURES=29
 EXTRA_FEATURES=('trial_C_after','trial_delta_factory','trial_global_after',
                 'trial_delta_global','trial_hr_wait')
 FEATURES=tuple(f'base_{i}' for i in range(BASE_FEATURES))+EXTRA_FEATURES+('factory_present',)
-FEATURE_VERSION='f3-real-trial-feedback-v1'
+FEATURE_VERSION='f4-real-trial-feedback-v2'
 DIM=35
 
 class F3UpperPolicy(AllocationPolicy):
