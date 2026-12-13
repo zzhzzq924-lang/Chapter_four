@@ -1,0 +1,96 @@
+{
+  "seed": 20268411,
+  "epoch": 10,
+  "best_score": 67.41666666666667,
+  "best_point": 10,
+  "validation": [
+    {
+      "epoch": 0,
+      "mean": 70.5
+    },
+    {
+      "epoch": 5,
+      "mean": 70.0
+    },
+    {
+      "epoch": 10,
+      "mean": 67.41666666666667
+    }
+  ],
+  "logs": [
+    {
+      "epoch": 1,
+      "actor_loss": 0.7047673066457113,
+      "critic_loss": 0.007034679525531828,
+      "grad_norm": 0.353765144944191
+    },
+    {
+      "epoch": 2,
+      "actor_loss": 0.6636514564355215,
+      "critic_loss": 0.002039806173545205,
+      "grad_norm": 0.3184762762652503
+    },
+    {
+      "epoch": 3,
+      "actor_loss": 0.6260251369741228,
+      "critic_loss": 0.0013255507090232438,
+      "grad_norm": 0.30985501574145424
+    },
+    {
+      "epoch": 4,
+      "actor_loss": 0.5843434168232812,
+      "critic_loss": 0.0011486717816700952,
+      "grad_norm": 0.2974158897995949
+    },
+    {
+      "epoch": 5,
+      "actor_loss": 0.5604025688436296,
+      "critic_loss": 0.001034999613895909,
+      "grad_norm": 0.2836057585146692
+    },
+    {
+      "epoch": 6,
+      "actor_loss": 0.5227903210454516,
+      "critic_loss": 0.0010842017784145558,
+      "grad_norm": 0.2648906533916791
+    },
+    {
+      "epoch": 7,
+      "actor_loss": 0.4905753831068675,
+      "critic_loss": 0.0009312769139392509,
+      "grad_norm": 0.25052783803807366
+    },
+    {
+      "epoch": 8,
+      "actor_loss": 0.47338135209348464,
+      "critic_loss": 0.0008725216288843916,
+      "grad_norm": 0.24456495543320975
+    },
+    {
+      "epoch": 9,
+      "actor_loss": 0.45377424028184676,
+      "critic_loss": 0.0008245933535767512,
+      "grad_norm": 0.22766754031181335
+    },
+    {
+      "epoch": 10,
+      "actor_loss": 0.4365309029817581,
+      "critic_loss": 0.0008177101941934476,
+      "grad_norm": 0.2174088888698154
+    }
+  ],
+  "lower_sha": "b597415e6877a39e685ef9dd5f0fd53bb569b872c4786d88fa37550d394aaf33",
+  "lower_tensor": "cb0b2594dfef5e86990357210ccf997c65d187f11c8bb6c6bb1f75551c66872e",
+  "expert_sha": "70de0126d2aaa1926957bf735a5f5783f90c1e3e4e78e1bd8c790d077c6d907b",
+  "protocol_sha": "62eacc00ab47cc8fbf64e65dd66844a8611ef6809a2a74a644fe63b3be3a035d",
+  "initialization": {
+    "source": "D:\\河海研究生\\大论文\\第四章\\代码\\Chapter_four_scheduler\\reports\\P4_C04_F4_THREE_COMPARISON\\training\\20268411\\best.pt",
+    "source_sha256": "f1337530d2b695dcac4bf707be94ce56068a07271be7a23c773eb6373248c6c6",
+    "method": "Actor inherited exactly; original Critic structure freshly initialized; fresh Adam",
+    "actor_hash": "2971b4f062271ea995d7b660c8c987c0dc940da0add77b9579ff755c994daf3c"
+  },
+  "best_sha": "c9a5cffb9ddf5691dbb6bb890ebde0bf0eaa42fe46aed79e73f8062a1c5aa10f",
+  "epochs": 10,
+  "examples": 1096,
+  "best_epoch": 10
+}

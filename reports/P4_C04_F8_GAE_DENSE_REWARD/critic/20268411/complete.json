@@ -1,0 +1,78 @@
+{
+  "epochs": 10,
+  "train_rows": 22181,
+  "validation_rows": 2021,
+  "validation": [
+    {
+      "epoch": 0,
+      "mse": 0.11596666191663559
+    },
+    {
+      "epoch": 5,
+      "mse": 0.0029337174954507566
+    },
+    {
+      "epoch": 10,
+      "mse": 0.0028364245348021515
+    }
+  ],
+  "logs": [
+    {
+      "epoch": 1,
+      "mse": 0.006664556408944495
+    },
+    {
+      "epoch": 2,
+      "mse": 0.0030390766035402806
+    },
+    {
+      "epoch": 3,
+      "mse": 0.0026072560021491113
+    },
+    {
+      "epoch": 4,
+      "mse": 0.002369941064693149
+    },
+    {
+      "epoch": 5,
+      "mse": 0.0022622234013814496
+    },
+    {
+      "epoch": 6,
+      "mse": 0.0022004841541593723
+    },
+    {
+      "epoch": 7,
+      "mse": 0.0021186587774002434
+    },
+    {
+      "epoch": 8,
+      "mse": 0.002086630406218075
+    },
+    {
+      "epoch": 9,
+      "mse": 0.0020038909350398545
+    },
+    {
+      "epoch": 10,
+      "mse": 0.001990827749826996
+    }
+  ],
+  "best_mse": 0.0028364245348021515,
+  "best_epoch": 10,
+  "actor_sha_before": "d12495390da0ad68c68596168b5e6322cdc684384b018b1b116b54b9e4e2e02c",
+  "actor_sha_after": "d12495390da0ad68c68596168b5e6322cdc684384b018b1b116b54b9e4e2e02c",
+  "selected_best_loaded": true,
+  "trajectory_sha": "629147e254f7eca2e8a5572faff6136357668d9f3bdaa6f29df6e51d84779609",
+  "seed": 20268411,
+  "protocol_sha": "62eacc00ab47cc8fbf64e65dd66844a8611ef6809a2a74a644fe63b3be3a035d",
+  "initialization": {
+    "source": "D:\\河海研究生\\大论文\\第四章\\代码\\Chapter_four_scheduler\\reports\\P4_C04_F3_RP4_EXTENDED_TRAINING\\training\\20268411\\best.pt",
+    "source_sha256": "cd613788b159a8d88db1bcf32680451f00e6b8270d7629b98147c71b17f517de",
+    "method": "Actor inherited exactly; original Critic structure freshly initialized; fresh Adam",
+    "actor_hash": "d12495390da0ad68c68596168b5e6322cdc684384b018b1b116b54b9e4e2e02c"
+  },
+  "train_trajectories": 360,
+  "validation_trajectories": 60,
+  "best_sha": "7fb26b246c39792e2be62dab6bec0df0a9d13f8f7de0c6bd34377bca5191bc33"
+}

@@ -1,0 +1,78 @@
+{
+  "epochs": 10,
+  "train_rows": 21968,
+  "validation_rows": 2022,
+  "validation": [
+    {
+      "epoch": 0,
+      "mse": 0.07500172015113718
+    },
+    {
+      "epoch": 5,
+      "mse": 0.0037563670344621268
+    },
+    {
+      "epoch": 10,
+      "mse": 0.0034465944149432858
+    }
+  ],
+  "logs": [
+    {
+      "epoch": 1,
+      "mse": 0.0039775929985553
+    },
+    {
+      "epoch": 2,
+      "mse": 0.0028002882579467696
+    },
+    {
+      "epoch": 3,
+      "mse": 0.0025134868438247775
+    },
+    {
+      "epoch": 4,
+      "mse": 0.0023188664013121716
+    },
+    {
+      "epoch": 5,
+      "mse": 0.0022992152345159213
+    },
+    {
+      "epoch": 6,
+      "mse": 0.0020874981982606337
+    },
+    {
+      "epoch": 7,
+      "mse": 0.0020053334314903844
+    },
+    {
+      "epoch": 8,
+      "mse": 0.0019062254058966348
+    },
+    {
+      "epoch": 9,
+      "mse": 0.001814480772946038
+    },
+    {
+      "epoch": 10,
+      "mse": 0.001710524005998192
+    }
+  ],
+  "best_mse": 0.0034465944149432858,
+  "best_epoch": 10,
+  "actor_sha_before": "3f3876f2f47af63a0e3a9ee6a0cda406be3de30f1c28c8003d8c860e5be11d23",
+  "actor_sha_after": "3f3876f2f47af63a0e3a9ee6a0cda406be3de30f1c28c8003d8c860e5be11d23",
+  "selected_best_loaded": true,
+  "trajectory_sha": "d91b17544c7cc965c962f17f1254820bbda24ff6fe4923846831897dfb2bf96a",
+  "seed": 20268413,
+  "protocol_sha": "62eacc00ab47cc8fbf64e65dd66844a8611ef6809a2a74a644fe63b3be3a035d",
+  "initialization": {
+    "source": "D:\\河海研究生\\大论文\\第四章\\代码\\Chapter_four_scheduler\\reports\\P4_C04_F3_RP4_EXTENDED_TRAINING\\training\\20268413\\best.pt",
+    "source_sha256": "0948e33b59a60219bc3e723eb08b9a0484e5b622ce8f95d77e482d426cdf3f38",
+    "method": "Actor inherited exactly; original Critic structure freshly initialized; fresh Adam",
+    "actor_hash": "3f3876f2f47af63a0e3a9ee6a0cda406be3de30f1c28c8003d8c860e5be11d23"
+  },
+  "train_trajectories": 360,
+  "validation_trajectories": 60,
+  "best_sha": "8f1a5d7f43cc3390004193ac8fb0a8003ff3619175f65014c08d8b2bcdffe9b4"
+}
