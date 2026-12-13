@@ -1,0 +1,2542 @@
+{
+  "base": "cfc8c5871a7df5cbb01a33820b8175fed8820e0c",
+  "f5_protocol_sha": "429cfc941574a7e679ea0d9d762fb5e5db326633776fcebbfffc547a20ae1f4a",
+  "tests": [
+    {
+      "path": "instances/f2_holdout_00.json",
+      "sha256": "2aecb0d77a6121c9ad09b1ca61abe25307e7646964b65665a5a18815b1e60c60",
+      "id": "f2_holdout_00",
+      "seed": 20268518,
+      "config": {
+        "orders": 4,
+        "stages_per_order": 5,
+        "topology": "chain",
+        "qualification_probability": 0.7999999999999999,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.26,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ]
+      },
+      "content": "b94699749e62792c23e315e44d198c07d226db468b14d59b8620cfc71962432a",
+      "orders": 4,
+      "stages": 20,
+      "factories": 2,
+      "size": "small"
+    },
+    {
+      "path": "instances/f2_holdout_01.json",
+      "sha256": "b4ebc9d1be5b850f88776b870ff24995b9e22aa7e3d1273ac496931a7e57b79e",
+      "id": "f2_holdout_01",
+      "seed": 20268519,
+      "config": {
+        "orders": 5,
+        "stages_per_order": 6,
+        "topology": "fork_join",
+        "qualification_probability": 0.84,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.3,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          }
+        ]
+      },
+      "content": "db0612aef40b65dd610936a95d4af059334e3d2667a0db4ff7dba7fc216f07b8",
+      "orders": 5,
+      "stages": 30,
+      "factories": 3,
+      "size": "small"
+    },
+    {
+      "path": "instances/f2_holdout_02.json",
+      "sha256": "6f0c294240f45baa941630745823a10ebaf8ca27a6c42f7cb464547c5ca883f8",
+      "id": "f2_holdout_02",
+      "seed": 20268520,
+      "config": {
+        "orders": 6,
+        "stages_per_order": 3,
+        "topology": "random",
+        "qualification_probability": 0.72,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.18,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ]
+      },
+      "content": "487f2c3db1c136925c37d720b0dafc287dc5712461eb71325f0c3c99d2d00fb3",
+      "orders": 6,
+      "stages": 18,
+      "factories": 2,
+      "size": "medium"
+    },
+    {
+      "path": "instances/f2_holdout_03.json",
+      "sha256": "a2f68f0906c48a4e202ea898d774ecd0c383f0c73d5900d4c862efa48c9d9a52",
+      "id": "f2_holdout_03",
+      "seed": 20268521,
+      "config": {
+        "orders": 7,
+        "stages_per_order": 4,
+        "topology": "chain",
+        "qualification_probability": 0.76,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.22,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          }
+        ]
+      },
+      "content": "98fb7e6e35c0041dde39e78de0d4ef3857fda8b5f4ad416e61e9798d8981dce3",
+      "orders": 7,
+      "stages": 28,
+      "factories": 3,
+      "size": "large"
+    },
+    {
+      "path": "instances/f2_holdout_04.json",
+      "sha256": "27a6b13b424bba514e8574a742fb192f2b193ba57ef2e09fce9f3bd2ea020173",
+      "id": "f2_holdout_04",
+      "seed": 20268522,
+      "config": {
+        "orders": 8,
+        "stages_per_order": 5,
+        "topology": "fork_join",
+        "qualification_probability": 0.7999999999999999,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.26,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ]
+      },
+      "content": "83fef462f658bd3dc91f72188b39bc116297e4cdb6df506516af153361053fe1",
+      "orders": 8,
+      "stages": 40,
+      "factories": 2,
+      "size": "large"
+    },
+    {
+      "path": "instances/f2_holdout_05.json",
+      "sha256": "79c7ed415a0f579f0120a0db5c188e82f7024984cb2f8ad18f32e876dfe4fd46",
+      "id": "f2_holdout_05",
+      "seed": 20268523,
+      "config": {
+        "orders": 4,
+        "stages_per_order": 6,
+        "topology": "random",
+        "qualification_probability": 0.84,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.3,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          }
+        ]
+      },
+      "content": "d6e4006b184cf212a6b0e5904df501d5915ea82b80b0bb839db095a6a6d96d5e",
+      "orders": 4,
+      "stages": 24,
+      "factories": 3,
+      "size": "small"
+    },
+    {
+      "path": "instances/f2_holdout_06.json",
+      "sha256": "0f0ab4ada67180444e5412eb3710049ce8e04a24386c53efb23f39649ea01881",
+      "id": "f2_holdout_06",
+      "seed": 20268524,
+      "config": {
+        "orders": 5,
+        "stages_per_order": 3,
+        "topology": "chain",
+        "qualification_probability": 0.72,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.18,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ]
+      },
+      "content": "2288e538c2123e46f51a59200e3a34f008ca811122e3336b9afdba50d4c25798",
+      "orders": 5,
+      "stages": 15,
+      "factories": 2,
+      "size": "small"
+    },
+    {
+      "path": "instances/f2_holdout_07.json",
+      "sha256": "95511ae158d649f328f0589cd9ae500ecec1ff21fe8959a821b9301dd8030b9c",
+      "id": "f2_holdout_07",
+      "seed": 20268525,
+      "config": {
+        "orders": 6,
+        "stages_per_order": 4,
+        "topology": "fork_join",
+        "qualification_probability": 0.76,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.22,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          }
+        ]
+      },
+      "content": "b7118400380be6e5892d6399af3a1c99c9737210a3615d4af485e6c7d308e4f7",
+      "orders": 6,
+      "stages": 24,
+      "factories": 3,
+      "size": "medium"
+    },
+    {
+      "path": "instances/f2_holdout_08.json",
+      "sha256": "06709c33482672d52a8ea7b7a509a6a07fa97186284a2d696d4fb9a42aa51d3d",
+      "id": "f2_holdout_08",
+      "seed": 20268526,
+      "config": {
+        "orders": 7,
+        "stages_per_order": 5,
+        "topology": "random",
+        "qualification_probability": 0.7999999999999999,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.26,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ]
+      },
+      "content": "51f3acfc270b3de8762847311540d689b86b476b0a09696ebf3365aecdf9613f",
+      "orders": 7,
+      "stages": 35,
+      "factories": 2,
+      "size": "large"
+    },
+    {
+      "path": "instances/f2_holdout_09.json",
+      "sha256": "ef006464d3317504a11226d8f99728f20462be6e7f1b959de5b3c342b74da803",
+      "id": "f2_holdout_09",
+      "seed": 20268527,
+      "config": {
+        "orders": 8,
+        "stages_per_order": 6,
+        "topology": "chain",
+        "qualification_probability": 0.84,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.3,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          }
+        ]
+      },
+      "content": "343d849dc44419630b48bdc825da2b99f3bfc967dc35c500631b1d37b1fb0998",
+      "orders": 8,
+      "stages": 48,
+      "factories": 3,
+      "size": "large"
+    },
+    {
+      "path": "instances/f2_holdout_10.json",
+      "sha256": "11196e2eb58d5b0fc47143b88d145f3720119ca8fcb75f2b4268b62ede183150",
+      "id": "f2_holdout_10",
+      "seed": 20268528,
+      "config": {
+        "orders": 4,
+        "stages_per_order": 3,
+        "topology": "fork_join",
+        "qualification_probability": 0.72,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.18,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ]
+      },
+      "content": "ea45ea8b360c612f427594d4cdbd6b26cfd55bae42c11708ba915f2835f4d8f7",
+      "orders": 4,
+      "stages": 12,
+      "factories": 2,
+      "size": "small"
+    },
+    {
+      "path": "instances/f2_holdout_11.json",
+      "sha256": "ff17c81abaebdb847429c6b215a44769285b6f768e9c43f42e2fa29b2b740017",
+      "id": "f2_holdout_11",
+      "seed": 20268529,
+      "config": {
+        "orders": 5,
+        "stages_per_order": 4,
+        "topology": "random",
+        "qualification_probability": 0.76,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.22,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          }
+        ]
+      },
+      "content": "126a3d9ccb0dbf8ed815a5315a6264f69b3d726ef72290970edfb580bc1ee299",
+      "orders": 5,
+      "stages": 20,
+      "factories": 3,
+      "size": "small"
+    },
+    {
+      "path": "instances/f2_holdout_12.json",
+      "sha256": "5396ca2fe310e64e06934d3be4f7ed3bcc159e1435498c1d0e25af42bc9f474b",
+      "id": "f2_holdout_12",
+      "seed": 20268530,
+      "config": {
+        "orders": 6,
+        "stages_per_order": 5,
+        "topology": "chain",
+        "qualification_probability": 0.7999999999999999,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.26,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ]
+      },
+      "content": "fc1bf2d72fc30187ad0ffbdfdbc3334283f438a574f4ba1a380b12c2484399fa",
+      "orders": 6,
+      "stages": 30,
+      "factories": 2,
+      "size": "medium"
+    },
+    {
+      "path": "instances/f2_holdout_13.json",
+      "sha256": "479d8aa728c7ae71305b6f1168df1207db0c9b3b7050eaedf383653412f67584",
+      "id": "f2_holdout_13",
+      "seed": 20268531,
+      "config": {
+        "orders": 7,
+        "stages_per_order": 6,
+        "topology": "fork_join",
+        "qualification_probability": 0.84,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.3,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          }
+        ]
+      },
+      "content": "3525d9c823ff4f8ceaa53bf15c868761d048ae5d9f64882de149357f8400cd66",
+      "orders": 7,
+      "stages": 42,
+      "factories": 3,
+      "size": "large"
+    },
+    {
+      "path": "instances/f2_holdout_14.json",
+      "sha256": "aa4cb06a4a1f6828a1b37f4e0701518db366f34e1be85164c366f2e80d5c3560",
+      "id": "f2_holdout_14",
+      "seed": 20268532,
+      "config": {
+        "orders": 8,
+        "stages_per_order": 3,
+        "topology": "random",
+        "qualification_probability": 0.72,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.18,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ]
+      },
+      "content": "12a4ce4b92f67b2065eeb1d0ecf37f2fd73033416998ee113a3a9026ea14b8e0",
+      "orders": 8,
+      "stages": 24,
+      "factories": 2,
+      "size": "large"
+    },
+    {
+      "path": "instances/f2_holdout_15.json",
+      "sha256": "d5757dea6aa1000d75db08b0153da64ca9dec2edf2764550c671d443398d2993",
+      "id": "f2_holdout_15",
+      "seed": 20268533,
+      "config": {
+        "orders": 4,
+        "stages_per_order": 4,
+        "topology": "chain",
+        "qualification_probability": 0.76,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.22,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          }
+        ]
+      },
+      "content": "1ec16a979fa01b66ceca9827cbbb20d0cca3d2a0c543fb591470fcc88b3022cd",
+      "orders": 4,
+      "stages": 16,
+      "factories": 3,
+      "size": "small"
+    },
+    {
+      "path": "instances/f2_holdout_16.json",
+      "sha256": "8471344316a1685029e9a573e2a392a7a5b6b772e457bb1b46cbf418289afcc1",
+      "id": "f2_holdout_16",
+      "seed": 20268534,
+      "config": {
+        "orders": 5,
+        "stages_per_order": 5,
+        "topology": "fork_join",
+        "qualification_probability": 0.7999999999999999,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.26,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ]
+      },
+      "content": "e05db2cd4fe1474d49e28a4b1f02a3f15d12de41a82ed338d15cb14f81ef8601",
+      "orders": 5,
+      "stages": 25,
+      "factories": 2,
+      "size": "small"
+    },
+    {
+      "path": "instances/f2_holdout_17.json",
+      "sha256": "13d1eb7c5d9a88168de79bd652b7ec3a2bbc56b9eda391d1d95883fb63e25f77",
+      "id": "f2_holdout_17",
+      "seed": 20268535,
+      "config": {
+        "orders": 6,
+        "stages_per_order": 6,
+        "topology": "random",
+        "qualification_probability": 0.84,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.3,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          }
+        ]
+      },
+      "content": "f91a1b3d1026d1bde36b053cce31e129bb7e9832749b973692e19138ad4589f2",
+      "orders": 6,
+      "stages": 36,
+      "factories": 3,
+      "size": "medium"
+    }
+  ],
+  "historical": [
+    {
+      "algorithm": "GA",
+      "seed": 20268411,
+      "instance": "f2_holdout_00",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/GA/20268411/f2_holdout_00.json.gz",
+      "sha256": "927d20ee70b4ba977f55950707f90b81282874f9c88c9155d0fa6c7c9a639b16"
+    },
+    {
+      "algorithm": "GA",
+      "seed": 20268411,
+      "instance": "f2_holdout_01",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/GA/20268411/f2_holdout_01.json.gz",
+      "sha256": "6ab3dc50f8378e15d71480e68a810bf6db28c1f7686c9e8622f390edeed69620"
+    },
+    {
+      "algorithm": "GA",
+      "seed": 20268411,
+      "instance": "f2_holdout_02",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/GA/20268411/f2_holdout_02.json.gz",
+      "sha256": "2521058310bec76a6cc7f78203bad0bf0e6a408e32b141fbd9ea953a467f5e79"
+    },
+    {
+      "algorithm": "GA",
+      "seed": 20268411,
+      "instance": "f2_holdout_03",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/GA/20268411/f2_holdout_03.json.gz",
+      "sha256": "c8709da01595602098c4ae9289e1d56f37ad4bbc54ccb628d7c311a2fbbcae3f"
+    },
+    {
+      "algorithm": "GA",
+      "seed": 20268411,
+      "instance": "f2_holdout_04",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/GA/20268411/f2_holdout_04.json.gz",
+      "sha256": "e1c59414fb9a35e0fcd0c712f2fc5f0323e1367a55b00102a7d9b4ea48ef2e25"
+    },
+    {
+      "algorithm": "GA",
+      "seed": 20268411,
+      "instance": "f2_holdout_05",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/GA/20268411/f2_holdout_05.json.gz",
+      "sha256": "b95e714597e4f38476d540068d5805137f56cca030df98abdfda24b4043713d1"
+    },
+    {
+      "algorithm": "GA",
+      "seed": 20268411,
+      "instance": "f2_holdout_06",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/GA/20268411/f2_holdout_06.json.gz",
+      "sha256": "33fbdc793bbd449a71b6e24d2c7be977a8a9bbba99d8f4b6e5a3a8ba88582c1a"
+    },
+    {
+      "algorithm": "GA",
+      "seed": 20268411,
+      "instance": "f2_holdout_07",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/GA/20268411/f2_holdout_07.json.gz",
+      "sha256": "ad12cf88f8c4cc0890102474411e2b55d8538e39683849cd2d8ad405e410dccf"
+    },
+    {
+      "algorithm": "GA",
+      "seed": 20268411,
+      "instance": "f2_holdout_08",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/GA/20268411/f2_holdout_08.json.gz",
+      "sha256": "2f26190148e079338be9cf2b6c95d11e1e1fa94eaad2113bb7fa2084b652027f"
+    },
+    {
+      "algorithm": "GA",
+      "seed": 20268411,
+      "instance": "f2_holdout_09",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/GA/20268411/f2_holdout_09.json.gz",
+      "sha256": "a18a0d24aa906b4b3850274cd38c57fb45b02b0ad074455256cb7fc71b7bc9d9"
+    },
+    {
+      "algorithm": "GA",
+      "seed": 20268411,
+      "instance": "f2_holdout_10",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/GA/20268411/f2_holdout_10.json.gz",
+      "sha256": "c1a00f532aad50e9f96f54d52ea234d48e9d5fe510f060d967b31e76a8513c14"
+    },
+    {
+      "algorithm": "GA",
+      "seed": 20268411,
+      "instance": "f2_holdout_11",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/GA/20268411/f2_holdout_11.json.gz",
+      "sha256": "06a4cc7566ce8f6b192794cba512dd0a89f426bc86242ab50cf0c5cda3f2b2ff"
+    },
+    {
+      "algorithm": "GA",
+      "seed": 20268411,
+      "instance": "f2_holdout_12",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/GA/20268411/f2_holdout_12.json.gz",
+      "sha256": "f0b8adc3e05e83df1a15d3b03eb8de26ecb26a1db12f078556b55e0b00345c7d"
+    },
+    {
+      "algorithm": "GA",
+      "seed": 20268411,
+      "instance": "f2_holdout_13",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/GA/20268411/f2_holdout_13.json.gz",
+      "sha256": "1fbc28396006a5fddef08c876e9b90f0f79ebe33acf9a64499336a43ae5e03ee"
+    },
+    {
+      "algorithm": "GA",
+      "seed": 20268411,
+      "instance": "f2_holdout_14",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/GA/20268411/f2_holdout_14.json.gz",
+      "sha256": "b6b913f2c5c28dd3fb500596378c2d40047e50970af6f12411d90402c56b64c4"
+    },
+    {
+      "algorithm": "GA",
+      "seed": 20268411,
+      "instance": "f2_holdout_15",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/GA/20268411/f2_holdout_15.json.gz",
+      "sha256": "632b66c428002cf7feb55e4f7512e022e99b59b8b7ffc79d95a85edbe714e0b3"
+    },
+    {
+      "algorithm": "GA",
+      "seed": 20268411,
+      "instance": "f2_holdout_16",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/GA/20268411/f2_holdout_16.json.gz",
+      "sha256": "47516dda8e806adc3c887fa2310bd58cdf6d70f47b40955a9be7b69822c22578"
+    },
+    {
+      "algorithm": "GA",
+      "seed": 20268411,
+      "instance": "f2_holdout_17",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/GA/20268411/f2_holdout_17.json.gz",
+      "sha256": "3137e18bb5e9427b841b0138f9e5dcadf1eda7bea04192756bdbce9a3a256b8c"
+    },
+    {
+      "algorithm": "GA",
+      "seed": 20268413,
+      "instance": "f2_holdout_00",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/GA/20268413/f2_holdout_00.json.gz",
+      "sha256": "29d0a9c878904ed64f2c36893566f33ebe19cfb12f5290d88871f656f81994e3"
+    },
+    {
+      "algorithm": "GA",
+      "seed": 20268413,
+      "instance": "f2_holdout_01",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/GA/20268413/f2_holdout_01.json.gz",
+      "sha256": "4b42245b00e83cb09151ab16545e046e8dcfd50848d0061bf0220075982b97ad"
+    },
+    {
+      "algorithm": "GA",
+      "seed": 20268413,
+      "instance": "f2_holdout_02",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/GA/20268413/f2_holdout_02.json.gz",
+      "sha256": "5751d7b0c39ce249ec00aa169d9b2212f8d40b9cd18cceef57df97c01af968e9"
+    },
+    {
+      "algorithm": "GA",
+      "seed": 20268413,
+      "instance": "f2_holdout_03",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/GA/20268413/f2_holdout_03.json.gz",
+      "sha256": "176558763906efbc0bbe0917295a74e7a98dd58310f031efbcb331ea94386375"
+    },
+    {
+      "algorithm": "GA",
+      "seed": 20268413,
+      "instance": "f2_holdout_04",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/GA/20268413/f2_holdout_04.json.gz",
+      "sha256": "b113ba729995e27e196cb7fb233888762c9033186a71d21403af849b0387916c"
+    },
+    {
+      "algorithm": "GA",
+      "seed": 20268413,
+      "instance": "f2_holdout_05",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/GA/20268413/f2_holdout_05.json.gz",
+      "sha256": "626e1aa48102c2fd7e993078f593e37c34a6c1fcde48465df6548ece9fe816ea"
+    },
+    {
+      "algorithm": "GA",
+      "seed": 20268413,
+      "instance": "f2_holdout_06",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/GA/20268413/f2_holdout_06.json.gz",
+      "sha256": "adfd6f718e87d27ec3ce25f3245c06cf5c77a2ba07c743e8e06adbf7a1ec6328"
+    },
+    {
+      "algorithm": "GA",
+      "seed": 20268413,
+      "instance": "f2_holdout_07",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/GA/20268413/f2_holdout_07.json.gz",
+      "sha256": "8d88f6202efb7492e61ed7eb2d80671bbf3328013cb1a168a7893c640288b10c"
+    },
+    {
+      "algorithm": "GA",
+      "seed": 20268413,
+      "instance": "f2_holdout_08",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/GA/20268413/f2_holdout_08.json.gz",
+      "sha256": "41e1c265202fc01684c48102a4f8f740a28746f4204d2fbc5559a5faff54f0b6"
+    },
+    {
+      "algorithm": "GA",
+      "seed": 20268413,
+      "instance": "f2_holdout_09",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/GA/20268413/f2_holdout_09.json.gz",
+      "sha256": "3c06ecadfcd2e54d180a39d2efd037e47747b5ed55bc303547e09084e99442eb"
+    },
+    {
+      "algorithm": "GA",
+      "seed": 20268413,
+      "instance": "f2_holdout_10",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/GA/20268413/f2_holdout_10.json.gz",
+      "sha256": "aa6935066088c5e56e5dcb52488edd0d4bcf863d19caa800cf824ca0130ef7fa"
+    },
+    {
+      "algorithm": "GA",
+      "seed": 20268413,
+      "instance": "f2_holdout_11",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/GA/20268413/f2_holdout_11.json.gz",
+      "sha256": "a6e6040829093f0c27b5aec88efb419a6ce36cffb2748eb2fd6d7d9e37ef5f28"
+    },
+    {
+      "algorithm": "GA",
+      "seed": 20268413,
+      "instance": "f2_holdout_12",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/GA/20268413/f2_holdout_12.json.gz",
+      "sha256": "b95ba4ff771cd6c0f576bda85ce2985245a60ad9f5afed1bcb1d3b4294641d56"
+    },
+    {
+      "algorithm": "GA",
+      "seed": 20268413,
+      "instance": "f2_holdout_13",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/GA/20268413/f2_holdout_13.json.gz",
+      "sha256": "c1cf10d9f7f9ba4f3301cbbf66ef60806050187ad7ba78e36cbd8e592c6cae5a"
+    },
+    {
+      "algorithm": "GA",
+      "seed": 20268413,
+      "instance": "f2_holdout_14",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/GA/20268413/f2_holdout_14.json.gz",
+      "sha256": "74abc69039f1e89e818cb3064cd97f75a5672210ba6247aab89011789df6951c"
+    },
+    {
+      "algorithm": "GA",
+      "seed": 20268413,
+      "instance": "f2_holdout_15",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/GA/20268413/f2_holdout_15.json.gz",
+      "sha256": "2e1d3d4346a7ba69bd949931771fbf2e96aadff160b47b7a9a9ecc52d22f8aff"
+    },
+    {
+      "algorithm": "GA",
+      "seed": 20268413,
+      "instance": "f2_holdout_16",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/GA/20268413/f2_holdout_16.json.gz",
+      "sha256": "6678c5f506e4ac890b96a5536c773473ae5e705097aff93f14c493c5c448410b"
+    },
+    {
+      "algorithm": "GA",
+      "seed": 20268413,
+      "instance": "f2_holdout_17",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/GA/20268413/f2_holdout_17.json.gz",
+      "sha256": "2008b36083fbcc5d003a4825a5b4c1c848f9d6266d387056a1ff41b088ed1989"
+    },
+    {
+      "algorithm": "DE",
+      "seed": 20268411,
+      "instance": "f2_holdout_00",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DE/20268411/f2_holdout_00.json.gz",
+      "sha256": "83b80f374704f9eaf173a0ac05213b04e738b8b2746144947c16a1eaefe879f1"
+    },
+    {
+      "algorithm": "DE",
+      "seed": 20268411,
+      "instance": "f2_holdout_01",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DE/20268411/f2_holdout_01.json.gz",
+      "sha256": "4c0c05e8db52a696be7ff8db518dac3fbb3668984ef3dda2dbdf449d73dfc3b0"
+    },
+    {
+      "algorithm": "DE",
+      "seed": 20268411,
+      "instance": "f2_holdout_02",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DE/20268411/f2_holdout_02.json.gz",
+      "sha256": "a1821cf9ac9221f029c3553db63423dc8da3ed93e853478268648110fc6906e6"
+    },
+    {
+      "algorithm": "DE",
+      "seed": 20268411,
+      "instance": "f2_holdout_03",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DE/20268411/f2_holdout_03.json.gz",
+      "sha256": "a09ee16906550b432383a1fca14c813c3e3e18684d51ea1900d5eaa13713108a"
+    },
+    {
+      "algorithm": "DE",
+      "seed": 20268411,
+      "instance": "f2_holdout_04",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DE/20268411/f2_holdout_04.json.gz",
+      "sha256": "11e75032566f67695613144525783fee2f66ef86a2ffcbc91e176cb403ec80de"
+    },
+    {
+      "algorithm": "DE",
+      "seed": 20268411,
+      "instance": "f2_holdout_05",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DE/20268411/f2_holdout_05.json.gz",
+      "sha256": "e3b0ed4c4d23294a9caf9d53089861946c27a3e4f7cf495ee2cc716924f43008"
+    },
+    {
+      "algorithm": "DE",
+      "seed": 20268411,
+      "instance": "f2_holdout_06",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DE/20268411/f2_holdout_06.json.gz",
+      "sha256": "9063ffd9a7e40427afe13b9b735e6b1dd97898551169cc10e9acb50079d4b84e"
+    },
+    {
+      "algorithm": "DE",
+      "seed": 20268411,
+      "instance": "f2_holdout_07",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DE/20268411/f2_holdout_07.json.gz",
+      "sha256": "d6022e8d82ee29fefe81d5cff31aa4b5614c420e4521f9329c18ef4de2619c85"
+    },
+    {
+      "algorithm": "DE",
+      "seed": 20268411,
+      "instance": "f2_holdout_08",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DE/20268411/f2_holdout_08.json.gz",
+      "sha256": "87ee8c8202874d18291f84b2f9c3c503d051a76a97ba770442605b56db1f6c7e"
+    },
+    {
+      "algorithm": "DE",
+      "seed": 20268411,
+      "instance": "f2_holdout_09",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DE/20268411/f2_holdout_09.json.gz",
+      "sha256": "ff6432c689c4cc0a460a78df29a1bf68bb79b961764ad9b4113e123ce6a50164"
+    },
+    {
+      "algorithm": "DE",
+      "seed": 20268411,
+      "instance": "f2_holdout_10",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DE/20268411/f2_holdout_10.json.gz",
+      "sha256": "dca0679a091165b4fe04ee74c2b073d7094b4b3d18c906e50d87d191f3b996b4"
+    },
+    {
+      "algorithm": "DE",
+      "seed": 20268411,
+      "instance": "f2_holdout_11",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DE/20268411/f2_holdout_11.json.gz",
+      "sha256": "20294c7a8221bacea7a2c854d6ebe76b59c672d85570a5522e4d0380bacd4b3c"
+    },
+    {
+      "algorithm": "DE",
+      "seed": 20268411,
+      "instance": "f2_holdout_12",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DE/20268411/f2_holdout_12.json.gz",
+      "sha256": "f3e716f6ff20d230e7bcafb30d8d938dc54644c72f905690673f85e8a6eb28e2"
+    },
+    {
+      "algorithm": "DE",
+      "seed": 20268411,
+      "instance": "f2_holdout_13",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DE/20268411/f2_holdout_13.json.gz",
+      "sha256": "5906b9937776399c6a6e0d467c1b4c3dd4b915c90676da764f94e4a57711dea5"
+    },
+    {
+      "algorithm": "DE",
+      "seed": 20268411,
+      "instance": "f2_holdout_14",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DE/20268411/f2_holdout_14.json.gz",
+      "sha256": "b1fbfe2efc14e58327f86d056a2f06a4e15e344f8f9e8b28949c5c02711f74e1"
+    },
+    {
+      "algorithm": "DE",
+      "seed": 20268411,
+      "instance": "f2_holdout_15",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DE/20268411/f2_holdout_15.json.gz",
+      "sha256": "05f6d55b1404a8dba8d7cb26052c7f8215fdbd73f78f42b481c1aab043b8212a"
+    },
+    {
+      "algorithm": "DE",
+      "seed": 20268411,
+      "instance": "f2_holdout_16",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DE/20268411/f2_holdout_16.json.gz",
+      "sha256": "ccda5f8d5c0ce961f810f8088da3407fdcaa22313358e4c6c287d80cd94529b3"
+    },
+    {
+      "algorithm": "DE",
+      "seed": 20268411,
+      "instance": "f2_holdout_17",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DE/20268411/f2_holdout_17.json.gz",
+      "sha256": "2b3778620af84ed73fc7cb5b763c1b60adafcae5a47f4e81032cc53c8ddd2af9"
+    },
+    {
+      "algorithm": "DE",
+      "seed": 20268413,
+      "instance": "f2_holdout_00",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DE/20268413/f2_holdout_00.json.gz",
+      "sha256": "036d1f39490dc1677d43cd0d36d67ec078425860b30371114b4d9dcb9ab6eb0b"
+    },
+    {
+      "algorithm": "DE",
+      "seed": 20268413,
+      "instance": "f2_holdout_01",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DE/20268413/f2_holdout_01.json.gz",
+      "sha256": "b29530f772b05ce7be337d459b70a8d47f56304cce8e29c4fe8515893388982d"
+    },
+    {
+      "algorithm": "DE",
+      "seed": 20268413,
+      "instance": "f2_holdout_02",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DE/20268413/f2_holdout_02.json.gz",
+      "sha256": "7bd9ca64b87e903fc2604329d72a875ad1b9d3ba15fa6010241c7936dbb3dda8"
+    },
+    {
+      "algorithm": "DE",
+      "seed": 20268413,
+      "instance": "f2_holdout_03",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DE/20268413/f2_holdout_03.json.gz",
+      "sha256": "82013581a661fbe892169f41a790a6db2d8306eb705a7037a357b42e550077aa"
+    },
+    {
+      "algorithm": "DE",
+      "seed": 20268413,
+      "instance": "f2_holdout_04",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DE/20268413/f2_holdout_04.json.gz",
+      "sha256": "5e1cb7e9f16f226d3c466269cf86d3bdf0baa1530d6386c15a0043ef5a3fa84c"
+    },
+    {
+      "algorithm": "DE",
+      "seed": 20268413,
+      "instance": "f2_holdout_05",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DE/20268413/f2_holdout_05.json.gz",
+      "sha256": "54520d14c8f5b11e71b07c967d9a7cb7648ca289ef9fe48cf1cbdb309ff1b7ab"
+    },
+    {
+      "algorithm": "DE",
+      "seed": 20268413,
+      "instance": "f2_holdout_06",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DE/20268413/f2_holdout_06.json.gz",
+      "sha256": "240ccc8ca02914ce05b76cb938da3620cd3753b7d6dc14451decc1147258831d"
+    },
+    {
+      "algorithm": "DE",
+      "seed": 20268413,
+      "instance": "f2_holdout_07",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DE/20268413/f2_holdout_07.json.gz",
+      "sha256": "8bafabb6d65834101a690e9ca6c207041fbf12207d7ffa31dce5d3fdfaf18cfb"
+    },
+    {
+      "algorithm": "DE",
+      "seed": 20268413,
+      "instance": "f2_holdout_08",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DE/20268413/f2_holdout_08.json.gz",
+      "sha256": "f36c79aa6ea087a9e3f929362b316fdc051bb786bc2740bb2beab79b3496a49b"
+    },
+    {
+      "algorithm": "DE",
+      "seed": 20268413,
+      "instance": "f2_holdout_09",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DE/20268413/f2_holdout_09.json.gz",
+      "sha256": "a97e5ff618850d03a2be59668e8a380b48fd2dd3299d954d3f2680044a0b5cee"
+    },
+    {
+      "algorithm": "DE",
+      "seed": 20268413,
+      "instance": "f2_holdout_10",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DE/20268413/f2_holdout_10.json.gz",
+      "sha256": "1fa629f4d1fb8d53bdb64c535cd25f033376f15c1df3e4c775dac5ece63d13c4"
+    },
+    {
+      "algorithm": "DE",
+      "seed": 20268413,
+      "instance": "f2_holdout_11",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DE/20268413/f2_holdout_11.json.gz",
+      "sha256": "f5e971048a7f64277daffab4b6afe713c282513ed470dd28c85385554e55c326"
+    },
+    {
+      "algorithm": "DE",
+      "seed": 20268413,
+      "instance": "f2_holdout_12",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DE/20268413/f2_holdout_12.json.gz",
+      "sha256": "3f399d09ee40cec1cd004ce988e2edfe80d3379e2217a1859e43553d38328fef"
+    },
+    {
+      "algorithm": "DE",
+      "seed": 20268413,
+      "instance": "f2_holdout_13",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DE/20268413/f2_holdout_13.json.gz",
+      "sha256": "1fd73c08bdb9327d5e2199873fcfe80c2b1db336f05615e6c414235eadfcff5e"
+    },
+    {
+      "algorithm": "DE",
+      "seed": 20268413,
+      "instance": "f2_holdout_14",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DE/20268413/f2_holdout_14.json.gz",
+      "sha256": "3ad2f9741fd07c5ee7e229eaaf4602bf391b121d16c9d60ccb4f0395df24bc0a"
+    },
+    {
+      "algorithm": "DE",
+      "seed": 20268413,
+      "instance": "f2_holdout_15",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DE/20268413/f2_holdout_15.json.gz",
+      "sha256": "a1f2d599432143f009cb3d9d41a3d6be3aa858b148692a7c7e9275a05d359933"
+    },
+    {
+      "algorithm": "DE",
+      "seed": 20268413,
+      "instance": "f2_holdout_16",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DE/20268413/f2_holdout_16.json.gz",
+      "sha256": "4b75cb1dfeb2237053f88c501bf6d85889e209a049dee8fe6fda1a68e915fb0d"
+    },
+    {
+      "algorithm": "DE",
+      "seed": 20268413,
+      "instance": "f2_holdout_17",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DE/20268413/f2_holdout_17.json.gz",
+      "sha256": "3ceeb5c46ef974bab517ca2dad39a27625da9317127d5241b989a63bcb66147a"
+    },
+    {
+      "algorithm": "DQN",
+      "seed": 20268411,
+      "instance": "f2_holdout_00",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DQN/20268411/f2_holdout_00.json.gz",
+      "sha256": "b568ab0ae369259a324f623891f6d75ba467429d30a3cd3e3540ca5ccab641e0"
+    },
+    {
+      "algorithm": "DQN",
+      "seed": 20268411,
+      "instance": "f2_holdout_01",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DQN/20268411/f2_holdout_01.json.gz",
+      "sha256": "ad7f3067da17651ff848fa867946e34c07020078014a5ed576bd5b2dcf77ab48"
+    },
+    {
+      "algorithm": "DQN",
+      "seed": 20268411,
+      "instance": "f2_holdout_02",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DQN/20268411/f2_holdout_02.json.gz",
+      "sha256": "9e7afbcea552ba3679153dc108c5b1b5bc01641a5669ad7818caba9b15c1ab5e"
+    },
+    {
+      "algorithm": "DQN",
+      "seed": 20268411,
+      "instance": "f2_holdout_03",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DQN/20268411/f2_holdout_03.json.gz",
+      "sha256": "50d92271a03c810fa0f1e6d2f833260d2e267a9fdbff72478aebb712510e967b"
+    },
+    {
+      "algorithm": "DQN",
+      "seed": 20268411,
+      "instance": "f2_holdout_04",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DQN/20268411/f2_holdout_04.json.gz",
+      "sha256": "d38d667bb181b213df48b36acc408bea963769c757ecc11968e1061095650071"
+    },
+    {
+      "algorithm": "DQN",
+      "seed": 20268411,
+      "instance": "f2_holdout_05",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DQN/20268411/f2_holdout_05.json.gz",
+      "sha256": "9d66936ab686abf60aa52db993c9bd4a38379ed875e9e53ddfaf231c447a2526"
+    },
+    {
+      "algorithm": "DQN",
+      "seed": 20268411,
+      "instance": "f2_holdout_06",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DQN/20268411/f2_holdout_06.json.gz",
+      "sha256": "09fdfa1e4c58fe8805ae7d0b4af3d26128762a3210a414633a9ac675f1fdcf60"
+    },
+    {
+      "algorithm": "DQN",
+      "seed": 20268411,
+      "instance": "f2_holdout_07",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DQN/20268411/f2_holdout_07.json.gz",
+      "sha256": "2d5451a5e6fc4832ad03326ae166034ad54482a267a63eec5d992388f2c86cfb"
+    },
+    {
+      "algorithm": "DQN",
+      "seed": 20268411,
+      "instance": "f2_holdout_08",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DQN/20268411/f2_holdout_08.json.gz",
+      "sha256": "7d3fdf8813b83c8d4b7a828377fd0aaf2ca1ba515b25e5081bede11e968d1238"
+    },
+    {
+      "algorithm": "DQN",
+      "seed": 20268411,
+      "instance": "f2_holdout_09",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DQN/20268411/f2_holdout_09.json.gz",
+      "sha256": "da7fad5345e42efd9d4fa5b5ca2d167b90b4afc3231e794fbfd54e4523513275"
+    },
+    {
+      "algorithm": "DQN",
+      "seed": 20268411,
+      "instance": "f2_holdout_10",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DQN/20268411/f2_holdout_10.json.gz",
+      "sha256": "be621ae8c378e0fb29891240a90d50ff340399aa25734524688da617b56f722b"
+    },
+    {
+      "algorithm": "DQN",
+      "seed": 20268411,
+      "instance": "f2_holdout_11",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DQN/20268411/f2_holdout_11.json.gz",
+      "sha256": "69345a44f444748eb0bca9e2f161a94b0e8562469f30a03316aba7a0b5de4b41"
+    },
+    {
+      "algorithm": "DQN",
+      "seed": 20268411,
+      "instance": "f2_holdout_12",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DQN/20268411/f2_holdout_12.json.gz",
+      "sha256": "0b37512beda22b54c1fd8857552ddd643019136b3c3d30ef26fdac8c7706653b"
+    },
+    {
+      "algorithm": "DQN",
+      "seed": 20268411,
+      "instance": "f2_holdout_13",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DQN/20268411/f2_holdout_13.json.gz",
+      "sha256": "7b7a91140bad6bce2c10ba73a8f72c54cc8294ff76faca6c1a05224fb7ca4fe0"
+    },
+    {
+      "algorithm": "DQN",
+      "seed": 20268411,
+      "instance": "f2_holdout_14",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DQN/20268411/f2_holdout_14.json.gz",
+      "sha256": "0c826508a99217ae79ed99649fa2863c4e45108ff0b3b13d0bf8cf0a7aaf9aed"
+    },
+    {
+      "algorithm": "DQN",
+      "seed": 20268411,
+      "instance": "f2_holdout_15",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DQN/20268411/f2_holdout_15.json.gz",
+      "sha256": "042143379ad8aa382912a9b8d1eb1b9a0568294b19213f9a931680273dc058fe"
+    },
+    {
+      "algorithm": "DQN",
+      "seed": 20268411,
+      "instance": "f2_holdout_16",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DQN/20268411/f2_holdout_16.json.gz",
+      "sha256": "5e25332a3e2f138fc357982ada173f7767e1f2f33e29c3822b49f225f3dc9462"
+    },
+    {
+      "algorithm": "DQN",
+      "seed": 20268411,
+      "instance": "f2_holdout_17",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DQN/20268411/f2_holdout_17.json.gz",
+      "sha256": "337ce6227a76c756cc7a604062752f1bea539e4736362f2f724843b309652ca5"
+    },
+    {
+      "algorithm": "DQN",
+      "seed": 20268413,
+      "instance": "f2_holdout_00",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DQN/20268413/f2_holdout_00.json.gz",
+      "sha256": "7bfc83ed40f1404839dfc143427e475d3d39556d5a2e9fab8cc07532992114a2"
+    },
+    {
+      "algorithm": "DQN",
+      "seed": 20268413,
+      "instance": "f2_holdout_01",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DQN/20268413/f2_holdout_01.json.gz",
+      "sha256": "bfd47063a9ee8775c30b8efa8ea1a17d6b5e1a919e9990710ce4d2f285bfb59a"
+    },
+    {
+      "algorithm": "DQN",
+      "seed": 20268413,
+      "instance": "f2_holdout_02",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DQN/20268413/f2_holdout_02.json.gz",
+      "sha256": "060c64c65ceaedfb671372926d07c6a5a04652b9ea96097a3a88a1489fb59e13"
+    },
+    {
+      "algorithm": "DQN",
+      "seed": 20268413,
+      "instance": "f2_holdout_03",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DQN/20268413/f2_holdout_03.json.gz",
+      "sha256": "67cd4238ed7ca1177fd2df1a9aac392d6955ace2587f345fea21df3cd5328099"
+    },
+    {
+      "algorithm": "DQN",
+      "seed": 20268413,
+      "instance": "f2_holdout_04",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DQN/20268413/f2_holdout_04.json.gz",
+      "sha256": "e8c72853e00cf78fa8e053d7aa7f05bcc737abb25ba6d5d3905ba573bb3c7ace"
+    },
+    {
+      "algorithm": "DQN",
+      "seed": 20268413,
+      "instance": "f2_holdout_05",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DQN/20268413/f2_holdout_05.json.gz",
+      "sha256": "56f867cea2f733f8c2f72a498efdef46c75a245b7bdc9d284abe07802c9ddfdb"
+    },
+    {
+      "algorithm": "DQN",
+      "seed": 20268413,
+      "instance": "f2_holdout_06",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DQN/20268413/f2_holdout_06.json.gz",
+      "sha256": "230e504e5d786067a9e0c67a5e8f7e28d841b7ccd993744501b2da792b0deaba"
+    },
+    {
+      "algorithm": "DQN",
+      "seed": 20268413,
+      "instance": "f2_holdout_07",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DQN/20268413/f2_holdout_07.json.gz",
+      "sha256": "b45c5fc72edc8d364d0536f6eec8328cadfa86f77f89b73755b11e6913b8e380"
+    },
+    {
+      "algorithm": "DQN",
+      "seed": 20268413,
+      "instance": "f2_holdout_08",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DQN/20268413/f2_holdout_08.json.gz",
+      "sha256": "25e35b69c86eaa0b178054640e77726045c8635ecd957b608d43718c43003018"
+    },
+    {
+      "algorithm": "DQN",
+      "seed": 20268413,
+      "instance": "f2_holdout_09",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DQN/20268413/f2_holdout_09.json.gz",
+      "sha256": "3908c331c6698491f45e7253974705479e84f7389130caaf92c36b8cce169be3"
+    },
+    {
+      "algorithm": "DQN",
+      "seed": 20268413,
+      "instance": "f2_holdout_10",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DQN/20268413/f2_holdout_10.json.gz",
+      "sha256": "3e7ae9ffc4a2b7f39ac007c0afe737cb7a6857429dea5fff0ab515b5d1442979"
+    },
+    {
+      "algorithm": "DQN",
+      "seed": 20268413,
+      "instance": "f2_holdout_11",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DQN/20268413/f2_holdout_11.json.gz",
+      "sha256": "945c665b58413642c5eac13ee3231e695b142470fff2677ebc89421f9fc3eb93"
+    },
+    {
+      "algorithm": "DQN",
+      "seed": 20268413,
+      "instance": "f2_holdout_12",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DQN/20268413/f2_holdout_12.json.gz",
+      "sha256": "4962cea651fbc4752cb2bc795e0adcc1f54769258611f35c85933871522a7bcf"
+    },
+    {
+      "algorithm": "DQN",
+      "seed": 20268413,
+      "instance": "f2_holdout_13",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DQN/20268413/f2_holdout_13.json.gz",
+      "sha256": "25fc1ebbaeb669c5af170361cbbcf2920368bdd8a2da609894f27babc6c497d6"
+    },
+    {
+      "algorithm": "DQN",
+      "seed": 20268413,
+      "instance": "f2_holdout_14",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DQN/20268413/f2_holdout_14.json.gz",
+      "sha256": "ff21e79cbc69b44a8607bd1ec1dd2b719fa01dda60e66c50912d3c9321aea904"
+    },
+    {
+      "algorithm": "DQN",
+      "seed": 20268413,
+      "instance": "f2_holdout_15",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DQN/20268413/f2_holdout_15.json.gz",
+      "sha256": "eb814d8cb6ff1d558be4b35aa9e1f35d6c167c8cec853fdfe22faa4c8e1cd3fd"
+    },
+    {
+      "algorithm": "DQN",
+      "seed": 20268413,
+      "instance": "f2_holdout_16",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DQN/20268413/f2_holdout_16.json.gz",
+      "sha256": "a018ee31f6edb83b2a090584e96652b2ea459041640e519b68f7a07f249e5119"
+    },
+    {
+      "algorithm": "DQN",
+      "seed": 20268413,
+      "instance": "f2_holdout_17",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/DQN/20268413/f2_holdout_17.json.gz",
+      "sha256": "7aba7028e7e8f12f3133aebe3ec36dcedeb1118ebe5a924955f509acf0399934"
+    },
+    {
+      "algorithm": "D3QN",
+      "seed": 20268411,
+      "instance": "f2_holdout_00",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/D3QN/20268411/f2_holdout_00.json.gz",
+      "sha256": "a45c52da5ff1e209eff45ca9e81fefd95f49bbd4b950d70b5981510ff511ecdf"
+    },
+    {
+      "algorithm": "D3QN",
+      "seed": 20268411,
+      "instance": "f2_holdout_01",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/D3QN/20268411/f2_holdout_01.json.gz",
+      "sha256": "e31cc72fa03205814e14db3fdee9a2020b3b61ded8d3fc1b682d6d322c838561"
+    },
+    {
+      "algorithm": "D3QN",
+      "seed": 20268411,
+      "instance": "f2_holdout_02",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/D3QN/20268411/f2_holdout_02.json.gz",
+      "sha256": "5ebcf263d44e9bccd4a2d40df73c823aeca8ef1419b93b63762f5aa88e4f6df6"
+    },
+    {
+      "algorithm": "D3QN",
+      "seed": 20268411,
+      "instance": "f2_holdout_03",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/D3QN/20268411/f2_holdout_03.json.gz",
+      "sha256": "830115c9d2aac90e430faecaa14467c50ad63a7cf7f88bd8a9b748989c72505c"
+    },
+    {
+      "algorithm": "D3QN",
+      "seed": 20268411,
+      "instance": "f2_holdout_04",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/D3QN/20268411/f2_holdout_04.json.gz",
+      "sha256": "2c13c506762c8e97140932864928f2e1d592288ab2ee938e8d129bba6f3971f0"
+    },
+    {
+      "algorithm": "D3QN",
+      "seed": 20268411,
+      "instance": "f2_holdout_05",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/D3QN/20268411/f2_holdout_05.json.gz",
+      "sha256": "8764c2370152d0d006b06158a47c07e91899b0ccc7f17858c92ec9f7568cd34c"
+    },
+    {
+      "algorithm": "D3QN",
+      "seed": 20268411,
+      "instance": "f2_holdout_06",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/D3QN/20268411/f2_holdout_06.json.gz",
+      "sha256": "2a64900fb0c0f3b45d462fca0bcace60818ac717456e9c2aadf55b0592f5f857"
+    },
+    {
+      "algorithm": "D3QN",
+      "seed": 20268411,
+      "instance": "f2_holdout_07",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/D3QN/20268411/f2_holdout_07.json.gz",
+      "sha256": "81d32962a38f5560605b0d446ceffa15f501236092e28989446cad9f00c33b7f"
+    },
+    {
+      "algorithm": "D3QN",
+      "seed": 20268411,
+      "instance": "f2_holdout_08",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/D3QN/20268411/f2_holdout_08.json.gz",
+      "sha256": "d76d536c463012dd598396c4dd6fec35cb50fc019afc9316015a670e8f341d31"
+    },
+    {
+      "algorithm": "D3QN",
+      "seed": 20268411,
+      "instance": "f2_holdout_09",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/D3QN/20268411/f2_holdout_09.json.gz",
+      "sha256": "30f5ec999159696a9e6eedaa0012e6ef5f123dee489affe4221f135ecbd2d0b8"
+    },
+    {
+      "algorithm": "D3QN",
+      "seed": 20268411,
+      "instance": "f2_holdout_10",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/D3QN/20268411/f2_holdout_10.json.gz",
+      "sha256": "72784e11f807e7ac8a434872c44816d23d40e973007c1a1a6d17338efb151844"
+    },
+    {
+      "algorithm": "D3QN",
+      "seed": 20268411,
+      "instance": "f2_holdout_11",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/D3QN/20268411/f2_holdout_11.json.gz",
+      "sha256": "1c4d9dea9c2413b1655b3fbe69733dc54f06bb0d99692509c7fbc4159c1035c4"
+    },
+    {
+      "algorithm": "D3QN",
+      "seed": 20268411,
+      "instance": "f2_holdout_12",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/D3QN/20268411/f2_holdout_12.json.gz",
+      "sha256": "15d0eedcaaeab05bab8f8523a62376554613b35aa58083ac5cf901126a533f54"
+    },
+    {
+      "algorithm": "D3QN",
+      "seed": 20268411,
+      "instance": "f2_holdout_13",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/D3QN/20268411/f2_holdout_13.json.gz",
+      "sha256": "d85faf17a4ccbbf3417374f9ea86dd980f00a068edd75292bf1bfcd83306478c"
+    },
+    {
+      "algorithm": "D3QN",
+      "seed": 20268411,
+      "instance": "f2_holdout_14",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/D3QN/20268411/f2_holdout_14.json.gz",
+      "sha256": "f02788c3a08969fc96e27de4b417cde06bc6cfaad97f0965f0d2f4bb456834f6"
+    },
+    {
+      "algorithm": "D3QN",
+      "seed": 20268411,
+      "instance": "f2_holdout_15",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/D3QN/20268411/f2_holdout_15.json.gz",
+      "sha256": "f5e0f182d5c0cf81e32ff85872d2e83e4691e50b5ad39adf1126747a3f660aff"
+    },
+    {
+      "algorithm": "D3QN",
+      "seed": 20268411,
+      "instance": "f2_holdout_16",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/D3QN/20268411/f2_holdout_16.json.gz",
+      "sha256": "a82ffd17a95d97dd3b75342e3f15c9379c40a7c3898b87f2dbc329700d10822e"
+    },
+    {
+      "algorithm": "D3QN",
+      "seed": 20268411,
+      "instance": "f2_holdout_17",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/D3QN/20268411/f2_holdout_17.json.gz",
+      "sha256": "a737d5bd9ae9816776bcf5b1ee3ade48936506c86a659297bebfecfd296d388a"
+    },
+    {
+      "algorithm": "D3QN",
+      "seed": 20268413,
+      "instance": "f2_holdout_00",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/D3QN/20268413/f2_holdout_00.json.gz",
+      "sha256": "5d4da43d1eb4291e73b09bf2d7a1dee11083377e17482ba1c433006f673c31b8"
+    },
+    {
+      "algorithm": "D3QN",
+      "seed": 20268413,
+      "instance": "f2_holdout_01",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/D3QN/20268413/f2_holdout_01.json.gz",
+      "sha256": "55f95c8da4e9415bbe9b39e5e4100bdb8c7d67ed1732f68ce8f46055d2b08525"
+    },
+    {
+      "algorithm": "D3QN",
+      "seed": 20268413,
+      "instance": "f2_holdout_02",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/D3QN/20268413/f2_holdout_02.json.gz",
+      "sha256": "f90a8deb5b8748f46695a7c311cec038ea7a447d74af9a50f7adf68b243d3dc1"
+    },
+    {
+      "algorithm": "D3QN",
+      "seed": 20268413,
+      "instance": "f2_holdout_03",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/D3QN/20268413/f2_holdout_03.json.gz",
+      "sha256": "1c5ed08704071173e1bbbf4beb415501731d2709d47ab79f54b4ade6e5b93e9c"
+    },
+    {
+      "algorithm": "D3QN",
+      "seed": 20268413,
+      "instance": "f2_holdout_04",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/D3QN/20268413/f2_holdout_04.json.gz",
+      "sha256": "9298ea88ba1ef7d4c08d5d7ff3f8f0e6c126d7f4ae9adaaaeacf290649d1fdd7"
+    },
+    {
+      "algorithm": "D3QN",
+      "seed": 20268413,
+      "instance": "f2_holdout_05",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/D3QN/20268413/f2_holdout_05.json.gz",
+      "sha256": "9d5f50882b05208ba5a0ce6e4e47c4dfac9f1bc70612e269a78b9ab680a707cb"
+    },
+    {
+      "algorithm": "D3QN",
+      "seed": 20268413,
+      "instance": "f2_holdout_06",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/D3QN/20268413/f2_holdout_06.json.gz",
+      "sha256": "b012a3958cc18bf800e4e4bfa02785d577257d91b6411df5e9c4c558d2550a8f"
+    },
+    {
+      "algorithm": "D3QN",
+      "seed": 20268413,
+      "instance": "f2_holdout_07",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/D3QN/20268413/f2_holdout_07.json.gz",
+      "sha256": "87f5f3b30f7077f6f79421ae7aff662517a1919f3800806e6c41200fdd98ddf7"
+    },
+    {
+      "algorithm": "D3QN",
+      "seed": 20268413,
+      "instance": "f2_holdout_08",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/D3QN/20268413/f2_holdout_08.json.gz",
+      "sha256": "4cc58f383949898132f7c25892ac217ee9a7a28710fca1ed7cbec8aa60b415b7"
+    },
+    {
+      "algorithm": "D3QN",
+      "seed": 20268413,
+      "instance": "f2_holdout_09",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/D3QN/20268413/f2_holdout_09.json.gz",
+      "sha256": "1cff45f3adad3a354c45063ecec46d400549079e471e528b4a25457f80eb5cc7"
+    },
+    {
+      "algorithm": "D3QN",
+      "seed": 20268413,
+      "instance": "f2_holdout_10",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/D3QN/20268413/f2_holdout_10.json.gz",
+      "sha256": "11a28dc89c56dc8dcac3ce8a936d49b31d50dd699dcf65db4f54d1565e866606"
+    },
+    {
+      "algorithm": "D3QN",
+      "seed": 20268413,
+      "instance": "f2_holdout_11",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/D3QN/20268413/f2_holdout_11.json.gz",
+      "sha256": "7f9d39a5cc618a3116254919976220cf4df769fd4ddfb24e894212bc98ebf47e"
+    },
+    {
+      "algorithm": "D3QN",
+      "seed": 20268413,
+      "instance": "f2_holdout_12",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/D3QN/20268413/f2_holdout_12.json.gz",
+      "sha256": "2bd5ec1df8d8d160c5f1923be5765abc2da0784a8a5955d2e9240646ff176103"
+    },
+    {
+      "algorithm": "D3QN",
+      "seed": 20268413,
+      "instance": "f2_holdout_13",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/D3QN/20268413/f2_holdout_13.json.gz",
+      "sha256": "62d6c5e132b1f99ff1840acdd1f4608b3ba496f62c0fab07bed9bc2a7d4c73f2"
+    },
+    {
+      "algorithm": "D3QN",
+      "seed": 20268413,
+      "instance": "f2_holdout_14",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/D3QN/20268413/f2_holdout_14.json.gz",
+      "sha256": "a46ca2518fa9039b810ca350e4bd75664d07f456a07206569c776e1f75bf200d"
+    },
+    {
+      "algorithm": "D3QN",
+      "seed": 20268413,
+      "instance": "f2_holdout_15",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/D3QN/20268413/f2_holdout_15.json.gz",
+      "sha256": "0c712b3f7ed0360879151b5e3681c7e2145cf474651a81aad015e1760cbbf071"
+    },
+    {
+      "algorithm": "D3QN",
+      "seed": 20268413,
+      "instance": "f2_holdout_16",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/D3QN/20268413/f2_holdout_16.json.gz",
+      "sha256": "3cde97e42328aa70c3b1a1c7a81150be042ecf7b8445e3fbae277f710f619a1c"
+    },
+    {
+      "algorithm": "D3QN",
+      "seed": 20268413,
+      "instance": "f2_holdout_17",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/D3QN/20268413/f2_holdout_17.json.gz",
+      "sha256": "5764a1e2e761001ffc7e958e3394aa7780230b5a08c0ceb046103e5ad995dcf7"
+    },
+    {
+      "algorithm": "PPO-IPPO",
+      "seed": 20268411,
+      "instance": "f2_holdout_00",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/PPO-IPPO/20268411/f2_holdout_00.json.gz",
+      "sha256": "f7c91d118a0a5a678c9d07800675cd75374a74ade6e9b36faba91ec0ed9f34ef"
+    },
+    {
+      "algorithm": "PPO-IPPO",
+      "seed": 20268411,
+      "instance": "f2_holdout_01",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/PPO-IPPO/20268411/f2_holdout_01.json.gz",
+      "sha256": "e9677355a692dbf8b50437754f90fe63fbfa036731db7ba378c5701b5417b685"
+    },
+    {
+      "algorithm": "PPO-IPPO",
+      "seed": 20268411,
+      "instance": "f2_holdout_02",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/PPO-IPPO/20268411/f2_holdout_02.json.gz",
+      "sha256": "587eacbbaefc3690741eb1f47998c37adb6a0ba8541a179bc1c59aadf57aca61"
+    },
+    {
+      "algorithm": "PPO-IPPO",
+      "seed": 20268411,
+      "instance": "f2_holdout_03",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/PPO-IPPO/20268411/f2_holdout_03.json.gz",
+      "sha256": "9cb1dc145ebeca0989fcf256a15b52e87624c8bdf77dc205517273cc300a2df4"
+    },
+    {
+      "algorithm": "PPO-IPPO",
+      "seed": 20268411,
+      "instance": "f2_holdout_04",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/PPO-IPPO/20268411/f2_holdout_04.json.gz",
+      "sha256": "76860d555dc3b6ca95d78833a6cd009ff87017e22e67b786cdf26bbd3b4da58b"
+    },
+    {
+      "algorithm": "PPO-IPPO",
+      "seed": 20268411,
+      "instance": "f2_holdout_05",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/PPO-IPPO/20268411/f2_holdout_05.json.gz",
+      "sha256": "334fd1db91ce744a63772d47b4318473f37f888bdf90f2f5892bfb84a7bba1b7"
+    },
+    {
+      "algorithm": "PPO-IPPO",
+      "seed": 20268411,
+      "instance": "f2_holdout_06",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/PPO-IPPO/20268411/f2_holdout_06.json.gz",
+      "sha256": "777af6c9abe9373b4c8b2a21a7b5b8a6e3a82c4c7ee6a673b005bf69653188e2"
+    },
+    {
+      "algorithm": "PPO-IPPO",
+      "seed": 20268411,
+      "instance": "f2_holdout_07",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/PPO-IPPO/20268411/f2_holdout_07.json.gz",
+      "sha256": "44739cbf9ad769f5079f021d2a5cc63ce37fcde6991c74d19ff9fcb00aacd10a"
+    },
+    {
+      "algorithm": "PPO-IPPO",
+      "seed": 20268411,
+      "instance": "f2_holdout_08",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/PPO-IPPO/20268411/f2_holdout_08.json.gz",
+      "sha256": "347fc68e7df1cd2b32020a4c77a18adafb57b4ca570990e7d041cfe13ecb361d"
+    },
+    {
+      "algorithm": "PPO-IPPO",
+      "seed": 20268411,
+      "instance": "f2_holdout_09",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/PPO-IPPO/20268411/f2_holdout_09.json.gz",
+      "sha256": "72c3093450aa55304de5d53cd0c5f185a4171f2c1e7f64ee2e0be8ba89dd3971"
+    },
+    {
+      "algorithm": "PPO-IPPO",
+      "seed": 20268411,
+      "instance": "f2_holdout_10",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/PPO-IPPO/20268411/f2_holdout_10.json.gz",
+      "sha256": "936ab95f6f3acce5200d7367e535b0b2f2a8bcb0bdb253cc21d14f96dbd6ecc3"
+    },
+    {
+      "algorithm": "PPO-IPPO",
+      "seed": 20268411,
+      "instance": "f2_holdout_11",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/PPO-IPPO/20268411/f2_holdout_11.json.gz",
+      "sha256": "c541d913416f00dbd63ce2a071a563e8ba5abff369f1acaba20ae4132a0c9105"
+    },
+    {
+      "algorithm": "PPO-IPPO",
+      "seed": 20268411,
+      "instance": "f2_holdout_12",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/PPO-IPPO/20268411/f2_holdout_12.json.gz",
+      "sha256": "05dbe09dda2731f21b50c906adc163dd494a7daf87a8a0572a736e0f4f7e1a3f"
+    },
+    {
+      "algorithm": "PPO-IPPO",
+      "seed": 20268411,
+      "instance": "f2_holdout_13",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/PPO-IPPO/20268411/f2_holdout_13.json.gz",
+      "sha256": "086cb46e32d00d58a5c56357506c7e8682851885a41dbcacd709b84fc439b1d0"
+    },
+    {
+      "algorithm": "PPO-IPPO",
+      "seed": 20268411,
+      "instance": "f2_holdout_14",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/PPO-IPPO/20268411/f2_holdout_14.json.gz",
+      "sha256": "28d9bc2c6574bfaa4fa92b22e9909ea0cb154c9d188c11c4718034554c270b13"
+    },
+    {
+      "algorithm": "PPO-IPPO",
+      "seed": 20268411,
+      "instance": "f2_holdout_15",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/PPO-IPPO/20268411/f2_holdout_15.json.gz",
+      "sha256": "7fa518258653827e49fdcdff092cfc9537624016593cb27a091e1273492f775f"
+    },
+    {
+      "algorithm": "PPO-IPPO",
+      "seed": 20268411,
+      "instance": "f2_holdout_16",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/PPO-IPPO/20268411/f2_holdout_16.json.gz",
+      "sha256": "4ccc40e5874ac2aa1f512142198e56589a8d170f778a4df52e8d162cf06b91f4"
+    },
+    {
+      "algorithm": "PPO-IPPO",
+      "seed": 20268411,
+      "instance": "f2_holdout_17",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/PPO-IPPO/20268411/f2_holdout_17.json.gz",
+      "sha256": "4b2c606215085bcb60865bee46690e43feebfcc240dacbe10c865806a7009a01"
+    },
+    {
+      "algorithm": "PPO-IPPO",
+      "seed": 20268413,
+      "instance": "f2_holdout_00",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/PPO-IPPO/20268413/f2_holdout_00.json.gz",
+      "sha256": "c47bd12298e528da3da8cd44c9475a9d4b83dd744861f989f10069df8d652ccb"
+    },
+    {
+      "algorithm": "PPO-IPPO",
+      "seed": 20268413,
+      "instance": "f2_holdout_01",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/PPO-IPPO/20268413/f2_holdout_01.json.gz",
+      "sha256": "70739a4481b56ba8e393660ce09942c30d17e6f40911dbb960532e83df368a80"
+    },
+    {
+      "algorithm": "PPO-IPPO",
+      "seed": 20268413,
+      "instance": "f2_holdout_02",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/PPO-IPPO/20268413/f2_holdout_02.json.gz",
+      "sha256": "ea8db93b02f4cb285e562e9da0505a777b480053e688e7bfe03bba9de8d839f7"
+    },
+    {
+      "algorithm": "PPO-IPPO",
+      "seed": 20268413,
+      "instance": "f2_holdout_03",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/PPO-IPPO/20268413/f2_holdout_03.json.gz",
+      "sha256": "ccb375199eb4c45f8c33e17be330fd5e8b474d3791a6d44f3e4eff6aaa479cbc"
+    },
+    {
+      "algorithm": "PPO-IPPO",
+      "seed": 20268413,
+      "instance": "f2_holdout_04",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/PPO-IPPO/20268413/f2_holdout_04.json.gz",
+      "sha256": "b87b82b6f9f94342d52bd06fb33e60e467187a2bde6a49b62c24a24442672c26"
+    },
+    {
+      "algorithm": "PPO-IPPO",
+      "seed": 20268413,
+      "instance": "f2_holdout_05",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/PPO-IPPO/20268413/f2_holdout_05.json.gz",
+      "sha256": "9873cffe88b46c273c7b022463ca940e7c446e80e2bc6215a00af1e5ff478f02"
+    },
+    {
+      "algorithm": "PPO-IPPO",
+      "seed": 20268413,
+      "instance": "f2_holdout_06",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/PPO-IPPO/20268413/f2_holdout_06.json.gz",
+      "sha256": "866c220347a3f47eaff5db5c70b26593e70febd8383ec7617059d7e67446126e"
+    },
+    {
+      "algorithm": "PPO-IPPO",
+      "seed": 20268413,
+      "instance": "f2_holdout_07",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/PPO-IPPO/20268413/f2_holdout_07.json.gz",
+      "sha256": "543dd4cf430ecf4239b9de883eb22b155d0f87aae3a2e6e2f819c2cfdcb6fc22"
+    },
+    {
+      "algorithm": "PPO-IPPO",
+      "seed": 20268413,
+      "instance": "f2_holdout_08",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/PPO-IPPO/20268413/f2_holdout_08.json.gz",
+      "sha256": "551d89d53662a4505573e97cdcc611d78bee7eeef92692ead50469353f528946"
+    },
+    {
+      "algorithm": "PPO-IPPO",
+      "seed": 20268413,
+      "instance": "f2_holdout_09",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/PPO-IPPO/20268413/f2_holdout_09.json.gz",
+      "sha256": "ac3154b966008baa46a8562bf7bc7b989631304919dfa8bec4db1060c2d0bad9"
+    },
+    {
+      "algorithm": "PPO-IPPO",
+      "seed": 20268413,
+      "instance": "f2_holdout_10",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/PPO-IPPO/20268413/f2_holdout_10.json.gz",
+      "sha256": "393641eaf5f88f56edfdc7f61c2c947670fdea93c4738aa09bd519d2afef27f1"
+    },
+    {
+      "algorithm": "PPO-IPPO",
+      "seed": 20268413,
+      "instance": "f2_holdout_11",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/PPO-IPPO/20268413/f2_holdout_11.json.gz",
+      "sha256": "84f46d86c625f24302caa60b533d632758c5f73300f09b2bc9079dca094f557c"
+    },
+    {
+      "algorithm": "PPO-IPPO",
+      "seed": 20268413,
+      "instance": "f2_holdout_12",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/PPO-IPPO/20268413/f2_holdout_12.json.gz",
+      "sha256": "f93bfb897d4a9e687db89e329abc9bf8c9372da1e9b74590cdc016fd70d4074a"
+    },
+    {
+      "algorithm": "PPO-IPPO",
+      "seed": 20268413,
+      "instance": "f2_holdout_13",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/PPO-IPPO/20268413/f2_holdout_13.json.gz",
+      "sha256": "d5c67e126f50c9ee917b4dcf340a192e52c5801ba5a3c42a0375174b0defb0f3"
+    },
+    {
+      "algorithm": "PPO-IPPO",
+      "seed": 20268413,
+      "instance": "f2_holdout_14",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/PPO-IPPO/20268413/f2_holdout_14.json.gz",
+      "sha256": "810f054dead2548f80981eaa452d3af7170ffbd6a44c0008c515507743c9284e"
+    },
+    {
+      "algorithm": "PPO-IPPO",
+      "seed": 20268413,
+      "instance": "f2_holdout_15",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/PPO-IPPO/20268413/f2_holdout_15.json.gz",
+      "sha256": "31f371f4d39bddb79eec4d0933ed5de2c801353b1a52b81eb51953f4bb31a0fc"
+    },
+    {
+      "algorithm": "PPO-IPPO",
+      "seed": 20268413,
+      "instance": "f2_holdout_16",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/PPO-IPPO/20268413/f2_holdout_16.json.gz",
+      "sha256": "649ff21dcd3b8d967c74d192dc44373b94f87ef89c51b980ec3b8bbf58f16ac9"
+    },
+    {
+      "algorithm": "PPO-IPPO",
+      "seed": 20268413,
+      "instance": "f2_holdout_17",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/PPO-IPPO/20268413/f2_holdout_17.json.gz",
+      "sha256": "75ed2ca9fa2ab78b0da0cc2f393c0ce0dd5ff09c9dc8fa71354e67e6b613bbe4"
+    },
+    {
+      "algorithm": "Discrete SAC",
+      "seed": 20268411,
+      "instance": "f2_holdout_00",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/Discrete SAC/20268411/f2_holdout_00.json.gz",
+      "sha256": "c613f7093b38fc62a247eb85f6b8da6b056f1e67446c94d48d2e403dc6c0302a"
+    },
+    {
+      "algorithm": "Discrete SAC",
+      "seed": 20268411,
+      "instance": "f2_holdout_01",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/Discrete SAC/20268411/f2_holdout_01.json.gz",
+      "sha256": "9b1d68f28b4709397950d36b7864e8bcc17cd807aa95a300f37256217b7524c6"
+    },
+    {
+      "algorithm": "Discrete SAC",
+      "seed": 20268411,
+      "instance": "f2_holdout_02",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/Discrete SAC/20268411/f2_holdout_02.json.gz",
+      "sha256": "cb3e53e4966fc34541841f90589c7e0b52c786a0dfd74f0f71968a01911f8992"
+    },
+    {
+      "algorithm": "Discrete SAC",
+      "seed": 20268411,
+      "instance": "f2_holdout_03",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/Discrete SAC/20268411/f2_holdout_03.json.gz",
+      "sha256": "d899f177a014ce3937e6e18044358b27485e8bba4cd3680c43778bb8771be5cc"
+    },
+    {
+      "algorithm": "Discrete SAC",
+      "seed": 20268411,
+      "instance": "f2_holdout_04",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/Discrete SAC/20268411/f2_holdout_04.json.gz",
+      "sha256": "b2cf9b0e1ebe152cb985ef47981de5c6cf08bc5d81e29ef1a1d35b65e83b8579"
+    },
+    {
+      "algorithm": "Discrete SAC",
+      "seed": 20268411,
+      "instance": "f2_holdout_05",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/Discrete SAC/20268411/f2_holdout_05.json.gz",
+      "sha256": "64b14239a8f5925fbbc6816882d811f09e1b8b0ba6718bb60e79ce4867d489d2"
+    },
+    {
+      "algorithm": "Discrete SAC",
+      "seed": 20268411,
+      "instance": "f2_holdout_06",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/Discrete SAC/20268411/f2_holdout_06.json.gz",
+      "sha256": "7502a047268cbe35820c5d4a1be83e6ceadde934d5ca71702333b599a6e5f0a7"
+    },
+    {
+      "algorithm": "Discrete SAC",
+      "seed": 20268411,
+      "instance": "f2_holdout_07",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/Discrete SAC/20268411/f2_holdout_07.json.gz",
+      "sha256": "ad98f0621b733f65b2d63447dfd735852e8f17a87dd8d1ffc8ca53f8b1277a48"
+    },
+    {
+      "algorithm": "Discrete SAC",
+      "seed": 20268411,
+      "instance": "f2_holdout_08",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/Discrete SAC/20268411/f2_holdout_08.json.gz",
+      "sha256": "e8056ba266c37acb692b48874566356080af4fe6621b04210d2a38057f53022a"
+    },
+    {
+      "algorithm": "Discrete SAC",
+      "seed": 20268411,
+      "instance": "f2_holdout_09",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/Discrete SAC/20268411/f2_holdout_09.json.gz",
+      "sha256": "456be1f0b143fbb7e2662e015dc6fc09a3da1db3d8b6ea628e8e08933a28792c"
+    },
+    {
+      "algorithm": "Discrete SAC",
+      "seed": 20268411,
+      "instance": "f2_holdout_10",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/Discrete SAC/20268411/f2_holdout_10.json.gz",
+      "sha256": "ecbb8bbe8e7c91fe5857c7d0a00437296a61963eed8a454bbd4aab3d72f62155"
+    },
+    {
+      "algorithm": "Discrete SAC",
+      "seed": 20268411,
+      "instance": "f2_holdout_11",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/Discrete SAC/20268411/f2_holdout_11.json.gz",
+      "sha256": "b0fead6c6b69c3160d605f9f87e4c748d8cac6fa144d1c9a23a361617058c1fd"
+    },
+    {
+      "algorithm": "Discrete SAC",
+      "seed": 20268411,
+      "instance": "f2_holdout_12",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/Discrete SAC/20268411/f2_holdout_12.json.gz",
+      "sha256": "98cd3c7db1de1e6f217f4e0be3831c0f9496d7007931832b59bc59d182a9f459"
+    },
+    {
+      "algorithm": "Discrete SAC",
+      "seed": 20268411,
+      "instance": "f2_holdout_13",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/Discrete SAC/20268411/f2_holdout_13.json.gz",
+      "sha256": "aac6206e01a9e208c53f4d2028b22b1fb0fa98a7af5e4695fd84004bbf69af29"
+    },
+    {
+      "algorithm": "Discrete SAC",
+      "seed": 20268411,
+      "instance": "f2_holdout_14",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/Discrete SAC/20268411/f2_holdout_14.json.gz",
+      "sha256": "b66e5042be1a85a37ba8b4bf68e60e5268a3157faa78a89d5aedff56ec3ad553"
+    },
+    {
+      "algorithm": "Discrete SAC",
+      "seed": 20268411,
+      "instance": "f2_holdout_15",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/Discrete SAC/20268411/f2_holdout_15.json.gz",
+      "sha256": "3938925800496b3e3ea7ab6c7eeb7397afcab6e8d1f28d9a31f5f94f20ccadbe"
+    },
+    {
+      "algorithm": "Discrete SAC",
+      "seed": 20268411,
+      "instance": "f2_holdout_16",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/Discrete SAC/20268411/f2_holdout_16.json.gz",
+      "sha256": "1ed158137770c38db3c4790caa5b0fc023f2056a0fbc7d85dc64d80bd90c44b7"
+    },
+    {
+      "algorithm": "Discrete SAC",
+      "seed": 20268411,
+      "instance": "f2_holdout_17",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/Discrete SAC/20268411/f2_holdout_17.json.gz",
+      "sha256": "b6ca9dbc37e4a47a939fdecb01278edce4c5f3efc3617177d3c37b6ea1be0ed6"
+    },
+    {
+      "algorithm": "Discrete SAC",
+      "seed": 20268413,
+      "instance": "f2_holdout_00",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/Discrete SAC/20268413/f2_holdout_00.json.gz",
+      "sha256": "db334d3e456c2bf2e1b8b7c761493bfbdd5fcc3d972579f532368c04bf112dc1"
+    },
+    {
+      "algorithm": "Discrete SAC",
+      "seed": 20268413,
+      "instance": "f2_holdout_01",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/Discrete SAC/20268413/f2_holdout_01.json.gz",
+      "sha256": "43791bc5fe3b4a2cb3d5ca5291f573c7ee3261fd91b4461f70acbe2cefcfbe98"
+    },
+    {
+      "algorithm": "Discrete SAC",
+      "seed": 20268413,
+      "instance": "f2_holdout_02",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/Discrete SAC/20268413/f2_holdout_02.json.gz",
+      "sha256": "28af30e20d9485503c984a9ad7e7b8024b9f3d11141859a38ee86e47a240ad6c"
+    },
+    {
+      "algorithm": "Discrete SAC",
+      "seed": 20268413,
+      "instance": "f2_holdout_03",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/Discrete SAC/20268413/f2_holdout_03.json.gz",
+      "sha256": "f3f3e9b5ebb851b26b00c5e0d75c5b3b4f9c7bff9f11b10d20309e41113c80e0"
+    },
+    {
+      "algorithm": "Discrete SAC",
+      "seed": 20268413,
+      "instance": "f2_holdout_04",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/Discrete SAC/20268413/f2_holdout_04.json.gz",
+      "sha256": "91eba7ae72cff462f9c1522da0f55a81dbcb54fc214500386d3a6eceb0b8ccc3"
+    },
+    {
+      "algorithm": "Discrete SAC",
+      "seed": 20268413,
+      "instance": "f2_holdout_05",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/Discrete SAC/20268413/f2_holdout_05.json.gz",
+      "sha256": "ff9137223f82fb3c8736f293ba0ab4c43dd8888f8ee2782a10f2147bfa3fbef1"
+    },
+    {
+      "algorithm": "Discrete SAC",
+      "seed": 20268413,
+      "instance": "f2_holdout_06",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/Discrete SAC/20268413/f2_holdout_06.json.gz",
+      "sha256": "75514deae072c4ac57480d0af8fd7ac59654067889fcc2ea6b32ac02a427bfc1"
+    },
+    {
+      "algorithm": "Discrete SAC",
+      "seed": 20268413,
+      "instance": "f2_holdout_07",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/Discrete SAC/20268413/f2_holdout_07.json.gz",
+      "sha256": "56216b376fe40403440c54d6e6a6e58136abf4bb2a8fddd35dc5d35bf0ce82e1"
+    },
+    {
+      "algorithm": "Discrete SAC",
+      "seed": 20268413,
+      "instance": "f2_holdout_08",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/Discrete SAC/20268413/f2_holdout_08.json.gz",
+      "sha256": "5f26f75d9180d50962f7a63976698cbed7127507a36ca6586304056fc6080d5a"
+    },
+    {
+      "algorithm": "Discrete SAC",
+      "seed": 20268413,
+      "instance": "f2_holdout_09",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/Discrete SAC/20268413/f2_holdout_09.json.gz",
+      "sha256": "c5bf426faff9afea99b2b595c0a5519e5ba330c1a01bdfdd1d623a157010159d"
+    },
+    {
+      "algorithm": "Discrete SAC",
+      "seed": 20268413,
+      "instance": "f2_holdout_10",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/Discrete SAC/20268413/f2_holdout_10.json.gz",
+      "sha256": "56e53ae0e3a5af43cc4e75bf2ee23920f115009d5efe341a098ad301dd644982"
+    },
+    {
+      "algorithm": "Discrete SAC",
+      "seed": 20268413,
+      "instance": "f2_holdout_11",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/Discrete SAC/20268413/f2_holdout_11.json.gz",
+      "sha256": "c970f472bc12f14c9289639ab6d6b373b2daab971b337e8dcea6c1da941fb961"
+    },
+    {
+      "algorithm": "Discrete SAC",
+      "seed": 20268413,
+      "instance": "f2_holdout_12",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/Discrete SAC/20268413/f2_holdout_12.json.gz",
+      "sha256": "5556f8515ace9c5263c323839e10afa51d5d3075c95dc18586c394eac7a3e47d"
+    },
+    {
+      "algorithm": "Discrete SAC",
+      "seed": 20268413,
+      "instance": "f2_holdout_13",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/Discrete SAC/20268413/f2_holdout_13.json.gz",
+      "sha256": "843b6a3d56a448a005105182c3c4f5771bd2d6d9d6a52848d68417aa095b5dba"
+    },
+    {
+      "algorithm": "Discrete SAC",
+      "seed": 20268413,
+      "instance": "f2_holdout_14",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/Discrete SAC/20268413/f2_holdout_14.json.gz",
+      "sha256": "2560da47dc1dd26706f479fda6efd4fad217d9c380eb9ea3dbb23cb594ef4dd9"
+    },
+    {
+      "algorithm": "Discrete SAC",
+      "seed": 20268413,
+      "instance": "f2_holdout_15",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/Discrete SAC/20268413/f2_holdout_15.json.gz",
+      "sha256": "8081c82029e811e422e9affddc1417479fa13f0cd82f79b78c5405ed5c1fd53d"
+    },
+    {
+      "algorithm": "Discrete SAC",
+      "seed": 20268413,
+      "instance": "f2_holdout_16",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/Discrete SAC/20268413/f2_holdout_16.json.gz",
+      "sha256": "7d9a6713b9814a66ba7539c10d55d479630aa36b3ef2e59b2acb5616be01498d"
+    },
+    {
+      "algorithm": "Discrete SAC",
+      "seed": 20268413,
+      "instance": "f2_holdout_17",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/Discrete SAC/20268413/f2_holdout_17.json.gz",
+      "sha256": "230993c060b9bc1d125332bd75015aa0e25b2dd8a94c3a800ab4ebce4455747b"
+    },
+    {
+      "algorithm": "F4 PPO-MAPPO",
+      "seed": 20268411,
+      "instance": "f2_holdout_00",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/F4 PPO-MAPPO/20268411/f2_holdout_00.json.gz",
+      "sha256": "ce9cd3c2fc338c9fc4719ddde00568ec10290dce2668de564845dd468cdc21c9"
+    },
+    {
+      "algorithm": "F4 PPO-MAPPO",
+      "seed": 20268411,
+      "instance": "f2_holdout_01",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/F4 PPO-MAPPO/20268411/f2_holdout_01.json.gz",
+      "sha256": "5aca4d6c21df0e57d7ee71c879ab5ed23c01640cbd353192a18e23cc84f58c14"
+    },
+    {
+      "algorithm": "F4 PPO-MAPPO",
+      "seed": 20268411,
+      "instance": "f2_holdout_02",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/F4 PPO-MAPPO/20268411/f2_holdout_02.json.gz",
+      "sha256": "72325967c1587fda10c69efdf7a695202d464a8b735b569e90b5bc2e0ffbb750"
+    },
+    {
+      "algorithm": "F4 PPO-MAPPO",
+      "seed": 20268411,
+      "instance": "f2_holdout_03",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/F4 PPO-MAPPO/20268411/f2_holdout_03.json.gz",
+      "sha256": "3841aa2b310fb59e502fc6fadaded60305bd3d9b2437a566b00e0ed738f25798"
+    },
+    {
+      "algorithm": "F4 PPO-MAPPO",
+      "seed": 20268411,
+      "instance": "f2_holdout_04",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/F4 PPO-MAPPO/20268411/f2_holdout_04.json.gz",
+      "sha256": "e3fe37c9f4d671b5ddc9e6e5e6b5d8fbc8896e71e64d4b0347127cd2078bc35e"
+    },
+    {
+      "algorithm": "F4 PPO-MAPPO",
+      "seed": 20268411,
+      "instance": "f2_holdout_05",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/F4 PPO-MAPPO/20268411/f2_holdout_05.json.gz",
+      "sha256": "eb1513bd2e189933befe6b5923f846dc678d2caa1861686583d8dd7c50606bfb"
+    },
+    {
+      "algorithm": "F4 PPO-MAPPO",
+      "seed": 20268411,
+      "instance": "f2_holdout_06",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/F4 PPO-MAPPO/20268411/f2_holdout_06.json.gz",
+      "sha256": "d36275655e6981745254bf52a6fa86aabed9fd810ed83f4bda971981462a6cc1"
+    },
+    {
+      "algorithm": "F4 PPO-MAPPO",
+      "seed": 20268411,
+      "instance": "f2_holdout_07",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/F4 PPO-MAPPO/20268411/f2_holdout_07.json.gz",
+      "sha256": "53fabb999c87c9b8ac1e8bb76c7ac1a0a4bf51c0ea66a87c03df8e6b159f549a"
+    },
+    {
+      "algorithm": "F4 PPO-MAPPO",
+      "seed": 20268411,
+      "instance": "f2_holdout_08",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/F4 PPO-MAPPO/20268411/f2_holdout_08.json.gz",
+      "sha256": "521a8eaca911f9fa30cce33741f37c79219a24256e1b2c5630b34d72d4026ca2"
+    },
+    {
+      "algorithm": "F4 PPO-MAPPO",
+      "seed": 20268411,
+      "instance": "f2_holdout_09",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/F4 PPO-MAPPO/20268411/f2_holdout_09.json.gz",
+      "sha256": "f992c9e1bc23aadd9df872f4f2f61b4d053d6e3e9d1ba8eef01ebe0d90e3f81c"
+    },
+    {
+      "algorithm": "F4 PPO-MAPPO",
+      "seed": 20268411,
+      "instance": "f2_holdout_10",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/F4 PPO-MAPPO/20268411/f2_holdout_10.json.gz",
+      "sha256": "ae3d3fe64010a524040989110ae080912f2cea18cf00bff6851ab16f1e66b288"
+    },
+    {
+      "algorithm": "F4 PPO-MAPPO",
+      "seed": 20268411,
+      "instance": "f2_holdout_11",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/F4 PPO-MAPPO/20268411/f2_holdout_11.json.gz",
+      "sha256": "50b5cd0986fc77a32a15ea6935cd1cbe9307143a2a9a10ddb41120b108bd45b0"
+    },
+    {
+      "algorithm": "F4 PPO-MAPPO",
+      "seed": 20268411,
+      "instance": "f2_holdout_12",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/F4 PPO-MAPPO/20268411/f2_holdout_12.json.gz",
+      "sha256": "7969ef03a94545b6c2ce43ca664ba369eac0e4e0165c419f9ea5b3630fa7452b"
+    },
+    {
+      "algorithm": "F4 PPO-MAPPO",
+      "seed": 20268411,
+      "instance": "f2_holdout_13",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/F4 PPO-MAPPO/20268411/f2_holdout_13.json.gz",
+      "sha256": "5e483cfeab404abfef2d36d43aec486e79237eb64a652083766d7857e32bd533"
+    },
+    {
+      "algorithm": "F4 PPO-MAPPO",
+      "seed": 20268411,
+      "instance": "f2_holdout_14",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/F4 PPO-MAPPO/20268411/f2_holdout_14.json.gz",
+      "sha256": "8d43840835fc64948f7f0b2707773f4212ff529edad79b70b67beb736e3d57e2"
+    },
+    {
+      "algorithm": "F4 PPO-MAPPO",
+      "seed": 20268411,
+      "instance": "f2_holdout_15",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/F4 PPO-MAPPO/20268411/f2_holdout_15.json.gz",
+      "sha256": "535a9f8b9d32509dffae4a8e0330b9ba1e9207796cb6f6749d9815ed083c5af5"
+    },
+    {
+      "algorithm": "F4 PPO-MAPPO",
+      "seed": 20268411,
+      "instance": "f2_holdout_16",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/F4 PPO-MAPPO/20268411/f2_holdout_16.json.gz",
+      "sha256": "c24a9c91de76db6bd9a2b12d74af67c2e18bea09910029792c1af2f28bc010d6"
+    },
+    {
+      "algorithm": "F4 PPO-MAPPO",
+      "seed": 20268411,
+      "instance": "f2_holdout_17",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/F4 PPO-MAPPO/20268411/f2_holdout_17.json.gz",
+      "sha256": "2aca94f6090181924bff6c044e8b07e8316b928c6b2fb355fcc35fb22f49434a"
+    },
+    {
+      "algorithm": "F4 PPO-MAPPO",
+      "seed": 20268413,
+      "instance": "f2_holdout_00",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/F4 PPO-MAPPO/20268413/f2_holdout_00.json.gz",
+      "sha256": "bf7b38fe04b62e9609cebd16ddaf78b2ae881369dccd016fed1a09f7e5e3d059"
+    },
+    {
+      "algorithm": "F4 PPO-MAPPO",
+      "seed": 20268413,
+      "instance": "f2_holdout_01",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/F4 PPO-MAPPO/20268413/f2_holdout_01.json.gz",
+      "sha256": "a20e3f9b622691aff1289cb09b65f7d7451efed38e4367fa8e5b8dbbc6d2f6a3"
+    },
+    {
+      "algorithm": "F4 PPO-MAPPO",
+      "seed": 20268413,
+      "instance": "f2_holdout_02",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/F4 PPO-MAPPO/20268413/f2_holdout_02.json.gz",
+      "sha256": "c8593ebfb345ba71ad2f9704792e067b8f03fb5da883615c98ef264838bd3219"
+    },
+    {
+      "algorithm": "F4 PPO-MAPPO",
+      "seed": 20268413,
+      "instance": "f2_holdout_03",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/F4 PPO-MAPPO/20268413/f2_holdout_03.json.gz",
+      "sha256": "a0d358211b9f00c79b085cb77e6aba0c1d7a471ccbbc8d829e67bd154bd50a08"
+    },
+    {
+      "algorithm": "F4 PPO-MAPPO",
+      "seed": 20268413,
+      "instance": "f2_holdout_04",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/F4 PPO-MAPPO/20268413/f2_holdout_04.json.gz",
+      "sha256": "6b58549c06b75b766b4cc0f15a75dee28d577f253e57ed51faac6b1f0ca03df8"
+    },
+    {
+      "algorithm": "F4 PPO-MAPPO",
+      "seed": 20268413,
+      "instance": "f2_holdout_05",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/F4 PPO-MAPPO/20268413/f2_holdout_05.json.gz",
+      "sha256": "0afa89bff1b702b8112a654cc9f16c0e24dca53eb0b2d846982bdc72682a9d97"
+    },
+    {
+      "algorithm": "F4 PPO-MAPPO",
+      "seed": 20268413,
+      "instance": "f2_holdout_06",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/F4 PPO-MAPPO/20268413/f2_holdout_06.json.gz",
+      "sha256": "0b2013f9d3570b7f1b9e43086cabe35c11569c459de322dbaa8cf941b6a5230d"
+    },
+    {
+      "algorithm": "F4 PPO-MAPPO",
+      "seed": 20268413,
+      "instance": "f2_holdout_07",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/F4 PPO-MAPPO/20268413/f2_holdout_07.json.gz",
+      "sha256": "0b34060f383807368b4ad67a919bd7e7281be47fb143b02d8b22efc9f02c665c"
+    },
+    {
+      "algorithm": "F4 PPO-MAPPO",
+      "seed": 20268413,
+      "instance": "f2_holdout_08",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/F4 PPO-MAPPO/20268413/f2_holdout_08.json.gz",
+      "sha256": "5a91a5fb6a47d2fb4950645277f9a181e8a3ae47811e4ef6b209a56245262c1b"
+    },
+    {
+      "algorithm": "F4 PPO-MAPPO",
+      "seed": 20268413,
+      "instance": "f2_holdout_09",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/F4 PPO-MAPPO/20268413/f2_holdout_09.json.gz",
+      "sha256": "aedfddf14eb8951b39a7cc417ebd65604737063386dceae2f3dbd713eb6f5664"
+    },
+    {
+      "algorithm": "F4 PPO-MAPPO",
+      "seed": 20268413,
+      "instance": "f2_holdout_10",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/F4 PPO-MAPPO/20268413/f2_holdout_10.json.gz",
+      "sha256": "87ae70880fbe952057970680dd119db32e47fec7e440e0d90a80402c0d04adc7"
+    },
+    {
+      "algorithm": "F4 PPO-MAPPO",
+      "seed": 20268413,
+      "instance": "f2_holdout_11",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/F4 PPO-MAPPO/20268413/f2_holdout_11.json.gz",
+      "sha256": "83893eea4982a773f0f4d6454abef8a394b3bc744812463385fb838b13bad9df"
+    },
+    {
+      "algorithm": "F4 PPO-MAPPO",
+      "seed": 20268413,
+      "instance": "f2_holdout_12",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/F4 PPO-MAPPO/20268413/f2_holdout_12.json.gz",
+      "sha256": "45795d907d24230b09a746081c9f5c2fafd04af59ab8a5e6d3a3781b7302bc91"
+    },
+    {
+      "algorithm": "F4 PPO-MAPPO",
+      "seed": 20268413,
+      "instance": "f2_holdout_13",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/F4 PPO-MAPPO/20268413/f2_holdout_13.json.gz",
+      "sha256": "6dc23fa5528d9d75e8b97fff50b7494e9107c3f384093468bbe5294b696dbf51"
+    },
+    {
+      "algorithm": "F4 PPO-MAPPO",
+      "seed": 20268413,
+      "instance": "f2_holdout_14",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/F4 PPO-MAPPO/20268413/f2_holdout_14.json.gz",
+      "sha256": "a529921a1cbc4e13682bf6f628d90ee814632dbe28547e5cd6d89eb6fcc85b85"
+    },
+    {
+      "algorithm": "F4 PPO-MAPPO",
+      "seed": 20268413,
+      "instance": "f2_holdout_15",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/F4 PPO-MAPPO/20268413/f2_holdout_15.json.gz",
+      "sha256": "972b02fa65e40f34fa6f0da88ac2711e040bd109404f1926cd6303d74ab49b0a"
+    },
+    {
+      "algorithm": "F4 PPO-MAPPO",
+      "seed": 20268413,
+      "instance": "f2_holdout_16",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/F4 PPO-MAPPO/20268413/f2_holdout_16.json.gz",
+      "sha256": "bcce59fb0d97b154e3aab1aa37e1966bc79315d4be7ec8802ce34d6b4c2ae846"
+    },
+    {
+      "algorithm": "F4 PPO-MAPPO",
+      "seed": 20268413,
+      "instance": "f2_holdout_17",
+      "path": "reports/P4_C04_F5_SEVEN_COMPARISON/test/F4 PPO-MAPPO/20268413/f2_holdout_17.json.gz",
+      "sha256": "85af985608719e7e86e9d17ca342d00fbde211fc06c67e15f0d17a0a0ae46cf9"
+    }
+  ],
+  "algorithms": [
+    "CDR1",
+    "CDR2",
+    "CDR3",
+    "GA",
+    "DE",
+    "DQN",
+    "D3QN",
+    "PPO-IPPO",
+    "Discrete SAC",
+    "F4 PPO-MAPPO"
+  ],
+  "new_runs": 54,
+  "old_runs": 252,
+  "total_runs": 306,
+  "rules": {
+    "version": "f6-cdr-v1",
+    "rules": {
+      "CDR1": {
+        "allocation": "MLF",
+        "stage": "FIFO",
+        "alternative": "SPT"
+      },
+      "CDR2": {
+        "allocation": "MLF",
+        "stage": "MOR",
+        "alternative": "ECT"
+      },
+      "CDR3": {
+        "allocation": "ECF",
+        "stage": "MWKR",
+        "alternative": "ECT"
+      }
+    },
+    "order_processing": "original Instance.orders sequence",
+    "MLF": "sum of per-stage minimum qualified duration at factory, accumulated assigned work plus current order",
+    "ECF": "MWKR+ECT actual EventEnv trial of assigned prefix/current order at changed factory only; minimize (system Cmax,factory Cmax,factory ID)",
+    "FIFO": "min actual technical-ready time=max(order release,completed predecessors)",
+    "MOR": "max number of unfinished stages in order (including running)",
+    "MWKR": "max unique-stage remaining work: running actual end-now; unstarted factory min duration",
+    "ECT": "compare all qualified alternatives using exact worker/robot/station/object available times; WAIT only if future resource combination finishes strictly before best immediate combination",
+    "tie": "stage: ready time, natural order ID, natural stage ID; ECT: completion, immediate first, natural alternative ID",
+    "statistics": "main mean/std and wins/ties/losses use 18 per-instance means; CDR n=18, RL/search n=36 runs"
+  },
+  "sources": {
+    "formal_benchmark/algorithms/dispatching_rules.py": "2b2b0bdd92a118dee4813e312ee3a8013b0234a340bb5ebf210c1f5986a2e0da",
+    "formal_benchmark/run_f6_ten_comparison.py": "b8d6ed2649ede7b20ad019d4e79b2fe98b9b5a5f2c65aded2ab3f8e581b02cd1"
+  },
+  "independent_test": false,
+  "statistics": "18 instance-level values per algorithm; historical methods average two seeds before comparisons"
+}

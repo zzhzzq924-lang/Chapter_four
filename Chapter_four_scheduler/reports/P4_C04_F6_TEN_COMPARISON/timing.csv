@@ -1,0 +1,11 @@
+﻿algorithm,independent_runs,mean_seconds,total_seconds,source
+CDR1,18,0.085604700000052,1.5408846000009362,F6 actual deterministic execution
+CDR2,18,0.08703313333323119,1.5665963999981614,F6 actual deterministic execution
+CDR3,18,0.36507896111106675,6.571421299999201,F6 actual deterministic execution
+GA,36,30.885514436111205,1111.8785197000034,F5 archived: F4-verified F2 historical
+DE,36,24.38727195555546,877.9417903999965,F5 archived: F5 actual search
+DQN,36,1.4144029499998902,50.918506199996045,F5 archived: F5 actual inference
+D3QN,36,1.9813304861112455,71.32789750000484,F5 archived: F4-verified F2 historical
+PPO-IPPO,36,1.7968095222222473,64.6851428000009,F5 archived: F5 actual inference
+Discrete SAC,36,1.423693461110967,51.25296459999481,F5 archived: F5 actual inference
+F4 PPO-MAPPO,36,7.908907338889043,284.72066420000556,F5 archived: F4 historical

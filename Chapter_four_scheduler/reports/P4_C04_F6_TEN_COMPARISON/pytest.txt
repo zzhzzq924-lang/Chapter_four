@@ -1,0 +1,33 @@
+P4-C04-F6 validation summary
+
+Original F5 full regression suite:
+  Snapshot: C:\Users\Administrator\Documents\Codex\2026-12-07\github\work\f6-f5-regression-20261213
+  Command: D:\河海研究生\大论文\第四章\代码\Chapter_four_scheduler\.venv-u1\Scripts\python.exe -m pytest tests -q
+  Result: 435 passed in 79.02s
+  Raw output: pytest_f5_regression.txt
+
+F6 specific tests in the current complete local project:
+  Command: .venv-u1\Scripts\python.exe -m pytest tests/test_dispatching_rules.py -q
+  Result: 22 passed in 4.29s
+  Raw output: pytest_f6_rules.txt
+
+Total: 457 passed across the unchanged baseline suite and the new F6 suite.
+
+Isolation reason:
+  F5 prepare() freezes a directory-wide list of *.py files. New F6 entry
+  points change that list even when every old source byte is unchanged.
+  The baseline suite therefore ran in an exact F5 source snapshot, excluding
+  the two new F6 modules/test file. F6 tests ran against the live project.
+  No baseline tests, algorithm code or frozen protocol was modified.
+  Reports/instances/static assets in the snapshot refer to the original
+  archives; original source files were copied unchanged.
+
+Setup failure retained:
+  Initial snapshot omitted diagnostics/ and had 3 import collection errors.
+  The missing original diagnostics directory was copied and all 435 original
+  tests passed on rerun. See pytest_snapshot_initial_missing_diagnostics.txt.
+
+Schedule validation:
+  54 new deterministic CDR schedules + 252 archived F5 schedules = 306.
+  All 306 passed record-based independent consistency validation.
+  Cmax, HR waiting and resource utilizations were recomputed from records.
