@@ -1,0 +1,196 @@
+{
+  "20268411": {
+    "lower": {
+      "training_config": {
+        "lr": 0.0008,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "gamma": 1,
+        "eps_clip": 0.2,
+        "K_epochs": 4,
+        "A_coeff": 1,
+        "vf_coeff": 0.5,
+        "entropy_coeff": 0.005,
+        "minibatch_size": 128,
+        "advantage_mode": "gae_fixed_active_normalized_v1",
+        "gae_lambda": 0.95
+      },
+      "Adam": {
+        "lr": 0.0008,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-8,
+        "weight_decay": 0,
+        "amsgrad": false,
+        "maximize": false,
+        "foreach": null,
+        "capturable": false,
+        "differentiable": false,
+        "fused": null,
+        "decoupled_weight_decay": false
+      },
+      "actor_parameters": 2273,
+      "critic_parameters": 5473,
+      "gradient_clip": 1
+    },
+    "upper": {
+      "training_config": {
+        "lr": 0.0003,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "gamma": 1,
+        "eps_clip": 0.2,
+        "K_epochs": 4,
+        "A_coeff": 1,
+        "vf_coeff": 0.5,
+        "entropy_coeff": 0.01,
+        "minibatch_size": 64,
+        "advantage_mode": "gae_fixed_active_normalized_v1",
+        "gae_lambda": 0.95
+      },
+      "Adam": {
+        "lr": 0.0003,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-8,
+        "weight_decay": 0,
+        "amsgrad": false,
+        "maximize": false,
+        "foreach": null,
+        "capturable": false,
+        "differentiable": false,
+        "fused": null,
+        "decoupled_weight_decay": false
+      },
+      "actor_parameters": 2241,
+      "critic_parameters": 2305,
+      "gradient_clip": 1
+    },
+    "BC": {
+      "Adam": {
+        "lr": 0.0003,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-8,
+        "weight_decay": 0,
+        "amsgrad": false,
+        "maximize": false,
+        "foreach": null,
+        "capturable": false,
+        "differentiable": false,
+        "fused": null,
+        "decoupled_weight_decay": false
+      },
+      "gradient_clip": 0.5,
+      "critic_loss_coefficient": 0.5,
+      "epochs": 10
+    }
+  },
+  "20268413": {
+    "lower": {
+      "training_config": {
+        "lr": 0.0008,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "gamma": 1,
+        "eps_clip": 0.2,
+        "K_epochs": 4,
+        "A_coeff": 1,
+        "vf_coeff": 0.5,
+        "entropy_coeff": 0.005,
+        "minibatch_size": 128,
+        "advantage_mode": "gae_fixed_active_normalized_v1",
+        "gae_lambda": 0.95
+      },
+      "Adam": {
+        "lr": 0.0008,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-8,
+        "weight_decay": 0,
+        "amsgrad": false,
+        "maximize": false,
+        "foreach": null,
+        "capturable": false,
+        "differentiable": false,
+        "fused": null,
+        "decoupled_weight_decay": false
+      },
+      "actor_parameters": 2273,
+      "critic_parameters": 5473,
+      "gradient_clip": 1
+    },
+    "upper": {
+      "training_config": {
+        "lr": 0.0003,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "gamma": 1,
+        "eps_clip": 0.2,
+        "K_epochs": 4,
+        "A_coeff": 1,
+        "vf_coeff": 0.5,
+        "entropy_coeff": 0.01,
+        "minibatch_size": 64,
+        "advantage_mode": "gae_fixed_active_normalized_v1",
+        "gae_lambda": 0.95
+      },
+      "Adam": {
+        "lr": 0.0003,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-8,
+        "weight_decay": 0,
+        "amsgrad": false,
+        "maximize": false,
+        "foreach": null,
+        "capturable": false,
+        "differentiable": false,
+        "fused": null,
+        "decoupled_weight_decay": false
+      },
+      "actor_parameters": 2241,
+      "critic_parameters": 2305,
+      "gradient_clip": 1
+    },
+    "BC": {
+      "Adam": {
+        "lr": 0.0003,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-8,
+        "weight_decay": 0,
+        "amsgrad": false,
+        "maximize": false,
+        "foreach": null,
+        "capturable": false,
+        "differentiable": false,
+        "fused": null,
+        "decoupled_weight_decay": false
+      },
+      "gradient_clip": 0.5,
+      "critic_loss_coefficient": 0.5,
+      "epochs": 10
+    }
+  }
+}

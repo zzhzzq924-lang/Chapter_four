@@ -1,0 +1,150 @@
+{
+  "seed": 20268413,
+  "initialization": {
+    "source": "D:\\河海研究生\\大论文\\第四章\\代码\\Chapter_four_scheduler\\reports\\P4_C04_F4_THREE_COMPARISON\\training\\20268413\\best.pt",
+    "source_sha256": "1af5987e0e02b7bcde58a64004b13f363f981490b0f73e5446e7acf8c9f593d7",
+    "method": "Actor inherited exactly; original Critic structure freshly initialized; fresh Adam",
+    "actor_hash": "8d4746e6d63faf0203b63d645f4730997da5a5cb14d72bd127c42c50c4238894"
+  },
+  "epochs": 10,
+  "examples": 364,
+  "active_examples": 364,
+  "coverage": 60,
+  "logs": [
+    {
+      "epoch": 1,
+      "actor_loss": 0.8584404985109965,
+      "critic_loss": 0.002246697219864776,
+      "grad_norm": 0.10032308846712112,
+      "accuracy": 0.7611268957455953
+    },
+    {
+      "epoch": 2,
+      "actor_loss": 0.8552486300468445,
+      "critic_loss": 0.0017865629633888602,
+      "grad_norm": 0.10607570285598437,
+      "accuracy": 0.7653882602850596
+    },
+    {
+      "epoch": 3,
+      "actor_loss": 0.8522553344567617,
+      "critic_loss": 0.0015687530394643545,
+      "grad_norm": 0.11028108497460683,
+      "accuracy": 0.7563920418421427
+    },
+    {
+      "epoch": 4,
+      "actor_loss": 0.8442111512025198,
+      "critic_loss": 0.0015012520016171038,
+      "grad_norm": 0.11792779962221782,
+      "accuracy": 0.7514204581578573
+    },
+    {
+      "epoch": 5,
+      "actor_loss": 0.8436654210090637,
+      "critic_loss": 0.0013193646251844864,
+      "grad_norm": 0.1221143106619517,
+      "accuracy": 0.744081437587738
+    },
+    {
+      "epoch": 6,
+      "actor_loss": 0.8366894622643789,
+      "critic_loss": 0.0011700980830937624,
+      "grad_norm": 0.13053064296642938,
+      "accuracy": 0.7601799269517263
+    },
+    {
+      "epoch": 7,
+      "actor_loss": 0.8309764266014099,
+      "critic_loss": 0.0010842469637282193,
+      "grad_norm": 0.1392518033583959,
+      "accuracy": 0.7526041666666666
+    },
+    {
+      "epoch": 8,
+      "actor_loss": 0.824663370847702,
+      "critic_loss": 0.0009802697750274092,
+      "grad_norm": 0.14290411273638406,
+      "accuracy": 0.7523674269517263
+    },
+    {
+      "epoch": 9,
+      "actor_loss": 0.820489784081777,
+      "critic_loss": 0.0009180691849905998,
+      "grad_norm": 0.15033436566591263,
+      "accuracy": 0.7424242397149404
+    },
+    {
+      "epoch": 10,
+      "actor_loss": 0.814337303241094,
+      "critic_loss": 0.0008905564318411052,
+      "grad_norm": 0.16158848255872726,
+      "accuracy": 0.7348484893639883
+    }
+  ],
+  "validation": [
+    {
+      "point": 0,
+      "mean": 70.41666666666667,
+      "scores": [
+        36,
+        44,
+        50,
+        96,
+        58,
+        72,
+        70,
+        53,
+        62,
+        110,
+        118,
+        76
+      ],
+      "seconds": 72.81482340000002
+    },
+    {
+      "point": 5,
+      "mean": 70.66666666666667,
+      "scores": [
+        36,
+        44,
+        50,
+        96,
+        58,
+        65,
+        70,
+        63,
+        62,
+        110,
+        118,
+        76
+      ],
+      "seconds": 13.51425720000043
+    },
+    {
+      "point": 10,
+      "mean": 70.33333333333333,
+      "scores": [
+        36,
+        44,
+        50,
+        96,
+        58,
+        65,
+        70,
+        63,
+        62,
+        110,
+        118,
+        72
+      ],
+      "seconds": 6.625338800000463
+    }
+  ],
+  "best_score": 70.33333333333333,
+  "best_epoch": 10,
+  "seconds": 383.43894329999966,
+  "lower_sha": "21e7702b7dc01461728a67f8726b0372a839c394e6f45418654ebe5bd34a86b3",
+  "lower_tensor_before": "3dbe5b41a3b0e485afbda7938920c8370e5cbfcfc91571a99a3e46e4fa95ca89",
+  "lower_tensor_after": "3dbe5b41a3b0e485afbda7938920c8370e5cbfcfc91571a99a3e46e4fa95ca89"
+}

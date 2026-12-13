@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "protocol_sha": "89bf60c7dd2f66d60056646f73b7303bda5ea6619935bcf388d2d7d3b86e5210",
+  "seconds": 11.620132499996544,
+  "command": [
+    "D:\\河海研究生\\大论文\\第四章\\代码\\Chapter_four_scheduler\\.venv-u1\\Scripts\\python.exe",
+    "-m",
+    "pytest",
+    "tests/test_f7_gae.py",
+    "tests/test_f7_rewards.py",
+    "tests/test_f7_training_smoke.py",
+    "-q"
+  ],
+  "stdout": "....................                                                     [100%]\n20 passed in 10.02s\n",
+  "stderr": ""
+}

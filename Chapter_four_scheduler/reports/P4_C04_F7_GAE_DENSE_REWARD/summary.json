@@ -1,0 +1,91 @@
+{
+  "main": [
+    {
+      "algorithm": "GA",
+      "n_instances": 18,
+      "mean_Cmax": 80.55555555555556,
+      "std_Cmax": 28.74692683521381,
+      "HR_wait": 104.94444444444444,
+      "worker_utilization": 0.42137828914366826,
+      "robot_utilization": 0.4762013595126448,
+      "seconds": 30.885514436111205,
+      "legal_rate": 1.0
+    },
+    {
+      "algorithm": "DE",
+      "n_instances": 18,
+      "mean_Cmax": 84.02777777777777,
+      "std_Cmax": 30.55344689693702,
+      "HR_wait": 107.36111111111111,
+      "worker_utilization": 0.4109215712230967,
+      "robot_utilization": 0.4722175159152751,
+      "seconds": 24.38727195555546,
+      "legal_rate": 1.0
+    },
+    {
+      "algorithm": "CDR3",
+      "n_instances": 18,
+      "mean_Cmax": 81.11111111111111,
+      "std_Cmax": 27.58600468210262,
+      "HR_wait": 116.27777777777777,
+      "worker_utilization": 0.40990170301585727,
+      "robot_utilization": 0.41731543281523326,
+      "seconds": 0.36507896111106675,
+      "legal_rate": 1.0
+    },
+    {
+      "algorithm": "F4 PPO-MAPPO",
+      "n_instances": 18,
+      "mean_Cmax": 86.02777777777777,
+      "std_Cmax": 31.417649066082365,
+      "HR_wait": 62.166666666666664,
+      "worker_utilization": 0.4015976447814181,
+      "robot_utilization": 0.4002106145958723,
+      "seconds": 7.908907338889043,
+      "legal_rate": 1.0
+    },
+    {
+      "algorithm": "F7 PPO-MAPPO",
+      "n_instances": 18,
+      "mean_Cmax": 87.44444444444444,
+      "std_Cmax": 29.868177458481764,
+      "HR_wait": 47.02777777777778,
+      "worker_utilization": 0.38067326124421086,
+      "robot_utilization": 0.40623706624183353,
+      "seconds": 4.646510533333437,
+      "legal_rate": 1.0
+    }
+  ],
+  "pairwise": [
+    {
+      "reference": "GA",
+      "improvement_pct": -8.55172413793103,
+      "wins": 5,
+      "ties": 0,
+      "losses": 13
+    },
+    {
+      "reference": "DE",
+      "improvement_pct": -4.066115702479345,
+      "wins": 9,
+      "ties": 1,
+      "losses": 8
+    },
+    {
+      "reference": "CDR3",
+      "improvement_pct": -7.808219178082186,
+      "wins": 2,
+      "ties": 2,
+      "losses": 14
+    },
+    {
+      "reference": "F4 PPO-MAPPO",
+      "improvement_pct": -1.646754924120122,
+      "wins": 7,
+      "ties": 1,
+      "losses": 10
+    }
+  ],
+  "records": 162,
+  "legal": 162
+}

@@ -1,0 +1,84 @@
+[
+  {
+    "seed": 20268411,
+    "layer": "lower",
+    "actual_physical": 18007,
+    "episodes": 754,
+    "updates": 96,
+    "coverage": 180,
+    "visits": [
+      4,
+      5
+    ],
+    "best_point": 4518,
+    "best_validation": 92.5,
+    "final_validation": 93.33333333333333,
+    "initial_actor_inherited_exactly": true,
+    "critic_reinitialized": true,
+    "source_sha256": "cd613788b159a8d88db1bcf32680451f00e6b8270d7629b98147c71b17f517de",
+    "best_sha256": "2c98932be2d1dc44691681baead2a53c8eaa101d8155f19a6657c1a11bf23130",
+    "reward_max_error": 1.1102230246251565e-16
+  },
+  {
+    "seed": 20268411,
+    "layer": "upper",
+    "actual_physical": null,
+    "episodes": 600,
+    "updates": 50,
+    "coverage": 60,
+    "visits": [
+      10
+    ],
+    "best_point": 540,
+    "best_validation": 67.83333333333333,
+    "final_validation": 68.41666666666667,
+    "initial_actor_inherited_exactly": true,
+    "critic_reinitialized": true,
+    "source_sha256": "f1337530d2b695dcac4bf707be94ce56068a07271be7a23c773eb6373248c6c6",
+    "best_sha256": "0506f62181c0cc7a28b2cfd234ede23860e35497d9399a38f93771b3427ce484",
+    "reward_max_error": 5.551115123125783e-17,
+    "lower_frozen_file": true,
+    "lower_frozen_tensor": true
+  },
+  {
+    "seed": 20268413,
+    "layer": "lower",
+    "actual_physical": 18034,
+    "episodes": 757,
+    "updates": 96,
+    "coverage": 180,
+    "visits": [
+      4,
+      5
+    ],
+    "best_point": 10502,
+    "best_validation": 91.83333333333333,
+    "final_validation": 94.25,
+    "initial_actor_inherited_exactly": true,
+    "critic_reinitialized": true,
+    "source_sha256": "0948e33b59a60219bc3e723eb08b9a0484e5b622ce8f95d77e482d426cdf3f38",
+    "best_sha256": "21e7702b7dc01461728a67f8726b0372a839c394e6f45418654ebe5bd34a86b3",
+    "reward_max_error": 1.1102230246251565e-16
+  },
+  {
+    "seed": 20268413,
+    "layer": "upper",
+    "actual_physical": null,
+    "episodes": 600,
+    "updates": 50,
+    "coverage": 60,
+    "visits": [
+      10
+    ],
+    "best_point": 420,
+    "best_validation": 66.83333333333333,
+    "final_validation": 68.25,
+    "initial_actor_inherited_exactly": true,
+    "critic_reinitialized": true,
+    "source_sha256": "1af5987e0e02b7bcde58a64004b13f363f981490b0f73e5446e7acf8c9f593d7",
+    "best_sha256": "84cddf790d301dcdfb9dff76cdb06eb48d66eaa32741a317237ba78c07f1dc3e",
+    "reward_max_error": 5.551115123125783e-17,
+    "lower_frozen_file": true,
+    "lower_frozen_tensor": true
+  }
+]

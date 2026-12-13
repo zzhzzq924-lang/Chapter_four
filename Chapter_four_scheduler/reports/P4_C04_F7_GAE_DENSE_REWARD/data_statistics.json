@@ -1,0 +1,26 @@
+{
+  "train_parents": 60,
+  "validation_parents": 12,
+  "local_train": 180,
+  "validation_local": 30,
+  "distribution": {
+    "train": {
+      "4": 10,
+      "5": 10,
+      "6": 20,
+      "7": 9,
+      "8": 9,
+      "9": 1,
+      "10": 1
+    },
+    "validation": {
+      "4": 2,
+      "5": 2,
+      "6": 4,
+      "7": 2,
+      "8": 1,
+      "9": 1
+    }
+  },
+  "legacy_9_10_order_note": "Original parents retained, including 9/10 orders; >=7 counted in large group. New parents have 4-8 orders."
+}
