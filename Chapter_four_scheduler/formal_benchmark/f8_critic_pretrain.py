@@ -280,9 +280,14 @@ def pretrain_critic(agent, train_trajectories, validation_trajectories, *, epoch
             persist(epoch)
         if directory:
             atomic_save(dict(weights=snapshot(),epoch=epochs),directory/"critic_final.pt")
-            atomic_save(dict(weights=best_weights,epoch=best_epoch,mse=best,
-                             actor_sha=before,protocol_sha=protocol_sha,trajectory_sha=trajectory_sha),
-                        directory/"critic_best.pt")
+            selected=dict(weights=best_weights,epoch=best_epoch,mse=best,actor_sha=before,
+                          protocol_sha=protocol_sha,trajectory_sha=trajectory_sha)
+            path=directory/'critic_best.pt'
+            if path.exists():
+                old=torch.load(path,map_location='cpu',weights_only=True)
+                if any(old[k]!=selected[k] for k in ('epoch','mse','actor_sha','protocol_sha','trajectory_sha')) or any(not torch.equal(old['weights'][k],v) for k,v in best_weights.items()):
+                    raise ValueError('Existing selected Critic does not match recovery state')
+            else:atomic_save(selected,path)
         policy.load_state_dict(best_weights)
         if actor_hash(policy)!=before:raise AssertionError("Selected Critic changed Actor")
     agent.policy_old.load_state_dict(policy.state_dict())
