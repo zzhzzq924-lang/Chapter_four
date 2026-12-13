@@ -27,7 +27,7 @@ def evaluate_f8(root):
     root=Path(root);protocol_sha=freeze_protocol(root)
     systems={s:selected_system(root,s,protocol_sha) for s in SEEDS}
     # Only after both selections are frozen may the test bank be opened.
-    bank=f6.f5.test_bank();start=time.perf_counter();history=_historical_hashes();total=0;new=0
+    bank=f6.f5.test_bank();start=time.perf_counter();history=_historical_hashes();total=0;new=0;case_hashes={}
     if len(bank)!=18:raise ValueError("Expected 18 frozen test instances")
     for a in METHODS:
         for seed in ((None,) if a=="CDR3" else SEEDS):
@@ -62,10 +62,11 @@ def evaluate_f8(root):
                             result=result,seconds=time.perf_counter()-begin,timing_source="F8 current",
                             lower_sha=lower_sha,upper_sha=upper_sha))
                     new+=1
+                case_hashes[p.relative_to(root).as_posix()]=sha256(p)
                 total+=1
     if total!=162 or new!=36:raise ValueError("Incomplete five-method evaluation")
     receipt=dict(protocol_sha=protocol_sha,total=total,new=new,historical=126,legal=total,
-                 models={str(s):list(systems[s][2:]) for s in SEEDS},
+                 models={str(s):list(systems[s][2:]) for s in SEEDS},case_hashes=case_hashes,
                  seconds=time.perf_counter()-start)
     write(root/"evaluation_complete.json",receipt);return receipt
 
@@ -84,7 +85,9 @@ def report_f8(root):
     for a in METHODS:
         for s in ((None,) if a=="CDR3" else SEEDS):
             for key,inst in bank.items():
-                obj=f6.read(case_path(root,a,s,key));_check_identity(obj,a,s,key,protocol_sha)
+                p=case_path(root,a,s,key)
+                if receipt['case_hashes'].get(p.relative_to(root).as_posix())!=sha256(p):raise ValueError('Evaluation case changed')
+                obj=f6.read(p);_check_identity(obj,a,s,key,protocol_sha)
                 r=obj["result"];c=check_result(inst,r);m=compute_metrics(inst,schedule_from_dict(r["schedule"]))
                 rows.append(dict(algorithm=a,seed=s if s is not None else "deterministic",instance=key,
                     size="4-5" if len(inst.orders)<=5 else "6" if len(inst.orders)==6 else "7-8",
