@@ -156,14 +156,23 @@ def satisfies_multi_station_requirements(instance, *, require_hr_cross=True):
     competition = resource_competition(instance)
     hr_cross = hr_cross_station_competition(instance)
     modes = {q.mode for q in instance.alternatives}
-    return dict(stations=stations, modes=tuple(sorted(modes)),
-                has_hr=bool({"HR"} & modes),
-                has_non_hr=bool(modes - {"HR"}),
-                has_shared_resources=competition["has_competition"],
-                hr_cross=bool(hr_cross), hr_cross_rows=hr_cross,
-                valid=(len(competition['stations']) == stations and {'H','R','HR'} <= modes and
-                       (stations == 1 or (competition['has_competition'] and
-                        (not require_hr_cross or bool(hr_cross)))) )
+    station_coverage = len(competition["stations"]) == stations
+    mixed_modes = {"H", "R", "HR"} <= modes
+    cross_station_ok = stations == 1 or (
+        competition["has_competition"] and
+        (not require_hr_cross or bool(hr_cross))
+    )
+    return dict(
+        stations=stations,
+        modes=tuple(sorted(modes)),
+        has_hr="HR" in modes,
+        has_non_hr=bool(modes - {"HR"}),
+        has_shared_resources=competition["has_competition"],
+        hr_cross=bool(hr_cross),
+        hr_cross_rows=hr_cross,
+        valid=station_coverage and mixed_modes and cross_station_ok,
+    )
+
 
 
 def release_statistics(records):
