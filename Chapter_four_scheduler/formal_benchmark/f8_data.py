@@ -94,7 +94,7 @@ def resource_competition(instance):
     A worker/robot is shared only when legal alternatives on two different
     stations use it for different stages.  Returned sets are deterministic.
     """
-    instance = compile_alternatives(instance)
+    instance = compile_alternatives(instance).instance
     by_station = {}
     stage_orders = {s.id: s.order_id for s in instance.stages}
     for alt in instance.alternatives:
@@ -125,7 +125,7 @@ def hr_cross_station_competition(instance):
     alternative for another stage use the same worker or robot on different
     stations.
     """
-    instance = compile_alternatives(instance)
+    instance = compile_alternatives(instance).instance
     stage_orders = {s.id: s.order_id for s in instance.stages}
     alternatives = tuple(instance.alternatives)
     rows = []
@@ -253,6 +253,7 @@ def config_digest(config):
 
 
 def _band(order_count):
+    if not 1<=order_count<=6:raise ValueError('Unsupported F8 order count')
     if order_count <= 2:
         return "1-2"
     if order_count <= 4:
@@ -319,10 +320,11 @@ def verify_bank(output_dir):
     manifest = json.loads((output_dir / "data_manifest.json").read_text(encoding="utf8"))
     if manifest["total"] != LOWER_TOTAL or len(manifest["records"]) != LOWER_TOTAL:
         raise ValueError("Incomplete F8 training bank")
-    if manifest["f7_manifest_sha"] != sha256(F7_OUT / "data_manifest.json"):
+    if (manifest['inventory_sha'] != sha256(F7_OUT/'split_audit.json') or
+        manifest["f7_manifest_sha"] != sha256(F7_OUT / "data_manifest.json")):
         raise ValueError("F7 data changed")
     counts = {k: 0 for k in _expected_cells()}
-    seen = set()
+    seen = set();async_cells=set();async_count=0;hr_count=0
     for row in manifest["records"]:
         p = output_dir / "local_train" / row["path"]
         instance = load_instance(p)
@@ -331,8 +333,15 @@ def verify_bank(output_dir):
         if row["semantic"] in seen:
             raise ValueError("Duplicate F8 sample")
         seen.add(row["semantic"])
-        counts[(len(instance.stations), _band(len(instance.orders)))] += 1
+        cell=(len(instance.stations), _band(len(instance.orders)))
+        counts[cell] += 1
+        audit=satisfies_multi_station_requirements(instance,require_hr_cross=False)
+        if not audit['valid']:raise ValueError('F8 structure mismatch')
+        hr_count+=int(cell[0]>1 and audit['hr_cross'])
+        times=[o.release_time for o in instance.orders]
+        if len(set(times))>1 and 0 in times:async_count+=1;async_cells.add(cell)
     validate_quota_counts(counts)
+    if async_count<90 or hr_count<108 or async_cells!={k for k,v in counts.items() if v}:raise ValueError('F8 diversity mismatch')
     return manifest
 
 def _fresh_candidate(stations, orders, seed, ordinal, asynchronous):
