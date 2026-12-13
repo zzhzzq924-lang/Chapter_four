@@ -11,7 +11,7 @@ import hashlib
 import json
 from itertools import combinations
 from model import (compile_alternatives, generate_instance, validate_instance,
-                   validate_dag)
+                   validate_dag, save_instance)
 from .f7_data import semantic as f7_semantic
 from .f8_config import ASYNC_RELEASE_MINIMUM, LOWER_TOTAL, quota_plan, validate_quota_counts
 from .f7_data import ROOT, OUT as F7_OUT, feasible_schedule, write
