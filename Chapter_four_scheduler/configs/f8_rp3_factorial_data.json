@@ -1,0 +1,16 @@
+{
+  "version": "f8-rp3-factorial-v1",
+  "seed": 20269031,
+  "quota": {"1": [18, 27, 0], "2": [18, 63, 27], "3": [0, 18, 9]},
+  "topology": ["chain", "fork_join", "random"],
+  "qualification": [0.72, 0.76, 0.80, 0.84],
+  "conflict": [0.18, 0.22, 0.26, 0.30],
+  "main_fraction": 1.0,
+  "async_fraction_per_order_stratum": 0.65,
+  "resource_counts": "workers and robots independently balanced over 1..stations+1",
+  "stages": [4, 5, 6],
+  "balance_swaps": 4000,
+  "attempt_limit": 500,
+  "output_name": "P4_C04_F8_RP3_FACTORIAL_DATA",
+  "formal_execution_authorized": false
+}
