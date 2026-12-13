@@ -11,6 +11,7 @@ from pathlib import Path
 import json
 import math
 import random
+import tempfile
 
 from model import generate_instance, load_instance, save_instance
 from . import f8_data as old
@@ -200,8 +201,116 @@ def verify_record(path, record, ledger):
     return inst
 
 
+def _populate_data(root, plan, ledger, isolation, inventory, source_hashes):
+    """Write only into the caller's unpublished staging directory."""
+    records = []
+    for row in plan:
+        inst, record = generate_slot(row, ledger)
+        path = root / "local_train" / (inst.id + ".json")
+        save_instance(inst, path)
+        record.update(path=path.relative_to(root).as_posix(), sha256=sha256(path))
+        records.append(record)
+    result = dict(version=VERSION, dataset_role="rp3-lower-training", config=configuration(), config_sha=sha256(CONFIG),
+                  planned_coverage=coverage(plan), actual_parameter_coverage=coverage([r["factors"] for r in records]),
+                  records=records, **source_hashes)
+    old.write(root / "isolation_audit.json", dict(inventory=inventory,
+              forbidden_semantics=sorted(ledger.forbidden),
+              **{k:v for k,v in isolation.items() if k != "semantics"}))
+    old.write(root / "data_manifest.json", result)
+    return result
+
+
+def _atomic_publish(root, build, validate):
+    """Same-filesystem staging, full read-back validation, one directory rename.
+
+    Exceptions clean only our unique temporary directory. Existing datasets are
+    never removed. A failed run can retry the identical destination safely.
+    """
+    root = Path(root)
+    root.parent.mkdir(parents=True, exist_ok=True)
+    if root.exists():
+        raise FileExistsError(root)
+    with tempfile.TemporaryDirectory(prefix="." + root.name + ".staging-", dir=root.parent) as tmp:
+        staging = Path(tmp)
+        build(staging)
+        result = validate(staging)
+        old.write(staging / "published.json", dict(
+            version=VERSION, dataset_role="rp3-lower-training", status="complete",
+            manifest_sha=sha256(staging / "data_manifest.json"),
+            isolation_sha=sha256(staging / "isolation_audit.json")))
+        if root.exists():
+            raise FileExistsError(root)
+        staging.rename(root)
+    return result
+
+
+def _validate_data(root, manifest):
+    """Real full-bank acceptance, shared by publication and future training reads."""
+    records = manifest["records"]
+    validate_plan([r["factors"] for r in records])
+    audit = json.loads((root / "isolation_audit.json").read_text(encoding="utf8"))
+    if audit.get("errors") or "forbidden_semantics" not in audit or not audit.get("inventory"):
+        raise ValueError("Incomplete RP3 isolation inventory")
+    ledger = old.IsolationLedger(audit["forbidden_semantics"])
+    shared = hr = 0
+    paths = set()
+    for record in records:
+        path = (root / record["path"]).resolve()
+        if path.parent != (root / "local_train").resolve() or path.suffix != ".json" or path in paths:
+            raise ValueError("Invalid or duplicate RP3 instance path")
+        paths.add(path)
+        inst = verify_record(path, record, ledger)
+        evidence = old.satisfies_multi_station_requirements(inst, require_hr_cross=len(inst.stations)>1)
+        shared += int(len(inst.stations)>1 and evidence["has_shared_resources"])
+        hr += int(len(inst.stations)>1 and evidence["hr_cross"])
+    if shared < 135 or hr < 108:
+        raise ValueError("Final competition quota unmet")
+    if {p.resolve() for p in (root / "local_train").glob("*.json")} != paths:
+        raise ValueError("Unmanifested RP3 training instances")
+    actual = coverage([r["factors"] for r in records])
+    if manifest["planned_coverage"] != actual or manifest["actual_parameter_coverage"] != actual:
+        raise ValueError("RP3 coverage mismatch")
+    return manifest
+
+
+def check_training_source(data_dir, *, expected_manifest_sha):
+    """Fail closed: explicit RP3 path AND externally pinned SHA, no F8 fallback.
+
+    Future training must freeze the returned SHA in its own protocol and use this
+    function before reading models/instances. This function never starts training.
+    """
+    root = Path(data_dir).resolve()
+    manifest = _check_source_identity(root, expected_manifest_sha)
+    return _validate_data(root, manifest)
+
+
+def _check_source_identity(root, expected_manifest_sha):
+    if root.name != configuration()["output_name"]:
+        raise ValueError("Expected an explicit RP3 training data directory")
+    if not isinstance(expected_manifest_sha, str) or len(expected_manifest_sha) != 64 or any(
+            x not in "0123456789abcdef" for x in expected_manifest_sha):
+        raise ValueError("A pinned RP3 manifest SHA256 is required")
+    receipt = json.loads((root / "published.json").read_text(encoding="utf8"))
+    manifest = json.loads((root / "data_manifest.json").read_text(encoding="utf8"))
+    if (receipt.get("version"), receipt.get("dataset_role"), receipt.get("status")) != (
+            VERSION, "rp3-lower-training", "complete"):
+        raise ValueError("RP3 publication incomplete or wrong version")
+    if sha256(root / "data_manifest.json") != expected_manifest_sha or receipt.get("manifest_sha") != expected_manifest_sha:
+        raise ValueError("RP3 pinned manifest SHA mismatch")
+    if receipt.get("isolation_sha") != sha256(root / "isolation_audit.json"):
+        raise ValueError("RP3 isolation SHA mismatch")
+    if (manifest.get("version"), manifest.get("dataset_role"), manifest.get("config"), manifest.get("config_sha")) != (
+            VERSION, "rp3-lower-training", configuration(), sha256(CONFIG)):
+        raise ValueError("Wrong RP3 training data version/configuration")
+    for field, path in (("f7_manifest_sha", old.F7_OUT / "data_manifest.json"),
+                        ("inventory_sha", old.F7_OUT / "split_audit.json")):
+        if manifest.get(field) != sha256(path):
+            raise ValueError("Historical RP3 data source SHA mismatch")
+    return manifest
+
+
 def prepare_data(output_dir, *, authorized=False):
-    """Future explicit data preparation API. Never invoked by this delivery/tests."""
+    """Future formal API: no final directory appears until every check passes."""
     if not authorized:
         raise PermissionError("F8-RP3 formal data generation is not authorized")
     root = Path(output_dir).resolve()
@@ -211,29 +320,17 @@ def prepare_data(output_dir, *, authorized=False):
     forbidden, inventory = old.historical_inventory(manifest7)
     ledger, isolation = old.build_isolation_ledger(forbidden)
     plan = make_plan()
-    records = []
-    for row in plan:
-        inst, record = generate_slot(row, ledger)
-        path = root / "local_train" / (inst.id + ".json")
-        save_instance(inst, path)
-        record.update(path=path.relative_to(root).as_posix(), sha256=sha256(path))
-        records.append(record)
-    replay_ledger = old.IsolationLedger(ledger.forbidden)
-    for record in records:
-        verify_record(root / record["path"], record, replay_ledger)
-    validate_plan([r["factors"] for r in records])
-    if sum(r["factors"]["stations"] > 1 and r["competition"]["has_shared_resources"]
-           for r in records) != 135 or sum(
-            r["factors"]["stations"] > 1 and r["competition"]["hr_cross"]
-            for r in records) < 108:
-        raise ValueError("Final competition quota unmet")
-    result = dict(version=VERSION, config=configuration(), config_sha=sha256(CONFIG),
-                  planned_coverage=coverage(plan), actual_parameter_coverage=coverage([r["factors"] for r in records]),
-                  records=records, f7_manifest_sha=sha256(old.F7_OUT / "data_manifest.json"),
-                  inventory_sha=sha256(old.F7_OUT / "split_audit.json"))
-    old.write(root / "isolation_audit.json", dict(inventory=inventory, **{k:v for k,v in isolation.items() if k != "semantics"}))
-    old.write(root / "data_manifest.json", result)
-    return result
+    sources = dict(f7_manifest_sha=sha256(old.F7_OUT / "data_manifest.json"),
+                   inventory_sha=sha256(old.F7_OUT / "split_audit.json"))
+    def build(staging):
+        _populate_data(staging, plan, ledger, isolation, inventory, sources)
+    def validate(staging):
+        for field, path in (("f7_manifest_sha", old.F7_OUT / "data_manifest.json"),
+                            ("inventory_sha", old.F7_OUT / "split_audit.json")):
+            if sources[field] != sha256(path):
+                raise ValueError("Historical source changed during generation")
+        return _validate_data(staging, json.loads((staging / "data_manifest.json").read_text(encoding="utf8")))
+    return _atomic_publish(root, build, validate)
 
 
 if __name__ == "__main__":
