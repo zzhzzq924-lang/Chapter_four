@@ -271,6 +271,10 @@ def frozen_f7_manifest():
     """Read only; never let F7 prepare() rebuild a missing historical bank."""
     from model import load_instance
     manifest = json.loads((F7_OUT / "data_manifest.json").read_text(encoding="utf8"))
+    if sum(r['split']=='train' for r in manifest['parents'])!=60 or sum(r['split']=='validation' for r in manifest['parents'])!=12:
+        raise ValueError('Wrong frozen F7 parent split')
+    if len({r['id'] for r in manifest['parents']})!=72 or len(manifest['local_train'])!=180:
+        raise ValueError('Incomplete F7 source bank')
     for row in manifest["parents"] + manifest["local_train"] + manifest["validation_local"]:
         path = F7_OUT / row["path"]
         if sha256(path) != row["sha256"] or semantic(load_instance(path)) != row["semantic"]:
