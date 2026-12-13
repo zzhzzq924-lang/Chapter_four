@@ -217,8 +217,10 @@ def pretrain_critic(agent, train_trajectories, validation_trajectories, *, epoch
     from .f7_runtime import rng_state, restore_rng
     if not fixture and (epochs != 10 or batch_size != 128 or lr != .0003):
         raise ValueError("F8 Critic calibration is fixed at 10 epochs and batch128")
-    rows=pad_trajectory_rows(train_trajectories)
-    val_rows=pad_trajectory_rows(validation_trajectories)
+    # Keep variable-length rows until each minibatch; avoid global dense padding.
+    rows=[r for t in train_trajectories for r in (t['rows'] if isinstance(t,dict) else t)]
+    val_rows=[r for t in validation_trajectories for r in (t['rows'] if isinstance(t,dict) else t)]
+    if not rows or not val_rows:raise ValueError('Empty calibration bank')
     policy=agent.policy
     actor_sha_value=actor_sha_value or actor_hash(policy)
     before=actor_hash(policy)
@@ -232,7 +234,7 @@ def pretrain_critic(agent, train_trajectories, validation_trajectories, *, epoch
             total=0.
             with torch.no_grad():
                 for offset in range(0,len(items),batch_size):
-                    chunk=items[offset:offset+batch_size]
+                    chunk=pad_trajectory_rows([items[offset:offset+batch_size]])
                     values=_values(agent,torch.stack([r["obs"] for r in chunk]),
                                    torch.stack([r["mask"] for r in chunk]))
                     target=torch.tensor([r["target"] for r in chunk],dtype=torch.float32)
@@ -268,7 +270,7 @@ def pretrain_critic(agent, train_trajectories, validation_trajectories, *, epoch
         for epoch in range(first,epochs+1):
             indices=torch.randperm(len(rows)).tolist()
             for offset in range(0,len(indices),batch_size):
-                critic_pretrain_step(agent,[rows[i] for i in indices[offset:offset+batch_size]],optimizer)
+                critic_pretrain_step(agent,pad_trajectory_rows([[rows[i] for i in indices[offset:offset+batch_size]]]),optimizer)
             logs.append(dict(epoch=epoch,mse=score(rows)))
             if epoch in (5,10,epochs):
                 val=dict(epoch=epoch,mse=score(val_rows));validation.append(val)
