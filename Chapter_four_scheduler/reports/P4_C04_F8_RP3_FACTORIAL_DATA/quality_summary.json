@@ -1,0 +1,298 @@
+{
+  "base_commit": "2c3d12a6d4755c87ddb621507df554280ead9a82",
+  "successful": 180,
+  "legal": 180,
+  "async_count": 117,
+  "planned_async": 117,
+  "shared_cross_order_multi": 135,
+  "hr_cross_multi": 135,
+  "unique_semantics": 180,
+  "forbidden_semantics": 80273,
+  "historical_files_checked": 6341,
+  "historical_mismatches": [],
+  "quota": {
+    "(1, '1-2')": 18,
+    "(1, '3-4')": 27,
+    "(1, '5-6')": 0,
+    "(2, '1-2')": 18,
+    "(2, '3-4')": 63,
+    "(2, '5-6')": 27,
+    "(3, '1-2')": 0,
+    "(3, '3-4')": 18,
+    "(3, '5-6')": 9
+  },
+  "orders": {
+    "1": 9,
+    "2": 27,
+    "3": 53,
+    "4": 55,
+    "5": 17,
+    "6": 19
+  },
+  "factor_and_pair_comparisons": [
+    {
+      "kind": "factor",
+      "factor": "stations",
+      "match": true
+    },
+    {
+      "kind": "factor",
+      "factor": "orders",
+      "match": true
+    },
+    {
+      "kind": "factor",
+      "factor": "topology",
+      "match": true
+    },
+    {
+      "kind": "factor",
+      "factor": "qualification",
+      "match": true
+    },
+    {
+      "kind": "factor",
+      "factor": "conflict",
+      "match": true
+    },
+    {
+      "kind": "factor",
+      "factor": "workers",
+      "match": true
+    },
+    {
+      "kind": "factor",
+      "factor": "robots",
+      "match": true
+    },
+    {
+      "kind": "factor",
+      "factor": "asynchronous",
+      "match": true
+    },
+    {
+      "kind": "factor",
+      "factor": "stages",
+      "match": true
+    },
+    {
+      "kind": "pair",
+      "factor": "stations__orders",
+      "match": true
+    },
+    {
+      "kind": "pair",
+      "factor": "stations__topology",
+      "match": true
+    },
+    {
+      "kind": "pair",
+      "factor": "stations__qualification",
+      "match": true
+    },
+    {
+      "kind": "pair",
+      "factor": "stations__conflict",
+      "match": true
+    },
+    {
+      "kind": "pair",
+      "factor": "stations__workers",
+      "match": true
+    },
+    {
+      "kind": "pair",
+      "factor": "stations__robots",
+      "match": true
+    },
+    {
+      "kind": "pair",
+      "factor": "stations__asynchronous",
+      "match": true
+    },
+    {
+      "kind": "pair",
+      "factor": "stations__stages",
+      "match": true
+    },
+    {
+      "kind": "pair",
+      "factor": "orders__topology",
+      "match": true
+    },
+    {
+      "kind": "pair",
+      "factor": "orders__qualification",
+      "match": true
+    },
+    {
+      "kind": "pair",
+      "factor": "orders__conflict",
+      "match": true
+    },
+    {
+      "kind": "pair",
+      "factor": "orders__workers",
+      "match": true
+    },
+    {
+      "kind": "pair",
+      "factor": "orders__robots",
+      "match": true
+    },
+    {
+      "kind": "pair",
+      "factor": "orders__asynchronous",
+      "match": true
+    },
+    {
+      "kind": "pair",
+      "factor": "orders__stages",
+      "match": true
+    },
+    {
+      "kind": "pair",
+      "factor": "topology__qualification",
+      "match": true
+    },
+    {
+      "kind": "pair",
+      "factor": "topology__conflict",
+      "match": true
+    },
+    {
+      "kind": "pair",
+      "factor": "topology__workers",
+      "match": true
+    },
+    {
+      "kind": "pair",
+      "factor": "topology__robots",
+      "match": true
+    },
+    {
+      "kind": "pair",
+      "factor": "topology__asynchronous",
+      "match": true
+    },
+    {
+      "kind": "pair",
+      "factor": "topology__stages",
+      "match": true
+    },
+    {
+      "kind": "pair",
+      "factor": "qualification__conflict",
+      "match": true
+    },
+    {
+      "kind": "pair",
+      "factor": "qualification__workers",
+      "match": true
+    },
+    {
+      "kind": "pair",
+      "factor": "qualification__robots",
+      "match": true
+    },
+    {
+      "kind": "pair",
+      "factor": "qualification__asynchronous",
+      "match": true
+    },
+    {
+      "kind": "pair",
+      "factor": "qualification__stages",
+      "match": true
+    },
+    {
+      "kind": "pair",
+      "factor": "conflict__workers",
+      "match": true
+    },
+    {
+      "kind": "pair",
+      "factor": "conflict__robots",
+      "match": true
+    },
+    {
+      "kind": "pair",
+      "factor": "conflict__asynchronous",
+      "match": true
+    },
+    {
+      "kind": "pair",
+      "factor": "conflict__stages",
+      "match": true
+    },
+    {
+      "kind": "pair",
+      "factor": "workers__robots",
+      "match": true
+    },
+    {
+      "kind": "pair",
+      "factor": "workers__asynchronous",
+      "match": true
+    },
+    {
+      "kind": "pair",
+      "factor": "workers__stages",
+      "match": true
+    },
+    {
+      "kind": "pair",
+      "factor": "robots__asynchronous",
+      "match": true
+    },
+    {
+      "kind": "pair",
+      "factor": "robots__stages",
+      "match": true
+    },
+    {
+      "kind": "pair",
+      "factor": "asynchronous__stages",
+      "match": true
+    }
+  ],
+  "total_attempts": 180,
+  "total_rejections": 0,
+  "maximum_attempts": 1,
+  "rejection_reasons": {},
+  "factor_rejection_distribution": {},
+  "pair_rejection_distribution": {},
+  "difficulty_groups": {
+    "three_stations": {
+      "instances": 27,
+      "rejections": 0,
+      "maximum_attempts": 1
+    },
+    "lowest_qualification": {
+      "instances": 45,
+      "rejections": 0,
+      "maximum_attempts": 1
+    },
+    "one_worker_and_one_robot": {
+      "instances": 24,
+      "rejections": 0,
+      "maximum_attempts": 1
+    },
+    "five_six_orders": {
+      "instances": 36,
+      "rejections": 0,
+      "maximum_attempts": 1
+    },
+    "combined_hard": {
+      "instances": 0,
+      "rejections": 0,
+      "maximum_attempts": 0
+    }
+  },
+  "exhausted_slots": 0,
+  "check_training_source_passed": true,
+  "manifest_sha": "515a2afbeabcb5e0d5fa16e1a126583290a228a21fd70f3b024c7b1a3d982afe",
+  "audit_seconds": 180.57488730000478,
+  "formal_training_executed": false,
+  "test_set_evaluation_executed": false
+}

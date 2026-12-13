@@ -1,0 +1,263 @@
+{
+  "base_commit": "2c3d12a6d4755c87ddb621507df554280ead9a82",
+  "uploaded_files": 61,
+  "git_blob_hash_comparison": "all matched local exact bytes",
+  "archive_parts": 40,
+  "archive_restore_files_verified": 201,
+  "training_instances": 180,
+  "manifest_sha256": "515a2afbeabcb5e0d5fa16e1a126583290a228a21fd70f3b024c7b1a3d982afe",
+  "generation_exceptions": 0,
+  "slot_rejections": 0,
+  "upload_retry": {
+    "count": 1,
+    "path": "data_complete.zip.part031",
+    "reason": "first tool response did not pass expected git blob SHA comparison; original cause unconfirmed",
+    "resolution": "re-upload returned da3c8038f8d52ae6152e7112ba92cf467d3c738d matching local bytes"
+  },
+  "files": [
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FORMAL_DATA_ARCHIVE/data_complete.zip.part000",
+      "git_blob_sha": "baab599d9ffd7703b94fdb754162b4279f342ba7"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FACTORIAL_DATA/actual_factor_coverage.json",
+      "git_blob_sha": "e8e1fefa9d9b753e74eef2e8010310dd9dc1339a"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FACTORIAL_DATA/combination_attempt_distribution.csv",
+      "git_blob_sha": "65561a68443b621aa10b6dc602c1cd601eda986d"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FACTORIAL_DATA/coverage_comparison.csv",
+      "git_blob_sha": "7ad4d8f3e4d23ba3621108280ea89e4125de1eb8"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FACTORIAL_DATA/coverage_comparison.json",
+      "git_blob_sha": "1b2f2cc5e15d9d4d66148ea6c8cd69b85206bfee"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FACTORIAL_DATA/F8_RP3_正式训练数据质量报告.md",
+      "git_blob_sha": "d0cd837bf23dfdce9b00efc41b9b46842ef946db"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FACTORIAL_DATA/factor_attempt_distribution.csv",
+      "git_blob_sha": "f28fa55eb46d4e7e0b83b854580f8eeef9e8dba0"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FACTORIAL_DATA/file_sha256.json",
+      "git_blob_sha": "567fe3f83c42e41896346b4ee380342ff7691226"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FACTORIAL_DATA/legality_results.json",
+      "git_blob_sha": "3e81eaf7d21d03051ee1c8fbe47c60dff629196e"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FACTORIAL_DATA/pair_attempt_distribution.csv",
+      "git_blob_sha": "7989ce0aa6d16fa45da9964345fba30080095e63"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FACTORIAL_DATA/per_instance_metadata.csv",
+      "git_blob_sha": "ca60662e69bb517034cfbae2691d042be8e99327"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FACTORIAL_DATA/published.json",
+      "git_blob_sha": "93b55cf380f89dcf2eff5031360f648169ab16d6"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FACTORIAL_DATA/quality_summary.json",
+      "git_blob_sha": "27c12728c2866b3e84ef912d0de614a685f00aa2"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FACTORIAL_DATA/rejection_details.json",
+      "git_blob_sha": "60b0742537a340e24cd759907e52a344943fb386"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FORMAL_DATA_AUDIT/generation_complete.json",
+      "git_blob_sha": "fefd84eae4cc4a1c80f68af2efb27d63c16ce688"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FORMAL_DATA_AUDIT/generation_progress.jsonl",
+      "git_blob_sha": "0538e6246a6086d822c719d845b03c3f589f350a"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FORMAL_DATA_AUDIT/generation_started.json",
+      "git_blob_sha": "039633e26a5670bb3dadec01061b24d00ed00a44"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FORMAL_DATA_AUDIT/manifest_pin.json",
+      "git_blob_sha": "4ceade2e725a979997f101bbe6d4d01792970006"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FORMAL_DATA_ARCHIVE/archive_manifest.json",
+      "git_blob_sha": "69144edcb8e6a73e241081b767336778c000951f"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FORMAL_DATA_ARCHIVE/data_complete.zip.part001",
+      "git_blob_sha": "2f8c8125f0e557bd8e164c1c642d89a21db17296"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FORMAL_DATA_ARCHIVE/data_complete.zip.part002",
+      "git_blob_sha": "fb7ed7f6c443cd63431d861edbbe5fc3ccc65f0e"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FORMAL_DATA_ARCHIVE/data_complete.zip.part003",
+      "git_blob_sha": "11c5af3e19a64724bf8ca321edb83c5bb4a9ae09"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FORMAL_DATA_ARCHIVE/data_complete.zip.part004",
+      "git_blob_sha": "b362ed0e94ce191243207c2dd255acd6e995cc3f"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FORMAL_DATA_ARCHIVE/data_complete.zip.part005",
+      "git_blob_sha": "dcbb0667c32e1dc284dcfeb5df19eb7cac324dbd"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FORMAL_DATA_ARCHIVE/data_complete.zip.part006",
+      "git_blob_sha": "a11a58bbd6727657debe309ba102a9e7d6b25576"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FORMAL_DATA_ARCHIVE/data_complete.zip.part007",
+      "git_blob_sha": "7433e3804687679fad8b3c88e79a7cb8c88c88f2"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FORMAL_DATA_ARCHIVE/data_complete.zip.part008",
+      "git_blob_sha": "e30d935ae7b9402ebfc51b8c46fcace3b8ac0a1d"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FORMAL_DATA_ARCHIVE/data_complete.zip.part009",
+      "git_blob_sha": "5ba05797f3d0836b139f90720e344426a1ee5ab5"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FORMAL_DATA_ARCHIVE/data_complete.zip.part010",
+      "git_blob_sha": "00ae7a3d4a218b31881f9ee8c4320d5cc851285c"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FORMAL_DATA_ARCHIVE/data_complete.zip.part011",
+      "git_blob_sha": "febbecd9821810b11ac4ef26d36027bfc67b9431"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FORMAL_DATA_ARCHIVE/data_complete.zip.part012",
+      "git_blob_sha": "fce9068681fb985741214d938123e3c21e606a2e"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FORMAL_DATA_ARCHIVE/data_complete.zip.part013",
+      "git_blob_sha": "96f6d7b7600c012d061db15dda33c406f841f117"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FORMAL_DATA_ARCHIVE/data_complete.zip.part014",
+      "git_blob_sha": "1a6fa3ac4b1fda0611d871c1cb3ff06a822fd248"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FORMAL_DATA_ARCHIVE/data_complete.zip.part015",
+      "git_blob_sha": "25a41f50673204db9b78cd0314fc23b16176bd23"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FORMAL_DATA_ARCHIVE/data_complete.zip.part016",
+      "git_blob_sha": "be69c7366ab3f3fdcc49a06871760dd382b73610"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FORMAL_DATA_ARCHIVE/data_complete.zip.part017",
+      "git_blob_sha": "1cfba4f52b98c02688ba5a519214abf19f41b5d7"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FORMAL_DATA_ARCHIVE/data_complete.zip.part018",
+      "git_blob_sha": "ab46d8d4bf1994eb3272362fb64a90bf5ebe4aee"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FORMAL_DATA_ARCHIVE/data_complete.zip.part019",
+      "git_blob_sha": "90dc528657c0e27b2f3817f15b38118159c329be"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FORMAL_DATA_ARCHIVE/data_complete.zip.part020",
+      "git_blob_sha": "34b917a0a0ba5c4c77ac17a009423ffa7b43c2e2"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FORMAL_DATA_ARCHIVE/data_complete.zip.part021",
+      "git_blob_sha": "a2ff64264300c9236f81ea93965bb6c6b6db1d96"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FORMAL_DATA_ARCHIVE/data_complete.zip.part022",
+      "git_blob_sha": "f199bd87284674440f709559c7703595df5e4e2d"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FORMAL_DATA_ARCHIVE/data_complete.zip.part023",
+      "git_blob_sha": "4ebec0b48cf4ddfce0582b02a59c495d78b0be04"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FORMAL_DATA_ARCHIVE/data_complete.zip.part024",
+      "git_blob_sha": "97fa8f29d702e3675b598ac9912bf55524785ce0"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FORMAL_DATA_ARCHIVE/data_complete.zip.part025",
+      "git_blob_sha": "a44527cebc0ffe5439f778a37d7b6564a7a22f8f"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FORMAL_DATA_ARCHIVE/data_complete.zip.part026",
+      "git_blob_sha": "95ed07464233b2867a452cf95a781d587f05e9f0"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FORMAL_DATA_ARCHIVE/data_complete.zip.part027",
+      "git_blob_sha": "942b823be962426c57af4472888790a44e53b3a2"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FORMAL_DATA_ARCHIVE/data_complete.zip.part028",
+      "git_blob_sha": "a736a18fc412d95e44f446a43ab537166cd582ff"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FORMAL_DATA_ARCHIVE/data_complete.zip.part029",
+      "git_blob_sha": "0d6b8171cd0bd7ee5b01f1bef1a2171c68f1bf35"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FORMAL_DATA_ARCHIVE/data_complete.zip.part030",
+      "git_blob_sha": "3659c964e82dcc7648cbf22a10b8ef2b99670a0c"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FORMAL_DATA_ARCHIVE/data_complete.zip.part032",
+      "git_blob_sha": "5ba24536ca8cd6ad4834d6b49d8d7a47d056a818"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FORMAL_DATA_ARCHIVE/data_complete.zip.part033",
+      "git_blob_sha": "5a520e182d1994fc3d72ae6cba99d6b0545dd44b"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FORMAL_DATA_ARCHIVE/data_complete.zip.part034",
+      "git_blob_sha": "68b534c56ed6789449b90fe22eeeb14742a70717"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FORMAL_DATA_ARCHIVE/data_complete.zip.part031",
+      "git_blob_sha": "da3c8038f8d52ae6152e7112ba92cf467d3c738d"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FORMAL_DATA_ARCHIVE/data_complete.zip.part035",
+      "git_blob_sha": "532c7b4eee05bb1acddec2b2fda9b5bd21bacf78"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FORMAL_DATA_ARCHIVE/data_complete.zip.part036",
+      "git_blob_sha": "0b38df8d4e46ffabc557ecc7de369ee48eee669e"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FORMAL_DATA_ARCHIVE/data_complete.zip.part037",
+      "git_blob_sha": "1cdc7ee4374d6163bfcbfbf25730d386cc5094da"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FORMAL_DATA_ARCHIVE/data_complete.zip.part038",
+      "git_blob_sha": "8d5b81686b15b29a17c02116e0c8d46223b17f6b"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FORMAL_DATA_ARCHIVE/data_complete.zip.part039",
+      "git_blob_sha": "b6a1346d4fc1f33941b1e6fef39bfcf866220023"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FORMAL_DATA_ARCHIVE/README.md",
+      "git_blob_sha": "9607592c27ac0a035aa5a3bf70a32c86a98c8729"
+    },
+    {
+      "path": "Chapter_four_scheduler/reports/P4_C04_F8_RP3_FORMAL_DATA_ARCHIVE/restore_archive.py",
+      "git_blob_sha": "5edb5703bf49457173125453467628b0f8345855"
+    },
+    {
+      "path": "Chapter_four_scheduler/diagnostics/run_f8_rp3_formal_data.py",
+      "git_blob_sha": "eb1774a06d69a5231ed5d8469c351d4c55e89925"
+    }
+  ]
+}
