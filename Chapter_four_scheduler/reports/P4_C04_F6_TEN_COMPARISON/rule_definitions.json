@@ -1,0 +1,29 @@
+{
+  "version": "f6-cdr-v1",
+  "rules": {
+    "CDR1": {
+      "allocation": "MLF",
+      "stage": "FIFO",
+      "alternative": "SPT"
+    },
+    "CDR2": {
+      "allocation": "MLF",
+      "stage": "MOR",
+      "alternative": "ECT"
+    },
+    "CDR3": {
+      "allocation": "ECF",
+      "stage": "MWKR",
+      "alternative": "ECT"
+    }
+  },
+  "order_processing": "original Instance.orders sequence",
+  "MLF": "sum of per-stage minimum qualified duration at factory, accumulated assigned work plus current order",
+  "ECF": "MWKR+ECT actual EventEnv trial of assigned prefix/current order at changed factory only; minimize (system Cmax,factory Cmax,factory ID)",
+  "FIFO": "min actual technical-ready time=max(order release,completed predecessors)",
+  "MOR": "max number of unfinished stages in order (including running)",
+  "MWKR": "max unique-stage remaining work: running actual end-now; unstarted factory min duration",
+  "ECT": "compare all qualified alternatives using exact worker/robot/station/object available times; WAIT only if future resource combination finishes strictly before best immediate combination",
+  "tie": "stage: ready time, natural order ID, natural stage ID; ECT: completion, immediate first, natural alternative ID",
+  "statistics": "main mean/std and wins/ties/losses use 18 per-instance means; CDR n=18, RL/search n=36 runs"
+}

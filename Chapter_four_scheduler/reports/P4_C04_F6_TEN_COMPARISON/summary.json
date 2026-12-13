@@ -1,0 +1,233 @@
+{
+  "main": [
+    {
+      "algorithm": "CDR1",
+      "instances": 18,
+      "independent_runs": 18,
+      "mean_Cmax": 88.44444444444444,
+      "std_Cmax": 29.55451125974627,
+      "minimum": 46.0,
+      "maximum": 149.0,
+      "HR_wait": 118.16666666666667,
+      "worker_utilization": 0.3773990375165835,
+      "robot_utilization": 0.40634513236914654,
+      "solve_seconds": 0.085604700000052,
+      "legal_rate": 1.0
+    },
+    {
+      "algorithm": "CDR2",
+      "instances": 18,
+      "independent_runs": 18,
+      "mean_Cmax": 87.44444444444444,
+      "std_Cmax": 29.593960011052975,
+      "minimum": 46.0,
+      "maximum": 149.0,
+      "HR_wait": 120.0,
+      "worker_utilization": 0.36797485096999466,
+      "robot_utilization": 0.3888566342162625,
+      "solve_seconds": 0.08703313333323119,
+      "legal_rate": 1.0
+    },
+    {
+      "algorithm": "CDR3",
+      "instances": 18,
+      "independent_runs": 18,
+      "mean_Cmax": 81.11111111111111,
+      "std_Cmax": 27.58600468210262,
+      "minimum": 46.0,
+      "maximum": 140.0,
+      "HR_wait": 116.27777777777777,
+      "worker_utilization": 0.40990170301585727,
+      "robot_utilization": 0.41731543281523326,
+      "solve_seconds": 0.36507896111106675,
+      "legal_rate": 1.0
+    },
+    {
+      "algorithm": "GA",
+      "instances": 18,
+      "independent_runs": 36,
+      "mean_Cmax": 80.55555555555556,
+      "std_Cmax": 28.74692683521381,
+      "minimum": 32.0,
+      "maximum": 133.5,
+      "HR_wait": 104.94444444444444,
+      "worker_utilization": 0.42137828914366826,
+      "robot_utilization": 0.4762013595126448,
+      "solve_seconds": 30.885514436111205,
+      "legal_rate": 1.0
+    },
+    {
+      "algorithm": "DE",
+      "instances": 18,
+      "independent_runs": 36,
+      "mean_Cmax": 84.02777777777777,
+      "std_Cmax": 30.55344689693702,
+      "minimum": 34.0,
+      "maximum": 142.5,
+      "HR_wait": 107.36111111111111,
+      "worker_utilization": 0.4109215712230967,
+      "robot_utilization": 0.4722175159152751,
+      "solve_seconds": 24.38727195555546,
+      "legal_rate": 1.0
+    },
+    {
+      "algorithm": "DQN",
+      "instances": 18,
+      "independent_runs": 36,
+      "mean_Cmax": 119.47222222222223,
+      "std_Cmax": 36.348801073847994,
+      "minimum": 56.5,
+      "maximum": 188.0,
+      "HR_wait": 76.97222222222223,
+      "worker_utilization": 0.3096671195291089,
+      "robot_utilization": 0.32742213372754614,
+      "solve_seconds": 1.4144029499998902,
+      "legal_rate": 1.0
+    },
+    {
+      "algorithm": "D3QN",
+      "instances": 18,
+      "independent_runs": 36,
+      "mean_Cmax": 97.30555555555556,
+      "std_Cmax": 37.265242552130736,
+      "minimum": 49.0,
+      "maximum": 188.5,
+      "HR_wait": 120.41666666666667,
+      "worker_utilization": 0.3398237707232138,
+      "robot_utilization": 0.40235708282363947,
+      "solve_seconds": 1.9813304861112455,
+      "legal_rate": 1.0
+    },
+    {
+      "algorithm": "PPO-IPPO",
+      "instances": 18,
+      "independent_runs": 36,
+      "mean_Cmax": 100.63888888888889,
+      "std_Cmax": 33.00202247824095,
+      "minimum": 41.0,
+      "maximum": 160.5,
+      "HR_wait": 54.30555555555556,
+      "worker_utilization": 0.39874818713928417,
+      "robot_utilization": 0.39959808115808115,
+      "solve_seconds": 1.7968095222222473,
+      "legal_rate": 1.0
+    },
+    {
+      "algorithm": "Discrete SAC",
+      "instances": 18,
+      "independent_runs": 36,
+      "mean_Cmax": 235.94444444444446,
+      "std_Cmax": 127.70385542871455,
+      "minimum": 82.5,
+      "maximum": 632.0,
+      "HR_wait": 322.94444444444446,
+      "worker_utilization": 0.20920892633757024,
+      "robot_utilization": 0.23286988465642602,
+      "solve_seconds": 1.423693461110967,
+      "legal_rate": 1.0
+    },
+    {
+      "algorithm": "F4 PPO-MAPPO",
+      "instances": 18,
+      "independent_runs": 36,
+      "mean_Cmax": 86.02777777777777,
+      "std_Cmax": 31.417649066082365,
+      "minimum": 41.0,
+      "maximum": 151.0,
+      "HR_wait": 62.166666666666664,
+      "worker_utilization": 0.4015976447814181,
+      "robot_utilization": 0.4002106145958723,
+      "solve_seconds": 7.908907338889043,
+      "legal_rate": 1.0
+    }
+  ],
+  "pairwise": [
+    {
+      "reference": "CDR1",
+      "n_instances": 18,
+      "improvement_pct": 2.7324120603015127,
+      "wins": 9,
+      "ties": 2,
+      "losses": 7
+    },
+    {
+      "reference": "CDR2",
+      "n_instances": 18,
+      "improvement_pct": 1.6200762388818353,
+      "wins": 8,
+      "ties": 2,
+      "losses": 8
+    },
+    {
+      "reference": "CDR3",
+      "n_instances": 18,
+      "improvement_pct": -6.061643835616427,
+      "wins": 4,
+      "ties": 0,
+      "losses": 14
+    },
+    {
+      "reference": "GA",
+      "n_instances": 18,
+      "improvement_pct": -6.793103448275851,
+      "wins": 5,
+      "ties": 1,
+      "losses": 12
+    },
+    {
+      "reference": "DE",
+      "n_instances": 18,
+      "improvement_pct": -2.3801652892561984,
+      "wins": 6,
+      "ties": 0,
+      "losses": 12
+    },
+    {
+      "reference": "DQN",
+      "n_instances": 18,
+      "improvement_pct": 27.993489886073014,
+      "wins": 17,
+      "ties": 1,
+      "losses": 0
+    },
+    {
+      "reference": "D3QN",
+      "n_instances": 18,
+      "improvement_pct": 11.590065658007429,
+      "wins": 15,
+      "ties": 0,
+      "losses": 3
+    },
+    {
+      "reference": "PPO-IPPO",
+      "n_instances": 18,
+      "improvement_pct": 14.518354954457635,
+      "wins": 15,
+      "ties": 1,
+      "losses": 2
+    },
+    {
+      "reference": "Discrete SAC",
+      "n_instances": 18,
+      "improvement_pct": 63.53896868377679,
+      "wins": 18,
+      "ties": 0,
+      "losses": 0
+    }
+  ],
+  "independent_runs": 306,
+  "new_deterministic_runs": 54,
+  "historical_runs": 252,
+  "legal_runs": 306,
+  "statistics": "18 per-instance means; population standard deviation (ddof=0)",
+  "active_ect_waits": {
+    "CDR1": 0,
+    "CDR2": 41,
+    "CDR3": 41
+  },
+  "runtime": {
+    "wall_seconds": 50.9680301999997,
+    "new_runs": 54,
+    "reused_runs": 252
+  }
+}
