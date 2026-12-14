@@ -1,0 +1,353 @@
+{
+  "seven": [
+    {
+      "algorithm": "GA",
+      "n": 24,
+      "mean_Cmax": 80.29166666666667,
+      "std_Cmax": 26.43936327817967,
+      "best": 42,
+      "worst": 132,
+      "legal_rate": 1.0,
+      "mean_seconds": 17.409264712500164,
+      "timing_origin": "F9 historical wall time; not new timing"
+    },
+    {
+      "algorithm": "DE",
+      "n": 24,
+      "mean_Cmax": 84.70833333333333,
+      "std_Cmax": 30.4938233727568,
+      "best": 42,
+      "worst": 151,
+      "legal_rate": 1.0,
+      "mean_seconds": 17.09452531666678,
+      "timing_origin": "F9 historical wall time; not new timing"
+    },
+    {
+      "algorithm": "DQN",
+      "n": 24,
+      "mean_Cmax": 115.16666666666667,
+      "std_Cmax": 43.346151950189174,
+      "best": 47,
+      "worst": 200,
+      "legal_rate": 1.0,
+      "mean_seconds": 0.8935369875001319,
+      "timing_origin": "new deterministic inference wall time"
+    },
+    {
+      "algorithm": "D3QN",
+      "n": 24,
+      "mean_Cmax": 99.45833333333333,
+      "std_Cmax": 38.07227684140901,
+      "best": 48,
+      "worst": 188,
+      "legal_rate": 1.0,
+      "mean_seconds": 1.2277721875000982,
+      "timing_origin": "new deterministic inference wall time"
+    },
+    {
+      "algorithm": "PPO-IPPO",
+      "n": 24,
+      "mean_Cmax": 99.83333333333333,
+      "std_Cmax": 35.05194557922412,
+      "best": 47,
+      "worst": 185,
+      "legal_rate": 1.0,
+      "mean_seconds": 1.421800895833864,
+      "timing_origin": "new deterministic inference wall time"
+    },
+    {
+      "algorithm": "Discrete SAC",
+      "n": 24,
+      "mean_Cmax": 246.08333333333334,
+      "std_Cmax": 135.76938678836584,
+      "best": 62,
+      "worst": 598,
+      "legal_rate": 1.0,
+      "mean_seconds": 1.0147614583333961,
+      "timing_origin": "new deterministic inference wall time"
+    },
+    {
+      "algorithm": "PPO-MAPPO",
+      "n": 24,
+      "mean_Cmax": 79.95833333333333,
+      "std_Cmax": 26.69188260917956,
+      "best": 44,
+      "worst": 145,
+      "legal_rate": 1.0,
+      "mean_seconds": 4.934738008333322,
+      "timing_origin": "F9 historical wall time; not new timing"
+    }
+  ],
+  "extra_CDR3": {
+    "algorithm": "CDR3",
+    "n": 12,
+    "mean_Cmax": 76.08333333333333,
+    "std_Cmax": 25.18749138406249,
+    "best": 44,
+    "worst": 137,
+    "legal_rate": 1.0,
+    "mean_seconds": 0.38812442500026617,
+    "timing_origin": "F9 historical wall time; not new timing"
+  },
+  "paired": [
+    {
+      "reference": "GA",
+      "mean_delta_F4_minus_reference": -0.3333333333333333,
+      "wins": 5,
+      "ties": 1,
+      "losses": 6,
+      "p_exact": 0.904296875,
+      "p_holm": 0.904296875,
+      "significant_005": false
+    },
+    {
+      "reference": "DE",
+      "mean_delta_F4_minus_reference": -4.75,
+      "wins": 7,
+      "ties": 0,
+      "losses": 5,
+      "p_exact": 0.22314453125,
+      "p_holm": 0.4462890625,
+      "significant_005": false
+    },
+    {
+      "reference": "DQN",
+      "mean_delta_F4_minus_reference": -35.208333333333336,
+      "wins": 12,
+      "ties": 0,
+      "losses": 0,
+      "p_exact": 0.00048828125,
+      "p_holm": 0.0029296875,
+      "significant_005": true
+    },
+    {
+      "reference": "D3QN",
+      "mean_delta_F4_minus_reference": -19.5,
+      "wins": 11,
+      "ties": 0,
+      "losses": 1,
+      "p_exact": 0.00146484375,
+      "p_holm": 0.00439453125,
+      "significant_005": true
+    },
+    {
+      "reference": "PPO-IPPO",
+      "mean_delta_F4_minus_reference": -19.875,
+      "wins": 12,
+      "ties": 0,
+      "losses": 0,
+      "p_exact": 0.00048828125,
+      "p_holm": 0.0029296875,
+      "significant_005": true
+    },
+    {
+      "reference": "Discrete SAC",
+      "mean_delta_F4_minus_reference": -166.125,
+      "wins": 12,
+      "ties": 0,
+      "losses": 0,
+      "p_exact": 0.00048828125,
+      "p_holm": 0.0029296875,
+      "significant_005": true
+    }
+  ],
+  "groups": [
+    {
+      "algorithm": "GA",
+      "group": "simple",
+      "mean_Cmax": 59.375
+    },
+    {
+      "algorithm": "GA",
+      "group": "medium",
+      "mean_Cmax": 77.625
+    },
+    {
+      "algorithm": "GA",
+      "group": "complex",
+      "mean_Cmax": 103.875
+    },
+    {
+      "algorithm": "DE",
+      "group": "simple",
+      "mean_Cmax": 60.375
+    },
+    {
+      "algorithm": "DE",
+      "group": "medium",
+      "mean_Cmax": 83.375
+    },
+    {
+      "algorithm": "DE",
+      "group": "complex",
+      "mean_Cmax": 110.375
+    },
+    {
+      "algorithm": "DQN",
+      "group": "simple",
+      "mean_Cmax": 79.25
+    },
+    {
+      "algorithm": "DQN",
+      "group": "medium",
+      "mean_Cmax": 115.375
+    },
+    {
+      "algorithm": "DQN",
+      "group": "complex",
+      "mean_Cmax": 150.875
+    },
+    {
+      "algorithm": "D3QN",
+      "group": "simple",
+      "mean_Cmax": 74.125
+    },
+    {
+      "algorithm": "D3QN",
+      "group": "medium",
+      "mean_Cmax": 90.25
+    },
+    {
+      "algorithm": "D3QN",
+      "group": "complex",
+      "mean_Cmax": 134.0
+    },
+    {
+      "algorithm": "PPO-IPPO",
+      "group": "simple",
+      "mean_Cmax": 71.25
+    },
+    {
+      "algorithm": "PPO-IPPO",
+      "group": "medium",
+      "mean_Cmax": 100.0
+    },
+    {
+      "algorithm": "PPO-IPPO",
+      "group": "complex",
+      "mean_Cmax": 128.25
+    },
+    {
+      "algorithm": "Discrete SAC",
+      "group": "simple",
+      "mean_Cmax": 172.125
+    },
+    {
+      "algorithm": "Discrete SAC",
+      "group": "medium",
+      "mean_Cmax": 232.875
+    },
+    {
+      "algorithm": "Discrete SAC",
+      "group": "complex",
+      "mean_Cmax": 333.25
+    },
+    {
+      "algorithm": "PPO-MAPPO",
+      "group": "simple",
+      "mean_Cmax": 60.25
+    },
+    {
+      "algorithm": "PPO-MAPPO",
+      "group": "medium",
+      "mean_Cmax": 75.875
+    },
+    {
+      "algorithm": "PPO-MAPPO",
+      "group": "complex",
+      "mean_Cmax": 103.75
+    },
+    {
+      "algorithm": "CDR3",
+      "group": "simple",
+      "mean_Cmax": 57.75
+    },
+    {
+      "algorithm": "CDR3",
+      "group": "medium",
+      "mean_Cmax": 73.0
+    },
+    {
+      "algorithm": "CDR3",
+      "group": "complex",
+      "mean_Cmax": 97.5
+    }
+  ],
+  "per_seed": [
+    {
+      "algorithm": "GA",
+      "seed": 20268411,
+      "mean_Cmax": 79.16666666666667
+    },
+    {
+      "algorithm": "GA",
+      "seed": 20268413,
+      "mean_Cmax": 81.41666666666667
+    },
+    {
+      "algorithm": "DE",
+      "seed": 20268411,
+      "mean_Cmax": 85.5
+    },
+    {
+      "algorithm": "DE",
+      "seed": 20268413,
+      "mean_Cmax": 83.91666666666667
+    },
+    {
+      "algorithm": "DQN",
+      "seed": 20268411,
+      "mean_Cmax": 114.08333333333333
+    },
+    {
+      "algorithm": "DQN",
+      "seed": 20268413,
+      "mean_Cmax": 116.25
+    },
+    {
+      "algorithm": "D3QN",
+      "seed": 20268411,
+      "mean_Cmax": 100.16666666666667
+    },
+    {
+      "algorithm": "D3QN",
+      "seed": 20268413,
+      "mean_Cmax": 98.75
+    },
+    {
+      "algorithm": "PPO-IPPO",
+      "seed": 20268411,
+      "mean_Cmax": 96.91666666666667
+    },
+    {
+      "algorithm": "PPO-IPPO",
+      "seed": 20268413,
+      "mean_Cmax": 102.75
+    },
+    {
+      "algorithm": "Discrete SAC",
+      "seed": 20268411,
+      "mean_Cmax": 247.08333333333334
+    },
+    {
+      "algorithm": "Discrete SAC",
+      "seed": 20268413,
+      "mean_Cmax": 245.08333333333334
+    },
+    {
+      "algorithm": "PPO-MAPPO",
+      "seed": 20268411,
+      "mean_Cmax": 80.66666666666667
+    },
+    {
+      "algorithm": "PPO-MAPPO",
+      "seed": 20268413,
+      "mean_Cmax": 79.25
+    },
+    {
+      "algorithm": "CDR3",
+      "seed": 20268411,
+      "mean_Cmax": 76.08333333333333
+    }
+  ]
+}
