@@ -1,0 +1,218 @@
+[
+  {
+    "seed": 20268411,
+    "layer": "upper",
+    "name": "F4",
+    "path": "reports/P4_C04_F4_THREE_COMPARISON/training/20268411/best.pt",
+    "sha256": "f1337530d2b695dcac4bf707be94ce56068a07271be7a23c773eb6373248c6c6",
+    "feature_version": "f4-real-trial-feedback-v2",
+    "actor_sha": "2971b4f062271ea995d7b660c8c987c0dc940da0add77b9579ff755c994daf3c"
+  },
+  {
+    "seed": 20268411,
+    "layer": "lower",
+    "name": "F4",
+    "path": "reports/P4_C04_F3_RP4_EXTENDED_TRAINING/training/20268411/best.pt",
+    "sha256": "cd613788b159a8d88db1bcf32680451f00e6b8270d7629b98147c71b17f517de",
+    "feature_version": "f3-dag-descendant-release-lookahead-v2",
+    "actor_sha": "d12495390da0ad68c68596168b5e6322cdc684384b018b1b116b54b9e4e2e02c"
+  },
+  {
+    "seed": 20268411,
+    "layer": "upper",
+    "name": "F8",
+    "path": "reports/P4_C04_F8_GAE_DENSE_REWARD/upper/20268411/rl/rl_best.pt",
+    "sha256": "5a173fba82bc6222ab5daa6a9a7a752c7b83843d37f3de50613a733f227b3d8c",
+    "feature_version": "f4-real-trial-feedback-v2",
+    "actor_sha": "dd333375714284061f81c58f918dc1f72228b62ff7f95a06db81ae5651e5e094"
+  },
+  {
+    "seed": 20268411,
+    "layer": "lower",
+    "name": "F8",
+    "path": "reports/P4_C04_F8_GAE_DENSE_REWARD/lower/20268411/best.pt",
+    "sha256": "b597415e6877a39e685ef9dd5f0fd53bb569b872c4786d88fa37550d394aaf33",
+    "feature_version": "f3-dag-descendant-release-lookahead-v2",
+    "actor_sha": "50ad68e7b34079d55fcd3174f77c7c858ec6ca3d56de8ea73781811defb6c9c5"
+  },
+  {
+    "seed": 20268411,
+    "layer": "upper",
+    "name": "F8_preBC",
+    "path": "reports/P4_C04_F8_GAE_DENSE_REWARD/upper/20268411/bc/initial.pt",
+    "sha256": "b00a5010a71723100bdd95f0e6d86be2e7d7d8240c55fe4d66f2c42e2c6ade79",
+    "feature_version": "f4-real-trial-feedback-v2",
+    "actor_sha": "2971b4f062271ea995d7b660c8c987c0dc940da0add77b9579ff755c994daf3c"
+  },
+  {
+    "seed": 20268411,
+    "layer": "upper",
+    "name": "F8_BC",
+    "path": "reports/P4_C04_F8_GAE_DENSE_REWARD/upper/20268411/bc/pretrain_best.pt",
+    "sha256": "c9a5cffb9ddf5691dbb6bb890ebde0bf0eaa42fe46aed79e73f8062a1c5aa10f",
+    "feature_version": "f4-real-trial-feedback-v2",
+    "actor_sha": "4edf336ce7ca535976734d15e81941419840390407de3ae382269833a367fd32"
+  },
+  {
+    "seed": 20268411,
+    "layer": "lower",
+    "name": "F8_initial",
+    "path": "reports/P4_C04_F8_GAE_DENSE_REWARD/lower/20268411/initial.pt",
+    "sha256": "01686a76a8b670098115136890dd6bcc5158a9d6865b1f111a19796ad6e0cba6",
+    "feature_version": "f3-dag-descendant-release-lookahead-v2",
+    "actor_sha": "d12495390da0ad68c68596168b5e6322cdc684384b018b1b116b54b9e4e2e02c"
+  },
+  {
+    "seed": 20268411,
+    "layer": "upper",
+    "name": "RP3",
+    "path": "reports/P4_C04_F8_RP3_FORMAL_TRAINING/upper/20268411/rl/rl_best.pt",
+    "sha256": "aa269cbddc92b34fc1badf2bca22b0a2ff908cab001c60c1768dc0ce76813eaa",
+    "feature_version": "f4-real-trial-feedback-v2",
+    "actor_sha": "2f747daae9351bf874c433d6ed7129f650881ef170d4850f82d7e4da4e37764a"
+  },
+  {
+    "seed": 20268411,
+    "layer": "lower",
+    "name": "RP3",
+    "path": "reports/P4_C04_F8_RP3_FORMAL_TRAINING/lower/20268411/best.pt",
+    "sha256": "4891694f773e8ec0e1dc43b91d6a3e8e77393fd0cf390b9458a9b2bc36ed16a8",
+    "feature_version": "f3-dag-descendant-release-lookahead-v2",
+    "actor_sha": "5f575467b31537184eef7f4ef94faeaff94e598d1ca567212fae0e3a4c3e3277"
+  },
+  {
+    "seed": 20268411,
+    "layer": "upper",
+    "name": "RP3_preBC",
+    "path": "reports/P4_C04_F8_RP3_FORMAL_TRAINING/upper/20268411/bc/initial.pt",
+    "sha256": "bd739f5f9067b888f9e52cdced7eae7bb3bbb00ebbffb162270675ca627873ca",
+    "feature_version": "f4-real-trial-feedback-v2",
+    "actor_sha": "2971b4f062271ea995d7b660c8c987c0dc940da0add77b9579ff755c994daf3c"
+  },
+  {
+    "seed": 20268411,
+    "layer": "upper",
+    "name": "RP3_BC",
+    "path": "reports/P4_C04_F8_RP3_FORMAL_TRAINING/upper/20268411/bc/pretrain_best.pt",
+    "sha256": "5ce4e373e5ba6bcf810b3e05c014a4e7d33da6cab3648d2cfab3fa571d03c598",
+    "feature_version": "f4-real-trial-feedback-v2",
+    "actor_sha": "8110d5235e2e8c404c26848f093ed756875264d2e6e4e835beb8ebd8b3486dd7"
+  },
+  {
+    "seed": 20268411,
+    "layer": "lower",
+    "name": "RP3_initial",
+    "path": "reports/P4_C04_F8_RP3_FORMAL_TRAINING/lower/20268411/initial.pt",
+    "sha256": "0829e675af36961eeb8bb3124b69248524d51967fc7b3b5c49d2d8285c584991",
+    "feature_version": "f3-dag-descendant-release-lookahead-v2",
+    "actor_sha": "d12495390da0ad68c68596168b5e6322cdc684384b018b1b116b54b9e4e2e02c"
+  },
+  {
+    "seed": 20268413,
+    "layer": "upper",
+    "name": "F4",
+    "path": "reports/P4_C04_F4_THREE_COMPARISON/training/20268413/best.pt",
+    "sha256": "1af5987e0e02b7bcde58a64004b13f363f981490b0f73e5446e7acf8c9f593d7",
+    "feature_version": "f4-real-trial-feedback-v2",
+    "actor_sha": "8d4746e6d63faf0203b63d645f4730997da5a5cb14d72bd127c42c50c4238894"
+  },
+  {
+    "seed": 20268413,
+    "layer": "lower",
+    "name": "F4",
+    "path": "reports/P4_C04_F3_RP4_EXTENDED_TRAINING/training/20268413/best.pt",
+    "sha256": "0948e33b59a60219bc3e723eb08b9a0484e5b622ce8f95d77e482d426cdf3f38",
+    "feature_version": "f3-dag-descendant-release-lookahead-v2",
+    "actor_sha": "3f3876f2f47af63a0e3a9ee6a0cda406be3de30f1c28c8003d8c860e5be11d23"
+  },
+  {
+    "seed": 20268413,
+    "layer": "upper",
+    "name": "F8",
+    "path": "reports/P4_C04_F8_GAE_DENSE_REWARD/upper/20268413/rl/rl_best.pt",
+    "sha256": "4ba1a98f26684a88e46c1c2210be9d72ef6e5d025b08a7f2561d06462ac721b8",
+    "feature_version": "f4-real-trial-feedback-v2",
+    "actor_sha": "a436ae7a14c3c9ba64bc4e5082820984ad53b8d8e693df2e1273b790089f02cb"
+  },
+  {
+    "seed": 20268413,
+    "layer": "lower",
+    "name": "F8",
+    "path": "reports/P4_C04_F8_GAE_DENSE_REWARD/lower/20268413/best.pt",
+    "sha256": "5677c69ead72183894c1f921de0e1578d964c4106b9677241a0a98249c2ddfae",
+    "feature_version": "f3-dag-descendant-release-lookahead-v2",
+    "actor_sha": "e7ef2f8c4ae39a1f977e3d87820ef4233188ca76cf3ee71c70504f64fb516f31"
+  },
+  {
+    "seed": 20268413,
+    "layer": "upper",
+    "name": "F8_preBC",
+    "path": "reports/P4_C04_F8_GAE_DENSE_REWARD/upper/20268413/bc/initial.pt",
+    "sha256": "4e9fc15ec9bddeb8d41f4040edd9eeb2ce4f11ffa96075d9e0a0dabc39544ad5",
+    "feature_version": "f4-real-trial-feedback-v2",
+    "actor_sha": "8d4746e6d63faf0203b63d645f4730997da5a5cb14d72bd127c42c50c4238894"
+  },
+  {
+    "seed": 20268413,
+    "layer": "upper",
+    "name": "F8_BC",
+    "path": "reports/P4_C04_F8_GAE_DENSE_REWARD/upper/20268413/bc/pretrain_best.pt",
+    "sha256": "0dd2038d59b775e7d72379083ec9855946e5e00fb51e8cb6f1266e184642850b",
+    "feature_version": "f4-real-trial-feedback-v2",
+    "actor_sha": "2ab610b295404c329115128f6b6e5c000166f7d363024d4ce3f68ea3e98cd10c"
+  },
+  {
+    "seed": 20268413,
+    "layer": "lower",
+    "name": "F8_initial",
+    "path": "reports/P4_C04_F8_GAE_DENSE_REWARD/lower/20268413/initial.pt",
+    "sha256": "85c180a50ed9aee994bbe741cbcf2cd5035226b4fd8e9d132af3d20dd035707b",
+    "feature_version": "f3-dag-descendant-release-lookahead-v2",
+    "actor_sha": "3f3876f2f47af63a0e3a9ee6a0cda406be3de30f1c28c8003d8c860e5be11d23"
+  },
+  {
+    "seed": 20268413,
+    "layer": "upper",
+    "name": "RP3",
+    "path": "reports/P4_C04_F8_RP3_FORMAL_TRAINING/upper/20268413/rl/rl_best.pt",
+    "sha256": "10241718f255fc4b89cc7ee4f6a493249b2e0ca35f74131224c1dd244a84e270",
+    "feature_version": "f4-real-trial-feedback-v2",
+    "actor_sha": "0ae744fda108003a7399ad97dfcffd31309dc8095fa86af915def9c8986bb2c5"
+  },
+  {
+    "seed": 20268413,
+    "layer": "lower",
+    "name": "RP3",
+    "path": "reports/P4_C04_F8_RP3_FORMAL_TRAINING/lower/20268413/best.pt",
+    "sha256": "693d96b435aa5717fdc8e88923e06db3503746629fde61423d90b3e4405c8706",
+    "feature_version": "f3-dag-descendant-release-lookahead-v2",
+    "actor_sha": "a73109c7586ce9981f3268e7d461f2aaccc9448d4edac487cdb10bddd056ea41"
+  },
+  {
+    "seed": 20268413,
+    "layer": "upper",
+    "name": "RP3_preBC",
+    "path": "reports/P4_C04_F8_RP3_FORMAL_TRAINING/upper/20268413/bc/initial.pt",
+    "sha256": "a61a9b862a177d0c3bd437774e690675155a9396e0df0fbdfbb95bf51c1141e6",
+    "feature_version": "f4-real-trial-feedback-v2",
+    "actor_sha": "8d4746e6d63faf0203b63d645f4730997da5a5cb14d72bd127c42c50c4238894"
+  },
+  {
+    "seed": 20268413,
+    "layer": "upper",
+    "name": "RP3_BC",
+    "path": "reports/P4_C04_F8_RP3_FORMAL_TRAINING/upper/20268413/bc/pretrain_best.pt",
+    "sha256": "249f38f408fdca258dd4f91f093bb590bdfc55be3e12c50c48e2a32a7ca375dc",
+    "feature_version": "f4-real-trial-feedback-v2",
+    "actor_sha": "08b452791389842b898fbe2ac6a5a375b7cbbac697c1777fb9bd577f7c3f7127"
+  },
+  {
+    "seed": 20268413,
+    "layer": "lower",
+    "name": "RP3_initial",
+    "path": "reports/P4_C04_F8_RP3_FORMAL_TRAINING/lower/20268413/initial.pt",
+    "sha256": "7c43a40acc4fe1a4af79878d9e29a0125c375529dd7f075eb1d0a12f3c5d400b",
+    "feature_version": "f3-dag-descendant-release-lookahead-v2",
+    "actor_sha": "3f3876f2f47af63a0e3a9ee6a0cda406be3de30f1c28c8003d8c860e5be11d23"
+  }
+]
