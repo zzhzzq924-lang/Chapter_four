@@ -1,0 +1,802 @@
+[
+  {
+    "round": 1,
+    "phase": "A",
+    "point": 1000,
+    "score": {
+      "mean": 89.5,
+      "groups": {
+        "simple": 62.5,
+        "medium": 92.25,
+        "complex": 113.75
+      },
+      "instances": [
+        {
+          "instance": "f9_validation_00",
+          "group": "simple",
+          "Cmax": 46
+        },
+        {
+          "instance": "f9_validation_01",
+          "group": "medium",
+          "Cmax": 66
+        },
+        {
+          "instance": "f9_validation_02",
+          "group": "complex",
+          "Cmax": 136
+        },
+        {
+          "instance": "f9_validation_03",
+          "group": "simple",
+          "Cmax": 84
+        },
+        {
+          "instance": "f9_validation_04",
+          "group": "medium",
+          "Cmax": 68
+        },
+        {
+          "instance": "f9_validation_05",
+          "group": "complex",
+          "Cmax": 86
+        },
+        {
+          "instance": "f9_validation_06",
+          "group": "simple",
+          "Cmax": 66
+        },
+        {
+          "instance": "f9_validation_07",
+          "group": "medium",
+          "Cmax": 123
+        },
+        {
+          "instance": "f9_validation_08",
+          "group": "complex",
+          "Cmax": 83
+        },
+        {
+          "instance": "f9_validation_09",
+          "group": "simple",
+          "Cmax": 54
+        },
+        {
+          "instance": "f9_validation_10",
+          "group": "medium",
+          "Cmax": 112
+        },
+        {
+          "instance": "f9_validation_11",
+          "group": "complex",
+          "Cmax": 150
+        }
+      ]
+    },
+    "accepted": true,
+    "reason": "strict joint improvement and group protection passed",
+    "candidate_sha": "ed9189916af37a4b8cf8d6596f7a94ad20f25ce224984050cdb0c74b91d11bf5",
+    "upper_sha": "4a857b829f0fae6b58d155c58f7d8688a4ca0be4b4d6a56ec6c83cab16fd9b0a",
+    "lower_sha": "4a372a8e3ab82edc2a156f84c0026bdf94477b0384d4d22c8631cc7877efb1aa"
+  },
+  {
+    "round": 1,
+    "phase": "A",
+    "point": 2020,
+    "score": {
+      "mean": 90.91666666666667,
+      "groups": {
+        "simple": 66.25,
+        "medium": 92.25,
+        "complex": 114.25
+      },
+      "instances": [
+        {
+          "instance": "f9_validation_00",
+          "group": "simple",
+          "Cmax": 46
+        },
+        {
+          "instance": "f9_validation_01",
+          "group": "medium",
+          "Cmax": 66
+        },
+        {
+          "instance": "f9_validation_02",
+          "group": "complex",
+          "Cmax": 138
+        },
+        {
+          "instance": "f9_validation_03",
+          "group": "simple",
+          "Cmax": 102
+        },
+        {
+          "instance": "f9_validation_04",
+          "group": "medium",
+          "Cmax": 68
+        },
+        {
+          "instance": "f9_validation_05",
+          "group": "complex",
+          "Cmax": 86
+        },
+        {
+          "instance": "f9_validation_06",
+          "group": "simple",
+          "Cmax": 58
+        },
+        {
+          "instance": "f9_validation_07",
+          "group": "medium",
+          "Cmax": 123
+        },
+        {
+          "instance": "f9_validation_08",
+          "group": "complex",
+          "Cmax": 83
+        },
+        {
+          "instance": "f9_validation_09",
+          "group": "simple",
+          "Cmax": 59
+        },
+        {
+          "instance": "f9_validation_10",
+          "group": "medium",
+          "Cmax": 112
+        },
+        {
+          "instance": "f9_validation_11",
+          "group": "complex",
+          "Cmax": 150
+        }
+      ]
+    },
+    "accepted": false,
+    "reason": "mean not improved or protected group exceeded 2% tolerance",
+    "candidate_sha": "8047244282ec08147577dd2deeb1225061a8f4c32b864ea358f54a65f551bcf7",
+    "upper_sha": "4a857b829f0fae6b58d155c58f7d8688a4ca0be4b4d6a56ec6c83cab16fd9b0a",
+    "lower_sha": "fa75401d8815efe1dd5deac0221901f733d87af49eadc990eee95d59cfe6a9dd"
+  },
+  {
+    "round": 1,
+    "phase": "A",
+    "point": 3005,
+    "score": {
+      "mean": 91.0,
+      "groups": {
+        "simple": 66.5,
+        "medium": 92.25,
+        "complex": 114.25
+      },
+      "instances": [
+        {
+          "instance": "f9_validation_00",
+          "group": "simple",
+          "Cmax": 46
+        },
+        {
+          "instance": "f9_validation_01",
+          "group": "medium",
+          "Cmax": 66
+        },
+        {
+          "instance": "f9_validation_02",
+          "group": "complex",
+          "Cmax": 138
+        },
+        {
+          "instance": "f9_validation_03",
+          "group": "simple",
+          "Cmax": 102
+        },
+        {
+          "instance": "f9_validation_04",
+          "group": "medium",
+          "Cmax": 68
+        },
+        {
+          "instance": "f9_validation_05",
+          "group": "complex",
+          "Cmax": 86
+        },
+        {
+          "instance": "f9_validation_06",
+          "group": "simple",
+          "Cmax": 68
+        },
+        {
+          "instance": "f9_validation_07",
+          "group": "medium",
+          "Cmax": 123
+        },
+        {
+          "instance": "f9_validation_08",
+          "group": "complex",
+          "Cmax": 83
+        },
+        {
+          "instance": "f9_validation_09",
+          "group": "simple",
+          "Cmax": 50
+        },
+        {
+          "instance": "f9_validation_10",
+          "group": "medium",
+          "Cmax": 112
+        },
+        {
+          "instance": "f9_validation_11",
+          "group": "complex",
+          "Cmax": 150
+        }
+      ]
+    },
+    "accepted": false,
+    "reason": "mean not improved or protected group exceeded 2% tolerance",
+    "candidate_sha": "c20069753338aed5bd90184d9666eea82879f77d0ddbbd4959a053f67f6b2a58",
+    "upper_sha": "4a857b829f0fae6b58d155c58f7d8688a4ca0be4b4d6a56ec6c83cab16fd9b0a",
+    "lower_sha": "5522848009b1f310f6f36424025afb55ab97c3fdd3dde74b08fd2bc059a07305"
+  },
+  {
+    "round": 1,
+    "phase": "B",
+    "point": 60,
+    "score": {
+      "mean": 91.16666666666667,
+      "groups": {
+        "simple": 67.0,
+        "medium": 92.25,
+        "complex": 114.25
+      },
+      "instances": [
+        {
+          "instance": "f9_validation_00",
+          "group": "simple",
+          "Cmax": 46
+        },
+        {
+          "instance": "f9_validation_01",
+          "group": "medium",
+          "Cmax": 66
+        },
+        {
+          "instance": "f9_validation_02",
+          "group": "complex",
+          "Cmax": 138
+        },
+        {
+          "instance": "f9_validation_03",
+          "group": "simple",
+          "Cmax": 102
+        },
+        {
+          "instance": "f9_validation_04",
+          "group": "medium",
+          "Cmax": 68
+        },
+        {
+          "instance": "f9_validation_05",
+          "group": "complex",
+          "Cmax": 86
+        },
+        {
+          "instance": "f9_validation_06",
+          "group": "simple",
+          "Cmax": 66
+        },
+        {
+          "instance": "f9_validation_07",
+          "group": "medium",
+          "Cmax": 123
+        },
+        {
+          "instance": "f9_validation_08",
+          "group": "complex",
+          "Cmax": 83
+        },
+        {
+          "instance": "f9_validation_09",
+          "group": "simple",
+          "Cmax": 54
+        },
+        {
+          "instance": "f9_validation_10",
+          "group": "medium",
+          "Cmax": 112
+        },
+        {
+          "instance": "f9_validation_11",
+          "group": "complex",
+          "Cmax": 150
+        }
+      ]
+    },
+    "accepted": false,
+    "reason": "mean not improved or protected group exceeded 2% tolerance",
+    "candidate_sha": "149f35349be3d8847d576e40b6994e1de0f0683b723f601c9ddf7bbe720cefff",
+    "upper_sha": "8f47aa8e66277cdc71369188bf2dbcd605400e47b98b45a2feb932831cfa54ec",
+    "lower_sha": "4a372a8e3ab82edc2a156f84c0026bdf94477b0384d4d22c8631cc7877efb1aa"
+  },
+  {
+    "round": 1,
+    "phase": "B",
+    "point": 120,
+    "score": {
+      "mean": 91.0,
+      "groups": {
+        "simple": 67.0,
+        "medium": 92.25,
+        "complex": 113.75
+      },
+      "instances": [
+        {
+          "instance": "f9_validation_00",
+          "group": "simple",
+          "Cmax": 46
+        },
+        {
+          "instance": "f9_validation_01",
+          "group": "medium",
+          "Cmax": 66
+        },
+        {
+          "instance": "f9_validation_02",
+          "group": "complex",
+          "Cmax": 136
+        },
+        {
+          "instance": "f9_validation_03",
+          "group": "simple",
+          "Cmax": 102
+        },
+        {
+          "instance": "f9_validation_04",
+          "group": "medium",
+          "Cmax": 68
+        },
+        {
+          "instance": "f9_validation_05",
+          "group": "complex",
+          "Cmax": 86
+        },
+        {
+          "instance": "f9_validation_06",
+          "group": "simple",
+          "Cmax": 66
+        },
+        {
+          "instance": "f9_validation_07",
+          "group": "medium",
+          "Cmax": 123
+        },
+        {
+          "instance": "f9_validation_08",
+          "group": "complex",
+          "Cmax": 83
+        },
+        {
+          "instance": "f9_validation_09",
+          "group": "simple",
+          "Cmax": 54
+        },
+        {
+          "instance": "f9_validation_10",
+          "group": "medium",
+          "Cmax": 112
+        },
+        {
+          "instance": "f9_validation_11",
+          "group": "complex",
+          "Cmax": 150
+        }
+      ]
+    },
+    "accepted": false,
+    "reason": "mean not improved or protected group exceeded 2% tolerance",
+    "candidate_sha": "3f6f4258eef81099c04fd19cf2cc6d3a31f4824dc7e3aa1ce2ae324ba9f815ee",
+    "upper_sha": "4985b27e9aa9a8fc0126b16e13a2bbf60bbb5403425d8b49f05055e873799509",
+    "lower_sha": "4a372a8e3ab82edc2a156f84c0026bdf94477b0384d4d22c8631cc7877efb1aa"
+  },
+  {
+    "round": 2,
+    "phase": "A",
+    "point": 1004,
+    "score": {
+      "mean": 91.41666666666667,
+      "groups": {
+        "simple": 68.25,
+        "medium": 92.25,
+        "complex": 113.75
+      },
+      "instances": [
+        {
+          "instance": "f9_validation_00",
+          "group": "simple",
+          "Cmax": 46
+        },
+        {
+          "instance": "f9_validation_01",
+          "group": "medium",
+          "Cmax": 66
+        },
+        {
+          "instance": "f9_validation_02",
+          "group": "complex",
+          "Cmax": 136
+        },
+        {
+          "instance": "f9_validation_03",
+          "group": "simple",
+          "Cmax": 102
+        },
+        {
+          "instance": "f9_validation_04",
+          "group": "medium",
+          "Cmax": 68
+        },
+        {
+          "instance": "f9_validation_05",
+          "group": "complex",
+          "Cmax": 86
+        },
+        {
+          "instance": "f9_validation_06",
+          "group": "simple",
+          "Cmax": 66
+        },
+        {
+          "instance": "f9_validation_07",
+          "group": "medium",
+          "Cmax": 123
+        },
+        {
+          "instance": "f9_validation_08",
+          "group": "complex",
+          "Cmax": 83
+        },
+        {
+          "instance": "f9_validation_09",
+          "group": "simple",
+          "Cmax": 59
+        },
+        {
+          "instance": "f9_validation_10",
+          "group": "medium",
+          "Cmax": 112
+        },
+        {
+          "instance": "f9_validation_11",
+          "group": "complex",
+          "Cmax": 150
+        }
+      ]
+    },
+    "accepted": false,
+    "reason": "mean not improved or protected group exceeded 2% tolerance",
+    "candidate_sha": "782ebce2c8c33463edaaf584a608953425c0b873df53845dc342c177cecd9f4b",
+    "upper_sha": "4a857b829f0fae6b58d155c58f7d8688a4ca0be4b4d6a56ec6c83cab16fd9b0a",
+    "lower_sha": "1213e43df02bbaacdc8711c6225507e8510c477738b46b8844f854a0f6fb5894"
+  },
+  {
+    "round": 2,
+    "phase": "A",
+    "point": 2027,
+    "score": {
+      "mean": 90.25,
+      "groups": {
+        "simple": 63.75,
+        "medium": 92.25,
+        "complex": 114.75
+      },
+      "instances": [
+        {
+          "instance": "f9_validation_00",
+          "group": "simple",
+          "Cmax": 46
+        },
+        {
+          "instance": "f9_validation_01",
+          "group": "medium",
+          "Cmax": 66
+        },
+        {
+          "instance": "f9_validation_02",
+          "group": "complex",
+          "Cmax": 138
+        },
+        {
+          "instance": "f9_validation_03",
+          "group": "simple",
+          "Cmax": 84
+        },
+        {
+          "instance": "f9_validation_04",
+          "group": "medium",
+          "Cmax": 68
+        },
+        {
+          "instance": "f9_validation_05",
+          "group": "complex",
+          "Cmax": 86
+        },
+        {
+          "instance": "f9_validation_06",
+          "group": "simple",
+          "Cmax": 66
+        },
+        {
+          "instance": "f9_validation_07",
+          "group": "medium",
+          "Cmax": 123
+        },
+        {
+          "instance": "f9_validation_08",
+          "group": "complex",
+          "Cmax": 83
+        },
+        {
+          "instance": "f9_validation_09",
+          "group": "simple",
+          "Cmax": 59
+        },
+        {
+          "instance": "f9_validation_10",
+          "group": "medium",
+          "Cmax": 112
+        },
+        {
+          "instance": "f9_validation_11",
+          "group": "complex",
+          "Cmax": 152
+        }
+      ]
+    },
+    "accepted": false,
+    "reason": "mean not improved or protected group exceeded 2% tolerance",
+    "candidate_sha": "9fad40fb73ce62339a30bfd0ccecbb1ffa932e1cc5be6b59b752cf3fe9a0c298",
+    "upper_sha": "4a857b829f0fae6b58d155c58f7d8688a4ca0be4b4d6a56ec6c83cab16fd9b0a",
+    "lower_sha": "345ec414d19363ca1676d993eded5f7b8f8393541687fd795b15159458918592"
+  },
+  {
+    "round": 2,
+    "phase": "A",
+    "point": 3002,
+    "score": {
+      "mean": 90.66666666666667,
+      "groups": {
+        "simple": 66.0,
+        "medium": 92.25,
+        "complex": 113.75
+      },
+      "instances": [
+        {
+          "instance": "f9_validation_00",
+          "group": "simple",
+          "Cmax": 46
+        },
+        {
+          "instance": "f9_validation_01",
+          "group": "medium",
+          "Cmax": 66
+        },
+        {
+          "instance": "f9_validation_02",
+          "group": "complex",
+          "Cmax": 136
+        },
+        {
+          "instance": "f9_validation_03",
+          "group": "simple",
+          "Cmax": 102
+        },
+        {
+          "instance": "f9_validation_04",
+          "group": "medium",
+          "Cmax": 68
+        },
+        {
+          "instance": "f9_validation_05",
+          "group": "complex",
+          "Cmax": 86
+        },
+        {
+          "instance": "f9_validation_06",
+          "group": "simple",
+          "Cmax": 66
+        },
+        {
+          "instance": "f9_validation_07",
+          "group": "medium",
+          "Cmax": 123
+        },
+        {
+          "instance": "f9_validation_08",
+          "group": "complex",
+          "Cmax": 83
+        },
+        {
+          "instance": "f9_validation_09",
+          "group": "simple",
+          "Cmax": 50
+        },
+        {
+          "instance": "f9_validation_10",
+          "group": "medium",
+          "Cmax": 112
+        },
+        {
+          "instance": "f9_validation_11",
+          "group": "complex",
+          "Cmax": 150
+        }
+      ]
+    },
+    "accepted": false,
+    "reason": "mean not improved or protected group exceeded 2% tolerance",
+    "candidate_sha": "80db9cd8beb1afeafa49e1edf38734da5fff57e228168d043e32b9262672734f",
+    "upper_sha": "4a857b829f0fae6b58d155c58f7d8688a4ca0be4b4d6a56ec6c83cab16fd9b0a",
+    "lower_sha": "31ada3e8d7185808fdd76efc60e820e2b2abf68390153d5cc239c83c8806bc67"
+  },
+  {
+    "round": 2,
+    "phase": "B",
+    "point": 60,
+    "score": {
+      "mean": 86.75,
+      "groups": {
+        "simple": 62.5,
+        "medium": 82.25,
+        "complex": 115.5
+      },
+      "instances": [
+        {
+          "instance": "f9_validation_00",
+          "group": "simple",
+          "Cmax": 46
+        },
+        {
+          "instance": "f9_validation_01",
+          "group": "medium",
+          "Cmax": 57
+        },
+        {
+          "instance": "f9_validation_02",
+          "group": "complex",
+          "Cmax": 138
+        },
+        {
+          "instance": "f9_validation_03",
+          "group": "simple",
+          "Cmax": 84
+        },
+        {
+          "instance": "f9_validation_04",
+          "group": "medium",
+          "Cmax": 68
+        },
+        {
+          "instance": "f9_validation_05",
+          "group": "complex",
+          "Cmax": 79
+        },
+        {
+          "instance": "f9_validation_06",
+          "group": "simple",
+          "Cmax": 66
+        },
+        {
+          "instance": "f9_validation_07",
+          "group": "medium",
+          "Cmax": 92
+        },
+        {
+          "instance": "f9_validation_08",
+          "group": "complex",
+          "Cmax": 83
+        },
+        {
+          "instance": "f9_validation_09",
+          "group": "simple",
+          "Cmax": 54
+        },
+        {
+          "instance": "f9_validation_10",
+          "group": "medium",
+          "Cmax": 112
+        },
+        {
+          "instance": "f9_validation_11",
+          "group": "complex",
+          "Cmax": 162
+        }
+      ]
+    },
+    "accepted": true,
+    "reason": "strict joint improvement and group protection passed",
+    "candidate_sha": "755a721c4fc60b8900623af85979c3fa9fe6594cb95bb19520e2364fcee47589",
+    "upper_sha": "f123aff08a7b28ce08cc3eb0b2bb0a1e15521321988f77e4cd14ea9f9c1833ab",
+    "lower_sha": "4a372a8e3ab82edc2a156f84c0026bdf94477b0384d4d22c8631cc7877efb1aa"
+  },
+  {
+    "round": 2,
+    "phase": "B",
+    "point": 120,
+    "score": {
+      "mean": 87.25,
+      "groups": {
+        "simple": 62.5,
+        "medium": 82.0,
+        "complex": 117.25
+      },
+      "instances": [
+        {
+          "instance": "f9_validation_00",
+          "group": "simple",
+          "Cmax": 46
+        },
+        {
+          "instance": "f9_validation_01",
+          "group": "medium",
+          "Cmax": 56
+        },
+        {
+          "instance": "f9_validation_02",
+          "group": "complex",
+          "Cmax": 138
+        },
+        {
+          "instance": "f9_validation_03",
+          "group": "simple",
+          "Cmax": 84
+        },
+        {
+          "instance": "f9_validation_04",
+          "group": "medium",
+          "Cmax": 68
+        },
+        {
+          "instance": "f9_validation_05",
+          "group": "complex",
+          "Cmax": 86
+        },
+        {
+          "instance": "f9_validation_06",
+          "group": "simple",
+          "Cmax": 66
+        },
+        {
+          "instance": "f9_validation_07",
+          "group": "medium",
+          "Cmax": 92
+        },
+        {
+          "instance": "f9_validation_08",
+          "group": "complex",
+          "Cmax": 83
+        },
+        {
+          "instance": "f9_validation_09",
+          "group": "simple",
+          "Cmax": 54
+        },
+        {
+          "instance": "f9_validation_10",
+          "group": "medium",
+          "Cmax": 112
+        },
+        {
+          "instance": "f9_validation_11",
+          "group": "complex",
+          "Cmax": 162
+        }
+      ]
+    },
+    "accepted": false,
+    "reason": "mean not improved or protected group exceeded 2% tolerance",
+    "candidate_sha": "d91c1a8b9b8230799d9d289ecab730fb9bdea4ebbe9e8fe26f5cb7ee60cde35e",
+    "upper_sha": "68e98f7472dabc1a8ba842f43ef9a157f58350277f9c4fc4380052b99671b836",
+    "lower_sha": "4a372a8e3ab82edc2a156f84c0026bdf94477b0384d4d22c8631cc7877efb1aa"
+  }
+]

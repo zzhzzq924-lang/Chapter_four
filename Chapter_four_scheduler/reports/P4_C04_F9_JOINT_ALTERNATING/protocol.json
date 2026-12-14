@@ -1,0 +1,2141 @@
+{
+  "config": {
+    "version": "f9-joint-v1",
+    "base_commit": "2890a2a75fd5c2d5e75ec3bf1f04f8f052eb0f2c",
+    "seeds": [
+      20268411,
+      20268413
+    ],
+    "data_seed": 20269500,
+    "train_parents": 30,
+    "validation_parents": 12,
+    "test_parents": 12,
+    "lower_physical": 3000,
+    "lower_update": 200,
+    "lower_validation": 1000,
+    "upper_episodes": 120,
+    "upper_update": 12,
+    "upper_validation": 60,
+    "max_rounds": 2,
+    "second_round_minimum_improvement": 0.01,
+    "group_regression_tolerance": 0.02,
+    "lower_lr": 0.0002,
+    "ga_population": 24,
+    "ga_generations": 20,
+    "de_population": 24,
+    "de_generations": 20,
+    "selection": "strict mean improvement; every difficulty group <=1.02 times both accepted and initial F4 group Cmax; ties keep earlier; second pilot round only after >=1% round gain; no further expansion"
+  },
+  "config_sha": "92d4b3e3352ed071e669556f703f0cd518303c425a3a94cae79af276b910c0a0",
+  "data": [
+    {
+      "id": "f9_train_00",
+      "path": "data/train/f9_train_00.json",
+      "sha256": "7ee8cc2f2c4c1903c5875d122c4d0f4a8026487eb759a72d43b53778b1944b97",
+      "semantic": "fe07ee7886a9660ff36cd86bda79af511c777655a3b7d6dc7d43e443a579169c",
+      "split": "train",
+      "group": "simple",
+      "seed": 20269500,
+      "attempts": 1,
+      "config": {
+        "orders": 4,
+        "stages_per_order": 3,
+        "topology": "chain",
+        "qualification_probability": 0.72,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.18,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_train_01",
+      "path": "data/train/f9_train_01.json",
+      "sha256": "b118bd84f0c97997ffa816a0ed13cc5141f64991f57a3a2bc5df3a5b71d225b8",
+      "semantic": "1cee701c32322d1f95aa333676a4ef0682a9b79ee3cf63002a696532fe6b61a1",
+      "split": "train",
+      "group": "medium",
+      "seed": 20270000,
+      "attempts": 1,
+      "config": {
+        "orders": 6,
+        "stages_per_order": 4,
+        "topology": "fork_join",
+        "qualification_probability": 0.76,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.22,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_train_02",
+      "path": "data/train/f9_train_02.json",
+      "sha256": "214031be4862f0258fea153fb9220092560a31385fe8276c51cbb403d793f8ba",
+      "semantic": "8821ca88640de0253b1769a51c2cb51cb7edf6481ac25c86fb82bf96d3f451d8",
+      "split": "train",
+      "group": "complex",
+      "seed": 20270500,
+      "attempts": 1,
+      "config": {
+        "orders": 8,
+        "stages_per_order": 5,
+        "topology": "random",
+        "qualification_probability": 0.7999999999999999,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.26,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_train_03",
+      "path": "data/train/f9_train_03.json",
+      "sha256": "7a641041d40fac8f762211220ea04baa36a3d0e4bfd00a0c6920a349c6f9b810",
+      "semantic": "6a80c0f5b9ccb1473e1b3741adf601b7e981ae4d0d4e5377c5250d1e51d9d706",
+      "split": "train",
+      "group": "simple",
+      "seed": 20271000,
+      "attempts": 1,
+      "config": {
+        "orders": 4,
+        "stages_per_order": 6,
+        "topology": "chain",
+        "qualification_probability": 0.84,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.3,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_train_04",
+      "path": "data/train/f9_train_04.json",
+      "sha256": "c5d7683ef5035dfda4836967ae36c4dcdb17a2d86254b8c20516c6016327e7ad",
+      "semantic": "a8580cbe33a2a4e5dd3524caf42dcac55c794d16b9c77007c88430e0ec9eb6be",
+      "split": "train",
+      "group": "medium",
+      "seed": 20271500,
+      "attempts": 1,
+      "config": {
+        "orders": 6,
+        "stages_per_order": 3,
+        "topology": "fork_join",
+        "qualification_probability": 0.72,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.18,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_train_05",
+      "path": "data/train/f9_train_05.json",
+      "sha256": "0a200b2c98bf51f52c8f4c2092898524a8c9718af12ee1de2126f7d65a9be41b",
+      "semantic": "6af9ea7eb270239e80d9eb6dcdb1dc38e6af04d8ca1068ae2bb3a89d0a42d482",
+      "split": "train",
+      "group": "complex",
+      "seed": 20272000,
+      "attempts": 1,
+      "config": {
+        "orders": 8,
+        "stages_per_order": 4,
+        "topology": "random",
+        "qualification_probability": 0.76,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.22,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_train_06",
+      "path": "data/train/f9_train_06.json",
+      "sha256": "c8ad9fb8e9a5a70fa9669b45b9dbd2ccc8c4cfb523e76d81ab93acb5492a918d",
+      "semantic": "80cf3964756fcdd8f63a0a7031fe45c5219f860abdca93b2565d332012dd3890",
+      "split": "train",
+      "group": "simple",
+      "seed": 20272500,
+      "attempts": 1,
+      "config": {
+        "orders": 4,
+        "stages_per_order": 5,
+        "topology": "chain",
+        "qualification_probability": 0.7999999999999999,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.26,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_train_07",
+      "path": "data/train/f9_train_07.json",
+      "sha256": "398b45ec26549bb91c3106f1cf47096cb432c7e613b15dca0d0a364df796851a",
+      "semantic": "1585301a1394165b965789f7127bfc600413b7049f029b687de28640e42ab270",
+      "split": "train",
+      "group": "medium",
+      "seed": 20273000,
+      "attempts": 1,
+      "config": {
+        "orders": 6,
+        "stages_per_order": 6,
+        "topology": "fork_join",
+        "qualification_probability": 0.84,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.3,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_train_08",
+      "path": "data/train/f9_train_08.json",
+      "sha256": "619443e2bbd2e327c2b4fe74cb405b8587a533a84e709d900a04ba025fc54a9b",
+      "semantic": "38381053fb3b42eb196c3d96d77b14d762d314075f14566e5540ff2e8ad59838",
+      "split": "train",
+      "group": "complex",
+      "seed": 20273500,
+      "attempts": 1,
+      "config": {
+        "orders": 8,
+        "stages_per_order": 3,
+        "topology": "random",
+        "qualification_probability": 0.72,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.18,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_train_09",
+      "path": "data/train/f9_train_09.json",
+      "sha256": "91549d22afb64ab8325a3c8d197e6a2f1a74e865d2424d7055fe4cedddc46481",
+      "semantic": "101d420173863aacf496e8f06aa5ed86c48860fd9fc45a2d1a434c85a3989804",
+      "split": "train",
+      "group": "simple",
+      "seed": 20274000,
+      "attempts": 1,
+      "config": {
+        "orders": 4,
+        "stages_per_order": 4,
+        "topology": "chain",
+        "qualification_probability": 0.76,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.22,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_train_10",
+      "path": "data/train/f9_train_10.json",
+      "sha256": "e3de471003867a2316773cb6e32db493fb246c349db11f6b3177281a78cc0fe4",
+      "semantic": "9747254cfee13c6b913b5e7c843ac3634d915e0f7ac93655282f64b8bc68451d",
+      "split": "train",
+      "group": "medium",
+      "seed": 20274500,
+      "attempts": 1,
+      "config": {
+        "orders": 6,
+        "stages_per_order": 5,
+        "topology": "fork_join",
+        "qualification_probability": 0.7999999999999999,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.26,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_train_11",
+      "path": "data/train/f9_train_11.json",
+      "sha256": "b928aec3f09032736eb503b41332110b71b00ad845c4ca08c34f634be0263e41",
+      "semantic": "b95170f954ed6284c61385821f5ec2b15bcf70b0bc58418e483911241f7c577b",
+      "split": "train",
+      "group": "complex",
+      "seed": 20275000,
+      "attempts": 1,
+      "config": {
+        "orders": 8,
+        "stages_per_order": 6,
+        "topology": "random",
+        "qualification_probability": 0.84,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.3,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_train_12",
+      "path": "data/train/f9_train_12.json",
+      "sha256": "efabe8a9c1af36db85199d0d8b4313476e025df4328fed60024ffa7cb0ee9c34",
+      "semantic": "478639fc5bcd21905f9f3373eb8a99139f4cef06b4075d48aeb5878b9bb99bf0",
+      "split": "train",
+      "group": "simple",
+      "seed": 20275500,
+      "attempts": 1,
+      "config": {
+        "orders": 4,
+        "stages_per_order": 3,
+        "topology": "chain",
+        "qualification_probability": 0.72,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.18,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_train_13",
+      "path": "data/train/f9_train_13.json",
+      "sha256": "7f397314b86734dd83e8917d15b57b1f5dd5ddc3411e5e8ddb8fa1aa8e78544e",
+      "semantic": "879aa4f231dfc07f6d962c4e293368e92fedd5064d83fdc7170eadcf01551d26",
+      "split": "train",
+      "group": "medium",
+      "seed": 20276000,
+      "attempts": 1,
+      "config": {
+        "orders": 6,
+        "stages_per_order": 4,
+        "topology": "fork_join",
+        "qualification_probability": 0.76,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.22,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_train_14",
+      "path": "data/train/f9_train_14.json",
+      "sha256": "728888d9130e6197346b7743c4b03b5bb8ec5d6ce965f79d0147dd928ec8bb81",
+      "semantic": "e6f064bd79653e440528375dacd92d47df9e95f745f039b9015534dc520de10a",
+      "split": "train",
+      "group": "complex",
+      "seed": 20276500,
+      "attempts": 1,
+      "config": {
+        "orders": 8,
+        "stages_per_order": 5,
+        "topology": "random",
+        "qualification_probability": 0.7999999999999999,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.26,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_train_15",
+      "path": "data/train/f9_train_15.json",
+      "sha256": "7c792436cbcab65974ef3d94de949f51fe3f7df0d0a98ce1e4f6c0c7bf6bc960",
+      "semantic": "7f0dd6f387ff2ca501644277c1aba56cc26aeb508b741407f851b638a9112816",
+      "split": "train",
+      "group": "simple",
+      "seed": 20277000,
+      "attempts": 1,
+      "config": {
+        "orders": 4,
+        "stages_per_order": 6,
+        "topology": "chain",
+        "qualification_probability": 0.84,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.3,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_train_16",
+      "path": "data/train/f9_train_16.json",
+      "sha256": "32a0bd8bdc797715f97fdd2fd45ec6b1cef5ba0747b2d98f99be8cec94452aa6",
+      "semantic": "b7bd83176238d4612117d0ed99df358345b2464ee1d95d83b893472cf1852c05",
+      "split": "train",
+      "group": "medium",
+      "seed": 20277500,
+      "attempts": 1,
+      "config": {
+        "orders": 6,
+        "stages_per_order": 3,
+        "topology": "fork_join",
+        "qualification_probability": 0.72,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.18,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_train_17",
+      "path": "data/train/f9_train_17.json",
+      "sha256": "13b1212f4b6e01b05fc1d6527af4c3f14c710a9176d62f054906793eafe4dad5",
+      "semantic": "e538557379c968df4105ff81617140b4ffdebefb8b34a6c743b87807430f8357",
+      "split": "train",
+      "group": "complex",
+      "seed": 20278000,
+      "attempts": 1,
+      "config": {
+        "orders": 8,
+        "stages_per_order": 4,
+        "topology": "random",
+        "qualification_probability": 0.76,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.22,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_train_18",
+      "path": "data/train/f9_train_18.json",
+      "sha256": "b179e2f92429c277a2120cd4221ce59f945538fb04aa91ab7888b0c367afe724",
+      "semantic": "73be7e1f9397602147b183b14a7c81af8d8b692bc5bd343271f0de25c270d0ea",
+      "split": "train",
+      "group": "simple",
+      "seed": 20278500,
+      "attempts": 1,
+      "config": {
+        "orders": 4,
+        "stages_per_order": 5,
+        "topology": "chain",
+        "qualification_probability": 0.7999999999999999,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.26,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_train_19",
+      "path": "data/train/f9_train_19.json",
+      "sha256": "43de9589401fc2c3981ce670f5c8a996c766c76acb774d828a6a039732239dbc",
+      "semantic": "de31ae026deff7fae93bb9aa2be6c025ca8e10528bde13b90bee8024e4475891",
+      "split": "train",
+      "group": "medium",
+      "seed": 20279000,
+      "attempts": 1,
+      "config": {
+        "orders": 6,
+        "stages_per_order": 6,
+        "topology": "fork_join",
+        "qualification_probability": 0.84,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.3,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_train_20",
+      "path": "data/train/f9_train_20.json",
+      "sha256": "0dd49c493b5fb0f190cd0b01d42f6d1f6e6e4b5282ba0b7796b35dc6fe19c3ac",
+      "semantic": "9a9723e8e07582f2f7272c821e2214251992acd23ba97a953da9b183bae429cf",
+      "split": "train",
+      "group": "complex",
+      "seed": 20279500,
+      "attempts": 1,
+      "config": {
+        "orders": 8,
+        "stages_per_order": 3,
+        "topology": "random",
+        "qualification_probability": 0.72,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.18,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_train_21",
+      "path": "data/train/f9_train_21.json",
+      "sha256": "f8b680372e99583f1b81ca9c086e3f0f79ca8b700a5664ceb40ebc9341df0012",
+      "semantic": "7f512a68738f7501ae5217a3235d68a124efc3bad352750848ad3be7f35d3503",
+      "split": "train",
+      "group": "simple",
+      "seed": 20280000,
+      "attempts": 1,
+      "config": {
+        "orders": 4,
+        "stages_per_order": 4,
+        "topology": "chain",
+        "qualification_probability": 0.76,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.22,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_train_22",
+      "path": "data/train/f9_train_22.json",
+      "sha256": "ed76a721ff81ddcaf3dd005d4cbc86a126331055602ccff52d44632db98fb075",
+      "semantic": "1d7c67caae75160471ce5a5c4b77b506dd783856f11e7fbd98e48f954bbeb643",
+      "split": "train",
+      "group": "medium",
+      "seed": 20280500,
+      "attempts": 1,
+      "config": {
+        "orders": 6,
+        "stages_per_order": 5,
+        "topology": "fork_join",
+        "qualification_probability": 0.7999999999999999,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.26,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_train_23",
+      "path": "data/train/f9_train_23.json",
+      "sha256": "c6141bf472c71e78a528401fd7c34113a2d12188ab6607c67c681897d7872062",
+      "semantic": "71ee6fd8753eb116cd99c9f07845b9f37c06b035c49c255a3d660e5582f1468c",
+      "split": "train",
+      "group": "complex",
+      "seed": 20281000,
+      "attempts": 1,
+      "config": {
+        "orders": 8,
+        "stages_per_order": 6,
+        "topology": "random",
+        "qualification_probability": 0.84,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.3,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_train_24",
+      "path": "data/train/f9_train_24.json",
+      "sha256": "ca43b103ea0fca1da37d1aedc556463423fda4fc6ece39b971b3e5561f76325f",
+      "semantic": "462fd4f1f36beeaf231d08a3f7015e62feb246a9807da5626b22f2aabf27d79d",
+      "split": "train",
+      "group": "simple",
+      "seed": 20281500,
+      "attempts": 1,
+      "config": {
+        "orders": 4,
+        "stages_per_order": 3,
+        "topology": "chain",
+        "qualification_probability": 0.72,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.18,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_train_25",
+      "path": "data/train/f9_train_25.json",
+      "sha256": "641e2afab7c3bbdca91abb4d431ba760da27675c1dd812160956847959cbabe2",
+      "semantic": "3c1ea7a1694cc075ff512cee7a648861a0527d8e7d7b4c78ad0535cf2402f496",
+      "split": "train",
+      "group": "medium",
+      "seed": 20282000,
+      "attempts": 1,
+      "config": {
+        "orders": 6,
+        "stages_per_order": 4,
+        "topology": "fork_join",
+        "qualification_probability": 0.76,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.22,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_train_26",
+      "path": "data/train/f9_train_26.json",
+      "sha256": "cb978dd447cea4d9e7aca3441331560c05589f2ffe0457c35989b71142b7be6f",
+      "semantic": "b87c5a3dcae858e33a0e91ccb1302532d844a110e01100e1310121dc0e5bdcb9",
+      "split": "train",
+      "group": "complex",
+      "seed": 20282500,
+      "attempts": 1,
+      "config": {
+        "orders": 8,
+        "stages_per_order": 5,
+        "topology": "random",
+        "qualification_probability": 0.7999999999999999,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.26,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_train_27",
+      "path": "data/train/f9_train_27.json",
+      "sha256": "284b095afd1090708bc148a88dba901ecdcf78a8bd055d29e88dbecfedf0ca1a",
+      "semantic": "95e2027104420a49a22a291e7fcd9d1a93126a57a7f65602b7e7d156b3d5c18a",
+      "split": "train",
+      "group": "simple",
+      "seed": 20283000,
+      "attempts": 1,
+      "config": {
+        "orders": 4,
+        "stages_per_order": 6,
+        "topology": "chain",
+        "qualification_probability": 0.84,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.3,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_train_28",
+      "path": "data/train/f9_train_28.json",
+      "sha256": "e4aaac93870cf06b62d4157e65d5af4735f093bac6013747891dbef7c9929d34",
+      "semantic": "82b03b49e2fc58816090ad4e6b768edaa6b961889138b65f7c8d0e1b9ee726d1",
+      "split": "train",
+      "group": "medium",
+      "seed": 20283500,
+      "attempts": 1,
+      "config": {
+        "orders": 6,
+        "stages_per_order": 3,
+        "topology": "fork_join",
+        "qualification_probability": 0.72,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.18,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_train_29",
+      "path": "data/train/f9_train_29.json",
+      "sha256": "376f3b9f2f56bae6ec299396f626d7ecb06b150be8161e1940b2418a90e9a4e5",
+      "semantic": "a2c7dfc735996942d1875633d6bb9fe071827ff3275a6ecfe9a350217d9bc007",
+      "split": "train",
+      "group": "complex",
+      "seed": 20284000,
+      "attempts": 1,
+      "config": {
+        "orders": 8,
+        "stages_per_order": 4,
+        "topology": "random",
+        "qualification_probability": 0.76,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.22,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_validation_00",
+      "path": "data/validation/f9_validation_00.json",
+      "sha256": "b3620e526def0e3c1ef906a997522d7f90722c02da7b34971c1d2bee09e03076",
+      "semantic": "f6b3f63aa3e3ea8c0a71b20b1863cb51ae95c459430bc2734ad68dc9092a5cb6",
+      "split": "validation",
+      "group": "simple",
+      "seed": 20369500,
+      "attempts": 1,
+      "config": {
+        "orders": 4,
+        "stages_per_order": 3,
+        "topology": "chain",
+        "qualification_probability": 0.72,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.18,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_validation_01",
+      "path": "data/validation/f9_validation_01.json",
+      "sha256": "3833df369e5cc4fe029c4ae8a3929507dd8f872e5e996386ea555d765e4e9125",
+      "semantic": "f2dd8e41a07cc8f19dd6f3f568091645b7875091431d2e05172128a3df9827b8",
+      "split": "validation",
+      "group": "medium",
+      "seed": 20370000,
+      "attempts": 1,
+      "config": {
+        "orders": 6,
+        "stages_per_order": 4,
+        "topology": "fork_join",
+        "qualification_probability": 0.76,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.22,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_validation_02",
+      "path": "data/validation/f9_validation_02.json",
+      "sha256": "4bd22caf8f80db6c75c2366cdc26f0bf0c7b16590d14c4952bbaf462ed626427",
+      "semantic": "a5eeea23010a940f6b7eb1e31800a4ea10cdd2ba94a9edd2374c5caca3fbad20",
+      "split": "validation",
+      "group": "complex",
+      "seed": 20370500,
+      "attempts": 1,
+      "config": {
+        "orders": 8,
+        "stages_per_order": 5,
+        "topology": "random",
+        "qualification_probability": 0.7999999999999999,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.26,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_validation_03",
+      "path": "data/validation/f9_validation_03.json",
+      "sha256": "54bc12dd2d3afff35484ebde0b2b38e80320ecc328406de88133ef013365fc2c",
+      "semantic": "32831150515b50753bf1025924b2c48c27cb8b7c0aa3c8faae52a3724bc01f62",
+      "split": "validation",
+      "group": "simple",
+      "seed": 20371000,
+      "attempts": 1,
+      "config": {
+        "orders": 4,
+        "stages_per_order": 6,
+        "topology": "chain",
+        "qualification_probability": 0.84,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.3,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_validation_04",
+      "path": "data/validation/f9_validation_04.json",
+      "sha256": "cb66debe355f4d06e9c7f1190fc2998089ca5abdb520812b47e9f1243f466b5b",
+      "semantic": "87fdcf2ea2a09bfabf391fde73c4174f4435ec7fbf4a40c8ee11dd2054c10e23",
+      "split": "validation",
+      "group": "medium",
+      "seed": 20371500,
+      "attempts": 1,
+      "config": {
+        "orders": 6,
+        "stages_per_order": 3,
+        "topology": "fork_join",
+        "qualification_probability": 0.72,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.18,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_validation_05",
+      "path": "data/validation/f9_validation_05.json",
+      "sha256": "1706f40259b656680583fdd14387736b8848d360b63b38d304cbe1ecf8b0e83c",
+      "semantic": "a34657c5fb4075ace6c2758c5e0496c113905b215dab285d0a20c444b41d921f",
+      "split": "validation",
+      "group": "complex",
+      "seed": 20372000,
+      "attempts": 1,
+      "config": {
+        "orders": 8,
+        "stages_per_order": 4,
+        "topology": "random",
+        "qualification_probability": 0.76,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.22,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_validation_06",
+      "path": "data/validation/f9_validation_06.json",
+      "sha256": "df3f7718d7e9115971cab95cb77ec71a6c75b11e4ebacabd69f06a2027d8bbb5",
+      "semantic": "ef39496130d64765537cc3b9c61c147cb85f1eb95be76adc0d069ed6e7072fd9",
+      "split": "validation",
+      "group": "simple",
+      "seed": 20372500,
+      "attempts": 1,
+      "config": {
+        "orders": 4,
+        "stages_per_order": 5,
+        "topology": "chain",
+        "qualification_probability": 0.7999999999999999,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.26,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_validation_07",
+      "path": "data/validation/f9_validation_07.json",
+      "sha256": "7d03951578a69888f0adcff7154ed9b25d940ad4f49ad973f722f9f9030a0917",
+      "semantic": "a5cbd2fd5363874381f162c05bf40709aa6f96a5e8d4e645c3eca79dbaf0de78",
+      "split": "validation",
+      "group": "medium",
+      "seed": 20373000,
+      "attempts": 1,
+      "config": {
+        "orders": 6,
+        "stages_per_order": 6,
+        "topology": "fork_join",
+        "qualification_probability": 0.84,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.3,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_validation_08",
+      "path": "data/validation/f9_validation_08.json",
+      "sha256": "4a398b635c06f7a14fc7c515f98c6bda5be1d5048389edb80def1bf0d859f4df",
+      "semantic": "13261ee2a7847b0bfcafbc1d343b050e12901dffebab2dd246dd0d71f1994871",
+      "split": "validation",
+      "group": "complex",
+      "seed": 20373500,
+      "attempts": 1,
+      "config": {
+        "orders": 8,
+        "stages_per_order": 3,
+        "topology": "random",
+        "qualification_probability": 0.72,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.18,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_validation_09",
+      "path": "data/validation/f9_validation_09.json",
+      "sha256": "0d2afd69bc7ac98045a4d3e0f7525be768e7646162704aad739859005d5ae87e",
+      "semantic": "2cba24a24fb5a8293901fa2e88c39f08ba9a042bb3f7706acf7f1e3f9ca61a03",
+      "split": "validation",
+      "group": "simple",
+      "seed": 20374000,
+      "attempts": 1,
+      "config": {
+        "orders": 4,
+        "stages_per_order": 4,
+        "topology": "chain",
+        "qualification_probability": 0.76,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.22,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_validation_10",
+      "path": "data/validation/f9_validation_10.json",
+      "sha256": "16c038e9ac55a6b2723a17eff5e546f6a1c65622e8180d0bba118d0facd2660c",
+      "semantic": "0d4963fe6c227c825ef4341ffade85a647beefad7baa4a241c8357cc09ebad24",
+      "split": "validation",
+      "group": "medium",
+      "seed": 20374500,
+      "attempts": 1,
+      "config": {
+        "orders": 6,
+        "stages_per_order": 5,
+        "topology": "fork_join",
+        "qualification_probability": 0.7999999999999999,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.26,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_validation_11",
+      "path": "data/validation/f9_validation_11.json",
+      "sha256": "fb66f8a265b06033caf05c47bee701e4084e3627e79ba9c39620f8a6ed5e098b",
+      "semantic": "510ab26a28342df792099098d1270d6a03bfac0ba0476bf052fc9c4cfaee2837",
+      "split": "validation",
+      "group": "complex",
+      "seed": 20375000,
+      "attempts": 1,
+      "config": {
+        "orders": 8,
+        "stages_per_order": 6,
+        "topology": "random",
+        "qualification_probability": 0.84,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.3,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_test_00",
+      "path": "data/test/f9_test_00.json",
+      "sha256": "fa08e4c61680a617de5bd34cc23c97e43f644e7c0c6f76dad3d4d944a45cb23c",
+      "semantic": "0afe7c689844a6f6bd1e7d61e638497ba8bebe0dc311ae8073a69478aada6071",
+      "split": "test",
+      "group": "simple",
+      "seed": 20469500,
+      "attempts": 1,
+      "config": {
+        "orders": 4,
+        "stages_per_order": 3,
+        "topology": "chain",
+        "qualification_probability": 0.72,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.18,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_test_01",
+      "path": "data/test/f9_test_01.json",
+      "sha256": "903bfc8ab42e1b5982e8eb91cd1ead7c0a780057e7a17c4bee911d54ad19c2c2",
+      "semantic": "dd82e279cc43d02b061e39d6de827cbfc5385e94fbc287ce6754bc3f2d13ba46",
+      "split": "test",
+      "group": "medium",
+      "seed": 20470000,
+      "attempts": 1,
+      "config": {
+        "orders": 6,
+        "stages_per_order": 4,
+        "topology": "fork_join",
+        "qualification_probability": 0.76,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.22,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_test_02",
+      "path": "data/test/f9_test_02.json",
+      "sha256": "6de0a18631604d4820bda5552219d2d809cb486e133c3306e3ca042d12a2eb42",
+      "semantic": "53d9b4c0484de5fd6623873ba1270e60b5f8d980dc649d3032c10bcc6782ae96",
+      "split": "test",
+      "group": "complex",
+      "seed": 20470500,
+      "attempts": 1,
+      "config": {
+        "orders": 8,
+        "stages_per_order": 5,
+        "topology": "random",
+        "qualification_probability": 0.7999999999999999,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.26,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_test_03",
+      "path": "data/test/f9_test_03.json",
+      "sha256": "9c69b96a67b84c65daa8cd95832615371ed36053030f1d06d95eeeb93ce4fa39",
+      "semantic": "6de399631b82a2ad43211ee585da97eb25b0d538c26dfbc516403cc8879eb279",
+      "split": "test",
+      "group": "simple",
+      "seed": 20471000,
+      "attempts": 1,
+      "config": {
+        "orders": 4,
+        "stages_per_order": 6,
+        "topology": "chain",
+        "qualification_probability": 0.84,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.3,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_test_04",
+      "path": "data/test/f9_test_04.json",
+      "sha256": "707ad1f40f6263fae9f4c9a61df75fcedcd1cded2ba86ca8da1e7b237f0dcfe6",
+      "semantic": "431dc6cc40df22ccff5adbb053b4b935b1b1713b7eae25be341978dfc1c03b06",
+      "split": "test",
+      "group": "medium",
+      "seed": 20471500,
+      "attempts": 1,
+      "config": {
+        "orders": 6,
+        "stages_per_order": 3,
+        "topology": "fork_join",
+        "qualification_probability": 0.72,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.18,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_test_05",
+      "path": "data/test/f9_test_05.json",
+      "sha256": "f06c9adb95323332810b28efc94c836e7f0da60d044a3387471f94dc60cf9599",
+      "semantic": "4a2f710d574459c83ac6003a12a234a6c5ad7d1fb1cb1ef0a462c63a7f719c5d",
+      "split": "test",
+      "group": "complex",
+      "seed": 20472000,
+      "attempts": 1,
+      "config": {
+        "orders": 8,
+        "stages_per_order": 4,
+        "topology": "random",
+        "qualification_probability": 0.76,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.22,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_test_06",
+      "path": "data/test/f9_test_06.json",
+      "sha256": "dbb6319eb50c256681167051f85dab1881292ae390d620f94f634b0cc0c002e2",
+      "semantic": "61e5cc3081f1c47b5cef5c7e4c2678a970eeb66728b3433724c66bc727efae5c",
+      "split": "test",
+      "group": "simple",
+      "seed": 20472500,
+      "attempts": 1,
+      "config": {
+        "orders": 4,
+        "stages_per_order": 5,
+        "topology": "chain",
+        "qualification_probability": 0.7999999999999999,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.26,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_test_07",
+      "path": "data/test/f9_test_07.json",
+      "sha256": "bb0e6ba0584cbc46ea473de45cadb1b818ac9a097500a80b62a5d888a981219f",
+      "semantic": "6c42174c569d35890ed048040b6c2b04543d287ac2a6f16a305ff024340edb75",
+      "split": "test",
+      "group": "medium",
+      "seed": 20473000,
+      "attempts": 1,
+      "config": {
+        "orders": 6,
+        "stages_per_order": 6,
+        "topology": "fork_join",
+        "qualification_probability": 0.84,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.3,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_test_08",
+      "path": "data/test/f9_test_08.json",
+      "sha256": "04f3dfbbfc7cd9291a2e110ff7261c06f69f7a70cb09dafae324a7dfbc5cdb23",
+      "semantic": "aaa63fc03621e1bc9ba25d9c8fcfa5e8792a83ecff995df66df08b52c9d2ec96",
+      "split": "test",
+      "group": "complex",
+      "seed": 20473500,
+      "attempts": 1,
+      "config": {
+        "orders": 8,
+        "stages_per_order": 3,
+        "topology": "random",
+        "qualification_probability": 0.72,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.18,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_test_09",
+      "path": "data/test/f9_test_09.json",
+      "sha256": "4fc71e441b07591fb0b0f65ad35e0a919b05fa37ffb7f7fffe5f4e16d74adacc",
+      "semantic": "c388366882faeeb60178f1bf18631f7d392dd9ae4fb31d7b46b2979dd9038783",
+      "split": "test",
+      "group": "simple",
+      "seed": 20474000,
+      "attempts": 1,
+      "config": {
+        "orders": 4,
+        "stages_per_order": 4,
+        "topology": "chain",
+        "qualification_probability": 0.76,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.22,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_test_10",
+      "path": "data/test/f9_test_10.json",
+      "sha256": "c756d42612bac09bee6c64cb8a291cd82c020f7b42babd686bcff741e3b291e2",
+      "semantic": "0674304f2dd294353d041dd97bd97fa1da2dfd86c0c5a09073623594b6c15ff9",
+      "split": "test",
+      "group": "medium",
+      "seed": 20474500,
+      "attempts": 1,
+      "config": {
+        "orders": 6,
+        "stages_per_order": 5,
+        "topology": "fork_join",
+        "qualification_probability": 0.7999999999999999,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.26,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 1,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 2,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9_test_11",
+      "path": "data/test/f9_test_11.json",
+      "sha256": "b827452f6e85459761e0682a8da6d16b4c163ce16e21d35523d83a64d76d0b71",
+      "semantic": "d278ea74262ecd00ba1ef1825035000f503504edb1ee866da6116b55cef4b36b",
+      "split": "test",
+      "group": "complex",
+      "seed": 20475000,
+      "attempts": 1,
+      "config": {
+        "orders": 8,
+        "stages_per_order": 6,
+        "topology": "random",
+        "qualification_probability": 0.84,
+        "duration_range": [
+          2,
+          12
+        ],
+        "conflict_probability": 0.3,
+        "release_time": 4,
+        "factories": [
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          },
+          {
+            "workers": 1,
+            "robots": 2,
+            "stations": 2,
+            "duration_multiplier": 1
+          },
+          {
+            "workers": 2,
+            "robots": 1,
+            "stations": 1,
+            "duration_multiplier": 2
+          }
+        ]
+      }
+    }
+  ],
+  "rejections": [],
+  "test_locked": true,
+  "exclusions": "historical frozen parent/projection semantic metadata plus all new split eligible projections"
+}

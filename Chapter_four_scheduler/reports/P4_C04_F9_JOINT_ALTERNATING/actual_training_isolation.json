@@ -1,0 +1,1358 @@
+{
+  "local_instances": 225,
+  "forbidden_semantics": 86957,
+  "overlap": 0,
+  "extended_historical_subset_sizes": [],
+  "files": [
+    {
+      "path": "training/20268411/round_1/local_train/001.json",
+      "sha256": "595139867cd2540eb385df0eb64723dbdc914f978b359edc92e8c1fa8ec6e978",
+      "semantic": "001895fe3d0cead7fab6a5e957c06ae02d79cbba959599236159acc61615e97f",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_1/local_train/002.json",
+      "sha256": "bcbc53e02680686013289877a3c6977b1762239f3dee8ec93c10c60d67d07972",
+      "semantic": "dd86853d861fef64c7e017d02b07d9387c2e364ac63005414a2368ac87355e8f",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_1/local_train/003.json",
+      "sha256": "0f56730bb301022916ea7a0bc7146a58b3bd3ba59596a3995181d0ef0cfbc988",
+      "semantic": "99c8d534d3dd5c969791eaeba74619fbc32c70755e63ccac1489882c79d1c71e",
+      "orders": 1
+    },
+    {
+      "path": "training/20268411/round_1/local_train/004.json",
+      "sha256": "1d654de8e03a086bd2aea566540d2a1812d99e34421f2e27f1113c0b93e522aa",
+      "semantic": "e3e728a27d662d23bd559ba29285416550f1355582c243a6f2b565ce19882ff9",
+      "orders": 4
+    },
+    {
+      "path": "training/20268411/round_1/local_train/005.json",
+      "sha256": "435099210a5b13d3d34b72cd4d6d125fb8ea17ad35267471ab049e55f3749307",
+      "semantic": "acd1f0e8692525e12745c3edcab08fd6715dd117eae23ad4bfd680b255c82a95",
+      "orders": 1
+    },
+    {
+      "path": "training/20268411/round_1/local_train/006.json",
+      "sha256": "c85fa01181a79da774c6e49b29b8d37f1ca52e972abd97843d41c9e2871cceed",
+      "semantic": "a58e649377328010577e4a6a8888a956cc8947240e3caec047db6a7a02eabcde",
+      "orders": 5
+    },
+    {
+      "path": "training/20268411/round_1/local_train/007.json",
+      "sha256": "01d971800e30728dff6d9c66db24c7fde2d16b4809860d943945dfb1bb2521b0",
+      "semantic": "8953406b7d66342fa126db6412c0714d65a9b96f78abde3e900493d46f78a98b",
+      "orders": 3
+    },
+    {
+      "path": "training/20268411/round_1/local_train/008.json",
+      "sha256": "b643a2d9975a7ad382d76f2acd6348da02d83425f8f2a80b1e7f5a14e705af4b",
+      "semantic": "cd1f5a2d4f6a4f43f7077d6f815b4dc52a2f10ce25980445cad2958b3d4a7754",
+      "orders": 1
+    },
+    {
+      "path": "training/20268411/round_1/local_train/009.json",
+      "sha256": "ca34951474a4b2a24e3058e4ea0d7119fcfe188411816c6fa8f33474cb2a8b74",
+      "semantic": "dd6d803521f2c202122e4813e4fd00b7684e829c83ef4a93640ca98d794549f9",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_1/local_train/010.json",
+      "sha256": "617ccf831d0d592c415b2a666ee4218fb0536d2439ccb5a48dbad22917bd1bb2",
+      "semantic": "6aa60c5e0cb8c807b7c4c13d6e0ad9e2eda5ed1bf83c0772424dea293e7d5edc",
+      "orders": 1
+    },
+    {
+      "path": "training/20268411/round_1/local_train/011.json",
+      "sha256": "4076a3470c174e6961800f5a623341226270c0fe542f2dffc6d5533c22d74404",
+      "semantic": "1985d4f504f0355027c3dea9b992ad2db7a8ff26d4b1baad0667872ca35d9ec8",
+      "orders": 4
+    },
+    {
+      "path": "training/20268411/round_1/local_train/012.json",
+      "sha256": "00555e4d238a2c38a0dcc8d95d0cd335c43ff05aa06cca07b2753eaaa7eea6c4",
+      "semantic": "a1b00116f4f17496dd2d3177804550e649527b670237232434eaace0bff27040",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_1/local_train/013.json",
+      "sha256": "d3702b186130ade0a40b08f52089ef05681301964dbc6265aa084fe6a780a2aa",
+      "semantic": "60a4e18aa615254f92157b6375766fd7954d1dfa03c61235f0d8ab9ffb04fb49",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_1/local_train/014.json",
+      "sha256": "34b52f459c8e79caafd1a2d4a69f650acee9d08f0958b8d4569e6236e99e98be",
+      "semantic": "c1233ba161ccc3231abc2a2bd144e32318a21ada9ff2e4d88f15f14b2f9cebd8",
+      "orders": 4
+    },
+    {
+      "path": "training/20268411/round_1/local_train/015.json",
+      "sha256": "b82dcbbb5e48a292f14fc0392c1249382f6206e0d11684f0468fba7c95fa70cd",
+      "semantic": "e8a696bdceb6cd9e6637f4386b9e2a493f319d8d326a3f7fb5538807b3318249",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_1/local_train/016.json",
+      "sha256": "5d635675590a46aeeacabd0a57887d007babc1d867f66ce904048da750b5fe48",
+      "semantic": "d0b2343e7c995a1de9255f3b2d8b4734adad4b721c7fdd83bf5a426739fd53c6",
+      "orders": 3
+    },
+    {
+      "path": "training/20268411/round_1/local_train/017.json",
+      "sha256": "9be405537221a863fe9dd66d779627a8f476444e79a9a382a9ebfce1746ec7f2",
+      "semantic": "f626841af35327803247f85893d0f3ab62e0c0e4e2d5eacaa85fadb1199a51a9",
+      "orders": 1
+    },
+    {
+      "path": "training/20268411/round_1/local_train/018.json",
+      "sha256": "f1107d65530c0934fa7905c7e5216627c0e31c3ba0fb88fc188f76ff7a7b5eff",
+      "semantic": "bea4f8e4256a5d2e80d0c6f057c29de93ecaa6bce3c54db1152f9cd6d1aefda8",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_1/local_train/019.json",
+      "sha256": "6e103a4132eef789de9e492fef9825c4956e4d7170e7aeb343858d7d0bc138a0",
+      "semantic": "b23c3fab586c299d45296035cfefc0dfd0f36f4bcb2c81d8df621574e93eac69",
+      "orders": 3
+    },
+    {
+      "path": "training/20268411/round_1/local_train/020.json",
+      "sha256": "bffeaafa1b4a54bf2fecb763003e401d5e57f4eb7a49fb28a99d44b5c2b1c3c8",
+      "semantic": "f986eafa706372b85ec7934917a8a338d112ce06cdf236ca3d6d21d67fe31b73",
+      "orders": 1
+    },
+    {
+      "path": "training/20268411/round_1/local_train/021.json",
+      "sha256": "f3737b7b725ee604192ec2fb26663613a5c149c913df6a99d52e576039507186",
+      "semantic": "7c03b63a51c12626c98aaca042b7e57d9ebab3006cf966cb3aa14f31ec07c7d3",
+      "orders": 4
+    },
+    {
+      "path": "training/20268411/round_1/local_train/022.json",
+      "sha256": "508e1076b20b29a321137469c511369d42b344c12dca1703c90e87f3ce472dbc",
+      "semantic": "45312c3552fef78bdc4a416329e5cdd5b638bfb6170907d9287cca8889a6c63a",
+      "orders": 4
+    },
+    {
+      "path": "training/20268411/round_1/local_train/023.json",
+      "sha256": "d3cd390f7f56c9116af06be77307bb8999c215680ae58390241f34922701a7fa",
+      "semantic": "81a4eda74883f64a87397153b3d91124b84d90f9cce14409b051f165b04c6aad",
+      "orders": 1
+    },
+    {
+      "path": "training/20268411/round_1/local_train/024.json",
+      "sha256": "6026d4f39c934e5e90a698c48b8331338fa0066b8ec58c4048ee8c9648b2a515",
+      "semantic": "b3ec485d62b42d3e1defbb5d4c4910c4902307a7b89b7e2a16643abab209bc21",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_1/local_train/025.json",
+      "sha256": "6e2dc76a6ddf1adadd9070bd7f77a8ea069ffd50c29ace38ef6f037d195f72a6",
+      "semantic": "3a94ce6e205e15e3298758b281adfbe1767b0c9ec60830f2af1a3aae2d60712d",
+      "orders": 1
+    },
+    {
+      "path": "training/20268411/round_1/local_train/026.json",
+      "sha256": "f212df8809169cd94277e351f44e65e0aba463bafb617bbaf4ba3208c9c999d8",
+      "semantic": "13dab97abc88c144677d23f65c3bf298c7f98d0686afa4bee98f3de6e68c14d2",
+      "orders": 4
+    },
+    {
+      "path": "training/20268411/round_1/local_train/027.json",
+      "sha256": "e7b9477e4b7b708e6711ce89cf9f784551566670af19a15bf6daff1f3f953186",
+      "semantic": "f0a4d9c093c661d8f9849c62080bd8d004bc8a169216f53a178d35c03d32eb32",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_1/local_train/028.json",
+      "sha256": "fad6656f976e45b7ef89653a6b40ccddc80ea52500063d843a7d8cbdbf271977",
+      "semantic": "f6aa1afc980bef54664bef630d785a5f98f6dcc22f2f8d1d524cbddf6c8547bd",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_1/local_train/029.json",
+      "sha256": "0511aab689cbc6d8dd4aa08bfc9687e6a56f9f7d672bbc3067a5f628a061b2d3",
+      "semantic": "5b71b5d69413f731c9eabcca9b9c76ec127a62d76b1b6e2f4e21df73eeb8abe6",
+      "orders": 5
+    },
+    {
+      "path": "training/20268411/round_1/local_train/030.json",
+      "sha256": "bedb265bb9cd9382f1700cdb1f0e55a1a85a9f7bb7579437608340600b7ea4ca",
+      "semantic": "571bbf82ba0d78f30e22b38206e786fafab68d244c76af6740702f37c70e576f",
+      "orders": 1
+    },
+    {
+      "path": "training/20268411/round_1/local_train/031.json",
+      "sha256": "bc1f32f4167c19079397b0d32d37ff8390a421a9dc2f2c3a97dca592fccdcfc0",
+      "semantic": "a2148659d55ac75dac4d1328dc04954059a7d4d7add0be86e5f1fc1cc65976c2",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_1/local_train/032.json",
+      "sha256": "1c856794bf24782e67ac5d19831b1b6652f49cefc6a60a9e25a85946e64de386",
+      "semantic": "945893446b445be91803efa2de8c5ed4f5ace4e581b857868a6a81760ce9fa1a",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_1/local_train/033.json",
+      "sha256": "d9e9072656ce5dded885e6b5d8e8cf409ada8b867331713c53dc7a4bcd0d2a53",
+      "semantic": "be2cf057789900979241468da380eb3d28c9ea57aaf47a85f808415c8a82d4f8",
+      "orders": 1
+    },
+    {
+      "path": "training/20268411/round_1/local_train/034.json",
+      "sha256": "59b812faf3f74dd986375f0f14be7b4e6132765f44b55755e0d47372033abfed",
+      "semantic": "716210661327030f5052caffa8278b6e5fcb1028b197c939fcc6558c7cead159",
+      "orders": 4
+    },
+    {
+      "path": "training/20268411/round_1/local_train/035.json",
+      "sha256": "c9b012fc97e752c00a19df9356692bd4909a2853bbd53905e711561f286a7513",
+      "semantic": "48cf485f249f3dcacbf4d9d5fddff53ceb5c6db91a1459b4a0108f4680209832",
+      "orders": 1
+    },
+    {
+      "path": "training/20268411/round_1/local_train/036.json",
+      "sha256": "97a3322e0d63811076fccdde65bf16d81d407479fb5523a3c659c2dc5ca55a58",
+      "semantic": "a51469cc1a19ce558369ec8af6bbabe589a59bca0c6e188e170836247252ef8a",
+      "orders": 5
+    },
+    {
+      "path": "training/20268411/round_1/local_train/037.json",
+      "sha256": "6f1251da708bbb937ac81155eb7adf8f3012d54524819288be4cada73e571667",
+      "semantic": "d0f1adb7c2d2ab6d6246628b4d46c089d1644f7509c3e8b1a1f7b1529548108c",
+      "orders": 3
+    },
+    {
+      "path": "training/20268411/round_1/local_train/038.json",
+      "sha256": "c287cdd1768abd9c90944b1fe61434118a6d7f78724cebffe67221637f98e985",
+      "semantic": "fb4d29575e27d81fcb6f4587d51fc98de6f09c551d5304c22b3a1e0a68583b30",
+      "orders": 1
+    },
+    {
+      "path": "training/20268411/round_1/local_train/039.json",
+      "sha256": "3ee154b20d7feac92cade74e12672eb53c8bf90eafa99e96c5bf4aad84afd29f",
+      "semantic": "9728ac250672c9e7ed4a91809c8504c815034b7ae0fa5e24a661d2a581a649a9",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_1/local_train/040.json",
+      "sha256": "a43b18577425e370a11d4d93bb4414e84629a05f657e168767af6f541a76325f",
+      "semantic": "30ac19a2e95b6ddbb4e1cc1ed29155707bb709d91d32eb1dcf28f7a2b5edd9e0",
+      "orders": 1
+    },
+    {
+      "path": "training/20268411/round_1/local_train/041.json",
+      "sha256": "af9c30f496a84d2d43b2be8b500fb7f16e7a372b2c8a1c9c2f8e7c0d57e5631b",
+      "semantic": "1eed5221698c281da2a0102e0a1a076be1b4ff5ba175d48b9e6342c257216fa7",
+      "orders": 4
+    },
+    {
+      "path": "training/20268411/round_1/local_train/042.json",
+      "sha256": "f0b8ad20860893b3631039abce23e0a2eeb762fa4da5854d31c81e31eb95263d",
+      "semantic": "e2bbb84a264e12a90f2e8ce17e6f25784d6c49775e8b76a8813144b196ee1271",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_1/local_train/043.json",
+      "sha256": "c0f30bc4c9a640cd07cab892bece0f559479b23cd1a4c2b08d2c8e84cf9ec5ff",
+      "semantic": "7a4ef416d2931661c8a8f0ebbf3f4aadfa287c651812d97cc9106783367f9e2b",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_1/local_train/044.json",
+      "sha256": "38c0267c3572b3d2861b5549ab5e9dd5876f89b2c6574d6cccf96ffa29489429",
+      "semantic": "24812a645064d364f0c240235eb673ab6cb94f0c69a9d179a1cf69f3f74a13b2",
+      "orders": 4
+    },
+    {
+      "path": "training/20268411/round_1/local_train/045.json",
+      "sha256": "42fd649f7d164e356b05fff2c49c16beba863dc6dbd33e635ed37ded2328b199",
+      "semantic": "3fab8b934367e46005d533a696550068d3ff2af74d81caf685381f40f940516b",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_1/local_train/046.json",
+      "sha256": "397cb66bc14ce5db9f48e50adfa12b4664efac6aa47cbdff9341f80b9446a36f",
+      "semantic": "f4744d6fa0706e7d94fa23ae5be75698ac39e4454bf077f26a34aa76fa825af2",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_1/local_train/047.json",
+      "sha256": "19437fa183b9201b24850459dbc50915e7dc4669708e8f2bc526cf60c2dcf5cc",
+      "semantic": "97de1381c81e77ca9135148fbfb5a03c28c677428f929284d80b18ec96d0e717",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_1/local_train/048.json",
+      "sha256": "26ac63e9d92812623a8d608b9673fe3f4f92c82acc24a0c89e256cdf30b7c00e",
+      "semantic": "3569696aa408e493bbac8b78a29f91f06099810acfc80dc2e4ae44734017be07",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_1/local_train/049.json",
+      "sha256": "976318228aab65354fe4b442ac88742b7572d6ca761c5128bd7382c5930976e7",
+      "semantic": "be17d65fc3b1b5121ca87edc00ab2bf60271432a77880744fac9767ab0f805d4",
+      "orders": 3
+    },
+    {
+      "path": "training/20268411/round_1/local_train/050.json",
+      "sha256": "f4faf347aa65c2d1f4a4d6258c4a5b5479f783aa185854ae2f6f48d8fffe2e7e",
+      "semantic": "484d2aeafef43b78605f16da4ee3b56f9c6fab36388161dfb670f8ec0ed83a52",
+      "orders": 1
+    },
+    {
+      "path": "training/20268411/round_1/local_train/051.json",
+      "sha256": "ef3c4ce36d9096e14e0a98c85ee9fedcb7267a58d2e935c85bfe8dde400f34b6",
+      "semantic": "841ad674e452052fe01fa358dffde9cc24c493b3349993eacea261c5587111f2",
+      "orders": 5
+    },
+    {
+      "path": "training/20268411/round_1/local_train/052.json",
+      "sha256": "e0da2478b2130f9d6768a3ba1f9fefab16632398d0f4b20e22fdc869192d9834",
+      "semantic": "d19e14937cd32194e73c3c87e4423169e2065fb66bbe08012df28f1727be9523",
+      "orders": 3
+    },
+    {
+      "path": "training/20268411/round_1/local_train/053.json",
+      "sha256": "2c38b676cde997601437272e122353825592b7f2de7d6426c7c5e2ca574fc0b9",
+      "semantic": "fec97e6b674b3a38918f9619078db9ee5fdbf801e05819145d2c0ff40956cbe0",
+      "orders": 1
+    },
+    {
+      "path": "training/20268411/round_1/local_train/054.json",
+      "sha256": "f34df60df5b30d35fb81c06ac0dca255f2a4610cdb2d701dc8dd6ed85ec5c9d0",
+      "semantic": "de3a3b223f5ff837303aa234d8b22edfcb0e7642b13cec0a37ef582b99ab86f5",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_1/local_train/055.json",
+      "sha256": "2f4fc55fd3cb3ea7109a35a8ea593eb211f4c655b10265466077d1dbf0a042be",
+      "semantic": "a8d5c8d00277ff5b1498aa3caec97ae663f386b91385431e89a235a0844377f5",
+      "orders": 1
+    },
+    {
+      "path": "training/20268411/round_1/local_train/056.json",
+      "sha256": "5591e6262351e5acc69e667042e4ba3f24d0ec4eef1ce43f089d7666ef0f058c",
+      "semantic": "4f4b9a92c9a94a757fa9f9acd6b0a954fec6d0f3a0001a145a70d10b2700b1d1",
+      "orders": 3
+    },
+    {
+      "path": "training/20268411/round_1/local_train/057.json",
+      "sha256": "65db9096fb8d5f1b9d42f453e0263dbef85e3f49502237762457f241811ab740",
+      "semantic": "9379ad17271a2e7f22564e56d6d0839de0f90eeaac85b8c0e73c8dd254290dbe",
+      "orders": 3
+    },
+    {
+      "path": "training/20268411/round_1/local_train/058.json",
+      "sha256": "b28414e30c3015764fd507e8e612126818ce88753624fea5cd66f45e1a8762c1",
+      "semantic": "13c6ef1df56ce4cb7aa7120165bee724f5f2b38cf18881477bc274a3b3828497",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_1/local_train/059.json",
+      "sha256": "d8efd1a27174c9626869dd33dae4f7ce19a3ad7e458609de6f332b29f4f73836",
+      "semantic": "51b48da269952db520ee6d647a5feb181ba47d7d27eda1ef4b16da5411e7f315",
+      "orders": 4
+    },
+    {
+      "path": "training/20268411/round_1/local_train/060.json",
+      "sha256": "1e563f7ea8ef2242db6d5957679bbe49f0331d12f8330fd7394b1f165d7c2133",
+      "semantic": "473e2be1186bfc542ad7e9364651ffe7f8718625ba4c8e2a6e4875a2bf70b7fb",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_1/local_train/061.json",
+      "sha256": "488cc7105bfb20ea85a0b24fbe7e170c48f045f5e8eb327f61a720c5a755b194",
+      "semantic": "8264a88cb6673b39d0e66bd15ab8096112d53fe36ef1a32c199ee47972a3e29e",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_1/local_train/062.json",
+      "sha256": "7dade53e3877a4119253f806359a81b0dfe11a36cdcd5845fc1b13bd6b47123e",
+      "semantic": "9f0d94840c1f30a1461ed5d52d259dc848c531d57393702da83a8febbe54ea7a",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_1/local_train/063.json",
+      "sha256": "efd0575479fa9685b54bb728c2908690755c57b078e04886a5ee1be3f417ff01",
+      "semantic": "5f0fe60d7654709077be874bd8c34855049b40de3d281df5c9993102ef66dcd5",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_1/local_train/064.json",
+      "sha256": "c34008cdd0f05a9980b879ea91f6693c787d62f95b8df00242f37e74727c9223",
+      "semantic": "fe5b8cb4b2ada374f19a8842de4e89e932d34ce8fbab54d9a864f42b253b3ada",
+      "orders": 3
+    },
+    {
+      "path": "training/20268411/round_1/local_train/065.json",
+      "sha256": "c57799abcfa65e1d8b59f26e4fd09860bd143ea1a5bfe135a09e9cc6eca4eeb4",
+      "semantic": "9a62fb5aa5457a3dc21611e42fe0733f3c2b7e8db1514f3f119418800c57029a",
+      "orders": 1
+    },
+    {
+      "path": "training/20268411/round_1/local_train/066.json",
+      "sha256": "5b4ce3d110f56ae75dae8a783348c650e4fdcdffe2003cf51cbe5e1590c1605f",
+      "semantic": "71db8bdc37603815eff172faba407eb24be08a9d74b34289650d776737ce77ed",
+      "orders": 5
+    },
+    {
+      "path": "training/20268411/round_1/local_train/067.json",
+      "sha256": "aac5837cd42215a1012c92407c3e729c3b7abfc90fc46a45b3dfd13b7d3ac095",
+      "semantic": "85ae4042a18bbda7ea93b1b55e4048c651a5b4c81d9d0f86980a384a19162676",
+      "orders": 3
+    },
+    {
+      "path": "training/20268411/round_1/local_train/068.json",
+      "sha256": "3dff3e0fc9922abc3da29e4e484209ab8648dc2ae1066aeeb74615611bb76226",
+      "semantic": "3eaf7c34d402694428c076e4f8ba13d85a757416df7c0dc28c67da0fd8d1d718",
+      "orders": 1
+    },
+    {
+      "path": "training/20268411/round_1/local_train/069.json",
+      "sha256": "4770b17ffe38f2f881b0ba9f9b7d3d6e77beb7e6315ee85aae166a984009062c",
+      "semantic": "a9e706aa264a7c8ffbbc0e7803c99b08929669513fa675e4ba3fac7fc2592d6f",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_1/local_train/070.json",
+      "sha256": "c05b9930e797541aced26c665437b6ab5455e8312b2a6e15a6ad781bbbda3e1c",
+      "semantic": "79e16ad982b022985fcf65197b2090ffa0f5421022fe0903ee63b2c66abf8fb6",
+      "orders": 1
+    },
+    {
+      "path": "training/20268411/round_1/local_train/071.json",
+      "sha256": "6a3a7dfb5a0081d81e97e9b9e5c50eeee50312867e5020ae171494f97d2e0927",
+      "semantic": "299b74e51b2cea33bf0af6c84925108353896927ad96825adeedbb2966c1ecaa",
+      "orders": 4
+    },
+    {
+      "path": "training/20268411/round_1/local_train/072.json",
+      "sha256": "a28ca81c6b77baa3d4ae703f0b8b30c3625bad4c3d8bfeee7446392e8b9748cf",
+      "semantic": "be2251c398cd646c90bb71bdcc37ea558780570b1146a19e0b6bfc6c08b50ac4",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_1/local_train/073.json",
+      "sha256": "4b6cc38b306d33f594095719a3561e0a849e78ef0b83619b9d83447c654db507",
+      "semantic": "d183f523e4f004d1bcba7556a4265e5a40da4075cc8c6aee5f3cbeee66628831",
+      "orders": 1
+    },
+    {
+      "path": "training/20268411/round_1/local_train/074.json",
+      "sha256": "77b7563fe8d7c15495a80f0076b68b7785085edfbfcfcfaa41b5907f4984f2a4",
+      "semantic": "e245d540c450049ed497c32516af616a84444ab400f1c3f090bdccabec9fd272",
+      "orders": 5
+    },
+    {
+      "path": "training/20268411/round_1/local_train/075.json",
+      "sha256": "db73c42430d7d0f881f94cef6e61bb7446efb190fb426e2514faef53cdf2b9f7",
+      "semantic": "57e129441921852da7c8cfc5d402c76d52e5fa4ed4730291e7748aee1473f4fc",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_2/local_train/001.json",
+      "sha256": "595139867cd2540eb385df0eb64723dbdc914f978b359edc92e8c1fa8ec6e978",
+      "semantic": "001895fe3d0cead7fab6a5e957c06ae02d79cbba959599236159acc61615e97f",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_2/local_train/002.json",
+      "sha256": "bcbc53e02680686013289877a3c6977b1762239f3dee8ec93c10c60d67d07972",
+      "semantic": "dd86853d861fef64c7e017d02b07d9387c2e364ac63005414a2368ac87355e8f",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_2/local_train/003.json",
+      "sha256": "0f56730bb301022916ea7a0bc7146a58b3bd3ba59596a3995181d0ef0cfbc988",
+      "semantic": "99c8d534d3dd5c969791eaeba74619fbc32c70755e63ccac1489882c79d1c71e",
+      "orders": 1
+    },
+    {
+      "path": "training/20268411/round_2/local_train/004.json",
+      "sha256": "1d654de8e03a086bd2aea566540d2a1812d99e34421f2e27f1113c0b93e522aa",
+      "semantic": "e3e728a27d662d23bd559ba29285416550f1355582c243a6f2b565ce19882ff9",
+      "orders": 4
+    },
+    {
+      "path": "training/20268411/round_2/local_train/005.json",
+      "sha256": "435099210a5b13d3d34b72cd4d6d125fb8ea17ad35267471ab049e55f3749307",
+      "semantic": "acd1f0e8692525e12745c3edcab08fd6715dd117eae23ad4bfd680b255c82a95",
+      "orders": 1
+    },
+    {
+      "path": "training/20268411/round_2/local_train/006.json",
+      "sha256": "c85fa01181a79da774c6e49b29b8d37f1ca52e972abd97843d41c9e2871cceed",
+      "semantic": "a58e649377328010577e4a6a8888a956cc8947240e3caec047db6a7a02eabcde",
+      "orders": 5
+    },
+    {
+      "path": "training/20268411/round_2/local_train/007.json",
+      "sha256": "01d971800e30728dff6d9c66db24c7fde2d16b4809860d943945dfb1bb2521b0",
+      "semantic": "8953406b7d66342fa126db6412c0714d65a9b96f78abde3e900493d46f78a98b",
+      "orders": 3
+    },
+    {
+      "path": "training/20268411/round_2/local_train/008.json",
+      "sha256": "b643a2d9975a7ad382d76f2acd6348da02d83425f8f2a80b1e7f5a14e705af4b",
+      "semantic": "cd1f5a2d4f6a4f43f7077d6f815b4dc52a2f10ce25980445cad2958b3d4a7754",
+      "orders": 1
+    },
+    {
+      "path": "training/20268411/round_2/local_train/009.json",
+      "sha256": "ca34951474a4b2a24e3058e4ea0d7119fcfe188411816c6fa8f33474cb2a8b74",
+      "semantic": "dd6d803521f2c202122e4813e4fd00b7684e829c83ef4a93640ca98d794549f9",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_2/local_train/010.json",
+      "sha256": "617ccf831d0d592c415b2a666ee4218fb0536d2439ccb5a48dbad22917bd1bb2",
+      "semantic": "6aa60c5e0cb8c807b7c4c13d6e0ad9e2eda5ed1bf83c0772424dea293e7d5edc",
+      "orders": 1
+    },
+    {
+      "path": "training/20268411/round_2/local_train/011.json",
+      "sha256": "4076a3470c174e6961800f5a623341226270c0fe542f2dffc6d5533c22d74404",
+      "semantic": "1985d4f504f0355027c3dea9b992ad2db7a8ff26d4b1baad0667872ca35d9ec8",
+      "orders": 4
+    },
+    {
+      "path": "training/20268411/round_2/local_train/012.json",
+      "sha256": "00555e4d238a2c38a0dcc8d95d0cd335c43ff05aa06cca07b2753eaaa7eea6c4",
+      "semantic": "a1b00116f4f17496dd2d3177804550e649527b670237232434eaace0bff27040",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_2/local_train/013.json",
+      "sha256": "d3702b186130ade0a40b08f52089ef05681301964dbc6265aa084fe6a780a2aa",
+      "semantic": "60a4e18aa615254f92157b6375766fd7954d1dfa03c61235f0d8ab9ffb04fb49",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_2/local_train/014.json",
+      "sha256": "e6474465ab33cb769f84e24e6acd64df7734167a54932cdff81559167727f9ab",
+      "semantic": "fc7cf21e1b3587370846cf7312af57a7274a1314e6d68defc9f3c416413b5844",
+      "orders": 4
+    },
+    {
+      "path": "training/20268411/round_2/local_train/015.json",
+      "sha256": "f4ad6471f87f624913d8701ad88f42826e2788618fa18337e22c584c43d73b2f",
+      "semantic": "6f9dc5d090c04beb469d689ce266d228c23ea90f149e7defbb2e8fe0d3b90c52",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_2/local_train/016.json",
+      "sha256": "5d635675590a46aeeacabd0a57887d007babc1d867f66ce904048da750b5fe48",
+      "semantic": "d0b2343e7c995a1de9255f3b2d8b4734adad4b721c7fdd83bf5a426739fd53c6",
+      "orders": 3
+    },
+    {
+      "path": "training/20268411/round_2/local_train/017.json",
+      "sha256": "9be405537221a863fe9dd66d779627a8f476444e79a9a382a9ebfce1746ec7f2",
+      "semantic": "f626841af35327803247f85893d0f3ab62e0c0e4e2d5eacaa85fadb1199a51a9",
+      "orders": 1
+    },
+    {
+      "path": "training/20268411/round_2/local_train/018.json",
+      "sha256": "f1107d65530c0934fa7905c7e5216627c0e31c3ba0fb88fc188f76ff7a7b5eff",
+      "semantic": "bea4f8e4256a5d2e80d0c6f057c29de93ecaa6bce3c54db1152f9cd6d1aefda8",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_2/local_train/019.json",
+      "sha256": "6e103a4132eef789de9e492fef9825c4956e4d7170e7aeb343858d7d0bc138a0",
+      "semantic": "b23c3fab586c299d45296035cfefc0dfd0f36f4bcb2c81d8df621574e93eac69",
+      "orders": 3
+    },
+    {
+      "path": "training/20268411/round_2/local_train/020.json",
+      "sha256": "bffeaafa1b4a54bf2fecb763003e401d5e57f4eb7a49fb28a99d44b5c2b1c3c8",
+      "semantic": "f986eafa706372b85ec7934917a8a338d112ce06cdf236ca3d6d21d67fe31b73",
+      "orders": 1
+    },
+    {
+      "path": "training/20268411/round_2/local_train/021.json",
+      "sha256": "f3737b7b725ee604192ec2fb26663613a5c149c913df6a99d52e576039507186",
+      "semantic": "7c03b63a51c12626c98aaca042b7e57d9ebab3006cf966cb3aa14f31ec07c7d3",
+      "orders": 4
+    },
+    {
+      "path": "training/20268411/round_2/local_train/022.json",
+      "sha256": "508e1076b20b29a321137469c511369d42b344c12dca1703c90e87f3ce472dbc",
+      "semantic": "45312c3552fef78bdc4a416329e5cdd5b638bfb6170907d9287cca8889a6c63a",
+      "orders": 4
+    },
+    {
+      "path": "training/20268411/round_2/local_train/023.json",
+      "sha256": "d3cd390f7f56c9116af06be77307bb8999c215680ae58390241f34922701a7fa",
+      "semantic": "81a4eda74883f64a87397153b3d91124b84d90f9cce14409b051f165b04c6aad",
+      "orders": 1
+    },
+    {
+      "path": "training/20268411/round_2/local_train/024.json",
+      "sha256": "6026d4f39c934e5e90a698c48b8331338fa0066b8ec58c4048ee8c9648b2a515",
+      "semantic": "b3ec485d62b42d3e1defbb5d4c4910c4902307a7b89b7e2a16643abab209bc21",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_2/local_train/025.json",
+      "sha256": "6e2dc76a6ddf1adadd9070bd7f77a8ea069ffd50c29ace38ef6f037d195f72a6",
+      "semantic": "3a94ce6e205e15e3298758b281adfbe1767b0c9ec60830f2af1a3aae2d60712d",
+      "orders": 1
+    },
+    {
+      "path": "training/20268411/round_2/local_train/026.json",
+      "sha256": "f212df8809169cd94277e351f44e65e0aba463bafb617bbaf4ba3208c9c999d8",
+      "semantic": "13dab97abc88c144677d23f65c3bf298c7f98d0686afa4bee98f3de6e68c14d2",
+      "orders": 4
+    },
+    {
+      "path": "training/20268411/round_2/local_train/027.json",
+      "sha256": "e7b9477e4b7b708e6711ce89cf9f784551566670af19a15bf6daff1f3f953186",
+      "semantic": "f0a4d9c093c661d8f9849c62080bd8d004bc8a169216f53a178d35c03d32eb32",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_2/local_train/028.json",
+      "sha256": "fad6656f976e45b7ef89653a6b40ccddc80ea52500063d843a7d8cbdbf271977",
+      "semantic": "f6aa1afc980bef54664bef630d785a5f98f6dcc22f2f8d1d524cbddf6c8547bd",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_2/local_train/029.json",
+      "sha256": "0511aab689cbc6d8dd4aa08bfc9687e6a56f9f7d672bbc3067a5f628a061b2d3",
+      "semantic": "5b71b5d69413f731c9eabcca9b9c76ec127a62d76b1b6e2f4e21df73eeb8abe6",
+      "orders": 5
+    },
+    {
+      "path": "training/20268411/round_2/local_train/030.json",
+      "sha256": "bedb265bb9cd9382f1700cdb1f0e55a1a85a9f7bb7579437608340600b7ea4ca",
+      "semantic": "571bbf82ba0d78f30e22b38206e786fafab68d244c76af6740702f37c70e576f",
+      "orders": 1
+    },
+    {
+      "path": "training/20268411/round_2/local_train/031.json",
+      "sha256": "bc1f32f4167c19079397b0d32d37ff8390a421a9dc2f2c3a97dca592fccdcfc0",
+      "semantic": "a2148659d55ac75dac4d1328dc04954059a7d4d7add0be86e5f1fc1cc65976c2",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_2/local_train/032.json",
+      "sha256": "1c856794bf24782e67ac5d19831b1b6652f49cefc6a60a9e25a85946e64de386",
+      "semantic": "945893446b445be91803efa2de8c5ed4f5ace4e581b857868a6a81760ce9fa1a",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_2/local_train/033.json",
+      "sha256": "d9e9072656ce5dded885e6b5d8e8cf409ada8b867331713c53dc7a4bcd0d2a53",
+      "semantic": "be2cf057789900979241468da380eb3d28c9ea57aaf47a85f808415c8a82d4f8",
+      "orders": 1
+    },
+    {
+      "path": "training/20268411/round_2/local_train/034.json",
+      "sha256": "59b812faf3f74dd986375f0f14be7b4e6132765f44b55755e0d47372033abfed",
+      "semantic": "716210661327030f5052caffa8278b6e5fcb1028b197c939fcc6558c7cead159",
+      "orders": 4
+    },
+    {
+      "path": "training/20268411/round_2/local_train/035.json",
+      "sha256": "c9b012fc97e752c00a19df9356692bd4909a2853bbd53905e711561f286a7513",
+      "semantic": "48cf485f249f3dcacbf4d9d5fddff53ceb5c6db91a1459b4a0108f4680209832",
+      "orders": 1
+    },
+    {
+      "path": "training/20268411/round_2/local_train/036.json",
+      "sha256": "97a3322e0d63811076fccdde65bf16d81d407479fb5523a3c659c2dc5ca55a58",
+      "semantic": "a51469cc1a19ce558369ec8af6bbabe589a59bca0c6e188e170836247252ef8a",
+      "orders": 5
+    },
+    {
+      "path": "training/20268411/round_2/local_train/037.json",
+      "sha256": "6f1251da708bbb937ac81155eb7adf8f3012d54524819288be4cada73e571667",
+      "semantic": "d0f1adb7c2d2ab6d6246628b4d46c089d1644f7509c3e8b1a1f7b1529548108c",
+      "orders": 3
+    },
+    {
+      "path": "training/20268411/round_2/local_train/038.json",
+      "sha256": "c287cdd1768abd9c90944b1fe61434118a6d7f78724cebffe67221637f98e985",
+      "semantic": "fb4d29575e27d81fcb6f4587d51fc98de6f09c551d5304c22b3a1e0a68583b30",
+      "orders": 1
+    },
+    {
+      "path": "training/20268411/round_2/local_train/039.json",
+      "sha256": "3ee154b20d7feac92cade74e12672eb53c8bf90eafa99e96c5bf4aad84afd29f",
+      "semantic": "9728ac250672c9e7ed4a91809c8504c815034b7ae0fa5e24a661d2a581a649a9",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_2/local_train/040.json",
+      "sha256": "a43b18577425e370a11d4d93bb4414e84629a05f657e168767af6f541a76325f",
+      "semantic": "30ac19a2e95b6ddbb4e1cc1ed29155707bb709d91d32eb1dcf28f7a2b5edd9e0",
+      "orders": 1
+    },
+    {
+      "path": "training/20268411/round_2/local_train/041.json",
+      "sha256": "af9c30f496a84d2d43b2be8b500fb7f16e7a372b2c8a1c9c2f8e7c0d57e5631b",
+      "semantic": "1eed5221698c281da2a0102e0a1a076be1b4ff5ba175d48b9e6342c257216fa7",
+      "orders": 4
+    },
+    {
+      "path": "training/20268411/round_2/local_train/042.json",
+      "sha256": "f0b8ad20860893b3631039abce23e0a2eeb762fa4da5854d31c81e31eb95263d",
+      "semantic": "e2bbb84a264e12a90f2e8ce17e6f25784d6c49775e8b76a8813144b196ee1271",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_2/local_train/043.json",
+      "sha256": "c0f30bc4c9a640cd07cab892bece0f559479b23cd1a4c2b08d2c8e84cf9ec5ff",
+      "semantic": "7a4ef416d2931661c8a8f0ebbf3f4aadfa287c651812d97cc9106783367f9e2b",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_2/local_train/044.json",
+      "sha256": "38c0267c3572b3d2861b5549ab5e9dd5876f89b2c6574d6cccf96ffa29489429",
+      "semantic": "24812a645064d364f0c240235eb673ab6cb94f0c69a9d179a1cf69f3f74a13b2",
+      "orders": 4
+    },
+    {
+      "path": "training/20268411/round_2/local_train/045.json",
+      "sha256": "42fd649f7d164e356b05fff2c49c16beba863dc6dbd33e635ed37ded2328b199",
+      "semantic": "3fab8b934367e46005d533a696550068d3ff2af74d81caf685381f40f940516b",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_2/local_train/046.json",
+      "sha256": "397cb66bc14ce5db9f48e50adfa12b4664efac6aa47cbdff9341f80b9446a36f",
+      "semantic": "f4744d6fa0706e7d94fa23ae5be75698ac39e4454bf077f26a34aa76fa825af2",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_2/local_train/047.json",
+      "sha256": "19437fa183b9201b24850459dbc50915e7dc4669708e8f2bc526cf60c2dcf5cc",
+      "semantic": "97de1381c81e77ca9135148fbfb5a03c28c677428f929284d80b18ec96d0e717",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_2/local_train/048.json",
+      "sha256": "26ac63e9d92812623a8d608b9673fe3f4f92c82acc24a0c89e256cdf30b7c00e",
+      "semantic": "3569696aa408e493bbac8b78a29f91f06099810acfc80dc2e4ae44734017be07",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_2/local_train/049.json",
+      "sha256": "976318228aab65354fe4b442ac88742b7572d6ca761c5128bd7382c5930976e7",
+      "semantic": "be17d65fc3b1b5121ca87edc00ab2bf60271432a77880744fac9767ab0f805d4",
+      "orders": 3
+    },
+    {
+      "path": "training/20268411/round_2/local_train/050.json",
+      "sha256": "f4faf347aa65c2d1f4a4d6258c4a5b5479f783aa185854ae2f6f48d8fffe2e7e",
+      "semantic": "484d2aeafef43b78605f16da4ee3b56f9c6fab36388161dfb670f8ec0ed83a52",
+      "orders": 1
+    },
+    {
+      "path": "training/20268411/round_2/local_train/051.json",
+      "sha256": "ef3c4ce36d9096e14e0a98c85ee9fedcb7267a58d2e935c85bfe8dde400f34b6",
+      "semantic": "841ad674e452052fe01fa358dffde9cc24c493b3349993eacea261c5587111f2",
+      "orders": 5
+    },
+    {
+      "path": "training/20268411/round_2/local_train/052.json",
+      "sha256": "e0da2478b2130f9d6768a3ba1f9fefab16632398d0f4b20e22fdc869192d9834",
+      "semantic": "d19e14937cd32194e73c3c87e4423169e2065fb66bbe08012df28f1727be9523",
+      "orders": 3
+    },
+    {
+      "path": "training/20268411/round_2/local_train/053.json",
+      "sha256": "2c38b676cde997601437272e122353825592b7f2de7d6426c7c5e2ca574fc0b9",
+      "semantic": "fec97e6b674b3a38918f9619078db9ee5fdbf801e05819145d2c0ff40956cbe0",
+      "orders": 1
+    },
+    {
+      "path": "training/20268411/round_2/local_train/054.json",
+      "sha256": "f34df60df5b30d35fb81c06ac0dca255f2a4610cdb2d701dc8dd6ed85ec5c9d0",
+      "semantic": "de3a3b223f5ff837303aa234d8b22edfcb0e7642b13cec0a37ef582b99ab86f5",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_2/local_train/055.json",
+      "sha256": "2f4fc55fd3cb3ea7109a35a8ea593eb211f4c655b10265466077d1dbf0a042be",
+      "semantic": "a8d5c8d00277ff5b1498aa3caec97ae663f386b91385431e89a235a0844377f5",
+      "orders": 1
+    },
+    {
+      "path": "training/20268411/round_2/local_train/056.json",
+      "sha256": "5591e6262351e5acc69e667042e4ba3f24d0ec4eef1ce43f089d7666ef0f058c",
+      "semantic": "4f4b9a92c9a94a757fa9f9acd6b0a954fec6d0f3a0001a145a70d10b2700b1d1",
+      "orders": 3
+    },
+    {
+      "path": "training/20268411/round_2/local_train/057.json",
+      "sha256": "65db9096fb8d5f1b9d42f453e0263dbef85e3f49502237762457f241811ab740",
+      "semantic": "9379ad17271a2e7f22564e56d6d0839de0f90eeaac85b8c0e73c8dd254290dbe",
+      "orders": 3
+    },
+    {
+      "path": "training/20268411/round_2/local_train/058.json",
+      "sha256": "b28414e30c3015764fd507e8e612126818ce88753624fea5cd66f45e1a8762c1",
+      "semantic": "13c6ef1df56ce4cb7aa7120165bee724f5f2b38cf18881477bc274a3b3828497",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_2/local_train/059.json",
+      "sha256": "d8efd1a27174c9626869dd33dae4f7ce19a3ad7e458609de6f332b29f4f73836",
+      "semantic": "51b48da269952db520ee6d647a5feb181ba47d7d27eda1ef4b16da5411e7f315",
+      "orders": 4
+    },
+    {
+      "path": "training/20268411/round_2/local_train/060.json",
+      "sha256": "1e563f7ea8ef2242db6d5957679bbe49f0331d12f8330fd7394b1f165d7c2133",
+      "semantic": "473e2be1186bfc542ad7e9364651ffe7f8718625ba4c8e2a6e4875a2bf70b7fb",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_2/local_train/061.json",
+      "sha256": "488cc7105bfb20ea85a0b24fbe7e170c48f045f5e8eb327f61a720c5a755b194",
+      "semantic": "8264a88cb6673b39d0e66bd15ab8096112d53fe36ef1a32c199ee47972a3e29e",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_2/local_train/062.json",
+      "sha256": "7dade53e3877a4119253f806359a81b0dfe11a36cdcd5845fc1b13bd6b47123e",
+      "semantic": "9f0d94840c1f30a1461ed5d52d259dc848c531d57393702da83a8febbe54ea7a",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_2/local_train/063.json",
+      "sha256": "efd0575479fa9685b54bb728c2908690755c57b078e04886a5ee1be3f417ff01",
+      "semantic": "5f0fe60d7654709077be874bd8c34855049b40de3d281df5c9993102ef66dcd5",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_2/local_train/064.json",
+      "sha256": "c34008cdd0f05a9980b879ea91f6693c787d62f95b8df00242f37e74727c9223",
+      "semantic": "fe5b8cb4b2ada374f19a8842de4e89e932d34ce8fbab54d9a864f42b253b3ada",
+      "orders": 3
+    },
+    {
+      "path": "training/20268411/round_2/local_train/065.json",
+      "sha256": "c57799abcfa65e1d8b59f26e4fd09860bd143ea1a5bfe135a09e9cc6eca4eeb4",
+      "semantic": "9a62fb5aa5457a3dc21611e42fe0733f3c2b7e8db1514f3f119418800c57029a",
+      "orders": 1
+    },
+    {
+      "path": "training/20268411/round_2/local_train/066.json",
+      "sha256": "5b4ce3d110f56ae75dae8a783348c650e4fdcdffe2003cf51cbe5e1590c1605f",
+      "semantic": "71db8bdc37603815eff172faba407eb24be08a9d74b34289650d776737ce77ed",
+      "orders": 5
+    },
+    {
+      "path": "training/20268411/round_2/local_train/067.json",
+      "sha256": "aac5837cd42215a1012c92407c3e729c3b7abfc90fc46a45b3dfd13b7d3ac095",
+      "semantic": "85ae4042a18bbda7ea93b1b55e4048c651a5b4c81d9d0f86980a384a19162676",
+      "orders": 3
+    },
+    {
+      "path": "training/20268411/round_2/local_train/068.json",
+      "sha256": "3dff3e0fc9922abc3da29e4e484209ab8648dc2ae1066aeeb74615611bb76226",
+      "semantic": "3eaf7c34d402694428c076e4f8ba13d85a757416df7c0dc28c67da0fd8d1d718",
+      "orders": 1
+    },
+    {
+      "path": "training/20268411/round_2/local_train/069.json",
+      "sha256": "4770b17ffe38f2f881b0ba9f9b7d3d6e77beb7e6315ee85aae166a984009062c",
+      "semantic": "a9e706aa264a7c8ffbbc0e7803c99b08929669513fa675e4ba3fac7fc2592d6f",
+      "orders": 2
+    },
+    {
+      "path": "training/20268411/round_2/local_train/070.json",
+      "sha256": "c05b9930e797541aced26c665437b6ab5455e8312b2a6e15a6ad781bbbda3e1c",
+      "semantic": "79e16ad982b022985fcf65197b2090ffa0f5421022fe0903ee63b2c66abf8fb6",
+      "orders": 1
+    },
+    {
+      "path": "training/20268411/round_2/local_train/071.json",
+      "sha256": "02cbb6645bf36b5c1f9c1cfb4a13a17c168979b6c851b724fa37f607637d9324",
+      "semantic": "99b6822232f6ceb535f586ceec57f82f85c0ba2925ad701118f16dc0d01c6217",
+      "orders": 3
+    },
+    {
+      "path": "training/20268411/round_2/local_train/072.json",
+      "sha256": "9dd8a01782b10dfaa720c5f669c6c1a46c3d66e3f54aec88397c5f768037da6b",
+      "semantic": "85b151d7cd01dd639f177715cc8f752ef0da134fff8cacab82b5bbd700818a51",
+      "orders": 3
+    },
+    {
+      "path": "training/20268411/round_2/local_train/073.json",
+      "sha256": "4b6cc38b306d33f594095719a3561e0a849e78ef0b83619b9d83447c654db507",
+      "semantic": "d183f523e4f004d1bcba7556a4265e5a40da4075cc8c6aee5f3cbeee66628831",
+      "orders": 1
+    },
+    {
+      "path": "training/20268411/round_2/local_train/074.json",
+      "sha256": "77b7563fe8d7c15495a80f0076b68b7785085edfbfcfcfaa41b5907f4984f2a4",
+      "semantic": "e245d540c450049ed497c32516af616a84444ab400f1c3f090bdccabec9fd272",
+      "orders": 5
+    },
+    {
+      "path": "training/20268411/round_2/local_train/075.json",
+      "sha256": "db73c42430d7d0f881f94cef6e61bb7446efb190fb426e2514faef53cdf2b9f7",
+      "semantic": "57e129441921852da7c8cfc5d402c76d52e5fa4ed4730291e7748aee1473f4fc",
+      "orders": 2
+    },
+    {
+      "path": "training/20268413/round_1/local_train/001.json",
+      "sha256": "595139867cd2540eb385df0eb64723dbdc914f978b359edc92e8c1fa8ec6e978",
+      "semantic": "001895fe3d0cead7fab6a5e957c06ae02d79cbba959599236159acc61615e97f",
+      "orders": 2
+    },
+    {
+      "path": "training/20268413/round_1/local_train/002.json",
+      "sha256": "bcbc53e02680686013289877a3c6977b1762239f3dee8ec93c10c60d67d07972",
+      "semantic": "dd86853d861fef64c7e017d02b07d9387c2e364ac63005414a2368ac87355e8f",
+      "orders": 2
+    },
+    {
+      "path": "training/20268413/round_1/local_train/003.json",
+      "sha256": "0f56730bb301022916ea7a0bc7146a58b3bd3ba59596a3995181d0ef0cfbc988",
+      "semantic": "99c8d534d3dd5c969791eaeba74619fbc32c70755e63ccac1489882c79d1c71e",
+      "orders": 1
+    },
+    {
+      "path": "training/20268413/round_1/local_train/004.json",
+      "sha256": "1d654de8e03a086bd2aea566540d2a1812d99e34421f2e27f1113c0b93e522aa",
+      "semantic": "e3e728a27d662d23bd559ba29285416550f1355582c243a6f2b565ce19882ff9",
+      "orders": 4
+    },
+    {
+      "path": "training/20268413/round_1/local_train/005.json",
+      "sha256": "435099210a5b13d3d34b72cd4d6d125fb8ea17ad35267471ab049e55f3749307",
+      "semantic": "acd1f0e8692525e12745c3edcab08fd6715dd117eae23ad4bfd680b255c82a95",
+      "orders": 1
+    },
+    {
+      "path": "training/20268413/round_1/local_train/006.json",
+      "sha256": "dc40e74ab9784fbd812f862ec68240c5e6d368f9c2afe9ad0c1902183e97bd24",
+      "semantic": "a7cc89e91f20bdf6bbd04286323acc9b46963d74ebcaa78d4c5d1242d4e02c1c",
+      "orders": 5
+    },
+    {
+      "path": "training/20268413/round_1/local_train/007.json",
+      "sha256": "b3b615bb7be8f5fe97361fdbdc235c721d6146f9b8d56c3c6eeaacb2916fc623",
+      "semantic": "ae7efdd0fc95202eacfc9b740f24d6fd0367e7836f1be687014ba9b87c437aba",
+      "orders": 3
+    },
+    {
+      "path": "training/20268413/round_1/local_train/008.json",
+      "sha256": "8844f0c8f6b20310822f1b3c18318fddc5aeb4136da3d86b36163c6371ac4384",
+      "semantic": "89d6cd3bd7464c6cf54cd06877b348bd27dc5634f9b4d7fa2dc5d7aa43e7e6fb",
+      "orders": 1
+    },
+    {
+      "path": "training/20268413/round_1/local_train/009.json",
+      "sha256": "2fe904bac33f241e948b3f8774610350e5176082308216aa4fe7b704a0590380",
+      "semantic": "dffa485c99c57468862f6de9585e51fc7a1db86766e82c92115718b7fb18bb30",
+      "orders": 2
+    },
+    {
+      "path": "training/20268413/round_1/local_train/010.json",
+      "sha256": "617ccf831d0d592c415b2a666ee4218fb0536d2439ccb5a48dbad22917bd1bb2",
+      "semantic": "6aa60c5e0cb8c807b7c4c13d6e0ad9e2eda5ed1bf83c0772424dea293e7d5edc",
+      "orders": 1
+    },
+    {
+      "path": "training/20268413/round_1/local_train/011.json",
+      "sha256": "29c8e0b14102197244cd62c06fbf54fbaff9f32497518cd4044bf6c3a9a07714",
+      "semantic": "bd07a332d7a143dad42f98d9a69853efc4fa15ddfbf6e58af1dad5e306e58785",
+      "orders": 4
+    },
+    {
+      "path": "training/20268413/round_1/local_train/012.json",
+      "sha256": "7afc172c80d2faf5894fa6f759090e44d6f933311c2fb2e388853f018b4a0d06",
+      "semantic": "5a4c87efc863f57aefe74cb0642212452a93e606bbe0bde49cf9aef6e7489495",
+      "orders": 2
+    },
+    {
+      "path": "training/20268413/round_1/local_train/013.json",
+      "sha256": "9522f5d0f29e922303f2e33aa449a2c8427895bcb9c4903a774cbdab4470a51b",
+      "semantic": "afd49bb94d6acf0586b6765d7bc9d983aaeaf3209c266bd84f521644ccc8f58b",
+      "orders": 2
+    },
+    {
+      "path": "training/20268413/round_1/local_train/014.json",
+      "sha256": "37c70d64ad0b20a20cdb0848f8365564fcb67b874c9b14b957b4f00463f4be74",
+      "semantic": "484128ad48e9dbe791dd1e04f24b560b3c6311d3ff76b3c33a3f304c5f8f1364",
+      "orders": 4
+    },
+    {
+      "path": "training/20268413/round_1/local_train/015.json",
+      "sha256": "cbcd22db287da6bee10d8b462d042cdd3e3081423993afb79c3330e38f65489b",
+      "semantic": "316881336286a07d19938043f805c6fb955a001656b9e0e7f8f224b3d54c67eb",
+      "orders": 2
+    },
+    {
+      "path": "training/20268413/round_1/local_train/016.json",
+      "sha256": "15acae17f3a55560d0d3c92e212939417f20692d562e81797afe5acbecb54d4b",
+      "semantic": "8175c5396a46aa6e9cd702016028d63dd9541a24b5af085157436a6c3db551d0",
+      "orders": 2
+    },
+    {
+      "path": "training/20268413/round_1/local_train/017.json",
+      "sha256": "9290ecc79df2075b65dfa9231c61bb87e64fd5bfcebf97b3382908211574747d",
+      "semantic": "cac510f4b5f6b54a7bad8ec4b2e6a3297993dcf09da0a84d288cc3bfb206a79d",
+      "orders": 2
+    },
+    {
+      "path": "training/20268413/round_1/local_train/018.json",
+      "sha256": "f1107d65530c0934fa7905c7e5216627c0e31c3ba0fb88fc188f76ff7a7b5eff",
+      "semantic": "bea4f8e4256a5d2e80d0c6f057c29de93ecaa6bce3c54db1152f9cd6d1aefda8",
+      "orders": 2
+    },
+    {
+      "path": "training/20268413/round_1/local_train/019.json",
+      "sha256": "6e103a4132eef789de9e492fef9825c4956e4d7170e7aeb343858d7d0bc138a0",
+      "semantic": "b23c3fab586c299d45296035cfefc0dfd0f36f4bcb2c81d8df621574e93eac69",
+      "orders": 3
+    },
+    {
+      "path": "training/20268413/round_1/local_train/020.json",
+      "sha256": "bffeaafa1b4a54bf2fecb763003e401d5e57f4eb7a49fb28a99d44b5c2b1c3c8",
+      "semantic": "f986eafa706372b85ec7934917a8a338d112ce06cdf236ca3d6d21d67fe31b73",
+      "orders": 1
+    },
+    {
+      "path": "training/20268413/round_1/local_train/021.json",
+      "sha256": "5716d9ecd30a2d0a9f015c849732f9e41bfb0fd60e4b0079472449bf1c393120",
+      "semantic": "6f3ff70296adfc2dc38142dbeb174eabf8eade04d480ff1210df6c6db4477348",
+      "orders": 5
+    },
+    {
+      "path": "training/20268413/round_1/local_train/022.json",
+      "sha256": "2b83ac51f298503d4a58b4d6ba7bd6b927fbb48c174df4a5fb6bb3ad6fb29945",
+      "semantic": "b8b7cc50b1943dda353f741d9eb1425378a9de5ab05965a8ed28e78ceef64a0c",
+      "orders": 3
+    },
+    {
+      "path": "training/20268413/round_1/local_train/023.json",
+      "sha256": "17a75f7725b4db3358eaaf1f24b80f8021fa27efdf400a431717a30c9e1668f9",
+      "semantic": "362d6a1ed2ca40796d354294684912af95ae9e0b4ca74dfd7a5e9aa976c7afc6",
+      "orders": 1
+    },
+    {
+      "path": "training/20268413/round_1/local_train/024.json",
+      "sha256": "b53cdb60464227d4cfe476e8b4e9f71e9211e59a29e249af740b72e9358c356a",
+      "semantic": "2f5142e09b5a883c8711ffb7faa8d4255d2d9ec847d08ffa4268d8a372c76597",
+      "orders": 2
+    },
+    {
+      "path": "training/20268413/round_1/local_train/025.json",
+      "sha256": "aa453a75c48269b19ec1ecd09d2318b10d6e58a0d70d87691da187bc4da26726",
+      "semantic": "2bc147598243e3ae3076d56692d0fd928d90de70ceba7a5c1c8dd93ca9d61f9f",
+      "orders": 1
+    },
+    {
+      "path": "training/20268413/round_1/local_train/026.json",
+      "sha256": "eb71636d6edd3ac7c809f9deb3c072bea8712fe0652831100423ee070e0014fb",
+      "semantic": "1624ea34d96f1095d7b2ea91eb498c49faedf7586f2ab348cab27e2d36148897",
+      "orders": 3
+    },
+    {
+      "path": "training/20268413/round_1/local_train/027.json",
+      "sha256": "9a11d5d9a365177d8ef528c935657f91c0d37885fa60b9e82a142a7f5f63d71d",
+      "semantic": "240d79f30d18d3e9b4386bfddfb01cb857d7c7dd47d342e2391badcab3b674d9",
+      "orders": 3
+    },
+    {
+      "path": "training/20268413/round_1/local_train/028.json",
+      "sha256": "fd974a28c1bed5e8e2a941230eb7a9043151daad2da5b8eb4cf8ab1b8cf0e6d1",
+      "semantic": "193bdf81308c9c2d085cd0658727f4582cf45d609ffd0f0fc0cc64043203f8f1",
+      "orders": 2
+    },
+    {
+      "path": "training/20268413/round_1/local_train/029.json",
+      "sha256": "290a67fbe68c5d3553206f4553e4de14bd09af642a1b29e9df37e551a47f219c",
+      "semantic": "cae33db61ef9ed8d743368a047d0eaf94d8f4e59e6bf9cb9fbbda6c1ca086653",
+      "orders": 5
+    },
+    {
+      "path": "training/20268413/round_1/local_train/030.json",
+      "sha256": "bedb265bb9cd9382f1700cdb1f0e55a1a85a9f7bb7579437608340600b7ea4ca",
+      "semantic": "571bbf82ba0d78f30e22b38206e786fafab68d244c76af6740702f37c70e576f",
+      "orders": 1
+    },
+    {
+      "path": "training/20268413/round_1/local_train/031.json",
+      "sha256": "b4e849733a0eb71a0b71341cf53464e477c879e239d3ab240dc11b679eaaa7c3",
+      "semantic": "8c8d5f82faa517374d317d9806f5e3c44d6f23ce998de3d8c24a17fe321a1580",
+      "orders": 3
+    },
+    {
+      "path": "training/20268413/round_1/local_train/032.json",
+      "sha256": "20bf12517914a42a1e89f45eef2619a28fef7b342c81ed2beb03079bdde70706",
+      "semantic": "2f770085263cb6c229148e8f1031a3c568f48c8852f45073c706e3d03f4f56b2",
+      "orders": 1
+    },
+    {
+      "path": "training/20268413/round_1/local_train/033.json",
+      "sha256": "d9e9072656ce5dded885e6b5d8e8cf409ada8b867331713c53dc7a4bcd0d2a53",
+      "semantic": "be2cf057789900979241468da380eb3d28c9ea57aaf47a85f808415c8a82d4f8",
+      "orders": 1
+    },
+    {
+      "path": "training/20268413/round_1/local_train/034.json",
+      "sha256": "6f358b90196633158f9d0d343e373f821efc0c86f966543d8ab512489bfa0458",
+      "semantic": "2a9148c9e683eaafa84495c4b6c0d9b99ad3175f30b1b2c94d8f386061f9623f",
+      "orders": 4
+    },
+    {
+      "path": "training/20268413/round_1/local_train/035.json",
+      "sha256": "a289ff0e2a59ad1ee556bf03fe0ca7821ceb7be972f758fda4a12eb5a930c698",
+      "semantic": "85f6d81fefe45167483e4d96166e11e9ed03fb461ddee986ad92e7a92592d885",
+      "orders": 1
+    },
+    {
+      "path": "training/20268413/round_1/local_train/036.json",
+      "sha256": "fdfdc93085ccfbcab59319dab5d8f72b9f4f9c27453a7febc3b4006a6800df79",
+      "semantic": "d84394445c9f8bb54f69aeb448d8d8517dae6027cf2376592ccdda2419d01479",
+      "orders": 4
+    },
+    {
+      "path": "training/20268413/round_1/local_train/037.json",
+      "sha256": "6c77cfe9ce9e9bb385d34cd26ad8792267c56693418310b39f3f5acb46d8cb05",
+      "semantic": "93fee9da8e3798ee4684094cc6426b9ae565311cfc924f4e694afa27bbf62236",
+      "orders": 4
+    },
+    {
+      "path": "training/20268413/round_1/local_train/038.json",
+      "sha256": "0960a161995b0285dbe837d477cd1e98a4fd177c65a48611aaab9fe749a3f920",
+      "semantic": "3100bacf23c16c1e0cba52e0348986a79bddb022fce06bb633f08bccb377175c",
+      "orders": 1
+    },
+    {
+      "path": "training/20268413/round_1/local_train/039.json",
+      "sha256": "7f76f5bed4a67d4e69f623704cdc33fca5a7d4f1ffecaf1e7570f18d56e137e8",
+      "semantic": "0788796d9b118901e3b6a1d582f3fcc1d687472c7e4abc791079d5d24c5143a1",
+      "orders": 2
+    },
+    {
+      "path": "training/20268413/round_1/local_train/040.json",
+      "sha256": "a43b18577425e370a11d4d93bb4414e84629a05f657e168767af6f541a76325f",
+      "semantic": "30ac19a2e95b6ddbb4e1cc1ed29155707bb709d91d32eb1dcf28f7a2b5edd9e0",
+      "orders": 1
+    },
+    {
+      "path": "training/20268413/round_1/local_train/041.json",
+      "sha256": "58c07bbc7dedc79a7e2215a85ebc15f235e927c831f44e459aeea209105753d0",
+      "semantic": "aa15a2b8f858ee5bf8f7a8d12ef61edd0fe6da395eeee3d69c178d8d911d3ecc",
+      "orders": 3
+    },
+    {
+      "path": "training/20268413/round_1/local_train/042.json",
+      "sha256": "8a476f69a4472b5a299877e5f534eab6ced9dc4d7c3ccc9b18b120c60f074656",
+      "semantic": "2158cf01bf155a23ec4890a0204782193fd3d3a942dc8ccb6abc23e01c78c8cc",
+      "orders": 3
+    },
+    {
+      "path": "training/20268413/round_1/local_train/043.json",
+      "sha256": "3452ec4bb8d2e1fbac2df638b16e9d5492b7861a4a45704c120a031a79383dae",
+      "semantic": "ae9425589e244cb5279edd6107f2e384f0a0db72a68591155c01ef1e42acfadc",
+      "orders": 2
+    },
+    {
+      "path": "training/20268413/round_1/local_train/044.json",
+      "sha256": "675c11522410136eeecc1158dd07a6866d49128fc38e185d75ead28e3489492b",
+      "semantic": "bd642a5721aac62a0f3d73fe800f6a5d9d95f0359a3583de4bad382310744667",
+      "orders": 4
+    },
+    {
+      "path": "training/20268413/round_1/local_train/045.json",
+      "sha256": "7bd1c56f36768beb06850c9564aa4722d0d6d18fb67303290914f232e4945afd",
+      "semantic": "048597406799bbaac3fdf401dbed8dcb91aa3a5dec451d1db8744ad273e68b7d",
+      "orders": 2
+    },
+    {
+      "path": "training/20268413/round_1/local_train/046.json",
+      "sha256": "09ad1531d4369e2729a2d480a1bb47a82072cb121815180288c2d03637d35346",
+      "semantic": "67e072f3576d36601d4739f523145e1cc5ed5deba36623d71bb45e19a8191d4a",
+      "orders": 2
+    },
+    {
+      "path": "training/20268413/round_1/local_train/047.json",
+      "sha256": "4b1a3ae3b71215e948ee089fdeaa9d729ada04c71581c9e17a98a817f71bc445",
+      "semantic": "9dfe27dff166ecd7ad02c84d514e74df9083a645d1e4d379e8692994bef06c54",
+      "orders": 2
+    },
+    {
+      "path": "training/20268413/round_1/local_train/048.json",
+      "sha256": "26ac63e9d92812623a8d608b9673fe3f4f92c82acc24a0c89e256cdf30b7c00e",
+      "semantic": "3569696aa408e493bbac8b78a29f91f06099810acfc80dc2e4ae44734017be07",
+      "orders": 2
+    },
+    {
+      "path": "training/20268413/round_1/local_train/049.json",
+      "sha256": "5df192b8e66418d119c5fe816530bcd853ed1d631a1e3f463cade906552c6349",
+      "semantic": "6088783d16292b6cb56614833695f7cd8ae7a6dbcdc6d65f83c09b5ae8714e1a",
+      "orders": 3
+    },
+    {
+      "path": "training/20268413/round_1/local_train/050.json",
+      "sha256": "14d2e5e46417434919a4b1ecab24805df2cb6be092e58e14c8131fafb7edb828",
+      "semantic": "78eb2ab2a1da587c5e168ebcaf4f77ca860a26009e6b6e8cf317a824be6f1e8f",
+      "orders": 1
+    },
+    {
+      "path": "training/20268413/round_1/local_train/051.json",
+      "sha256": "1a424a0b3a8bbc0345a9723c891790bd3c88410f3d3108281fb84ece911f583f",
+      "semantic": "553f488ffb4a8baeeaa82f607b4b5eddc6af7cd256798c2e9cb8eb15706e138b",
+      "orders": 5
+    },
+    {
+      "path": "training/20268413/round_1/local_train/052.json",
+      "sha256": "fbe9fac10a508a9cbd1789ddefdb013f4fee297f2c11b95f3d75c3c248c784dc",
+      "semantic": "cf86399566d2d341d82b9294770709b2d15e6f0b4efb1c7bb0a57d898f0c8fa1",
+      "orders": 3
+    },
+    {
+      "path": "training/20268413/round_1/local_train/053.json",
+      "sha256": "2c38b676cde997601437272e122353825592b7f2de7d6426c7c5e2ca574fc0b9",
+      "semantic": "fec97e6b674b3a38918f9619078db9ee5fdbf801e05819145d2c0ff40956cbe0",
+      "orders": 1
+    },
+    {
+      "path": "training/20268413/round_1/local_train/054.json",
+      "sha256": "f34df60df5b30d35fb81c06ac0dca255f2a4610cdb2d701dc8dd6ed85ec5c9d0",
+      "semantic": "de3a3b223f5ff837303aa234d8b22edfcb0e7642b13cec0a37ef582b99ab86f5",
+      "orders": 2
+    },
+    {
+      "path": "training/20268413/round_1/local_train/055.json",
+      "sha256": "2f4fc55fd3cb3ea7109a35a8ea593eb211f4c655b10265466077d1dbf0a042be",
+      "semantic": "a8d5c8d00277ff5b1498aa3caec97ae663f386b91385431e89a235a0844377f5",
+      "orders": 1
+    },
+    {
+      "path": "training/20268413/round_1/local_train/056.json",
+      "sha256": "dbee5437392a469149a60b460ec0c29fbfa976b620d0441ced128b5b770da532",
+      "semantic": "7ab0f97c5d8879007f8f058ad32dea582d509d2d6fac6ad3d73689eb4dc003ae",
+      "orders": 3
+    },
+    {
+      "path": "training/20268413/round_1/local_train/057.json",
+      "sha256": "451af9be3a1d55ae29a23bbe3e187aa12d072c7a60234c9d52482ca5db9b2d14",
+      "semantic": "96a4e4d00f946f61b2bd1bde5bf183f1b6dd4a921a852880283cca17bf713f72",
+      "orders": 3
+    },
+    {
+      "path": "training/20268413/round_1/local_train/058.json",
+      "sha256": "3947ca93bc389d1ccb7ef394ec48804dafb67c1655353cbfc5dc1667d6bd3439",
+      "semantic": "6e59ac5142edcc74d096144b8b53e7509a6d710d79eab77a43dc2b927b3a13cd",
+      "orders": 1
+    },
+    {
+      "path": "training/20268413/round_1/local_train/059.json",
+      "sha256": "4c021bb2e6ab198e7d0e9862abc05b486fc182716c03ddcf809ec10d581b342e",
+      "semantic": "05518e1b08d1796d80bd3885fd8f3272e20c57d372311987193cc62b56d1b416",
+      "orders": 5
+    },
+    {
+      "path": "training/20268413/round_1/local_train/060.json",
+      "sha256": "1e563f7ea8ef2242db6d5957679bbe49f0331d12f8330fd7394b1f165d7c2133",
+      "semantic": "473e2be1186bfc542ad7e9364651ffe7f8718625ba4c8e2a6e4875a2bf70b7fb",
+      "orders": 2
+    },
+    {
+      "path": "training/20268413/round_1/local_train/061.json",
+      "sha256": "488cc7105bfb20ea85a0b24fbe7e170c48f045f5e8eb327f61a720c5a755b194",
+      "semantic": "8264a88cb6673b39d0e66bd15ab8096112d53fe36ef1a32c199ee47972a3e29e",
+      "orders": 2
+    },
+    {
+      "path": "training/20268413/round_1/local_train/062.json",
+      "sha256": "7dade53e3877a4119253f806359a81b0dfe11a36cdcd5845fc1b13bd6b47123e",
+      "semantic": "9f0d94840c1f30a1461ed5d52d259dc848c531d57393702da83a8febbe54ea7a",
+      "orders": 2
+    },
+    {
+      "path": "training/20268413/round_1/local_train/063.json",
+      "sha256": "efd0575479fa9685b54bb728c2908690755c57b078e04886a5ee1be3f417ff01",
+      "semantic": "5f0fe60d7654709077be874bd8c34855049b40de3d281df5c9993102ef66dcd5",
+      "orders": 2
+    },
+    {
+      "path": "training/20268413/round_1/local_train/064.json",
+      "sha256": "c34008cdd0f05a9980b879ea91f6693c787d62f95b8df00242f37e74727c9223",
+      "semantic": "fe5b8cb4b2ada374f19a8842de4e89e932d34ce8fbab54d9a864f42b253b3ada",
+      "orders": 3
+    },
+    {
+      "path": "training/20268413/round_1/local_train/065.json",
+      "sha256": "c57799abcfa65e1d8b59f26e4fd09860bd143ea1a5bfe135a09e9cc6eca4eeb4",
+      "semantic": "9a62fb5aa5457a3dc21611e42fe0733f3c2b7e8db1514f3f119418800c57029a",
+      "orders": 1
+    },
+    {
+      "path": "training/20268413/round_1/local_train/066.json",
+      "sha256": "bdeb4557bffb1dc69697b3a5487640ab2b43c4b40a95e83aea86c3c44c36acd0",
+      "semantic": "5ffbfbaf7acc8244d7078b44b14943259bc4ed08604422ce81d30937a24a1a9b",
+      "orders": 5
+    },
+    {
+      "path": "training/20268413/round_1/local_train/067.json",
+      "sha256": "a1b1119a60f584281e57d64c569dde341ed82e7d761a1ed976dfcadd922b7258",
+      "semantic": "12c20c0b9ffc85ded21938b6464bba2e56721f60d602d7beca196f0fa0c7b4fe",
+      "orders": 3
+    },
+    {
+      "path": "training/20268413/round_1/local_train/068.json",
+      "sha256": "3dff3e0fc9922abc3da29e4e484209ab8648dc2ae1066aeeb74615611bb76226",
+      "semantic": "3eaf7c34d402694428c076e4f8ba13d85a757416df7c0dc28c67da0fd8d1d718",
+      "orders": 1
+    },
+    {
+      "path": "training/20268413/round_1/local_train/069.json",
+      "sha256": "4770b17ffe38f2f881b0ba9f9b7d3d6e77beb7e6315ee85aae166a984009062c",
+      "semantic": "a9e706aa264a7c8ffbbc0e7803c99b08929669513fa675e4ba3fac7fc2592d6f",
+      "orders": 2
+    },
+    {
+      "path": "training/20268413/round_1/local_train/070.json",
+      "sha256": "c05b9930e797541aced26c665437b6ab5455e8312b2a6e15a6ad781bbbda3e1c",
+      "semantic": "79e16ad982b022985fcf65197b2090ffa0f5421022fe0903ee63b2c66abf8fb6",
+      "orders": 1
+    },
+    {
+      "path": "training/20268413/round_1/local_train/071.json",
+      "sha256": "1f1a9712f26944c1799ca76f6cddc3dd50e10a81bfe0c74395243026fbddf42d",
+      "semantic": "6cc0eebc6c75540bda2ebece0760a6b3fb7ad247c8e45c52844a8050ba768b32",
+      "orders": 3
+    },
+    {
+      "path": "training/20268413/round_1/local_train/072.json",
+      "sha256": "1ba9b7e8653f22b309b3ee59b5641102bc6ed3355e14c428dfedd89600d3452a",
+      "semantic": "a5174cb7e87b997f6e3aa0890830aa708007bed758212c33196372c232db2d70",
+      "orders": 3
+    },
+    {
+      "path": "training/20268413/round_1/local_train/073.json",
+      "sha256": "f40f67abda53d62780f31dce52c47fcab1c0e63acab6d53eb7de882c852af699",
+      "semantic": "dd0b08e5b597a80251247da4f44c55cf6e186bcd7feacccc1dbcbc81e0ccc9f0",
+      "orders": 2
+    },
+    {
+      "path": "training/20268413/round_1/local_train/074.json",
+      "sha256": "87138365ba804793701af6e5ebcf14980d68ec363a479f2c6cb5344e61c7672c",
+      "semantic": "1c48fe4a7c10105e4e5fac6fda2546e408d0cd826044b6fec8df94758d4df89b",
+      "orders": 4
+    },
+    {
+      "path": "training/20268413/round_1/local_train/075.json",
+      "sha256": "db73c42430d7d0f881f94cef6e61bb7446efb190fb426e2514faef53cdf2b9f7",
+      "semantic": "57e129441921852da7c8cfc5d402c76d52e5fa4ed4730291e7748aee1473f4fc",
+      "orders": 2
+    }
+  ]
+}
