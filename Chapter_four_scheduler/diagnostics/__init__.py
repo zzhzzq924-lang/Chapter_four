@@ -1,1 +1,1 @@
-"""Targeted experiment diagnostics."""
+"""Read-only scheduling diagnostics."""
