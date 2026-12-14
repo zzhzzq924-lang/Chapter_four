@@ -1,0 +1,6 @@
+Command:
+.venv-u1/Scripts/python.exe -m pytest tests/test_f8_rp3_training.py tests/test_f8_rp3_data.py tests/test_f8_rp3_engineering.py tests/test_f8_data_plan.py tests/test_f8_critic_pretrain.py tests/test_f8_experts.py tests/test_f8_resume.py tests/test_f8_phase_gate.py tests/test_f8_end_to_end.py -q
+
+57 passed in 45.48s
+
+Recorded from actual pre-training terminal output. No failed assertions were removed.

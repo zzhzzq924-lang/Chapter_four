@@ -1,0 +1,23 @@
+{
+  "base_commit": "45687f057fc0959e49c989fe38632825c6230cb1",
+  "verified_uploaded_files": 701,
+  "git_blob_hashes": "all match exact local bytes",
+  "transport_retries": 0,
+  "training_archive": {
+    "bytes": 121036198,
+    "parts": 606,
+    "restored_files": 2564,
+    "raw_critic_trajectories_included": true
+  },
+  "historical_source_archive": {
+    "bytes": 4085293,
+    "parts": 21,
+    "restored_files": 290
+  },
+  "regression_tests": "57 passed in 45.48s",
+  "training_schedules_independently_valid": 2208,
+  "evaluation_schedules_independently_valid": 198,
+  "new_evaluation_schedules": 36,
+  "historical_evaluation_schedules": 162,
+  "no_training_or_protocol_errors": true
+}
