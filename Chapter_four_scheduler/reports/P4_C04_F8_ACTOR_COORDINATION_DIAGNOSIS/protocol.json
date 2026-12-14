@@ -1,0 +1,46 @@
+{
+  "base_commit": "f715ab5d4c79af513214c05eca0bff90714d5b8e",
+  "seeds": [
+    20268411,
+    20268413
+  ],
+  "validation_ids": [
+    "aligned_validation_00",
+    "aligned_validation_01",
+    "aligned_validation_02",
+    "aligned_validation_03",
+    "aligned_validation_04",
+    "aligned_validation_05",
+    "f7_validation_small_00",
+    "f7_validation_small_01",
+    "f7_validation_medium_00",
+    "f7_validation_medium_01",
+    "f7_validation_medium_02",
+    "f7_validation_large_00"
+  ],
+  "inference": "deterministic argmax, eval mode, torch.inference_mode, requires_grad=False",
+  "training": false,
+  "formal_holdout_evaluation": false,
+  "algorithms_modified": false,
+  "grid_cases": 216,
+  "upper_stage_cases": 96,
+  "lower_initial_cases": 48,
+  "fixed_assignment_cases": 72,
+  "executor_pairs_upper": 24,
+  "executor_pairs_lower": 72,
+  "std_definition": "population standard deviation of 24 seed-instance outcomes",
+  "pairwise_alternative": "12 instance means over two seeds, explicitly separate CSV",
+  "upper_stage_condition": "RP4 lower frozen for all preBC/BC-best/PPO-best comparisons",
+  "versions": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "torch": "2.13.0+cpu",
+    "numpy": "2.5.1"
+  },
+  "diagnostic_sources": {
+    "diagnostics/actor_coordination_delivery.py": "619b93723d8aaa56a855e368212cf7bf45f9edc53b5d85c3544d82ec030989d9",
+    "diagnostics/actor_coordination_report.py": "ad9fb5ee61e1a2f83aedd2eae6de394f0d6eb9aaa9256e67e5079315c544eb34",
+    "diagnostics/ACTOR_DIAGNOSIS_README.md": "44941295d99e9971c60df4632bed842df5723bf5459a89f8c96cf9243746ff84",
+    "diagnostics/restore_actor_diagnosis.py": "75d627d043860ad439c80959736b524188d313f78295d4db0fc125fad5589253",
+    "diagnostics/run_actor_coordination_diagnosis.py": "669d0a6120d05a35fd00357c956f7e3058839e8b8027449f7d85ed507961926c"
+  }
+}
