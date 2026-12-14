@@ -1,0 +1,44 @@
+{
+  "methods": [
+    {
+      "algorithm": "CDR1",
+      "combination": "MLF+FIFO+SPT",
+      "n": 12,
+      "mean_Cmax": 86.25,
+      "std_Cmax": 31.209306838398916,
+      "min_Cmax": 44,
+      "max_Cmax": 146,
+      "mean_seconds": 0.08812735000052878,
+      "total_seconds": 1.0575282000063453,
+      "legal_rate": 1.0
+    },
+    {
+      "algorithm": "CDR2",
+      "combination": "MLF+MOR+ECT",
+      "n": 12,
+      "mean_Cmax": 85.08333333333333,
+      "std_Cmax": 31.72658804360924,
+      "min_Cmax": 44,
+      "max_Cmax": 146,
+      "mean_seconds": 0.09390992500084394,
+      "total_seconds": 1.1269191000101273,
+      "legal_rate": 1.0
+    },
+    {
+      "algorithm": "CDR3",
+      "combination": "MLF+MWKR+ECT",
+      "n": 12,
+      "mean_Cmax": 84.66666666666667,
+      "std_Cmax": 31.95917534744739,
+      "min_Cmax": 44,
+      "max_Cmax": 146,
+      "mean_seconds": 0.09369634166553927,
+      "total_seconds": 1.1243560999864712,
+      "legal_rate": 1.0
+    }
+  ],
+  "records": 36,
+  "legal": 36,
+  "training": false,
+  "other_algorithms_executed": false
+}

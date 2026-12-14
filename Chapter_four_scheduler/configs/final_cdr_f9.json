@@ -1,0 +1,13 @@
+{
+  "version": "final-cdr-f9-mlf-v1",
+  "base_commit": "476dbf1aa6f7eb32414e8f2122c1fab4692a3cac",
+  "source_pr": 28,
+  "source_commit": "3c545117409c4b7a4efade78ea2e858c4885e272",
+  "source_sha256": "2b2b0bdd92a118dee4813e312ee3a8013b0234a340bb5ebf210c1f5986a2e0da",
+  "rules": {
+    "CDR1": {"allocation": "MLF", "stage": "FIFO", "alternative": "SPT"},
+    "CDR2": {"allocation": "MLF", "stage": "MOR", "alternative": "ECT"},
+    "CDR3": {"allocation": "MLF", "stage": "MWKR", "alternative": "ECT"}
+  },
+  "note": "CDR3 here is a new MLF variant; historical CDR3 remains ECF+MWKR+ECT. Deterministic, one actual run per instance and method."
+}
