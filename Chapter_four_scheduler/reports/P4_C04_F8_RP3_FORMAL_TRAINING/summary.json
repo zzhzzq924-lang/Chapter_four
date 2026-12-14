@@ -1,0 +1,267 @@
+{
+  "main": [
+    {
+      "algorithm": "GA",
+      "mean_Cmax": 80.55555555555556,
+      "std_Cmax": 28.74692683521381,
+      "HR_wait": 104.94444444444444,
+      "worker_utilization": 0.42137828914366826,
+      "robot_utilization": 0.4762013595126448,
+      "seconds": 30.885514436111205,
+      "legal_rate": 1.0
+    },
+    {
+      "algorithm": "DE",
+      "mean_Cmax": 84.02777777777777,
+      "std_Cmax": 30.55344689693702,
+      "HR_wait": 107.36111111111111,
+      "worker_utilization": 0.4109215712230967,
+      "robot_utilization": 0.4722175159152751,
+      "seconds": 24.38727195555546,
+      "legal_rate": 1.0
+    },
+    {
+      "algorithm": "CDR3",
+      "mean_Cmax": 81.11111111111111,
+      "std_Cmax": 27.58600468210262,
+      "HR_wait": 116.27777777777777,
+      "worker_utilization": 0.40990170301585727,
+      "robot_utilization": 0.41731543281523326,
+      "seconds": 0.36507896111106675,
+      "legal_rate": 1.0
+    },
+    {
+      "algorithm": "F4 PPO-MAPPO",
+      "mean_Cmax": 86.02777777777777,
+      "std_Cmax": 31.417649066082365,
+      "HR_wait": 62.166666666666664,
+      "worker_utilization": 0.4015976447814181,
+      "robot_utilization": 0.4002106145958723,
+      "seconds": 7.908907338889043,
+      "legal_rate": 1.0
+    },
+    {
+      "algorithm": "F8 PPO-MAPPO",
+      "mean_Cmax": 87.83333333333333,
+      "std_Cmax": 31.995659427838365,
+      "HR_wait": 90.27777777777777,
+      "worker_utilization": 0.37964767837843805,
+      "robot_utilization": 0.39952946445392323,
+      "seconds": 4.596994450000137,
+      "legal_rate": 1.0
+    },
+    {
+      "algorithm": "F8-RP3 PPO-MAPPO",
+      "mean_Cmax": 87.58333333333333,
+      "std_Cmax": 31.21397924007767,
+      "HR_wait": 78.91666666666667,
+      "worker_utilization": 0.38720406952278413,
+      "robot_utilization": 0.395645786107036,
+      "seconds": 4.416778124999938,
+      "legal_rate": 1.0
+    }
+  ],
+  "pairwise": [
+    {
+      "reference": "GA",
+      "improvement_pct": -8.72413793103448,
+      "wins": 3,
+      "ties": 0,
+      "losses": 15
+    },
+    {
+      "reference": "DE",
+      "improvement_pct": -4.231404958677687,
+      "wins": 6,
+      "ties": 2,
+      "losses": 10
+    },
+    {
+      "reference": "CDR3",
+      "improvement_pct": -7.979452054794511,
+      "wins": 2,
+      "ties": 3,
+      "losses": 13
+    },
+    {
+      "reference": "F4 PPO-MAPPO",
+      "improvement_pct": -1.8082014853083583,
+      "wins": 7,
+      "ties": 2,
+      "losses": 9
+    },
+    {
+      "reference": "F8 PPO-MAPPO",
+      "improvement_pct": 0.2846299810246644,
+      "wins": 3,
+      "ties": 8,
+      "losses": 7
+    }
+  ],
+  "records": 198,
+  "legal": 198,
+  "focus": [
+    {
+      "algorithm": "GA",
+      "instance": "f2_holdout_03",
+      "Cmax": 72.0,
+      "HR_wait": 82.5,
+      "worker_utilization": 0.39324009324009324,
+      "robot_utilization": 0.530448717948718,
+      "seconds": 33.21651810000094
+    },
+    {
+      "algorithm": "GA",
+      "instance": "f2_holdout_11",
+      "Cmax": 49.0,
+      "HR_wait": 88.5,
+      "worker_utilization": 0.4260833333333333,
+      "robot_utilization": 0.5231250000000001,
+      "seconds": 27.11727184999927
+    },
+    {
+      "algorithm": "GA",
+      "instance": "f2_holdout_12",
+      "Cmax": 122.5,
+      "HR_wait": 130.5,
+      "worker_utilization": 0.3741059131902794,
+      "robot_utilization": 0.4232084943800257,
+      "seconds": 27.71398665000106
+    },
+    {
+      "algorithm": "DE",
+      "instance": "f2_holdout_03",
+      "Cmax": 75.5,
+      "HR_wait": 66.5,
+      "worker_utilization": 0.3800982800982801,
+      "robot_utilization": 0.41126272376272377,
+      "seconds": 26.08084084999973
+    },
+    {
+      "algorithm": "DE",
+      "instance": "f2_holdout_11",
+      "Cmax": 52.5,
+      "HR_wait": 72.5,
+      "worker_utilization": 0.4234649122807017,
+      "robot_utilization": 0.4595668859649123,
+      "seconds": 20.994772099999864
+    },
+    {
+      "algorithm": "DE",
+      "instance": "f2_holdout_12",
+      "Cmax": 103.0,
+      "HR_wait": 40.5,
+      "worker_utilization": 0.46037735849056605,
+      "robot_utilization": 0.47874213836477986,
+      "seconds": 21.594139050000194
+    },
+    {
+      "algorithm": "CDR3",
+      "instance": "f2_holdout_03",
+      "Cmax": 67.0,
+      "HR_wait": 86.0,
+      "worker_utilization": 0.3582089552238806,
+      "robot_utilization": 0.39552238805970147,
+      "seconds": 0.4409427999999025
+    },
+    {
+      "algorithm": "CDR3",
+      "instance": "f2_holdout_11",
+      "Cmax": 49.0,
+      "HR_wait": 57.0,
+      "worker_utilization": 0.3551020408163265,
+      "robot_utilization": 0.4642857142857143,
+      "seconds": 0.23459160000129486
+    },
+    {
+      "algorithm": "CDR3",
+      "instance": "f2_holdout_12",
+      "Cmax": 102.0,
+      "HR_wait": 80.0,
+      "worker_utilization": 0.42483660130718953,
+      "robot_utilization": 0.4673202614379085,
+      "seconds": 0.2946293000004516
+    },
+    {
+      "algorithm": "F4 PPO-MAPPO",
+      "instance": "f2_holdout_03",
+      "Cmax": 58.5,
+      "HR_wait": 33.0,
+      "worker_utilization": 0.3710403272939801,
+      "robot_utilization": 0.46409263588544714,
+      "seconds": 11.545587599999635
+    },
+    {
+      "algorithm": "F4 PPO-MAPPO",
+      "instance": "f2_holdout_11",
+      "Cmax": 48.5,
+      "HR_wait": 37.0,
+      "worker_utilization": 0.3671343537414966,
+      "robot_utilization": 0.4379783163265306,
+      "seconds": 4.574052900000424
+    },
+    {
+      "algorithm": "F4 PPO-MAPPO",
+      "instance": "f2_holdout_12",
+      "Cmax": 111.5,
+      "HR_wait": 62.0,
+      "worker_utilization": 0.4467516447368421,
+      "robot_utilization": 0.44727247807017545,
+      "seconds": 5.317142449999665
+    },
+    {
+      "algorithm": "F8 PPO-MAPPO",
+      "instance": "f2_holdout_03",
+      "Cmax": 76.0,
+      "HR_wait": 54.0,
+      "worker_utilization": 0.29210526315789476,
+      "robot_utilization": 0.40625,
+      "seconds": 6.010396949997812
+    },
+    {
+      "algorithm": "F8 PPO-MAPPO",
+      "instance": "f2_holdout_11",
+      "Cmax": 61.5,
+      "HR_wait": 22.0,
+      "worker_utilization": 0.32878464818763325,
+      "robot_utilization": 0.40315165245202556,
+      "seconds": 2.9469763499982946
+    },
+    {
+      "algorithm": "F8 PPO-MAPPO",
+      "instance": "f2_holdout_12",
+      "Cmax": 143.5,
+      "HR_wait": 76.0,
+      "worker_utilization": 0.3458499303733929,
+      "robot_utilization": 0.39859613329447197,
+      "seconds": 3.455381750001834
+    },
+    {
+      "algorithm": "F8-RP3 PPO-MAPPO",
+      "instance": "f2_holdout_03",
+      "Cmax": 62.5,
+      "HR_wait": 30.5,
+      "worker_utilization": 0.37346886258363354,
+      "robot_utilization": 0.450495367987648,
+      "seconds": 5.8696437999997215
+    },
+    {
+      "algorithm": "F8-RP3 PPO-MAPPO",
+      "instance": "f2_holdout_11",
+      "Cmax": 61.5,
+      "HR_wait": 22.0,
+      "worker_utilization": 0.32878464818763325,
+      "robot_utilization": 0.40315165245202556,
+      "seconds": 2.8664287000001423
+    },
+    {
+      "algorithm": "F8-RP3 PPO-MAPPO",
+      "instance": "f2_holdout_12",
+      "Cmax": 145.5,
+      "HR_wait": 79.0,
+      "worker_utilization": 0.36194300110218863,
+      "robot_utilization": 0.4066839867737364,
+      "seconds": 3.375570549999793
+    }
+  ]
+}
