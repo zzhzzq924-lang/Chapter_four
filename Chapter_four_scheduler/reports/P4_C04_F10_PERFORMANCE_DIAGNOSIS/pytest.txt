@@ -1,0 +1,6 @@
+F10 targeted: .venv-u1/Scripts/python.exe -m pytest tests/test_f10_diagnosis.py -q
+3 passed in 5.87s
+
+Full regression: .venv-u1/Scripts/python.exe -m pytest -q
+551 passed, 1 failed in 165.94s.
+The sole failure is the pre-existing historical test_f5_seven_comparison.py::test_model_selection_csv_and_shared_protocol; f5.prepare() rejects a local frozen F5 protocol mismatch. No F10 test failed and no historical file was modified.
