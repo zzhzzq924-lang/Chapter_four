@@ -1,0 +1,51 @@
+{
+  "version": "p4-c04-f11b-formal-comparison-v1",
+  "base_commit": "80639ab6a0c767ab0f28e2f1f459ba6eec70dfa3",
+  "base_pr": 41,
+  "seeds": [
+    20268411,
+    20268413
+  ],
+  "methods": [
+    "GA",
+    "DE",
+    "DQN",
+    "D3QN",
+    "PPO-IPPO",
+    "Discrete SAC",
+    "PPO-MAPPO",
+    "CDR1",
+    "CDR2",
+    "CDR3"
+  ],
+  "test_protocol_sha": "2a10e072b3347dfa8dd2936f35fd507bd3e4fdd1e0144fdaa22ca3d906108f18",
+  "cdr_protocol_sha": "5bf221679c9d342d5c1ed087ab976f92bd01f348d6a5f31cd3823a7d245bd463",
+  "f11_protocol_sha": "14b26f79a49f406f239e4e353489bc091b82a3fbd2a7b116bd5f223004ba442e",
+  "source_completions": {
+    "f7": "920dd4b6bf25c914275f8e982a190c4e92230c3753b0a948717e471d71f98cac",
+    "cdr": "33603f70fddaa7b037e360cc82dc35cc28db153e39a2d1d0bbb47c50413db791",
+    "f11": "e0b57e82691083698d6370c9addfe496a375a854b90638b6c45493746ee54f9e"
+  },
+  "f11b_config": {
+    "max_rounds": 3,
+    "max_complete_candidates": 32,
+    "max_nonempty_factory_calls": 80,
+    "acceptance": "strict_global_Cmax_decrease"
+  },
+  "test_ids": [
+    "f9_test_00",
+    "f9_test_01",
+    "f9_test_02",
+    "f9_test_03",
+    "f9_test_04",
+    "f9_test_05",
+    "f9_test_06",
+    "f9_test_07",
+    "f9_test_08",
+    "f9_test_09",
+    "f9_test_10",
+    "f9_test_11"
+  ],
+  "note": "F9 holdout previously examined; this is a frozen same-instance reproduction, not independent generalization.",
+  "statistics": "12 instance means; exact two-sided sign-flip permutation; Holm correction over nine F11-B comparisons."
+}
