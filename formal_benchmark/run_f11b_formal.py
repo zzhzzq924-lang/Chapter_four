@@ -298,7 +298,7 @@ def make_outputs():
     svg='<svg xmlns="http://www.w3.org/2000/svg" width="%s" height="%s"><rect width="100%%" height="100%%" fill="white"/><text x="30" y="30" font-size="20">F11-B ten-method comparison (mean Cmax)</text><line x1="40" y1="450" x2="1060" y2="450" stroke="black"/>%s</svg>'%(w,h,"".join(bars))
     publish(OUT/"cmax_comparison.svg",svg.encode("utf8"))
     files=[p for p in OUT.rglob("*") if p.is_file()]
-    dump(OUT/"FORMAL_F11B_COMPLETED.json",dict(status="completed",records=len(allrows),new_f11b=len(new),legal=len(allrows),f11b_consistent=all(x["prior_exact"] for x in new),protocol_sha=sha256(PROTOCOL),files={str(p.relative_to(ROOT)).replace("\\\\","/"):sha256(p) for p in files if p.name!="FORMAL_F11B_COMPLETED.json"}))
+    dump(OUT/"FORMAL_F11B_COMPLETED.json",dict(status="completed",records=len(allrows),new_f11b=len(new),legal=len(allrows),f11b_consistent=all(x["prior_exact"] for x in new),protocol_sha=sha256(PROTOCOL),files={str(p.relative_to(ROOT)).replace("\\","/"):sha256(p) for p in files if p.name!="FORMAL_F11B_COMPLETED.json"}))
     print(json.dumps(summary,ensure_ascii=False,indent=2))
 
 
