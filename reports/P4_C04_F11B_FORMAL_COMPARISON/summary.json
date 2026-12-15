@@ -1,0 +1,240 @@
+{
+  "methods": [
+    {
+      "algorithm": "F11-B",
+      "n": 24,
+      "mean": 69.625,
+      "std": 22.580988500653966,
+      "minimum": 42,
+      "maximum": 121,
+      "legal_rate": 1.0,
+      "wins": 0,
+      "ties": 12,
+      "losses": 0,
+      "mean_seconds": 36.8704051458329
+    },
+    {
+      "algorithm": "GA",
+      "n": 24,
+      "mean": 80.29166666666667,
+      "std": 26.43936327817967,
+      "minimum": 42,
+      "maximum": 132,
+      "legal_rate": 1.0,
+      "wins": 12,
+      "ties": 0,
+      "losses": 0,
+      "mean_seconds": 17.409264712500164
+    },
+    {
+      "algorithm": "DE",
+      "n": 24,
+      "mean": 84.70833333333333,
+      "std": 30.4938233727568,
+      "minimum": 42,
+      "maximum": 151,
+      "legal_rate": 1.0,
+      "wins": 12,
+      "ties": 0,
+      "losses": 0,
+      "mean_seconds": 17.09452531666678
+    },
+    {
+      "algorithm": "DQN",
+      "n": 24,
+      "mean": 115.16666666666667,
+      "std": 43.346151950189174,
+      "minimum": 47,
+      "maximum": 200,
+      "legal_rate": 1.0,
+      "wins": 12,
+      "ties": 0,
+      "losses": 0,
+      "mean_seconds": 0.8935369875001319
+    },
+    {
+      "algorithm": "D3QN",
+      "n": 24,
+      "mean": 99.45833333333333,
+      "std": 38.072276841409014,
+      "minimum": 48,
+      "maximum": 188,
+      "legal_rate": 1.0,
+      "wins": 12,
+      "ties": 0,
+      "losses": 0,
+      "mean_seconds": 1.2277721875000982
+    },
+    {
+      "algorithm": "PPO-IPPO",
+      "n": 24,
+      "mean": 99.83333333333333,
+      "std": 35.05194557922411,
+      "minimum": 47,
+      "maximum": 185,
+      "legal_rate": 1.0,
+      "wins": 12,
+      "ties": 0,
+      "losses": 0,
+      "mean_seconds": 1.421800895833864
+    },
+    {
+      "algorithm": "Discrete SAC",
+      "n": 24,
+      "mean": 246.08333333333334,
+      "std": 135.76938678836584,
+      "minimum": 62,
+      "maximum": 598,
+      "legal_rate": 1.0,
+      "wins": 12,
+      "ties": 0,
+      "losses": 0,
+      "mean_seconds": 1.0147614583333961
+    },
+    {
+      "algorithm": "CDR1",
+      "n": 12,
+      "mean": 86.25,
+      "std": 31.209306838398916,
+      "minimum": 44,
+      "maximum": 146,
+      "legal_rate": 1.0,
+      "wins": 12,
+      "ties": 0,
+      "losses": 0,
+      "mean_seconds": 0.08812735000052878
+    },
+    {
+      "algorithm": "CDR2",
+      "n": 12,
+      "mean": 85.08333333333333,
+      "std": 31.72658804360924,
+      "minimum": 44,
+      "maximum": 146,
+      "legal_rate": 1.0,
+      "wins": 11,
+      "ties": 0,
+      "losses": 1,
+      "mean_seconds": 0.09390992500084394
+    },
+    {
+      "algorithm": "CDR3",
+      "n": 12,
+      "mean": 84.66666666666667,
+      "std": 31.95917534744739,
+      "minimum": 44,
+      "maximum": 146,
+      "legal_rate": 1.0,
+      "wins": 11,
+      "ties": 0,
+      "losses": 1,
+      "mean_seconds": 0.09369634166553927
+    }
+  ],
+  "auxiliary_f4": {
+    "algorithm": "PPO-MAPPO (F4 auxiliary)",
+    "n": 24,
+    "mean": 79.95833333333333,
+    "std": 26.691882609179558,
+    "minimum": 44,
+    "maximum": 145,
+    "legal_rate": 1.0,
+    "mean_seconds": 4.934738008333322
+  },
+  "pairwise": [
+    {
+      "reference": "GA",
+      "mean_delta_f11b_minus_reference": -10.666666666666666,
+      "wins": 12,
+      "ties": 0,
+      "losses": 0,
+      "p_exact": 0.00048828125,
+      "p_holm": 0.00439453125,
+      "significant_005": true
+    },
+    {
+      "reference": "DE",
+      "mean_delta_f11b_minus_reference": -15.083333333333334,
+      "wins": 12,
+      "ties": 0,
+      "losses": 0,
+      "p_exact": 0.00048828125,
+      "p_holm": 0.00439453125,
+      "significant_005": true
+    },
+    {
+      "reference": "DQN",
+      "mean_delta_f11b_minus_reference": -45.541666666666664,
+      "wins": 12,
+      "ties": 0,
+      "losses": 0,
+      "p_exact": 0.00048828125,
+      "p_holm": 0.00439453125,
+      "significant_005": true
+    },
+    {
+      "reference": "D3QN",
+      "mean_delta_f11b_minus_reference": -29.833333333333332,
+      "wins": 12,
+      "ties": 0,
+      "losses": 0,
+      "p_exact": 0.00048828125,
+      "p_holm": 0.00439453125,
+      "significant_005": true
+    },
+    {
+      "reference": "PPO-IPPO",
+      "mean_delta_f11b_minus_reference": -30.208333333333332,
+      "wins": 12,
+      "ties": 0,
+      "losses": 0,
+      "p_exact": 0.00048828125,
+      "p_holm": 0.00439453125,
+      "significant_005": true
+    },
+    {
+      "reference": "Discrete SAC",
+      "mean_delta_f11b_minus_reference": -176.45833333333334,
+      "wins": 12,
+      "ties": 0,
+      "losses": 0,
+      "p_exact": 0.00048828125,
+      "p_holm": 0.00439453125,
+      "significant_005": true
+    },
+    {
+      "reference": "CDR1",
+      "mean_delta_f11b_minus_reference": -16.625,
+      "wins": 12,
+      "ties": 0,
+      "losses": 0,
+      "p_exact": 0.00048828125,
+      "p_holm": 0.00439453125,
+      "significant_005": true
+    },
+    {
+      "reference": "CDR2",
+      "mean_delta_f11b_minus_reference": -15.458333333333334,
+      "wins": 11,
+      "ties": 0,
+      "losses": 1,
+      "p_exact": 0.00146484375,
+      "p_holm": 0.00439453125,
+      "significant_005": true
+    },
+    {
+      "reference": "CDR3",
+      "mean_delta_f11b_minus_reference": -15.041666666666666,
+      "wins": 11,
+      "ties": 0,
+      "losses": 1,
+      "p_exact": 0.001953125,
+      "p_holm": 0.00439453125,
+      "significant_005": true
+    }
+  ],
+  "records": 228,
+  "new_f11b": 24,
+  "historical": 204,
+  "legal": 228
+}
