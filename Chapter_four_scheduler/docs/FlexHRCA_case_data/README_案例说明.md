@@ -46,3 +46,13 @@
 * `适配缺项说明.md`：接入分布式多阶段调度模型前仍缺少的字段；
 * `extract_case_data.py`：仅用于上述静态提取与复现。
 
+## 分布式扩展数据（本次新增）
+
+本目录另有 `adapted_cases/`，包含 BP01—BP20 共 20 组分布式扩展场景。它们由 1 个原始 Battery pack 模板扩展而来，覆盖 6/9/12/15/18 订单、2/3 工厂和 A/B 两种资源配置，共 66/99/132/165/198 个阶段。扩展数据中的三工位容量、工厂资源独立编号、订单释放为 0、部件对象互斥组和全本厂工位可达性均是本次仿真假设，不是原项目真实车间记录。
+
+* `adapted_cases/BP01.json`—`BP20.json`：第四章 `Instance` JSON 格式的扩展案例；
+* `adapted_cases_manifest.csv`：逐案例规模、源配置、候选数、时间上界和 SHA；
+* `build_adapted_cases.py`：只读静态数据适配脚本；
+* `validate_adapted_cases.py`：不导入 EventEnv/算法的静态校验脚本；
+* `适配方案.md`：源数据与扩展假设的逐项区分。
+
