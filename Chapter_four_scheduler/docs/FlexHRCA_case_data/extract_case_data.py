@@ -146,7 +146,6 @@ def parse_resource_config(ga_path: Path) -> dict[str, Any]:
             if target.id == "Time_list":
                 time_list_name = [ast.unparse(e) for e in getattr(node.value, "elts", [])]
     # set_operator_product_Time gives the actual human subset for this experiment.
-    actual_humans = len(re.search(r"set_operator_product_Time\(\[(.*?)\],", text, re.S).group(1).split(",")) if False else None
     human_count = int(ga_path.stem.split("_")[-1].replace("H", ""))
     return {
         "human_count": human_count,
