@@ -1,0 +1,12 @@
+﻿stage_id,operation_code,component_code,raw_name,name_status,direct_predecessors,product_template
+0,O11,Battery1,Pick and place battery,source_comment_or_code_label,[],battery_pack
+1,O12,Battery1,Tighten 4 screws of side,source_comment_or_code_label,[0],battery_pack
+2,O13,Battery1,Tighten 4 screws of side,source_comment_or_code_label,[0],battery_pack
+3,O21,Battery2,Pick and place battery,source_comment_or_code_label,[],battery_pack
+4,O22,Battery2,Tighten 4 screws of side,source_comment_or_code_label,[3],battery_pack
+5,O23,Battery2,Tighten 4 screws of side,source_comment_or_code_label,[3],battery_pack
+6,O31,Controller1,"Pick, prepare and place controller",source_comment_or_code_label,[],battery_pack
+7,O32,Controller1,Tighten 4 screws,source_comment_or_code_label,[6],battery_pack
+8,O41,Controller2,"Pick, prepare and place controller",source_comment_or_code_label,[],battery_pack
+9,O42,Controller2,Tighten 4 screws,source_comment_or_code_label,[8],battery_pack
+10,O51,BatteryPack,Install components and connect cables for controllers,source_comment_or_code_label,"[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]",battery_pack
