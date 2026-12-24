@@ -1,0 +1,7 @@
+﻿data_category,source_file,symbol_or_context,line,evidence
+product_and_topology,D:\河海研究生\大论文\第四章\代码\FlexHRCA-main\HnRnTest\GA_H3.py,n_job_op / after_require / Productt('Battery pack'),32,one template has 11 stages; three Productt instances are combined in the experiment
+resource_definition,D:\河海研究生\大论文\第四章\代码\FlexHRCA-main\HnRnTest\GA_H3.py,human1..human5 / robot1..robot5,18,capability values in Human/Robot constructors
+time_parameters,D:\河海研究生\大论文\第四章\代码\FlexHRCA-main\opTimeData\time_data.py,TimeData.time_O*,10,"SVTNN(l_std, mean, r_std, min) and 9999 markers"
+time_matrices,D:\河海研究生\大论文\第四章\代码\FlexHRCA-main\HnRnTest\Time.py,TIME_TABLE_CLASS.Time_H1R1..Time_H5R5,20,explicit matrices; column order follows hrcStation.py
+deterministic_conversion,D:\河海研究生\大论文\第四章\代码\FlexHRCA-main\HnRnTest\GA_H3.py,transTime_SVTNN2static,44,copies each non-9999 cell to cell.mean
+mode_encoding,D:\河海研究生\大论文\第四章\代码\FlexHRCA-main\hrcStation.py,Time_idx_to_hr_1xx / set_operator_product_Time,119,"H columns, R columns, then H&R columns; 9999 is filtered as infeasible"

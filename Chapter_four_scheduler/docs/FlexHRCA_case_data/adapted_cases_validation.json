@@ -1,0 +1,41 @@
+{
+  "alternatives_total": 91800,
+  "byte_reproducibility_passed": 20,
+  "case_count": 20,
+  "case_sha256": {
+    "BP01": "9ecd6a10872790dc5c1a7ab07e98bf07436afbe81170e2f6b58c489e79c86741",
+    "BP02": "67091b8c48e873960d04379ca9323b5b3b5c74a2422d9ee7cf0d1e7388ceb685",
+    "BP03": "f91f63d116eb3f9a9c412014a6a00e71a739eeaaeadab96467f9ac37fa903904",
+    "BP04": "de698e6b4c07cdfe2ea9b746e2fb24c0626e893b7ea8c99130b40719f1739dae",
+    "BP05": "27bf1a6bbb5e5bb4192b3065520306cd1e60e34ac9802bdb395704943949148b",
+    "BP06": "a14b8620eade0d9d77c29698e0638758289f3d372450a3f7dfdc91dff695b888",
+    "BP07": "832b12108b620e1de989b92ad94674be2fa551b59f8f912ec909b128a790eb7b",
+    "BP08": "fcd8c95c46757aaa080447777aa8c1dfcefe91432014d3940d91ab82eb1855b0",
+    "BP09": "13a4763b54fe2196b0c5b166001cdb860d731a402491fa162a90a278c9790897",
+    "BP10": "6862e829a85c88f6af120059783a0df775ef97d77fb4a35f8ba3244bcbe8ff84",
+    "BP11": "b9c9a2f4c3851c433258e68a1898d27c58b0fb352664307c59c1a9099c7a817c",
+    "BP12": "dae49400f12af28144111eb74c94fd70ca8d531795b5ead632b2b7b8de84d6c2",
+    "BP13": "2dd29f6713eff7ba4d3ff11c25c57836962e7c0ed2c87eb0effb125b5c385379",
+    "BP14": "decd1206a3192dfee880b55a085f32286838b5cff367c0d5189ad2780f82ebee",
+    "BP15": "c43d989ce22eeaeb01cdb7a185fcb349299e79c6124a23d8ee2c9b8ad0538f84",
+    "BP16": "c81b215d88be890307a22037e26ef8e1ce9e6df091549f3c207906f046ad4a41",
+    "BP17": "6932fafca0e0d2ada3b196a16bd9b716cd6b18e6b98189147f0f4433ddd7e979",
+    "BP18": "0cf6081d125fa95870d87255cfe50cc8ac217fd17550bd323002ec4500ffa357",
+    "BP19": "1179fd7654a6a53655c6ad3c35bd2e227fd0b0f56ec266243b2f5797fbec3dbf",
+    "BP20": "5668eeacdf85a79e2b4595148212777d9d7e1b34b424641fbd9c6c241b618e81"
+  },
+  "complete_source_candidate_equality_passed": 20,
+  "existing_instance_validator_passed": 20,
+  "manifest_sha256": "07fd7e188ecad5087da608b1b0955f48d83878093e14ca757ca68375cfcad180",
+  "orders_total": 240,
+  "scope": "static-only; no EventEnv or solver execution",
+  "source_sha256": "3fbf2eeebf67014ec9fe9d9149d7720539cf1c83424d365fb52c6a7732e0dccd",
+  "stages_total": 2640,
+  "static_model_files_sha256": {
+    "__init__.py": "4d3a9747961b054f5af7c0ba9bc26fde8f374c91b4bf6571863db9d50e570bb1",
+    "alternatives.py": "43c6b794dac50b3f268e02c1b223fa53954f1d060fac9bf8605384dbb9e84cf6",
+    "instance.py": "22f828b5a3eb2c8be62c39526321cfebc6e35a50f905ce720655ae7052ca27ff",
+    "resources.py": "15aada75548bbb454a05422b06b9db25b153c7c351ccf56e5bdc1989e1c34c23"
+  },
+  "status": "PASS"
+}
