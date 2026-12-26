@@ -40,9 +40,9 @@ def load_record(path):
         return json.load(stream)
 
 
-def evaluate(out, methods=None):
+def evaluate(out, methods=None, case_ids=None):
     from .runtime import bootstrap, load_pair, solve
-    report = prepare(methods)
+    report = prepare(methods, case_ids)
     require_ready(report)  # All selected methods checked before any scheduling.
     bootstrap()
     import torch
@@ -96,7 +96,7 @@ def evaluate(out, methods=None):
             write(out / 'errors' / (run_key(job) + '.json'),
                   dict(job=job, protocol_sha256=digest(identity), trace=traceback.format_exc()))
             raise  # No fallback, silent skip, or fake feasibility.
-    if prepare(methods)['identity'] != identity:
+    if prepare(methods, case_ids)['identity'] != identity:
         raise ValueError('Inputs changed during evaluation')
     return summarize(out)
 
@@ -114,7 +114,7 @@ def summarize(out):
     bootstrap()
     out = Path(out).resolve()
     identity = read(out / 'protocol.json')
-    current = prepare(identity['methods'])
+    current = prepare(identity['methods'], [c['id'] for c in identity['cases']])
     require_ready(current)
     if current['identity'] != identity:
         raise ValueError('Cannot summarize results under changed inputs/environment')
