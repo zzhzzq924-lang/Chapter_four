@@ -1,0 +1,390 @@
+{
+  "cases": [
+    {
+      "alternatives": 3672,
+      "factories": 2,
+      "factory_candidates": {
+        "F1": 2197,
+        "F2": 1477
+      },
+      "id": "BP10",
+      "orders": 12,
+      "path": "docs/FlexHRCA_case_data/adapted_cases/BP10.json",
+      "required_capacity": 2197,
+      "robots": 6,
+      "sha256": "6862e829a85c88f6af120059783a0df775ef97d77fb4a35f8ba3244bcbe8ff84",
+      "stages": 132,
+      "stations": 6,
+      "workers": 6
+    },
+    {
+      "alternatives": 5508,
+      "factories": 3,
+      "factory_candidates": {
+        "F1": 1837,
+        "F2": 1837,
+        "F3": 1837
+      },
+      "id": "BP11",
+      "orders": 12,
+      "path": "docs/FlexHRCA_case_data/adapted_cases/BP11.json",
+      "required_capacity": 1837,
+      "robots": 9,
+      "sha256": "b9c9a2f4c3851c433258e68a1898d27c58b0fb352664307c59c1a9099c7a817c",
+      "stages": 132,
+      "stations": 9,
+      "workers": 9
+    },
+    {
+      "alternatives": 5508,
+      "factories": 3,
+      "factory_candidates": {
+        "F1": 2197,
+        "F2": 1837,
+        "F3": 1477
+      },
+      "id": "BP12",
+      "orders": 12,
+      "path": "docs/FlexHRCA_case_data/adapted_cases/BP12.json",
+      "required_capacity": 2197,
+      "robots": 9,
+      "sha256": "dae49400f12af28144111eb74c94fd70ca8d531795b5ead632b2b7b8de84d6c2",
+      "stages": 132,
+      "stations": 9,
+      "workers": 9
+    }
+  ],
+  "configuration_sha256": "6ad2f9867704d0e706f3bfda9f5406a34351f6db21112063b897daf05504e904",
+  "dependencies": {
+    "deepdiff": "9.2.1",
+    "gymnasium": "1.4.0",
+    "h5py": "3.16.0",
+    "numba": "0.68.1",
+    "numpy": "2.5.1",
+    "overrides": "7.7.0",
+    "pandas": "2.3.3",
+    "pettingzoo": "1.28.0",
+    "scipy": "1.18.0",
+    "sensai-utils": "1.6.0",
+    "tensorboard": "2.22.0",
+    "torch": "2.13.0+cpu",
+    "tqdm": "4.70.1",
+    "virtualenv": "21.17.3"
+  },
+  "interface_sources": {
+    "case_benchmark/__init__.py": "81fb02fabdf44faf0e673853e4920f57ac395ad9a1fe16c0e1b22e0b5ab2e215",
+    "case_benchmark/__main__.py": "ee048b71d564fb651c6d62de6f795ffdaba41c601186d9fd6a54b8e8ae7e9b80",
+    "case_benchmark/protocol.py": "5dab2cc15ab26d005dfe719ddd8e0d5a7fa52812152589ca8476542b62db2e3b",
+    "case_benchmark/runner.py": "52d4b06b2136d44e76cc4d3b6a27343bb117e1f45a7ef13602af8a7eba00e97c",
+    "case_benchmark/runtime.py": "63d4c4a2c78434beb103c3634ff9d1fcd4fc0079ce5e51a2303e657772d7732a"
+  },
+  "jobs": [
+    {
+      "case": "BP10",
+      "method": "CDR2",
+      "seed": null
+    },
+    {
+      "case": "BP11",
+      "method": "CDR2",
+      "seed": null
+    },
+    {
+      "case": "BP12",
+      "method": "CDR2",
+      "seed": null
+    },
+    {
+      "case": "BP10",
+      "method": "CDR3",
+      "seed": null
+    },
+    {
+      "case": "BP11",
+      "method": "CDR3",
+      "seed": null
+    },
+    {
+      "case": "BP12",
+      "method": "CDR3",
+      "seed": null
+    },
+    {
+      "case": "BP10",
+      "method": "DQN",
+      "seed": 20268411
+    },
+    {
+      "case": "BP10",
+      "method": "DQN",
+      "seed": 20268413
+    },
+    {
+      "case": "BP11",
+      "method": "DQN",
+      "seed": 20268411
+    },
+    {
+      "case": "BP11",
+      "method": "DQN",
+      "seed": 20268413
+    },
+    {
+      "case": "BP12",
+      "method": "DQN",
+      "seed": 20268411
+    },
+    {
+      "case": "BP12",
+      "method": "DQN",
+      "seed": 20268413
+    },
+    {
+      "case": "BP10",
+      "method": "D3QN",
+      "seed": 20268411
+    },
+    {
+      "case": "BP10",
+      "method": "D3QN",
+      "seed": 20268413
+    },
+    {
+      "case": "BP11",
+      "method": "D3QN",
+      "seed": 20268411
+    },
+    {
+      "case": "BP11",
+      "method": "D3QN",
+      "seed": 20268413
+    },
+    {
+      "case": "BP12",
+      "method": "D3QN",
+      "seed": 20268411
+    },
+    {
+      "case": "BP12",
+      "method": "D3QN",
+      "seed": 20268413
+    },
+    {
+      "case": "BP10",
+      "method": "GA",
+      "seed": 20268411
+    },
+    {
+      "case": "BP10",
+      "method": "GA",
+      "seed": 20268413
+    },
+    {
+      "case": "BP11",
+      "method": "GA",
+      "seed": 20268411
+    },
+    {
+      "case": "BP11",
+      "method": "GA",
+      "seed": 20268413
+    },
+    {
+      "case": "BP12",
+      "method": "GA",
+      "seed": 20268411
+    },
+    {
+      "case": "BP12",
+      "method": "GA",
+      "seed": 20268413
+    },
+    {
+      "case": "BP10",
+      "method": "DE",
+      "seed": 20268411
+    },
+    {
+      "case": "BP10",
+      "method": "DE",
+      "seed": 20268413
+    },
+    {
+      "case": "BP11",
+      "method": "DE",
+      "seed": 20268411
+    },
+    {
+      "case": "BP11",
+      "method": "DE",
+      "seed": 20268413
+    },
+    {
+      "case": "BP12",
+      "method": "DE",
+      "seed": 20268411
+    },
+    {
+      "case": "BP12",
+      "method": "DE",
+      "seed": 20268413
+    },
+    {
+      "case": "BP10",
+      "method": "F11-B",
+      "seed": 20268411
+    },
+    {
+      "case": "BP10",
+      "method": "F11-B",
+      "seed": 20268413
+    },
+    {
+      "case": "BP11",
+      "method": "F11-B",
+      "seed": 20268411
+    },
+    {
+      "case": "BP11",
+      "method": "F11-B",
+      "seed": 20268413
+    },
+    {
+      "case": "BP12",
+      "method": "F11-B",
+      "seed": 20268411
+    },
+    {
+      "case": "BP12",
+      "method": "F11-B",
+      "seed": 20268413
+    }
+  ],
+  "methods": [
+    "CDR2",
+    "CDR3",
+    "DQN",
+    "D3QN",
+    "GA",
+    "DE",
+    "F11-B"
+  ],
+  "models": [
+    {
+      "algorithm": "DQN",
+      "feature_version": "F2 source-pinned; checkpoint has method/layer/weights but no explicit feature tag",
+      "layer": "upper",
+      "path": "reports/P4_C04_F2_FINAL_SEVEN/training/DQN/20268411/upper/best.pt",
+      "seed": 20268411,
+      "sha256": "09796710ee44830af65643f38446b141ae33382b6b871a3614d4f8a581a2a888",
+      "strict_tensor_shapes": true
+    },
+    {
+      "algorithm": "DQN",
+      "feature_version": "F2 source-pinned; checkpoint has method/layer/weights but no explicit feature tag",
+      "layer": "lower",
+      "path": "reports/P4_C04_F2_FINAL_SEVEN/training/DQN/20268411/lower/best.pt",
+      "seed": 20268411,
+      "sha256": "00dfab3d82bcbe88036d88f1019cbabc1be1314b5a8aeb2afefb4934cd849bb6",
+      "strict_tensor_shapes": true
+    },
+    {
+      "algorithm": "DQN",
+      "feature_version": "F2 source-pinned; checkpoint has method/layer/weights but no explicit feature tag",
+      "layer": "upper",
+      "path": "reports/P4_C04_F2_FINAL_SEVEN/training/DQN/20268413/upper/best.pt",
+      "seed": 20268413,
+      "sha256": "0a890821ab2e9a64d7326e31faccbe08cd0c471d13c45415b95d43855db96d10",
+      "strict_tensor_shapes": true
+    },
+    {
+      "algorithm": "DQN",
+      "feature_version": "F2 source-pinned; checkpoint has method/layer/weights but no explicit feature tag",
+      "layer": "lower",
+      "path": "reports/P4_C04_F2_FINAL_SEVEN/training/DQN/20268413/lower/best.pt",
+      "seed": 20268413,
+      "sha256": "01ec015ad47a2d995c6a9476c61854ffeecc81f418c6d9f981b735843f5d6206",
+      "strict_tensor_shapes": true
+    },
+    {
+      "algorithm": "D3QN",
+      "feature_version": "F2 source-pinned; checkpoint has method/layer/weights but no explicit feature tag",
+      "layer": "upper",
+      "path": "reports/P4_C04_F2_FINAL_SEVEN/training/D3QN/20268411/upper/best.pt",
+      "seed": 20268411,
+      "sha256": "5135cb0bc214304f781a759c86be22ac70e40b378272591d5e5544e1c3e8669e",
+      "strict_tensor_shapes": true
+    },
+    {
+      "algorithm": "D3QN",
+      "feature_version": "F2 source-pinned; checkpoint has method/layer/weights but no explicit feature tag",
+      "layer": "lower",
+      "path": "reports/P4_C04_F2_FINAL_SEVEN/training/D3QN/20268411/lower/best.pt",
+      "seed": 20268411,
+      "sha256": "b64f7e25f18212bdf72339bde65e758ebdb55ff3c9cf788654fd305545bf4c4c",
+      "strict_tensor_shapes": true
+    },
+    {
+      "algorithm": "D3QN",
+      "feature_version": "F2 source-pinned; checkpoint has method/layer/weights but no explicit feature tag",
+      "layer": "upper",
+      "path": "reports/P4_C04_F2_FINAL_SEVEN/training/D3QN/20268413/upper/best.pt",
+      "seed": 20268413,
+      "sha256": "356b6202aafcd5553971d920a5ece0548a92a638e433909acb66e6d8588f718f",
+      "strict_tensor_shapes": true
+    },
+    {
+      "algorithm": "D3QN",
+      "feature_version": "F2 source-pinned; checkpoint has method/layer/weights but no explicit feature tag",
+      "layer": "lower",
+      "path": "reports/P4_C04_F2_FINAL_SEVEN/training/D3QN/20268413/lower/best.pt",
+      "seed": 20268413,
+      "sha256": "f16648633a47e188e715f3c58d43287f5a9229833f1018e6887cf71e247fb700",
+      "strict_tensor_shapes": true
+    },
+    {
+      "actor_sha": "2971b4f062271ea995d7b660c8c987c0dc940da0add77b9579ff755c994daf3c",
+      "algorithm": "F11-B",
+      "feature_version": "f4-real-trial-feedback-v2",
+      "layer": "upper",
+      "name": "F4",
+      "path": "reports/P4_C04_F4_THREE_COMPARISON/training/20268411/best.pt",
+      "seed": 20268411,
+      "sha256": "f1337530d2b695dcac4bf707be94ce56068a07271be7a23c773eb6373248c6c6"
+    },
+    {
+      "actor_sha": "d12495390da0ad68c68596168b5e6322cdc684384b018b1b116b54b9e4e2e02c",
+      "algorithm": "F11-B",
+      "feature_version": "f3-dag-descendant-release-lookahead-v2",
+      "layer": "lower",
+      "name": "F4",
+      "path": "reports/P4_C04_F3_RP4_EXTENDED_TRAINING/training/20268411/best.pt",
+      "seed": 20268411,
+      "sha256": "cd613788b159a8d88db1bcf32680451f00e6b8270d7629b98147c71b17f517de"
+    },
+    {
+      "actor_sha": "8d4746e6d63faf0203b63d645f4730997da5a5cb14d72bd127c42c50c4238894",
+      "algorithm": "F11-B",
+      "feature_version": "f4-real-trial-feedback-v2",
+      "layer": "upper",
+      "name": "F4",
+      "path": "reports/P4_C04_F4_THREE_COMPARISON/training/20268413/best.pt",
+      "seed": 20268413,
+      "sha256": "1af5987e0e02b7bcde58a64004b13f363f981490b0f73e5446e7acf8c9f593d7"
+    },
+    {
+      "actor_sha": "3f3876f2f47af63a0e3a9ee6a0cda406be3de30f1c28c8003d8c860e5be11d23",
+      "algorithm": "F11-B",
+      "feature_version": "f3-dag-descendant-release-lookahead-v2",
+      "layer": "lower",
+      "name": "F4",
+      "path": "reports/P4_C04_F3_RP4_EXTENDED_TRAINING/training/20268413/best.pt",
+      "seed": 20268413,
+      "sha256": "0948e33b59a60219bc3e723eb08b9a0484e5b622ce8f95d77e482d426cdf3f38"
+    }
+  ],
+  "python": "3.12.10",
+  "q_runtime_capacity": 3295,
+  "source_commit": "d614f8e6c2a75d46e75f799a1574cfab3a48d9b3",
+  "version": "flexhrca-bp20-nine-interfaces-v1"
+}

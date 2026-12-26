@@ -1,0 +1,86 @@
+{
+  "actor_sha256": "4ef8837235e9b75c65b98b3887bce62fd4fc309b4bab1632d9c09f8d0325919f",
+  "archived_replays": [
+    {
+      "Cmax": 627,
+      "all_non_timing_fields_equal": true,
+      "candidates": 22,
+      "case": "BP04",
+      "fast_seconds": 41.228721999999834,
+      "initial": 648,
+      "original_seconds": 989.3580466999992,
+      "reference_sha256": "02bf68d9017fea0032d056c8bca4f3e8409a1cacbf7a925aed50fc167c194953",
+      "seed": 20268411
+    },
+    {
+      "Cmax": 571,
+      "all_non_timing_fields_equal": true,
+      "candidates": 15,
+      "case": "BP01",
+      "fast_seconds": 42.483384999999544,
+      "initial": 571,
+      "original_seconds": 1473.8102710999956,
+      "reference_sha256": "90b75ff0869e8190aae4233d417e132e0c6bb64d134bb97d023fa2de8844e14d",
+      "seed": 20268413
+    }
+  ],
+  "passed": true,
+  "step_checks": [
+    {
+      "actions": {
+        "PASS": 49,
+        "START": 11,
+        "advances": 11
+      },
+      "case": "BP10",
+      "complete": true,
+      "factory": "F1",
+      "orders": 1,
+      "seconds_fast_observe": 0.07597119999991264,
+      "seconds_original_observe": 2.4726119999904768,
+      "seed": 20268411
+    },
+    {
+      "actions": {
+        "PASS": 49,
+        "START": 11,
+        "advances": 11
+      },
+      "case": "BP12",
+      "complete": true,
+      "factory": "F3",
+      "orders": 1,
+      "seconds_fast_observe": 0.05452310000691796,
+      "seconds_original_observe": 1.3264424000226427,
+      "seed": 20268413
+    },
+    {
+      "actions": {
+        "PASS": 101,
+        "START": 22,
+        "advances": 22
+      },
+      "case": "BP11",
+      "complete": true,
+      "factory": "F2",
+      "orders": 2,
+      "seconds_fast_observe": 0.2772240000049351,
+      "seconds_original_observe": 10.828701500005991,
+      "seed": 20268413
+    },
+    {
+      "actions": {
+        "PASS": 2,
+        "START": 3
+      },
+      "case": "BP10",
+      "complete": false,
+      "factory": "F1",
+      "orders": 6,
+      "seconds_fast_observe": 0.043418400000518886,
+      "seconds_original_observe": 5.105721399995673,
+      "seed": 20268411
+    }
+  ],
+  "verifier_sha256": "7bb48fb620e0434fdfd4d134a0ac96f03e4af22a5d4c813b009780d449f859fe"
+}
