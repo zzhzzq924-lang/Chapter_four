@@ -137,9 +137,17 @@ def dependencies():
     return result
 
 
-def prepare(methods=None):
+def prepare(methods=None, case_ids=None):
     cfg = config()
     cases = bank(cfg)
+    # Retain the original bank-wide Q padding capacity: changing the subset
+    # must not change model input/action container semantics.
+    needed = max(r['required_capacity'] for r in cases)
+    if case_ids is not None:
+        if not case_ids or len(case_ids) != len(set(case_ids)) or set(case_ids) - {r['id'] for r in cases}:
+            raise ValueError('Choose unique case IDs from the frozen BP01--BP20 bank')
+        chosen = set(case_ids)
+        cases = [r for r in cases if r['id'] in chosen]
     methods = cfg['methods'] if methods is None else methods
     work = jobs(cfg, cases, methods)
     models, blockers = model_rows(cfg, methods)
@@ -151,7 +159,6 @@ def prepare(methods=None):
             blockers.append('Selected checkpoint hash mismatch: ' + row['path'])
     versions = dependencies()
     blockers.extend('Missing dependency: ' + k for k, v in versions.items() if v is None)
-    needed = max(r['required_capacity'] for r in cases)
     pins = {p.relative_to(ROOT).as_posix(): sha(p) for p in sorted(Path(__file__).parent.glob('*.py'))}
     identity = dict(version=cfg['version'], configuration_sha256=sha(CONFIG),
                     source_commit=cfg['source_commit'], interface_sources=pins,

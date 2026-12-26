@@ -1,0 +1,1128 @@
+{
+  "blockers": [],
+  "expected_records": 150,
+  "formal_scheduling_executed": false,
+  "identity": {
+    "cases": [
+      {
+        "alternatives": 1836,
+        "factories": 2,
+        "factory_candidates": {
+          "F1": 919,
+          "F2": 919
+        },
+        "id": "BP01",
+        "orders": 6,
+        "path": "docs/FlexHRCA_case_data/adapted_cases/BP01.json",
+        "required_capacity": 919,
+        "robots": 6,
+        "sha256": "9ecd6a10872790dc5c1a7ab07e98bf07436afbe81170e2f6b58c489e79c86741",
+        "stages": 66,
+        "stations": 6,
+        "workers": 6
+      },
+      {
+        "alternatives": 1836,
+        "factories": 2,
+        "factory_candidates": {
+          "F1": 1099,
+          "F2": 739
+        },
+        "id": "BP02",
+        "orders": 6,
+        "path": "docs/FlexHRCA_case_data/adapted_cases/BP02.json",
+        "required_capacity": 1099,
+        "robots": 6,
+        "sha256": "67091b8c48e873960d04379ca9323b5b3b5c74a2422d9ee7cf0d1e7388ceb685",
+        "stages": 66,
+        "stations": 6,
+        "workers": 6
+      },
+      {
+        "alternatives": 2754,
+        "factories": 3,
+        "factory_candidates": {
+          "F1": 919,
+          "F2": 919,
+          "F3": 919
+        },
+        "id": "BP03",
+        "orders": 6,
+        "path": "docs/FlexHRCA_case_data/adapted_cases/BP03.json",
+        "required_capacity": 919,
+        "robots": 9,
+        "sha256": "f91f63d116eb3f9a9c412014a6a00e71a739eeaaeadab96467f9ac37fa903904",
+        "stages": 66,
+        "stations": 9,
+        "workers": 9
+      },
+      {
+        "alternatives": 2754,
+        "factories": 3,
+        "factory_candidates": {
+          "F1": 1099,
+          "F2": 919,
+          "F3": 739
+        },
+        "id": "BP04",
+        "orders": 6,
+        "path": "docs/FlexHRCA_case_data/adapted_cases/BP04.json",
+        "required_capacity": 1099,
+        "robots": 9,
+        "sha256": "de698e6b4c07cdfe2ea9b746e2fb24c0626e893b7ea8c99130b40719f1739dae",
+        "stages": 66,
+        "stations": 9,
+        "workers": 9
+      },
+      {
+        "alternatives": 2754,
+        "factories": 2,
+        "factory_candidates": {
+          "F1": 1378,
+          "F2": 1378
+        },
+        "id": "BP05",
+        "orders": 9,
+        "path": "docs/FlexHRCA_case_data/adapted_cases/BP05.json",
+        "required_capacity": 1378,
+        "robots": 6,
+        "sha256": "27bf1a6bbb5e5bb4192b3065520306cd1e60e34ac9802bdb395704943949148b",
+        "stages": 99,
+        "stations": 6,
+        "workers": 6
+      },
+      {
+        "alternatives": 2754,
+        "factories": 2,
+        "factory_candidates": {
+          "F1": 1648,
+          "F2": 1108
+        },
+        "id": "BP06",
+        "orders": 9,
+        "path": "docs/FlexHRCA_case_data/adapted_cases/BP06.json",
+        "required_capacity": 1648,
+        "robots": 6,
+        "sha256": "a14b8620eade0d9d77c29698e0638758289f3d372450a3f7dfdc91dff695b888",
+        "stages": 99,
+        "stations": 6,
+        "workers": 6
+      },
+      {
+        "alternatives": 4131,
+        "factories": 3,
+        "factory_candidates": {
+          "F1": 1378,
+          "F2": 1378,
+          "F3": 1378
+        },
+        "id": "BP07",
+        "orders": 9,
+        "path": "docs/FlexHRCA_case_data/adapted_cases/BP07.json",
+        "required_capacity": 1378,
+        "robots": 9,
+        "sha256": "832b12108b620e1de989b92ad94674be2fa551b59f8f912ec909b128a790eb7b",
+        "stages": 99,
+        "stations": 9,
+        "workers": 9
+      },
+      {
+        "alternatives": 4131,
+        "factories": 3,
+        "factory_candidates": {
+          "F1": 1648,
+          "F2": 1378,
+          "F3": 1108
+        },
+        "id": "BP08",
+        "orders": 9,
+        "path": "docs/FlexHRCA_case_data/adapted_cases/BP08.json",
+        "required_capacity": 1648,
+        "robots": 9,
+        "sha256": "fcd8c95c46757aaa080447777aa8c1dfcefe91432014d3940d91ab82eb1855b0",
+        "stages": 99,
+        "stations": 9,
+        "workers": 9
+      },
+      {
+        "alternatives": 3672,
+        "factories": 2,
+        "factory_candidates": {
+          "F1": 1837,
+          "F2": 1837
+        },
+        "id": "BP09",
+        "orders": 12,
+        "path": "docs/FlexHRCA_case_data/adapted_cases/BP09.json",
+        "required_capacity": 1837,
+        "robots": 6,
+        "sha256": "13a4763b54fe2196b0c5b166001cdb860d731a402491fa162a90a278c9790897",
+        "stages": 132,
+        "stations": 6,
+        "workers": 6
+      },
+      {
+        "alternatives": 3672,
+        "factories": 2,
+        "factory_candidates": {
+          "F1": 2197,
+          "F2": 1477
+        },
+        "id": "BP10",
+        "orders": 12,
+        "path": "docs/FlexHRCA_case_data/adapted_cases/BP10.json",
+        "required_capacity": 2197,
+        "robots": 6,
+        "sha256": "6862e829a85c88f6af120059783a0df775ef97d77fb4a35f8ba3244bcbe8ff84",
+        "stages": 132,
+        "stations": 6,
+        "workers": 6
+      }
+    ],
+    "configuration_sha256": "6ad2f9867704d0e706f3bfda9f5406a34351f6db21112063b897daf05504e904",
+    "dependencies": {
+      "deepdiff": "9.2.1",
+      "gymnasium": "1.4.0",
+      "h5py": "3.16.0",
+      "numba": "0.68.1",
+      "numpy": "2.5.1",
+      "overrides": "7.7.0",
+      "pandas": "2.3.3",
+      "pettingzoo": "1.28.0",
+      "scipy": "1.18.0",
+      "sensai-utils": "1.6.0",
+      "tensorboard": "2.22.0",
+      "torch": "2.13.0+cpu",
+      "tqdm": "4.70.1",
+      "virtualenv": "21.17.3"
+    },
+    "interface_sources": {
+      "case_benchmark/__init__.py": "81fb02fabdf44faf0e673853e4920f57ac395ad9a1fe16c0e1b22e0b5ab2e215",
+      "case_benchmark/__main__.py": "ee048b71d564fb651c6d62de6f795ffdaba41c601186d9fd6a54b8e8ae7e9b80",
+      "case_benchmark/protocol.py": "5dab2cc15ab26d005dfe719ddd8e0d5a7fa52812152589ca8476542b62db2e3b",
+      "case_benchmark/runner.py": "52d4b06b2136d44e76cc4d3b6a27343bb117e1f45a7ef13602af8a7eba00e97c",
+      "case_benchmark/runtime.py": "63d4c4a2c78434beb103c3634ff9d1fcd4fc0079ce5e51a2303e657772d7732a"
+    },
+    "jobs": [
+      {
+        "case": "BP01",
+        "method": "F11-B",
+        "seed": 20268411
+      },
+      {
+        "case": "BP01",
+        "method": "F11-B",
+        "seed": 20268413
+      },
+      {
+        "case": "BP02",
+        "method": "F11-B",
+        "seed": 20268411
+      },
+      {
+        "case": "BP02",
+        "method": "F11-B",
+        "seed": 20268413
+      },
+      {
+        "case": "BP03",
+        "method": "F11-B",
+        "seed": 20268411
+      },
+      {
+        "case": "BP03",
+        "method": "F11-B",
+        "seed": 20268413
+      },
+      {
+        "case": "BP04",
+        "method": "F11-B",
+        "seed": 20268411
+      },
+      {
+        "case": "BP04",
+        "method": "F11-B",
+        "seed": 20268413
+      },
+      {
+        "case": "BP05",
+        "method": "F11-B",
+        "seed": 20268411
+      },
+      {
+        "case": "BP05",
+        "method": "F11-B",
+        "seed": 20268413
+      },
+      {
+        "case": "BP06",
+        "method": "F11-B",
+        "seed": 20268411
+      },
+      {
+        "case": "BP06",
+        "method": "F11-B",
+        "seed": 20268413
+      },
+      {
+        "case": "BP07",
+        "method": "F11-B",
+        "seed": 20268411
+      },
+      {
+        "case": "BP07",
+        "method": "F11-B",
+        "seed": 20268413
+      },
+      {
+        "case": "BP08",
+        "method": "F11-B",
+        "seed": 20268411
+      },
+      {
+        "case": "BP08",
+        "method": "F11-B",
+        "seed": 20268413
+      },
+      {
+        "case": "BP09",
+        "method": "F11-B",
+        "seed": 20268411
+      },
+      {
+        "case": "BP09",
+        "method": "F11-B",
+        "seed": 20268413
+      },
+      {
+        "case": "BP10",
+        "method": "F11-B",
+        "seed": 20268411
+      },
+      {
+        "case": "BP10",
+        "method": "F11-B",
+        "seed": 20268413
+      },
+      {
+        "case": "BP01",
+        "method": "GA",
+        "seed": 20268411
+      },
+      {
+        "case": "BP01",
+        "method": "GA",
+        "seed": 20268413
+      },
+      {
+        "case": "BP02",
+        "method": "GA",
+        "seed": 20268411
+      },
+      {
+        "case": "BP02",
+        "method": "GA",
+        "seed": 20268413
+      },
+      {
+        "case": "BP03",
+        "method": "GA",
+        "seed": 20268411
+      },
+      {
+        "case": "BP03",
+        "method": "GA",
+        "seed": 20268413
+      },
+      {
+        "case": "BP04",
+        "method": "GA",
+        "seed": 20268411
+      },
+      {
+        "case": "BP04",
+        "method": "GA",
+        "seed": 20268413
+      },
+      {
+        "case": "BP05",
+        "method": "GA",
+        "seed": 20268411
+      },
+      {
+        "case": "BP05",
+        "method": "GA",
+        "seed": 20268413
+      },
+      {
+        "case": "BP06",
+        "method": "GA",
+        "seed": 20268411
+      },
+      {
+        "case": "BP06",
+        "method": "GA",
+        "seed": 20268413
+      },
+      {
+        "case": "BP07",
+        "method": "GA",
+        "seed": 20268411
+      },
+      {
+        "case": "BP07",
+        "method": "GA",
+        "seed": 20268413
+      },
+      {
+        "case": "BP08",
+        "method": "GA",
+        "seed": 20268411
+      },
+      {
+        "case": "BP08",
+        "method": "GA",
+        "seed": 20268413
+      },
+      {
+        "case": "BP09",
+        "method": "GA",
+        "seed": 20268411
+      },
+      {
+        "case": "BP09",
+        "method": "GA",
+        "seed": 20268413
+      },
+      {
+        "case": "BP10",
+        "method": "GA",
+        "seed": 20268411
+      },
+      {
+        "case": "BP10",
+        "method": "GA",
+        "seed": 20268413
+      },
+      {
+        "case": "BP01",
+        "method": "DE",
+        "seed": 20268411
+      },
+      {
+        "case": "BP01",
+        "method": "DE",
+        "seed": 20268413
+      },
+      {
+        "case": "BP02",
+        "method": "DE",
+        "seed": 20268411
+      },
+      {
+        "case": "BP02",
+        "method": "DE",
+        "seed": 20268413
+      },
+      {
+        "case": "BP03",
+        "method": "DE",
+        "seed": 20268411
+      },
+      {
+        "case": "BP03",
+        "method": "DE",
+        "seed": 20268413
+      },
+      {
+        "case": "BP04",
+        "method": "DE",
+        "seed": 20268411
+      },
+      {
+        "case": "BP04",
+        "method": "DE",
+        "seed": 20268413
+      },
+      {
+        "case": "BP05",
+        "method": "DE",
+        "seed": 20268411
+      },
+      {
+        "case": "BP05",
+        "method": "DE",
+        "seed": 20268413
+      },
+      {
+        "case": "BP06",
+        "method": "DE",
+        "seed": 20268411
+      },
+      {
+        "case": "BP06",
+        "method": "DE",
+        "seed": 20268413
+      },
+      {
+        "case": "BP07",
+        "method": "DE",
+        "seed": 20268411
+      },
+      {
+        "case": "BP07",
+        "method": "DE",
+        "seed": 20268413
+      },
+      {
+        "case": "BP08",
+        "method": "DE",
+        "seed": 20268411
+      },
+      {
+        "case": "BP08",
+        "method": "DE",
+        "seed": 20268413
+      },
+      {
+        "case": "BP09",
+        "method": "DE",
+        "seed": 20268411
+      },
+      {
+        "case": "BP09",
+        "method": "DE",
+        "seed": 20268413
+      },
+      {
+        "case": "BP10",
+        "method": "DE",
+        "seed": 20268411
+      },
+      {
+        "case": "BP10",
+        "method": "DE",
+        "seed": 20268413
+      },
+      {
+        "case": "BP01",
+        "method": "DQN",
+        "seed": 20268411
+      },
+      {
+        "case": "BP01",
+        "method": "DQN",
+        "seed": 20268413
+      },
+      {
+        "case": "BP02",
+        "method": "DQN",
+        "seed": 20268411
+      },
+      {
+        "case": "BP02",
+        "method": "DQN",
+        "seed": 20268413
+      },
+      {
+        "case": "BP03",
+        "method": "DQN",
+        "seed": 20268411
+      },
+      {
+        "case": "BP03",
+        "method": "DQN",
+        "seed": 20268413
+      },
+      {
+        "case": "BP04",
+        "method": "DQN",
+        "seed": 20268411
+      },
+      {
+        "case": "BP04",
+        "method": "DQN",
+        "seed": 20268413
+      },
+      {
+        "case": "BP05",
+        "method": "DQN",
+        "seed": 20268411
+      },
+      {
+        "case": "BP05",
+        "method": "DQN",
+        "seed": 20268413
+      },
+      {
+        "case": "BP06",
+        "method": "DQN",
+        "seed": 20268411
+      },
+      {
+        "case": "BP06",
+        "method": "DQN",
+        "seed": 20268413
+      },
+      {
+        "case": "BP07",
+        "method": "DQN",
+        "seed": 20268411
+      },
+      {
+        "case": "BP07",
+        "method": "DQN",
+        "seed": 20268413
+      },
+      {
+        "case": "BP08",
+        "method": "DQN",
+        "seed": 20268411
+      },
+      {
+        "case": "BP08",
+        "method": "DQN",
+        "seed": 20268413
+      },
+      {
+        "case": "BP09",
+        "method": "DQN",
+        "seed": 20268411
+      },
+      {
+        "case": "BP09",
+        "method": "DQN",
+        "seed": 20268413
+      },
+      {
+        "case": "BP10",
+        "method": "DQN",
+        "seed": 20268411
+      },
+      {
+        "case": "BP10",
+        "method": "DQN",
+        "seed": 20268413
+      },
+      {
+        "case": "BP01",
+        "method": "D3QN",
+        "seed": 20268411
+      },
+      {
+        "case": "BP01",
+        "method": "D3QN",
+        "seed": 20268413
+      },
+      {
+        "case": "BP02",
+        "method": "D3QN",
+        "seed": 20268411
+      },
+      {
+        "case": "BP02",
+        "method": "D3QN",
+        "seed": 20268413
+      },
+      {
+        "case": "BP03",
+        "method": "D3QN",
+        "seed": 20268411
+      },
+      {
+        "case": "BP03",
+        "method": "D3QN",
+        "seed": 20268413
+      },
+      {
+        "case": "BP04",
+        "method": "D3QN",
+        "seed": 20268411
+      },
+      {
+        "case": "BP04",
+        "method": "D3QN",
+        "seed": 20268413
+      },
+      {
+        "case": "BP05",
+        "method": "D3QN",
+        "seed": 20268411
+      },
+      {
+        "case": "BP05",
+        "method": "D3QN",
+        "seed": 20268413
+      },
+      {
+        "case": "BP06",
+        "method": "D3QN",
+        "seed": 20268411
+      },
+      {
+        "case": "BP06",
+        "method": "D3QN",
+        "seed": 20268413
+      },
+      {
+        "case": "BP07",
+        "method": "D3QN",
+        "seed": 20268411
+      },
+      {
+        "case": "BP07",
+        "method": "D3QN",
+        "seed": 20268413
+      },
+      {
+        "case": "BP08",
+        "method": "D3QN",
+        "seed": 20268411
+      },
+      {
+        "case": "BP08",
+        "method": "D3QN",
+        "seed": 20268413
+      },
+      {
+        "case": "BP09",
+        "method": "D3QN",
+        "seed": 20268411
+      },
+      {
+        "case": "BP09",
+        "method": "D3QN",
+        "seed": 20268413
+      },
+      {
+        "case": "BP10",
+        "method": "D3QN",
+        "seed": 20268411
+      },
+      {
+        "case": "BP10",
+        "method": "D3QN",
+        "seed": 20268413
+      },
+      {
+        "case": "BP01",
+        "method": "PPO-IPPO",
+        "seed": 20268411
+      },
+      {
+        "case": "BP01",
+        "method": "PPO-IPPO",
+        "seed": 20268413
+      },
+      {
+        "case": "BP02",
+        "method": "PPO-IPPO",
+        "seed": 20268411
+      },
+      {
+        "case": "BP02",
+        "method": "PPO-IPPO",
+        "seed": 20268413
+      },
+      {
+        "case": "BP03",
+        "method": "PPO-IPPO",
+        "seed": 20268411
+      },
+      {
+        "case": "BP03",
+        "method": "PPO-IPPO",
+        "seed": 20268413
+      },
+      {
+        "case": "BP04",
+        "method": "PPO-IPPO",
+        "seed": 20268411
+      },
+      {
+        "case": "BP04",
+        "method": "PPO-IPPO",
+        "seed": 20268413
+      },
+      {
+        "case": "BP05",
+        "method": "PPO-IPPO",
+        "seed": 20268411
+      },
+      {
+        "case": "BP05",
+        "method": "PPO-IPPO",
+        "seed": 20268413
+      },
+      {
+        "case": "BP06",
+        "method": "PPO-IPPO",
+        "seed": 20268411
+      },
+      {
+        "case": "BP06",
+        "method": "PPO-IPPO",
+        "seed": 20268413
+      },
+      {
+        "case": "BP07",
+        "method": "PPO-IPPO",
+        "seed": 20268411
+      },
+      {
+        "case": "BP07",
+        "method": "PPO-IPPO",
+        "seed": 20268413
+      },
+      {
+        "case": "BP08",
+        "method": "PPO-IPPO",
+        "seed": 20268411
+      },
+      {
+        "case": "BP08",
+        "method": "PPO-IPPO",
+        "seed": 20268413
+      },
+      {
+        "case": "BP09",
+        "method": "PPO-IPPO",
+        "seed": 20268411
+      },
+      {
+        "case": "BP09",
+        "method": "PPO-IPPO",
+        "seed": 20268413
+      },
+      {
+        "case": "BP10",
+        "method": "PPO-IPPO",
+        "seed": 20268411
+      },
+      {
+        "case": "BP10",
+        "method": "PPO-IPPO",
+        "seed": 20268413
+      },
+      {
+        "case": "BP01",
+        "method": "CDR1",
+        "seed": null
+      },
+      {
+        "case": "BP02",
+        "method": "CDR1",
+        "seed": null
+      },
+      {
+        "case": "BP03",
+        "method": "CDR1",
+        "seed": null
+      },
+      {
+        "case": "BP04",
+        "method": "CDR1",
+        "seed": null
+      },
+      {
+        "case": "BP05",
+        "method": "CDR1",
+        "seed": null
+      },
+      {
+        "case": "BP06",
+        "method": "CDR1",
+        "seed": null
+      },
+      {
+        "case": "BP07",
+        "method": "CDR1",
+        "seed": null
+      },
+      {
+        "case": "BP08",
+        "method": "CDR1",
+        "seed": null
+      },
+      {
+        "case": "BP09",
+        "method": "CDR1",
+        "seed": null
+      },
+      {
+        "case": "BP10",
+        "method": "CDR1",
+        "seed": null
+      },
+      {
+        "case": "BP01",
+        "method": "CDR2",
+        "seed": null
+      },
+      {
+        "case": "BP02",
+        "method": "CDR2",
+        "seed": null
+      },
+      {
+        "case": "BP03",
+        "method": "CDR2",
+        "seed": null
+      },
+      {
+        "case": "BP04",
+        "method": "CDR2",
+        "seed": null
+      },
+      {
+        "case": "BP05",
+        "method": "CDR2",
+        "seed": null
+      },
+      {
+        "case": "BP06",
+        "method": "CDR2",
+        "seed": null
+      },
+      {
+        "case": "BP07",
+        "method": "CDR2",
+        "seed": null
+      },
+      {
+        "case": "BP08",
+        "method": "CDR2",
+        "seed": null
+      },
+      {
+        "case": "BP09",
+        "method": "CDR2",
+        "seed": null
+      },
+      {
+        "case": "BP10",
+        "method": "CDR2",
+        "seed": null
+      },
+      {
+        "case": "BP01",
+        "method": "CDR3",
+        "seed": null
+      },
+      {
+        "case": "BP02",
+        "method": "CDR3",
+        "seed": null
+      },
+      {
+        "case": "BP03",
+        "method": "CDR3",
+        "seed": null
+      },
+      {
+        "case": "BP04",
+        "method": "CDR3",
+        "seed": null
+      },
+      {
+        "case": "BP05",
+        "method": "CDR3",
+        "seed": null
+      },
+      {
+        "case": "BP06",
+        "method": "CDR3",
+        "seed": null
+      },
+      {
+        "case": "BP07",
+        "method": "CDR3",
+        "seed": null
+      },
+      {
+        "case": "BP08",
+        "method": "CDR3",
+        "seed": null
+      },
+      {
+        "case": "BP09",
+        "method": "CDR3",
+        "seed": null
+      },
+      {
+        "case": "BP10",
+        "method": "CDR3",
+        "seed": null
+      }
+    ],
+    "methods": [
+      "F11-B",
+      "GA",
+      "DE",
+      "DQN",
+      "D3QN",
+      "PPO-IPPO",
+      "CDR1",
+      "CDR2",
+      "CDR3"
+    ],
+    "models": [
+      {
+        "algorithm": "DQN",
+        "feature_version": "F2 source-pinned; checkpoint has method/layer/weights but no explicit feature tag",
+        "layer": "upper",
+        "path": "reports/P4_C04_F2_FINAL_SEVEN/training/DQN/20268411/upper/best.pt",
+        "seed": 20268411,
+        "sha256": "09796710ee44830af65643f38446b141ae33382b6b871a3614d4f8a581a2a888",
+        "strict_tensor_shapes": true
+      },
+      {
+        "algorithm": "DQN",
+        "feature_version": "F2 source-pinned; checkpoint has method/layer/weights but no explicit feature tag",
+        "layer": "lower",
+        "path": "reports/P4_C04_F2_FINAL_SEVEN/training/DQN/20268411/lower/best.pt",
+        "seed": 20268411,
+        "sha256": "00dfab3d82bcbe88036d88f1019cbabc1be1314b5a8aeb2afefb4934cd849bb6",
+        "strict_tensor_shapes": true
+      },
+      {
+        "algorithm": "DQN",
+        "feature_version": "F2 source-pinned; checkpoint has method/layer/weights but no explicit feature tag",
+        "layer": "upper",
+        "path": "reports/P4_C04_F2_FINAL_SEVEN/training/DQN/20268413/upper/best.pt",
+        "seed": 20268413,
+        "sha256": "0a890821ab2e9a64d7326e31faccbe08cd0c471d13c45415b95d43855db96d10",
+        "strict_tensor_shapes": true
+      },
+      {
+        "algorithm": "DQN",
+        "feature_version": "F2 source-pinned; checkpoint has method/layer/weights but no explicit feature tag",
+        "layer": "lower",
+        "path": "reports/P4_C04_F2_FINAL_SEVEN/training/DQN/20268413/lower/best.pt",
+        "seed": 20268413,
+        "sha256": "01ec015ad47a2d995c6a9476c61854ffeecc81f418c6d9f981b735843f5d6206",
+        "strict_tensor_shapes": true
+      },
+      {
+        "algorithm": "D3QN",
+        "feature_version": "F2 source-pinned; checkpoint has method/layer/weights but no explicit feature tag",
+        "layer": "upper",
+        "path": "reports/P4_C04_F2_FINAL_SEVEN/training/D3QN/20268411/upper/best.pt",
+        "seed": 20268411,
+        "sha256": "5135cb0bc214304f781a759c86be22ac70e40b378272591d5e5544e1c3e8669e",
+        "strict_tensor_shapes": true
+      },
+      {
+        "algorithm": "D3QN",
+        "feature_version": "F2 source-pinned; checkpoint has method/layer/weights but no explicit feature tag",
+        "layer": "lower",
+        "path": "reports/P4_C04_F2_FINAL_SEVEN/training/D3QN/20268411/lower/best.pt",
+        "seed": 20268411,
+        "sha256": "b64f7e25f18212bdf72339bde65e758ebdb55ff3c9cf788654fd305545bf4c4c",
+        "strict_tensor_shapes": true
+      },
+      {
+        "algorithm": "D3QN",
+        "feature_version": "F2 source-pinned; checkpoint has method/layer/weights but no explicit feature tag",
+        "layer": "upper",
+        "path": "reports/P4_C04_F2_FINAL_SEVEN/training/D3QN/20268413/upper/best.pt",
+        "seed": 20268413,
+        "sha256": "356b6202aafcd5553971d920a5ece0548a92a638e433909acb66e6d8588f718f",
+        "strict_tensor_shapes": true
+      },
+      {
+        "algorithm": "D3QN",
+        "feature_version": "F2 source-pinned; checkpoint has method/layer/weights but no explicit feature tag",
+        "layer": "lower",
+        "path": "reports/P4_C04_F2_FINAL_SEVEN/training/D3QN/20268413/lower/best.pt",
+        "seed": 20268413,
+        "sha256": "f16648633a47e188e715f3c58d43287f5a9229833f1018e6887cf71e247fb700",
+        "strict_tensor_shapes": true
+      },
+      {
+        "algorithm": "PPO-IPPO",
+        "feature_version": "F2 source-pinned; checkpoint has method/layer/weights but no explicit feature tag",
+        "layer": "upper",
+        "path": "reports/P4_C04_F2_FINAL_SEVEN/training/PPO-IPPO/20268411/upper/best.pt",
+        "seed": 20268411,
+        "sha256": "dee7a42a4750fb9502889e8e23e20a056fa36c0cf2f46ec31477ac4ae8165b68",
+        "strict_tensor_shapes": true
+      },
+      {
+        "algorithm": "PPO-IPPO",
+        "feature_version": "F2 source-pinned; checkpoint has method/layer/weights but no explicit feature tag",
+        "layer": "lower",
+        "path": "reports/P4_C04_F2_FINAL_SEVEN/training/PPO-IPPO/20268411/lower/best.pt",
+        "seed": 20268411,
+        "sha256": "0b097e9bc0588d1087eb23483668f0674d250ffe24292c20ab7b1c940d5cc34e",
+        "strict_tensor_shapes": true
+      },
+      {
+        "algorithm": "PPO-IPPO",
+        "feature_version": "F2 source-pinned; checkpoint has method/layer/weights but no explicit feature tag",
+        "layer": "upper",
+        "path": "reports/P4_C04_F2_FINAL_SEVEN/training/PPO-IPPO/20268413/upper/best.pt",
+        "seed": 20268413,
+        "sha256": "976788bbf578f8994a122e4059d72f2a1b97d273b16c628c7cf71ab3bb561862",
+        "strict_tensor_shapes": true
+      },
+      {
+        "algorithm": "PPO-IPPO",
+        "feature_version": "F2 source-pinned; checkpoint has method/layer/weights but no explicit feature tag",
+        "layer": "lower",
+        "path": "reports/P4_C04_F2_FINAL_SEVEN/training/PPO-IPPO/20268413/lower/best.pt",
+        "seed": 20268413,
+        "sha256": "17fd9f57942ff5cafe4c1a12ab91dc5396bef64b138bc6e45e9ce803e089d8bc",
+        "strict_tensor_shapes": true
+      },
+      {
+        "actor_sha": "2971b4f062271ea995d7b660c8c987c0dc940da0add77b9579ff755c994daf3c",
+        "algorithm": "F11-B",
+        "feature_version": "f4-real-trial-feedback-v2",
+        "layer": "upper",
+        "name": "F4",
+        "path": "reports/P4_C04_F4_THREE_COMPARISON/training/20268411/best.pt",
+        "seed": 20268411,
+        "sha256": "f1337530d2b695dcac4bf707be94ce56068a07271be7a23c773eb6373248c6c6"
+      },
+      {
+        "actor_sha": "d12495390da0ad68c68596168b5e6322cdc684384b018b1b116b54b9e4e2e02c",
+        "algorithm": "F11-B",
+        "feature_version": "f3-dag-descendant-release-lookahead-v2",
+        "layer": "lower",
+        "name": "F4",
+        "path": "reports/P4_C04_F3_RP4_EXTENDED_TRAINING/training/20268411/best.pt",
+        "seed": 20268411,
+        "sha256": "cd613788b159a8d88db1bcf32680451f00e6b8270d7629b98147c71b17f517de"
+      },
+      {
+        "actor_sha": "8d4746e6d63faf0203b63d645f4730997da5a5cb14d72bd127c42c50c4238894",
+        "algorithm": "F11-B",
+        "feature_version": "f4-real-trial-feedback-v2",
+        "layer": "upper",
+        "name": "F4",
+        "path": "reports/P4_C04_F4_THREE_COMPARISON/training/20268413/best.pt",
+        "seed": 20268413,
+        "sha256": "1af5987e0e02b7bcde58a64004b13f363f981490b0f73e5446e7acf8c9f593d7"
+      },
+      {
+        "actor_sha": "3f3876f2f47af63a0e3a9ee6a0cda406be3de30f1c28c8003d8c860e5be11d23",
+        "algorithm": "F11-B",
+        "feature_version": "f3-dag-descendant-release-lookahead-v2",
+        "layer": "lower",
+        "name": "F4",
+        "path": "reports/P4_C04_F3_RP4_EXTENDED_TRAINING/training/20268413/best.pt",
+        "seed": 20268413,
+        "sha256": "0948e33b59a60219bc3e723eb08b9a0484e5b622ce8f95d77e482d426cdf3f38"
+      }
+    ],
+    "python": "3.12.10",
+    "q_runtime_capacity": 3295,
+    "source_commit": "d614f8e6c2a75d46e75f799a1574cfab3a48d9b3",
+    "version": "flexhrca-bp20-nine-interfaces-v1"
+  },
+  "protocol_sha256": "22dce3fed0ff3e58122447d4e17e0167e45a501792c7b6387174131d1859da1d",
+  "ready": true,
+  "static_cases": 10,
+  "training_executed": false
+}

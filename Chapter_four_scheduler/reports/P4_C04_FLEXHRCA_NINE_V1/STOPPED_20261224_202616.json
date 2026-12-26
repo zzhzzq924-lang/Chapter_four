@@ -1,0 +1,11 @@
+{
+  "stopped_at": "2026-12-24T20:26:16.332151+08:00",
+  "reason": "User requested pause and explanation",
+  "stopped_pids": [
+    10228,
+    9124
+  ],
+  "saved_records": 8,
+  "models_sha256_unchanged": true,
+  "resume_policy": "existing runner verifies protocol and completed records; interrupted unsaved job must restart"
+}
