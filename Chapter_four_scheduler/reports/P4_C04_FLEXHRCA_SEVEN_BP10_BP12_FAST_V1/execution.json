@@ -1,0 +1,18 @@
+{
+  "accelerated_records": 6,
+  "correction_config": "9b6324d91c2726eaa92bce0bc532650208753b9675dd706b310497ffdf75a10c",
+  "inference": "F4 PPO + RP4 MAPPO + unchanged F11-B correction, batched actor features",
+  "original_protocol": "08127f3cb9fa0572a5074a6adf89e8fa7162d2797c02199b51b3ac5a22a3ba77",
+  "original_records": 30,
+  "parallel_workers": 3,
+  "parity_sha256": "714d6bc23e791b44de9186647add1da42f24a464d09f967d8c70a629547ccefe",
+  "snapshot": "3900527b21f433726538cb741f085a141d5d2923c451c724666d1d0c60529ba9",
+  "source_sha256": {
+    "__init__.py": "6d6daec42e031f4de23ea860f56b8403606d54f97d42342f8c560929287e4432",
+    "actor_env.py": "4ef8837235e9b75c65b98b3887bce62fd4fc309b4bab1632d9c09f8d0325919f",
+    "run.py": "c062b805848f24d3754a9daf559d8fa124bdcda017050690fafcd6bedee9c3e6",
+    "verify.py": "7bb48fb620e0434fdfd4d134a0ac96f03e4af22a5d4c813b009780d449f859fe"
+  },
+  "threads_per_torch_worker": 1,
+  "timing": "First 30 sequential original. F11-B wall time per parallel worker, excludes loading."
+}
