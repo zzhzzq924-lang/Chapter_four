@@ -1,0 +1,48 @@
+{
+  "adapter_receipt": "25d6cdc4c85d0af9493801876e972c71d08a556df5b737d705ce1d1268f87d10",
+  "cases": [
+    "BP13",
+    "BP14",
+    "BP15",
+    "BP16",
+    "BP17",
+    "BP18",
+    "BP19",
+    "BP20"
+  ],
+  "correction": {
+    "acceptance": "strict_global_Cmax_decrease",
+    "max_complete_candidates": 32,
+    "max_nonempty_factory_calls": 80,
+    "max_rounds": 3
+  },
+  "fast_source": {
+    "__init__.py": "6d6daec42e031f4de23ea860f56b8403606d54f97d42342f8c560929287e4432",
+    "actor_env.py": "4ef8837235e9b75c65b98b3887bce62fd4fc309b4bab1632d9c09f8d0325919f",
+    "run.py": "c062b805848f24d3754a9daf559d8fa124bdcda017050690fafcd6bedee9c3e6",
+    "verify.py": "7bb48fb620e0434fdfd4d134a0ac96f03e4af22a5d4c813b009780d449f859fe"
+  },
+  "methods": [
+    "CDR2",
+    "CDR3",
+    "F11-B",
+    "DQN",
+    "D3QN",
+    "GA",
+    "DE"
+  ],
+  "previous": {
+    "P4_C04_FLEXHRCA_NINE_V3_BP01_BP09": "07c26c1c470b047daf62596688c03a880ad36bc06bd455980aa53deb164fe742",
+    "P4_C04_FLEXHRCA_SEVEN_BP10_BP12_FAST_V1": "d6d9e4e69165d8bfeb91400715cb98d464e799b57392924fe992356cabe524ae"
+  },
+  "protocol": "787600e89e86ee4ba3873dc10f0817229a45f11a12afe4ad838baa6d3fe48d1a",
+  "runner_sha256": "f38b021603728b8ca8dc45f703ddf377f15566fb92bcb2f56959429f7eca1853",
+  "seeds": [
+    20268411,
+    20268413
+  ],
+  "timing": "Concurrent wall seconds per solve, excluding model load, serialization and final recheck.",
+  "torch_threads": 1,
+  "training": false,
+  "workers": 3
+}
